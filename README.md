@@ -6,7 +6,7 @@ Regulação bancária e prudencial, crédito, câmbio, Pix, arranjos de pagament
 
 O [acervo em Markdown](https://github.com/BrunooMoniz/normas-bcb/tree/02053d97538dbd3bcf8ff79ace065a31e9aef009) organiza um arquivo por ato, espécie e ano. O [relatório de cobertura da edição inicial](https://github.com/BrunooMoniz/normas-bcb/tree/02053d97538dbd3bcf8ff79ace065a31e9aef009/COBERTURA.md) descreve as séries. A edição de partida informa **61.139 registros**. A contagem é do compilador. A comparação independente de cada registro com o índice oficial está pendente.
 
-Para pesquisar o acervo completo no computador, use `git clone --recurse-submodules https://github.com/henrippeters/BC-BR.git`. Na pasta clonada, pesquise com `git grep --recurse-submodules -in -e "arranjo de pagamento"`.
+Consulte os textos em `acervo/`. A carga em lote usa a revisão em `fontes.json`. Para pesquisar no computador, execute `git grep -in pagamento -- acervo/` após clonar este repositório. A versão integral da edição inicial também está disponível no link acima.
 
 ## Vigência e atualização
 
