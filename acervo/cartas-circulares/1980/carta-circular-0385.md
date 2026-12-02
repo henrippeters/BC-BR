@@ -15,6 +15,9 @@ fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%
 arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1980/pdf/c_circ_0385_v2_l.pdf"
 sha256_arquivo: ef61e52e4133521782ae02b3a11ddd7b1b0c7e6825db265a9123f6a4667e1a26
 baixado_em: 2026-11-10
+conferido_em: "2026-12-02"
+arquivo_oficial_conferido: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38154/C_Circ_0385_v2_L.pdf"
+sha256_pdf_conferido: "d5531f526efd0c35f3d9246883ffddcd7428d4e14c1cadcecee26886bfb11f78"
 ---
 # Carta Circular Nº 385
 
@@ -29,7 +32,7 @@ Brasília (DF), 04 de janeiro de 1980
 DEPARTAMENTO DO MERCADO DE CAPITAIS
 Iran Siqueira Lima — Chefe
 Este texto não substitui o publicado no DOU e no Sisbacen.
-ATUALIZAÇÃO MNI N° 335
+
 SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO — 19
 Normas Operacionais — 7
 Operações Ativas — 2
@@ -40,19 +43,17 @@ data da aquisição do bem ou da contratação do serviço:
 Alínea incluída
 j) 12 (doze) meses, no caso de financiamento de serviços de valor superior a 15
 (quinze) vezes o maior valor de referência vigente no País;
-4 – Para efeito das alíneas ―e‖ e ―f‖ do item anterior, deve ser observado o
+4 – Para efeito das alíneas “e” e “f” do item anterior, deve ser observado o
 seguinte:
 a) consideram-se utilitários e camionetas os veículos automotores que tenham
 como finalidade principal o transporte de carga, a seguir discriminados:
 I — utilitários:
-— ―Jeep‖(Ford, Gurgel e Toyota);
-— ―Kombi — Standard‖;
+— “Jeep”(Ford, Gurgel e Toyota);
+— “Kombi — Standard”;
 II — camionetas de carga;
 — Chevrolet C-10, C-14 e D-10;
 — Ford F-100;
-Carta-Circular nº 385, de 04 de janeiro de 1980
-
-— ―Pick-up‖ (Fiat, Ford-Willys, Toyota e Volkswagen);
+— “Pick-up” (Fiat, Ford-Willys, Toyota e Volkswagen);
 b) considera-se veículo usado aquele licenciado em nome do primeiro adquirente
 final há mais de 180 (cento e oitenta) dias, devendo a comprovação do licenciamento ser feita
 mediante a apresentação do Certificado de Registro do veículo e da guia de recolhimento da

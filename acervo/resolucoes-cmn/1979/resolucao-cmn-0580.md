@@ -16,12 +16,16 @@ fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu
 arquivo: "https://www.bcb.gov.br/pre/normativos/res/1979/pdf/res_0580_v1_o.pdf"
 sha256_arquivo: 2e67d00e4b65bdb7a87a782e48c743e127917cd190f4afcb9aa7f84e61c111a9
 baixado_em: 2026-11-11
+conferido_em: "2026-12-02"
+arquivo_oficial_conferido: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/40484/Res_0580_v2_L.pdf"
+sha256_pdf_conferido: "ab1dc886321fe3b082d90961d57c973a4efbab38de6a8dda2bc38ecf25e3011f"
 ---
 # Resolução Nº 580
 
 1
 
 RESOLUÇÃO Nº 580
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de
 31.12.64, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada em
 28.11.79, tendo em vista o disposto no art. 4º, incisos VI, IX e XVII, da referida Lei, 5º e 6º da

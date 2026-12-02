@@ -1,0 +1,23 @@
+[
+  {
+    "id": "40484",
+    "arquivo": "acervo/resolucoes-cmn/1979/resolucao-cmn-0580.md",
+    "pdf": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/40484/Res_0580_v2_L.pdf",
+    "sha256": "ab1dc886321fe3b082d90961d57c973a4efbab38de6a8dda2bc38ecf25e3011f",
+    "situacao": "revogacao_indicada"
+  },
+  {
+    "id": "38154",
+    "arquivo": "acervo/cartas-circulares/1980/carta-circular-0385.md",
+    "pdf": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38154/C_Circ_0385_v2_L.pdf",
+    "sha256": "d5531f526efd0c35f3d9246883ffddcd7428d4e14c1cadcecee26886bfb11f78",
+    "situacao": "revogacao_indicada"
+  },
+  {
+    "id": "38155",
+    "arquivo": "acervo/cartas-circulares/1980/carta-circular-0386.md",
+    "pdf": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38155/C_Circ_0386_v2_L.pdf",
+    "sha256": "9dc8cdb37f5873d61f859b7793701aea8b00eaaf3cc43f4f949ee13ea6756fd2",
+    "situacao": "revogacao_indicada"
+  }
+]

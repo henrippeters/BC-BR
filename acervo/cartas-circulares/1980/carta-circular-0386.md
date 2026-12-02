@@ -14,6 +14,9 @@ fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%
 arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1980/pdf/c_circ_0386_v2_l.pdf"
 sha256_arquivo: 82adcaecaf2511aa1bd108a2f819389ae59038477bb5e45dc48b71a884dab40c
 baixado_em: 2026-11-10
+conferido_em: "2026-12-02"
+arquivo_oficial_conferido: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38155/C_Circ_0386_v2_L.pdf"
+sha256_pdf_conferido: "9dc8cdb37f5873d61f859b7793701aea8b00eaaf3cc43f4f949ee13ea6756fd2"
 ---
 # Carta Circular Nº 386
 
@@ -31,6 +34,7 @@ Brasília (DF), 07 de janeiro de 1980
 DEPARTAMENTO DE ORGANIZAÇÃO E AUTORIZAÇÕES BANCÁRIAS
 Ary da Graça Lima — Chefe
 Este texto não substitui o publicado no DOU e no Sisbacen.
+
 ATUALIZAÇÃO MNI N° 336
 BANCOS DE DESENVOLVIMENTO - 13
 Capital —3
@@ -38,9 +42,9 @@ Aumento de Capital —3
 Item incluído
 11- A autorização de que trata o item 1 é solicitada em requerimento dirigido ao
 Banco Central, observado que:
-a) no caso da alínea ―a‖, diretamente ao Departamento regional a que estiver
+a) no caso da alínea “a”, diretamente ao Departamento regional a que estiver
 jurisdicionada a sede da instituição interessada;
-b) no caso da alínea ―b‖, ao Departamento de Organização e Autorizações
+b) no caso da alínea “b”, ao Departamento de Organização e Autorizações
 Bancárias.
 BANCOS COMERCIAIS – 16
 Capital – 3
@@ -48,11 +52,9 @@ Aumento de Capital – 3
 Item alterado
 11- A autorização de que trata o item 1 é solicitada em requerimento dirigido ao
 Banco Central, observado que:
-a) no caso da alínea ―a‖, diretamente ao Departamento Regional a que estiver
-Carta-Circular nº 386, de 07 de janeiro de 1980
-
+a) no caso da alínea “a”, diretamente ao Departamento Regional a que estiver
 jurisdicionada a sede da instituição interessada;
-b) no caso da alínea ―b‖, ao Departamento de Organização e Autorizações
+b) no caso da alínea “b”, ao Departamento de Organização e Autorizações
 Bancárias.
 
 Carta-Circular nº 386, de 07 de janeiro de 1980
