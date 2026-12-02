@@ -1,0 +1,1 @@
+Dos 36 registros que tinham apenas metadados, 33 receberam transcrição de arquivo oficial. Os PDFs das Cartas Circulares 3.365 e 3.380 informam que a numeração não foi utilizada. O BCB classifica o Comunicado 23.361 como cancelado. [Resultados individuais](resultado.json) · [Originais oficiais](originais-oficiais.zip)
