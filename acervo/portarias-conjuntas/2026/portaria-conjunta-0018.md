@@ -1,6 +1,7 @@
 ---
 titulo: "Portaria Conjunta N° 18"
-orgao: "Banco Central do Brasil e outros órgãos"
+orgao: "Banco Central do Brasil"
+signatarios: "Diretor de Administração e Procurador-Geral do Banco Central"
 tipo: "Portaria Conjunta"
 numero: "18"
 data: 2026-11-16

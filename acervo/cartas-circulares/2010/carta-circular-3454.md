@@ -5,7 +5,10 @@ tipo: "Carta Circular"
 numero: "3454"
 data: 2010-06-14
 ementa: "Divulga leiaute das informações de que trata a Circular nº 3.290, de 5 de setembro de 2005."
-revogada: false
+revogada: true
+revogada_desde: 2026-12-01
+fundamento_revogacao: "Instrução Normativa BCB 636/2025, arts. 6º e 7º"
+conferido_em: 2026-12-02
 responsavel: "DECIC"
 versao_texto: "texto do portal do BCB"
 atualizacoes: ["Instrução Normativa BCB nº 636/2025 - Revogação total, a partir de 1º/12/2026."]
