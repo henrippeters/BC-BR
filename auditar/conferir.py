@@ -89,12 +89,14 @@ def verify(row):
     official=conversor.html_para_md(c.get("Texto"))
     if len(re.sub(r"\W","",official))<200 and c.get("Documentos"):
         for pdf in conversor.pdfs_em_ordem(c["Documentos"]):
-            address=conversor.url_pdf(pdf,row["data"][:4])
-            if not address:continue
-            try:binary=fetch(address)
-            except urllib.error.HTTPError as e:
-                if e.code==404:continue
-                raise
+            canonical="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/"+str(int(row["id"]))+"/"+url.quote(pdf,safe="")
+            binary=b""
+            for address in filter(None,[canonical,conversor.url_pdf(pdf,row["data"][:4])]):
+                try:binary=fetch(address)
+                except urllib.error.HTTPError as e:
+                    if e.code in (403,404):continue
+                    raise
+                if binary.startswith(b"%PDF"):break
             if not binary.startswith(b"%PDF"):continue
             result.update(arquivo_oficial=address,sha256_pdf=hashlib.sha256(binary).hexdigest())
             try:
