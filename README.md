@@ -17,3 +17,9 @@ A atualização diária no Codex consulta a fonte oficial e o DOU, confere alter
 ## Conferência com o órgão emissor
 
 A [comparação com o índice do BCB](auditoria/indices-comparados.jsonl.gz) abrange os 61.139 arquivos da edição inicial. A coleta de 02/12/2026 localizou [15 atos adicionais](auditoria/incorporados.json) e confirmou [uma correção no marcador de revogação](auditoria/vigencia-documentada.md). O [relatório dos lotes](auditoria/resultado.json) distingue a conferência do inteiro teor da conferência dos marcadores.
+
+## Conferência de 2 de dezembro de 2026
+
+O [inventário inicial](auditoria/resumo-inventario-inicial.json) registra o cruzamento de 61.154 identificadores do portal do Banco Central. Foram incorporados [15 atos ausentes](auditoria/incorporados.json). A [verificação de vigência](auditoria/vigencia-documentada.md) registra a revogação da Carta Circular 3.454 e exemplos de efeitos em datas distintas.
+
+A comparação da íntegra de cada ato prossegue por lotes. O [resultado da conferência](auditoria/resultado.json) informa quantas fichas já foram processadas. A pesquisa também reuniu [alterações recentes](auditoria/alteracoes-recentes/LEIA-ME.md), [textos recuperados](auditoria/recuperacao-textos/resultado.json), [digitalizações conferidas](auditoria/ocr/comparacao-visual.json) e [versões oficiais em PDF](auditoria/versoes-pdf/manifesto.json). O campo de revogação reproduz o indicador do emissor. Uma conclusão de vigência para uma data e um dispositivo exige examinar a publicação, a entrada em vigor, as alterações e as regras transitórias.
