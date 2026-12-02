@@ -123,10 +123,15 @@ def main():
     if args.indice:index()
     rows=[json.loads(l) for l in (OUT/"inventario.jsonl").open(encoding="utf8")]
     done={}
-    for p in (OUT/"lotes").glob("*.jsonl"):
+    for p in sorted((OUT/"lotes").glob("*.jsonl")):
         for l in p.open(encoding="utf8"):
-            r=json.loads(l);done[r["id"]]=r
+            r=json.loads(l)
+            previous=done.get(r["id"],{})
+            if r.get("consulta","")>=previous.get("consulta",""):done[r["id"]]=r
+    # Recuperar falhas transitórias após a primeira passagem e preservar o histórico de consultas.
     todo=[r for r in rows if r["id"] not in done]
+    if not todo:
+        todo=[r for r in rows if done[r["id"]].get("redacao")=="pendente" and done[r["id"]].get("consulta","")<TODAY]
     block=[];blocked=None
     for r in todo[:args.limite]:
         try:block.append(verify(r))
@@ -136,7 +141,7 @@ def main():
             block.append(dict(id=r["id"],arquivo_acervo=r["arquivo_acervo"],consulta=TODAY,redacao="pendente",vigencia="indeterminada",erro=str(ex)))
         time.sleep(1.5)
     if block:
-        write(OUT/"lotes"/(str(block[0]["id"])+".jsonl"),block)
+        write(OUT/"lotes"/(TODAY+"-"+str(block[0]["id"])+".jsonl"),block)
         done.update({r["id"]:r for r in block})
     report=dict(consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
                 marcadores_divergentes=sum(bool(r.get("divergencia_marcadores")) for r in rows),
