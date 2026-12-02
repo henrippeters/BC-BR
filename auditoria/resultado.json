@@ -1,0 +1,12 @@
+{
+  "consulta": "2026-12-02",
+  "total_indice": 61154,
+  "comparacoes_marcadores": 61154,
+  "marcadores_divergentes": 1,
+  "fichas_processadas": 60,
+  "faltam_fichas": 61094,
+  "interrupcao_portal": null,
+  "resultados_redacao": {
+    "texto_coincidente": 60
+  }
+}
