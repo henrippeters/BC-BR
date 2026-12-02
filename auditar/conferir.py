@@ -1,0 +1,145 @@
+"""Confronta a edição importada com o índice e os documentos oficiais do BCB."""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import time
+import urllib.error
+import urllib.parse as url
+import urllib.request
+from collections import Counter
+from pathlib import Path
+import conversor
+
+OUT=Path("auditoria")
+OUT.mkdir(exist_ok=True)
+TODAY=dt.date.today().isoformat()
+def write(path, rows):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_suffix(".tmp")
+    with tmp.open("w",encoding="utf8") as f:
+        for row in rows:f.write(json.dumps(row,ensure_ascii=False)+"\n")
+    tmp.replace(path)
+
+def fetch(address):
+    with urllib.request.urlopen(address,timeout=45) as response:return response.read()
+
+def header(doc, key):
+    found=re.search(r"(?m)^"+key+r": (.*)$",doc)
+    if not found:return None
+    try:return json.loads(found[1])
+    except ValueError:return found[1]
+
+def index():
+    files={}
+    for path in Path("acervo").glob("*/*/*.md"):
+        if path.name in files:raise ValueError("Nome ambíguo "+path.name)
+        files[path.name]=path
+    found={};start=0
+    while True:
+        params=dict(querytext="ContentType:normativo AND contentSource:normativos",rowlimit=500,
+                    sortlist="Data1OWSDATE:ascending",refinementfilters="",startrow=start)
+        data=json.loads(fetch(conversor.BUSCA+"?"+url.urlencode(params,quote_via=url.quote)))
+        for raw in data["Rows"]:
+            row=conversor.linha_indice(raw);key=str(row["id"])
+            if key in found:raise ValueError("Identificador oficial duplicado "+key)
+            path=files.get(conversor.nome_arquivo(row["tipo"],row["numero"]))
+            row["arquivo_acervo"]=path.as_posix() if path else None
+            if path:
+                meta=path.read_text(encoding="utf8").split("\n---\n",1)[0]
+                row["revogada_acervo"]=header(meta,"revogada")
+                row["cancelada_acervo"]=header(meta,"cancelada") or False
+                row["divergencia_marcadores"]=row["revogado"]!=row["revogada_acervo"] or row["cancelado"]!=row["cancelada_acervo"]
+            found[key]=row
+        start+=len(data["Rows"])
+        if start>=data["TotalRows"]:break
+        if not data["Rows"]:raise ValueError("Paginação incompleta")
+        time.sleep(.35)
+    if len(found)!=data["TotalRows"]:raise ValueError("Total de identificadores divergente")
+    rows=sorted(found.values(),key=lambda r:(r["tipo"]=="Comunicado",not r["arquivo_acervo"] is None,r["data"],r["id"]))
+    write(OUT/"inventario.jsonl",rows)
+    write(OUT/"fora-do-indice.jsonl",({"arquivo":str(p)} for p in sorted(set(files.values())-{Path(r["arquivo_acervo"]) for r in rows if r["arquivo_acervo"]})))
+    return rows
+
+def verify(row):
+    kind,number=row["tipo"],row["numero"]
+    query=url.urlencode({"p1":kind,"p2":number},quote_via=url.quote)
+    views=["exibenormativo","exibeoutrasnormas"]
+    if kind in conversor.OUTRAS_NORMAS:views.reverse()
+    result={"id":row["id"],"tipo":kind,"numero":number,"arquivo_acervo":row["arquivo_acervo"],
+            "consulta":TODAY,"redacao":"pendente","vigencia":"indeterminada"}
+    for view in views:
+        api=conversor.SITE+"/api/conteudo/app/normativos/"+view+"?"+query
+        raw=fetch(api)
+        if not raw.lstrip().startswith(b"{"):raise PermissionError("Portal retornou página em lugar do documento JSON")
+        response=json.loads(raw)
+        matches=[c for c in response.get("conteudo",[]) if str(c.get("Id"))==str(row["id"])]
+        if len(matches)==1:break
+    else:raise ValueError("Identidade do ato não confirmada pelo identificador oficial")
+    c=matches[0]
+    result.update(fonte=api,sha256_resposta=hashlib.sha256(raw).hexdigest(),versao=c.get("VersaoNormativo"),
+                  atualizacoes=c.get("Atualizacoes"),publicacao=c.get("DOU"),documentos=c.get("Documentos"),
+                  vigencia=("cancelamento_indicado" if c.get("Cancelado") else "revogacao_indicada" if c.get("Revogado") else "sem_revogacao_assinalada_no_portal"),
+                  revogado=c.get("Revogado"),cancelado=c.get("Cancelado"))
+    archived=Path(row["arquivo_acervo"]).read_text(encoding="utf8") if row["arquivo_acervo"] else ""
+    meta,_,body=archived.partition("\n---\n")
+    original=body.partition("\n")[2].strip()
+    result["divergencia_marcadores"]=bool(archived) and (bool(c.get("Revogado"))!=header(meta,"revogada") or bool(c.get("Cancelado"))!=bool(header(meta,"cancelada")))
+    official=conversor.html_para_md(c.get("Texto"))
+    if len(re.sub(r"\W","",official))<200 and c.get("Documentos"):
+        for pdf in conversor.pdfs_em_ordem(c["Documentos"]):
+            address=conversor.url_pdf(pdf,row["data"][:4])
+            if not address:continue
+            try:binary=fetch(address)
+            except urllib.error.HTTPError as e:
+                if e.code==404:continue
+                raise
+            if not binary.startswith(b"%PDF"):continue
+            result.update(arquivo_oficial=address,sha256_pdf=hashlib.sha256(binary).hexdigest())
+            try:
+                extracted,ocr=conversor.pdf_para_texto(binary)
+                if len(re.sub(r"\W","",extracted))<40:continue
+                official=conversor.limpar_md(extracted);result["ocr"]=ocr;break
+            except Exception as exc:result["erro_extracao"]=str(exc)
+        else:official=""
+    if len(re.sub(r"\W","",official))<20:return result
+    result["clausulas_temporais"]=[s.strip()[:1100] for s in official.splitlines() if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad",s,re.I)][:25]
+    result["redacao"]=("ausente_no_acervo" if not archived else "ocr_requer_revisao_visual" if header(meta,"ocr") or result.get("ocr")
+                       else "texto_coincidente" if " ".join(original.split())==" ".join(official.split()) else "texto_divergente")
+    if result["redacao"] in {"ausente_no_acervo","texto_divergente"}:
+        p=OUT/"redacoes"/(str(int(row["id"]))+".md");p.parent.mkdir(exist_ok=True)
+        p.write_text("# "+c["Titulo"]+"\n\n"+api+"\n\n"+official,encoding="utf8")
+        result["redacao_oficial_extraida"]=p.as_posix()
+    return result
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--indice",action="store_true")
+    parser.add_argument("--limite",type=int,default=400)
+    args=parser.parse_args()
+    if args.indice:index()
+    rows=[json.loads(l) for l in (OUT/"inventario.jsonl").open(encoding="utf8")]
+    done={}
+    for p in (OUT/"lotes").glob("*.jsonl"):
+        for l in p.open(encoding="utf8"):
+            r=json.loads(l);done[r["id"]]=r
+    todo=[r for r in rows if r["id"] not in done]
+    block=[];blocked=None
+    for r in todo[:args.limite]:
+        try:block.append(verify(r))
+        except Exception as ex:
+            if isinstance(ex,PermissionError) or getattr(ex,"code",0) in (403,429):
+                blocked=str(ex);break
+            block.append(dict(id=r["id"],arquivo_acervo=r["arquivo_acervo"],consulta=TODAY,redacao="pendente",vigencia="indeterminada",erro=str(ex)))
+        time.sleep(1.5)
+    if block:
+        write(OUT/"lotes"/(str(block[0]["id"])+".jsonl"),block)
+        done.update({r["id"]:r for r in block})
+    report=dict(consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
+                marcadores_divergentes=sum(bool(r.get("divergencia_marcadores")) for r in rows),
+                fichas_processadas=len(done),faltam_fichas=len(rows)-len(done),interrupcao_portal=blocked,
+                resultados_redacao=dict(Counter(r["redacao"] for r in done.values())))
+    (OUT/"resultado.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
+    print(report)
+if __name__=="__main__":main()

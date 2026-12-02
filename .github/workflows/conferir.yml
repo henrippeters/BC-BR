@@ -1,0 +1,47 @@
+name: Conferência documental BCB
+on:
+  workflow_dispatch:
+  push:
+    paths: [auditar/conferir.py, .github/workflows/conferir.yml]
+  schedule:
+    - cron: '17 */2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: conferencia-bcb
+  cancel-in-progress: false
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Abrir o acervo
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+      - name: Preparar os leitores
+        run: |
+          python -m pip install beautifulsoup4 markdownify
+          sudo apt-get update -qq && sudo apt-get install -y poppler-utils tesseract-ocr-por
+      - name: Conferir e salvar lotes retomáveis
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          if [[ ! -e auditoria/inventario.jsonl || "$GITHUB_EVENT_NAME" == push ]]; then
+            python auditar/conferir.py --indice --limite 0
+          fi
+          for lote in $(seq 1 24); do
+            python -u auditar/conferir.py --limite 60
+            git add auditoria
+            if ! git diff --cached --quiet; then
+              git commit -m "Registrar conferências individuais e pendências no BCB"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+            if jq -e '.interrupcao_portal != null' auditoria/resultado.json >/dev/null; then exit 1; fi
+            if jq -e '.faltam_fichas == 0' auditoria/resultado.json >/dev/null; then break; fi
+          done

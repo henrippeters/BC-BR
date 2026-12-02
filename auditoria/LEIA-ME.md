@@ -1,0 +1,5 @@
+# Conferência oficial · Banco Central e CMN
+
+Na comparação de 2 de dezembro de 2026, todos os 61.139 arquivos da compilação tiveram correspondência no catálogo oficial. Dos 15 atos adicionais, 13 comunicados datam do próprio dia da consulta. Os dois anteriores são o Comunicado 46.136 e a Portaria Conjunta 18. Veja [fontes, identificadores e arquivos](incorporados.json).
+
+O inventário confronta por espécie e número os marcadores de revogação e cancelamento. Os lotes comparam separadamente o corpo de cada Markdown com a extração do JSON ou PDF oficial, preservando pontuação, números e ordem. A identidade do documento depende do identificador interno oficial. Uma diferença requer exame da redação e das tabelas. OCR requer leitura visual. O relatório distingue fichas processadas, casos pendentes e documentos coincidentes. Uma ausência de revogação no cadastro não prova vigência integral. Para uso histórico, consulte as atualizações e os dispositivos sobre entrada em vigor e produção de efeitos. O conversor reutiliza código de Bruno Moniz sob a licença em acervo/LICENSE.
