@@ -1,0 +1,822 @@
+[
+  {
+    "id": "47715",
+    "titulo": "Carta Circular Nº 3.365",
+    "nome": "C_Circ_3365_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47715/C_Circ_3365_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "06049a64bd9047e4a694f5a381ee5dc701fe23b74261d42c05a5fb0ea3517120",
+    "paginas": 1,
+    "texto_extraivel": false
+  },
+  {
+    "id": "47680",
+    "titulo": "Carta Circular Nº 3.380",
+    "nome": "C_Circ_3380_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47680/C_Circ_3380_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "06049a64bd9047e4a694f5a381ee5dc701fe23b74261d42c05a5fb0ea3517120",
+    "paginas": 1,
+    "texto_extraivel": false
+  },
+  {
+    "id": "50141",
+    "titulo": "Circular N° 3.780",
+    "nome": "Circ_3780_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50141/Circ_3780_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "ee0ab6133357dd187395ffd7b9960cf509a17213780d0c358b4603af0b285a08",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50141",
+    "titulo": "Circular N° 3.780",
+    "nome": "Circ_3780_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50141/Circ_3780_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "754189193e94cf41552c78c5575aead71f910b3f557f4b201a2907cadd0aa54a",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50173",
+    "titulo": "Carta Circular N° 3.762",
+    "nome": "C_Circ_3762_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50173/C_Circ_3762_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "95357f98797d685fc16d9b4697dce7c5b932b5a6dcdb2c19b4b5c1fd8b3f7e96",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50173",
+    "titulo": "Carta Circular N° 3.762",
+    "nome": "C_Circ_3762_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50173/C_Circ_3762_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "cefa276641e737f9477a4ad1c8e4999693ec935cd5fae316389ab1ab9f5e9f02",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50283",
+    "titulo": "Carta Circular N° 3.788",
+    "nome": "C_Circ_3788_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50283/C_Circ_3788_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "31b56119b529f2d94f7887bc8f3e779065e3c4569bb64eb5f6511463d5a4d5d8",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50283",
+    "titulo": "Carta Circular N° 3.788",
+    "nome": "C_Circ_3788_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50283/C_Circ_3788_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "08e7740052fcc23f5fb53f281b3b29825e6c66cc11bb22061277470e7b9b211c",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50308",
+    "titulo": "Carta Circular N° 3.794",
+    "nome": "C_Circ_3794_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50308/C_Circ_3794_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "d694b0253b052e7bbf2eae577e493088a030910a14082b33d216f877197e3b85",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50308",
+    "titulo": "Carta Circular N° 3.794",
+    "nome": "C_Circ_3794_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50308/C_Circ_3794_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "12fb304a2d133defce75521e8036ddef32fd6e48ab763169d2dac67b2ce6b011",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50314",
+    "titulo": "Resolução N° 4.544",
+    "nome": "Res_4544_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50314/Res_4544_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "a52391ba8a70fb9d870fb46dbeefad326a399a9dce9997dfd7f5da1eaf36364d",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50314",
+    "titulo": "Resolução N° 4.544",
+    "nome": "Res_4544_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50314/Res_4544_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "8a98f8c7753f89441ebcfaf409ad604790346142ab6ebcd53aae5ffa762fb6c3",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50331",
+    "titulo": "Resolução N° 4.550",
+    "nome": "Res_4550_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50331/Res_4550_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "00e1bf0d767dc8ffbb0aa0a6f887054c98f5d0bd88d6e8c1022d8ae9c063af60",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50331",
+    "titulo": "Resolução N° 4.550",
+    "nome": "Res_4550_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50331/Res_4550_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "3376012c47ef6ce6fea4fd8b74c400a031b346af6ea57153fe52fdf22b7424d3",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50336",
+    "titulo": "Circular N° 3.827",
+    "nome": "Circ_3827_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50336/Circ_3827_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "134bfa3cdd5dd3d5dc611743041c8d5ab9f588d815a078d0e45cdfbc81f95780",
+    "paginas": 5,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50336",
+    "titulo": "Circular N° 3.827",
+    "nome": "Circ_3827_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50336/Circ_3827_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "92d4250d5ba2fcf4f562000592fcec5286003810ae148ae3efad7b9714b3ffb2",
+    "paginas": 5,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50355",
+    "titulo": "Resolução N° 4.560",
+    "nome": "Res_4560_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50355/Res_4560_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "6b78fa8af970c0132488f832e4ea282e2a56995762699bb22836b773fcf80737",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50355",
+    "titulo": "Resolução N° 4.560",
+    "nome": "Res_4560_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50355/Res_4560_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "21d670fb081b28cdffd8b8ba802f409345f383bf0464b8fb8cc1f1f12ebc465e",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50370",
+    "titulo": "Carta Circular N° 3.819",
+    "nome": "C_Circ_3819_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50370/C_Circ_3819_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "6cba4d50eee055d6d6ff064ef2ce893731dd2cc71f5d0fac1136f5cf6f901af5",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50370",
+    "titulo": "Carta Circular N° 3.819",
+    "nome": "C_Circ_3819_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50370/C_Circ_3819_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "698ff11f7b2a829d5a31c6f5daaa4b216b279bd49575b19402349823dd5aa010",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50370",
+    "titulo": "Carta Circular N° 3.819",
+    "nome": "C_Circ_3819_v2_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50370/C_Circ_3819_v2_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "5776ce0a26c62e63eb457addf9536ee658fc22f69cb0bcf1c0dd4bcc166e9091",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50422",
+    "titulo": "Carta Circular N° 3.835",
+    "nome": "C_Circ_3835_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50422/C_Circ_3835_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "235926f3d116ea1c2ae69ed586a5477e1470dcc99fc2be97a7c147c3075fa94c",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50422",
+    "titulo": "Carta Circular N° 3.835",
+    "nome": "C_Circ_3835_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50422/C_Circ_3835_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "37824bc536ec1dae022ea50146284023c1d88bf6fd9b25f5d952c4576cd88b1a",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50423",
+    "titulo": "Carta Circular N° 3.836",
+    "nome": "C_Circ_3836_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50423/C_Circ_3836_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "cf1a4158f87e78c25dcb5eb4512739480f0ff7712514fa20b8ac510ee6635340",
+    "paginas": 8,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50423",
+    "titulo": "Carta Circular N° 3.836",
+    "nome": "C_Circ_3836_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50423/C_Circ_3836_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "ec6dfb2698d4b29f069194b262557c22f025d03e4df5d406c91a16ffd14f4e2d",
+    "paginas": 8,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50434",
+    "titulo": "Carta Circular N° 3.839",
+    "nome": "C_Circ_3839_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50434/C_Circ_3839_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "29c692bd71e4389d12cf9cf0f83120f12bb2c806c72f53213a3acd9557a433b9",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50434",
+    "titulo": "Carta Circular N° 3.839",
+    "nome": "C_Circ_3839_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50434/C_Circ_3839_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "7a461836d681df0a8d1af5f932ac378eefeab28cfd89f381aa88a17b64a61de3",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50437",
+    "titulo": "Circular N° 3.847",
+    "nome": "Circ_3847_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50437/Circ_3847_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "5e46e48b0bff8de2c84ecd6761768d0bf0fb646199e822964d20226d22e7221a",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50437",
+    "titulo": "Circular N° 3.847",
+    "nome": "Circ_3847_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50437/Circ_3847_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "24774f158fb26729e14b8398fe1619aaf43e1b55c501e84ad326eac0009bb96c",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50474",
+    "titulo": "Resolução N° 4.616",
+    "nome": "Res_4616_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50474/Res_4616_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "0189768e3a3b58bac743528445ccef13247465509522f0a4d8ec9a482c2df02d",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "9144d572e5c411011c55fa302cd6f5cbb18077a0d47845c00d1c6cc53c2aa33f",
+    "paginas": 26,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "29ed9c0b5ad7c576720e140e5e3d11f4456e1ea17f3e7cc9355ecb9c5d4a0cff",
+    "paginas": 27,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v2_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v2_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "23511888493a4b84b189fc537f226f695a4751709e5bea93b81cce1dd1f6190f",
+    "paginas": 34,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v3_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v3_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "82bcc52f289d56997da8728c07592671a8b9237a49712e7d68b18b68d28f952b",
+    "paginas": 27,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v3_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v3_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "b72f77ba357f11be71db18acf25d9f5594deb333fdcb535503415219d9028b8c",
+    "paginas": 40,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v4_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v4_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "9096d5e50492bd6a73fac48d982c15746a3f6cbfaa87e4efc34d709470e57ccd",
+    "paginas": 41,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50492",
+    "titulo": "Circular N° 3.869",
+    "nome": "Circ_3869_v4_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50492/Circ_3869_v4_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "7e28d3645afdd621061fc74901fc8e93f6000ebb3f6e0120353a3bc50eab7ae7",
+    "paginas": 18,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50507",
+    "titulo": "Resolução N° 4.622",
+    "nome": "Res_4622_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50507/Res_4622_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "9357f415f5344189ddfdb98a9a5ce506c0d0c8e9a5bc3a925bbc583252047a01",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50507",
+    "titulo": "Resolução N° 4.622",
+    "nome": "Res_4622_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50507/Res_4622_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "a8edd93736d7d3794862ca562c98f56ae0bb6a15e53a01119e9052413d5b0a8b",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50507",
+    "titulo": "Resolução N° 4.622",
+    "nome": "Res_4622_v2_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50507/Res_4622_v2_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "3f9b37a2ca96f97b2f0c4b6b9188f2b176ee80c3436c839678cda44d16896c4f",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50507",
+    "titulo": "Resolução N° 4.622",
+    "nome": "Res_4622_v3_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50507/Res_4622_v3_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "54c82477bf586d3dc2d76c857a5634619ac0c5e815b732a455ecc642666131eb",
+    "paginas": 4,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50507",
+    "titulo": "Resolução N° 4.622",
+    "nome": "Res_4622_v3_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50507/Res_4622_v3_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "58036e3b83c67d8165658eadae9ef75f482b56bcc2ab4cc4eb3ef91662a787d7",
+    "paginas": 5,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50510",
+    "titulo": "Carta Circular N° 3.860",
+    "nome": "C_Circ_3860_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50510/C_Circ_3860_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "5a9e011e4ed703b0794b0cf091e5a652cd240586edc50ff34357a0169491d1e9",
+    "paginas": 5,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50510",
+    "titulo": "Carta Circular N° 3.860",
+    "nome": "C_Circ_3860_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50510/C_Circ_3860_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "79bfb482e1a0c78bc4fd71d172ab897f515418fe7e3c4079f02b5abb2b3a59f6",
+    "paginas": 5,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50524",
+    "titulo": "Circular N° 3.877",
+    "nome": "Circ_3877_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50524/Circ_3877_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "7062de961f9a43c0ad805eaa9327f02a32938e7e39cad0710e30b6469191fe44",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50524",
+    "titulo": "Circular N° 3.877",
+    "nome": "Circ_3877_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50524/Circ_3877_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "aa83b978455f789f1bdadff5ea8a93adfb22a911cc5356ef3642db9c4ff6c3f4",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50557",
+    "titulo": "Carta Circular N° 3.871",
+    "nome": "C_Circ_3871_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50557/C_Circ_3871_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "0080275b082739f313e4be9b58015cd8dedebb93f3bcc666ccaf50e26c7495e3",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50564",
+    "titulo": "Circular N° 3.888",
+    "nome": "Circ_3888_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50564/Circ_3888_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "8c5ff3a938bd107b454187e6621a4f15cac8f78754e11fea407721e18ac6302b",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50564",
+    "titulo": "Circular N° 3.888",
+    "nome": "Circ_3888_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50564/Circ_3888_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "5100bbda961314253998866b105b6ca294ab58df841ac71d16db3c77649c49ba",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50564",
+    "titulo": "Circular N° 3.888",
+    "nome": "Circ_3888_v2_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50564/Circ_3888_v2_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "b8f96e390bfcb1144935d287b26545bcd1b1f9181695d9a62ef66b42a04f42a2",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50564",
+    "titulo": "Circular N° 3.888",
+    "nome": "Circ_3888_v3_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50564/Circ_3888_v3_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "5012ee10b909403ef48d5a69ac0d5a60437b9b1f27b97ef1e2fc74db2d3bd0b9",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50564",
+    "titulo": "Circular N° 3.888",
+    "nome": "Circ_3888_v3_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50564/Circ_3888_v3_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "65814b045ef0159935acf040578bc37ad9aebb7ce5074d22141437f596ec43fd",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50571",
+    "titulo": "Carta Circular N° 3.876",
+    "nome": "C_Circ_3876_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50571/C_Circ_3876_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "31f2d746e0ac995c0da8881d3501d7eada0315c8e4e86caf8a0dde602f794c1f",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50571",
+    "titulo": "Carta Circular N° 3.876",
+    "nome": "C_Circ_3876_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50571/C_Circ_3876_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "73b73511b410479a3e2ab9b01e3f2454e0b466111186bd65f0ebb69be7e4b695",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50587",
+    "titulo": "Circular N° 3.895",
+    "nome": "Circ_3895_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50587/Circ_3895_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "272697fc47839f92a3f1b32f84cc2964236fd3e2067e541bcb0898cab87c5d96",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50587",
+    "titulo": "Circular N° 3.895",
+    "nome": "Circ_3895_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50587/Circ_3895_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "6d0ee417a4a4f10608ac0c685e119fa9269802bb8f8967662f06c002340311c7",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "a328bff44bc8a8aff2c4ae574fe5187c51503373ca31597d4d1af334307b16fe",
+    "paginas": 17,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "82139589e76d39bd5761e48882288f1f54df550b87f3b4b8da84c1a96e213185",
+    "paginas": 17,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v2_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v2_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "dd61c2915dbbeb266ed7b4242f299d910588610bbbdb8b00aef69c3724152d48",
+    "paginas": 17,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v3_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v3_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "a56141d75f85f5c2d8ae3456389c9fbbab9a1e299edec2b4bfbf3277b22ca127",
+    "paginas": 18,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v3_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v3_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "f778b9ed929a051b3eddc31278af5a50181279cadbaf2aeec65150a3dc27ccd8",
+    "paginas": 18,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v4_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v4_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "f3c014063ca2c06d143b0c7ac357c7afbbff913161fecb237b82d3abbc1fd407",
+    "paginas": 18,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50598",
+    "titulo": "Resolução N° 4.661",
+    "nome": "Res_4661_v4_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50598/Res_4661_v4_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "a5ffce209a47c0fcf82eb6c5c9d7ecae255e3b1c05786bdf1518d831fb073024",
+    "paginas": 18,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50692",
+    "titulo": "Circular N° 3.918",
+    "nome": "Circ_3918_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50692/Circ_3918_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "2d1cea2a56c3b295e65c1de972693c36f88f8d61b926bf006368086089dac3b3",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50692",
+    "titulo": "Circular N° 3.918",
+    "nome": "Circ_3918_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50692/Circ_3918_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "6dd4c152fc8ae428eeb292e32128b6987e3428271c064b026fcdd15853a5e1d2",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50713",
+    "titulo": "Carta Circular N° 3.927",
+    "nome": "C_Circ_3927_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50713/C_Circ_3927_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "356336135e1140a96d68912e33cb3eecec477bccef88a1ec39adf64ce7806d09",
+    "paginas": 6,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50713",
+    "titulo": "Carta Circular N° 3.927",
+    "nome": "C_Circ_3927_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50713/C_Circ_3927_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "4a9809ffe9148c2e14d6c827e392d564463ea5903ed1a71a285ef5e16f94a597",
+    "paginas": 6,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50752",
+    "titulo": "Circular N° 3.938",
+    "nome": "Circ_3938_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50752/Circ_3938_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "3c5ba2cab1e0739ca4df8e52c0550496f75f3aee3ba50b4b47a6e1fa326e9167",
+    "paginas": 9,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50752",
+    "titulo": "Circular N° 3.938",
+    "nome": "Circ_3938_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50752/Circ_3938_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "13f7519cfaba7a4a9018bae852e0f0344a9e1b445fb4b8cd03282a763a7ad1b0",
+    "paginas": 6,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50752",
+    "titulo": "Circular N° 3.938",
+    "nome": "Circ_3938_v2_P.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50752/Circ_3938_v2_P.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "2cc3f23cacd5f320be69d2148af5959559ddc252fb40e9ee5914fbdae29d652b",
+    "paginas": 11,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50766",
+    "titulo": "Resolução N° 4.718",
+    "nome": "Res_4718_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50766/Res_4718_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "c1e2dc98712ab7f6f2ee7a6089451a9e1f9427b2e39025609206e9b61847caa5",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50766",
+    "titulo": "Resolução N° 4.718",
+    "nome": "Res_4718_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50766/Res_4718_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "7cb92702ebcf432de4dbe7438a39adab0cc503cd03cc3e99e2e7ffe0660a0f14",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50778",
+    "titulo": "Circular N° 3.947",
+    "nome": "Circ_3947_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50778/Circ_3947_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "e77340460c15c0ae9f025256c995efe91f2c49df726d4dca24f475a2a8200890",
+    "paginas": 8,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50790",
+    "titulo": "Resolução N° 4.729",
+    "nome": "Res_4729_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50790/Res_4729_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "a14f06865e93f58ddf4b6af35e10c387679c10b538462a617090e6df1dbb083a",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50790",
+    "titulo": "Resolução N° 4.729",
+    "nome": "Res_4729_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50790/Res_4729_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "9bb15a684578e4563b29f49d1a551f0a51b660df310413a76022abd9847e67ba",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50802",
+    "titulo": "Carta Circular N° 3.960",
+    "nome": "C_Circ_3960_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50802/C_Circ_3960_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "8c951cb52a566f0585de221dcfbf86b5530adcf2dd5c8655142be9a497c39331",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50802",
+    "titulo": "Carta Circular N° 3.960",
+    "nome": "C_Circ_3960_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50802/C_Circ_3960_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "0964800a8de7eb176c9ae5d69cd8b2fa199a154d4581216bd001ed0e5ae60d4f",
+    "paginas": 2,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50884",
+    "titulo": "Circular N° 3.973",
+    "nome": "Circ_3973_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50884/Circ_3973_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "dd273785c789aaa4e43e684ae6796bad9ca7cf6eaa74fc5d816b01d6146e6c9d",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50884",
+    "titulo": "Circular N° 3.973",
+    "nome": "Circ_3973_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50884/Circ_3973_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "d9b37d651237431d224e4cbb5a14a7ec60e906e0aa365d68ac2414a049db0857",
+    "paginas": 1,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50919",
+    "titulo": "Carta Circular N° 4.004",
+    "nome": "C_Circ_4004_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50919/C_Circ_4004_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "f2d1f0773ac7babc4aafe8218345d25ca6829fe137e7858421368ba9f7175b50",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "50919",
+    "titulo": "Carta Circular N° 4.004",
+    "nome": "C_Circ_4004_v2_L.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50919/C_Circ_4004_v2_L.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "c63e4262be6ea6fbba5aae60bd122cfad19e7fcf24ba13b951764b98306adc4c",
+    "paginas": 3,
+    "texto_extraivel": true
+  },
+  {
+    "id": "51003",
+    "titulo": "Carta Circular N° 4.037",
+    "nome": "C_Circ_4037_v1_O.pdf",
+    "fonte": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/51003/C_Circ_4037_v1_O.pdf",
+    "consulta": "2026-12-02",
+    "sha256": "8c9b17513b69c12a93ba1c65c44d7accd6f94be47988c55bcaf6eb5d339c10a9",
+    "paginas": 1,
+    "texto_extraivel": true
+  }
+]
