@@ -11,14 +11,13 @@ versao_texto: "PDF do portal do BCB (OCR)"
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2147"
 arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1991/pdf/c_circ_2147_v1_o.pdf"
 sha256_arquivo: 38daef4b17dfb40bffefffb2ed0134a864dde8f17e82c33ca94166dae8219fba
-ocr: true
+ocr_edicao_inicial: true
+conferido_visualmente_em: 2026-12-02
+situacao_oficial_conferida: numero_nao_utilizado
 baixado_em: 2026-11-10
 ---
 # Carta Circular Nº 2.147
 
-rm
-ra
-
-BANCO CENTRAL DO BRASIL
-
 Número não utilizado.
+
+[PDF do Banco Central](https://www.bcb.gov.br/pre/normativos/c_circ/1991/pdf/c_circ_2147_v1_o.pdf)

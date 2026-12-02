@@ -11,14 +11,13 @@ versao_texto: "PDF do portal do BCB (OCR)"
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2846"
 arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1999/pdf/c_circ_2846_v1_o.pdf"
 sha256_arquivo: 4296d7d8984dd8affba19ff039a781c2fa4323dcef7d2637c872f299e8a864cd
-ocr: true
+ocr_edicao_inicial: true
+conferido_visualmente_em: 2026-12-02
+situacao_oficial_conferida: numero_nao_utilizado
 baixado_em: 2026-11-10
 ---
 # Carta Circular Nº 2.846
 
-rm
-ra
-
-BANCO CENTRAL DO BRASIL
-
 Número não utilizado.
+
+[PDF do Banco Central](https://www.bcb.gov.br/pre/normativos/c_circ/1999/pdf/c_circ_2846_v1_o.pdf)
