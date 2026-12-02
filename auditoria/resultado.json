@@ -3,10 +3,10 @@
   "total_indice": 61154,
   "comparacoes_marcadores": 61154,
   "marcadores_divergentes": 1,
-  "fichas_processadas": 300,
-  "faltam_fichas": 60854,
+  "fichas_processadas": 360,
+  "faltam_fichas": 60794,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "texto_coincidente": 300
+    "texto_coincidente": 360
   }
 }
