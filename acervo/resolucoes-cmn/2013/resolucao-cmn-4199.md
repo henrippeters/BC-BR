@@ -11,14 +11,13 @@ versao_texto: "PDF do portal do BCB (OCR)"
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4199"
 arquivo: "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4199_v1_o.pdf"
 sha256_arquivo: f41ff11fe8afc794e0cd23bf7652d4e984ab82eaf7b7376ec4fa28df51cb8780
-ocr: true
+ocr_edicao_inicial: true
+conferido_visualmente_em: 2026-12-02
+situacao_oficial_conferida: numero_nao_utilizado
 baixado_em: 2026-11-10
 ---
 # Resolução Nº 4.199
 
-rm
-ra
-
-BANCO CENTRAL DO BRASIL
-
 Número não utilizado.
+
+[PDF do Banco Central](https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4199_v1_o.pdf)
