@@ -8,15 +8,17 @@ ementa: "Estabelece prazos, horários e procedimentos operacionais previstos no 
 revogada: false
 responsavel: "DEMAB"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "3"
+versao_normativo: "4"
 publicacao: "Publicada no DOU de 6/7/2024, Seção 1, p. 117-120."
-atualizacoes: ["Instrução Normativa BCB nº 683/2025 - Alteração, produzindo efeitos a partir de 1º/12/2025 - Nova redação: art. 15, incisos III, IV, V e VI e § 2º, incisos I, II, III e IV, \"a\" e \"b\"; e Anexo II. Inclusão: art. 15, inciso III, \"a\" e \"b\", e § 2º, incisos I, \"a\", e V. Produzindo efeitos a partir de 2/3/2026 - Inclusão: art. 15, § 2º, inciso I, \"b\".", "Instrução Normativa BCB nº 711/2026 - Alteração, produzindo efeitos a partir de 27/3/2026 - Nova redação: art. 16, inciso IV. Inclusão: art. 20-A. Revogação: arts. 12, 13 e 20."]
-normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 711/2026", "INSTRUÇÃO NORMATIVA BCB 683/2025", "INSTRUÇÃO NORMATIVA BCB 452/2024", "RESOLUÇÃO BCB 340/2023", "RESOLUÇÃO BCB 55/2020"]
+atualizacoes: ["Instrução Normativa BCB nº 683/2025 - Alteração, produzindo efeitos a partir de 1º/12/2025 - Nova redação: art. 15, incisos III, IV, V e VI e § 2º, incisos I, II, III e IV, \"a\" e \"b\"; e Anexo II. Inclusão: art. 15, inciso III, \"a\" e \"b\", e § 2º, incisos I, \"a\", e V. Produzindo efeitos a partir de 2/3/2026 - Inclusão: art. 15, § 2º, inciso I, \"b\".", "Instrução Normativa BCB nº 711/2026 - Alteração, produzindo efeitos a partir de 27/3/2026 - Nova redação: art. 16, inciso IV. Inclusão: art. 20-A. Revogação: arts. 12, 13 e 20.", "Instrução Normativa BCB nº 789/2026 - Alteração a partir de 27/11/2026."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 789/2026", "INSTRUÇÃO NORMATIVA BCB 711/2026", "INSTRUÇÃO NORMATIVA BCB 683/2025", "INSTRUÇÃO NORMATIVA BCB 452/2024", "RESOLUÇÃO BCB 340/2023", "RESOLUÇÃO BCB 55/2020"]
 referencias: ["Resolução BCB nº 55/2020.", "Resolução BCB nº 340/2023, Anexo (Regimento Interno do BCB), art. 23, inciso I, “a”.", "Cita Lei nº 12.865/2013, art. 6º, inciso III.", "Cita Resolução CVM nº 13/2020, Anexo A, art. 1º, § 1º.", "Revoga Instrução Normativa BCB nº 452/2024."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=506"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-02
 ---
 # Instrução Normativa BCB N° 506
+
+Resolução Nº 222
 
 INSTRUÇÃO NORMATIVA BCB Nº 506, DE 29 DE AGOSTO DE 2024
 
@@ -124,34 +126,19 @@ Art. 10.  As relações das operações, dos tipos de cliente e dos tipos de con
 
 Art. 11.  As instruções para a abertura e a movimentação das contas estão contidas no MUS.
 
-~~Art. 12.  As
-instituições emissoras de moeda eletrônica devem fazer uso da conta específica
-“Instituição de pagamento – Moeda Eletrônica”, código “028”.~~
+~~Art. 12.  As instituições emissoras de moeda eletrônica devem fazer uso da conta específica “Instituição de pagamento – Moeda Eletrônica”, código “028”.~~
 
-Art.
-12. [(Revogado pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
+Art. 12. [(Revogado pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
-~~Art. 13.  A conta de
-que trata o art. 12 será de custódia:~~
+~~Art. 13.  A conta de que trata o art. 12 será de custódia:~~
 
-~~I - de cliente individualizado de banco múltiplo com
-carteira comercial, de banco comercial ou de caixa econômica, quando de
-titularidade de instituição de pagamento ou de instituição autorizada a
-funcionar pelo Banco Central do Brasil prestadora de serviços de pagamento na
-modalidade de emissor de moeda eletrônica; ou~~
+~~I - de cliente individualizado de banco múltiplo com carteira comercial, de banco comercial ou de caixa econômica, quando de titularidade de instituição de pagamento ou de instituição autorizada a funcionar pelo Banco Central do Brasil prestadora de serviços de pagamento na modalidade de emissor de moeda eletrônica; ou~~
 
-~~II - própria, quando de titularidade das instituições
-financeiras prestadoras de serviços de pagamento na modalidade de emissor de
-moeda eletrônica.~~
+~~II - própria, quando de titularidade das instituições financeiras prestadoras de serviços de pagamento na modalidade de emissor de moeda eletrônica.~~
 
-~~Parágrafo único.  Para
-os efeitos deste artigo, considera-se instituição de pagamento a pessoa
-jurídica descrita no art. 6º, *caput*, inciso III da Lei nº 12.865, de 9
-de outubro de 2013.~~
+~~Parágrafo único.  Para os efeitos deste artigo, considera-se instituição de pagamento a pessoa jurídica descrita no art. 6º, *caput*, inciso III da Lei nº 12.865, de 9 de outubro de 2013.~~
 
-Art.
-13.  [(Revogado pela
-Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
+Art. 13.  [(Revogado pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
 CAPÍTULO V
 DA TRANSMISSÃO DE COMANDOS
@@ -166,25 +153,88 @@ I - inseridos em tela da Interface Operacional do Selic (IOS) pelo participante 
 
 II - transferidos para a IOS pelo participante ou por seu liquidante-padrão, conforme o caso, em arquivo contendo diversas operações;
 
-~~III - enviados para a IOS pelo responsável por ambiente de negociação externo ao Selic, em arquivo contendo as operações contratadas pelo participante no respectivo ambiente;~~
+~~III - enviados para a IOS pelo responsável por ambiente de negociação externo ao Selic, em arquivo
+contendo as operações contratadas pelo participante no respectivo ambiente;~~
 
-III - inseridos em tela dos módulos Oferta Pública (Ofpub) ou Oferta a *Dealers* (*Ofdealers*) pelo participante para: [(Redação dada pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+~~III - inseridos em tela dos módulos
+Oferta Pública (Ofpub) ou Oferta a *Dealers* (*Ofdealers*) pelo
+participante para:~~ [~~(Redação dada pela Instrução Normativa BCB
+nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
 
-a) constituição ou liberação antecipada de depósito voluntário a prazo no Banco Central do Brasil; e [(Incluída pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+III - inseridos em tela dos
+módulos Oferta Pública (Ofpub) ou Oferta a *Dealers* (*Ofdealers*)
+pelo participante ou por seu liquidante-padrão, conforme o caso, para: [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
 
-b) operações de que trata o art.74, inciso I do Regulamento do Selic. [(Incluída pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+~~a) constituição ou liberação antecipada
+de depósito voluntário a prazo no Banco Central do Brasil; e~~ [~~(Incluída pela Instrução Normativa BCB nº
+683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
 
-~~IV - inseridos em tela dos módulos Oferta Pública (Ofpub) ou Oferta a *Dealers* (*Ofdealers*) pelo participante, para constituição ou liberação antecipada de depósito voluntário a prazo no Banco Central do Brasil; ou~~
+a) constituição ou liberação
+antecipada de depósito voluntário a prazo no Banco Central do Brasil; e [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
 
-IV - enviados por meio de mensagem transmitida na Rede do Sistema Financeiro Nacional (RSFN), conforme estabelecido em normativo expedido pelo Banco Central do Brasil; [(Redação dada pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+~~b) operações de que trata o
+art.74, inciso I do Regulamento do Selic.~~[~~(Incluída pela Instrução Normativa BCB nº
+683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
 
-~~V - enviados por meio de mensagem transmitida na Rede do Sistema Financeiro Nacional (RSFN), conforme estabelecido em normativo expedido pelo Banco Central do Brasil; e~~
+b) operações de que trata o
+art.74, inciso I do Regulamento do Selic; [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
 
-V - enviados por meio de arquivo transmitido na RSFN, pelo participante responsável pelo Tesouro Direto, para os comandos relativos às contas individualizadas do Tesouro Direto; ou [(Redação dada pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+~~IV - inseridos em tela dos módulos Oferta Pública (Ofpub) ou
+Oferta a *Dealers* (*Ofdealers*)
+pelo participante, para constituição ou liberação antecipada de depósito
+voluntário a prazo no Banco Central do Brasil; ou~~
 
-~~VI - enviados por meio de arquivo transmitido na RSFN, pelo participante responsável pelo Tesouro Direto, para os comandos relativos às contas individualizadas do Tesouro Direto.~~
+~~IV - enviados por meio de mensagem transmitida na Rede do
+Sistema Financeiro Nacional (RSFN), conforme estabelecido em normativo expedido
+pelo Banco Central do Brasil;~~ [~~(Redação dada pela Instrução Normativa BCB
+nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
 
-VI - enviados por meio da plataforma *Pre-matching*, quando esse envio for autorizado pelo participante transmissor de comandos relativos à ponta 1 em uma intermediação em que há apenas um único vendedor para diversos compradores (“1:N”) ou um único comprador para diversos vendedores (“N:1”). [(Redação dada pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+IV - inseridos em tela do módulo
+Oferta Pública (Ofpub) pelo participante ou por seu liquidante-padrão ou pelo
+Banco Central do Brasil, desde que apresente débito financeiro no resultado
+compensado, para as operações de que trata o art. 74, inciso IV do Regulamento
+do Selic;  [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
+
+~~V - enviados por meio de mensagem transmitida na Rede do
+Sistema Financeiro Nacional (RSFN), conforme estabelecido em normativo expedido
+pelo Banco Central do Brasil; e~~
+
+~~V - enviados por meio de arquivo
+transmitido na RSFN, pelo participante responsável pelo Tesouro Direto, para os
+comandos relativos às contas individualizadas do Tesouro Direto; ou~~ [~~(Redação dada pela Instrução Normativa BCB
+nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+
+V - enviados por meio de mensagem
+transmitida na Rede do Sistema Financeiro Nacional (RSFN), conforme
+estabelecido em normativo expedido pelo Banco Central do Brasil; [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
+
+~~VI - enviados por meio de arquivo transmitido na RSFN, pelo
+participante responsável pelo Tesouro Direto, para os comandos relativos às
+contas individualizadas do Tesouro Direto.~~
+
+~~VI - enviados por meio da plataforma *Pre-matching*,
+quando esse envio for autorizado pelo participante transmissor de comandos
+relativos à ponta 1 em uma intermediação em que há apenas um único vendedor
+para diversos compradores (“1:N”) ou um único comprador para diversos
+vendedores (“N:1”).~~[~~(Redação dada pela Instrução Normativa BCB
+nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+
+VI - enviados por meio de arquivo
+transmitido na RSFN, pelo participante responsável pelo Tesouro Direto, para os
+comandos relativos às contas individualizadas do Tesouro Direto; ou [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
+
+VII - enviados por meio da
+plataforma *Pre-matching*, quando esse envio for autorizado pelo
+participante transmissor de comandos relativos à ponta 1 em uma intermediação
+em que há apenas um único vendedor para diversos compradores (“1:N”) ou um
+único comprador para diversos vendedores (“N:1”). [(Incluído, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
 
 § 1º  Relativamente aos comandos enviados por meio de remessa de arquivo, somente serão processados aqueles em acordo com as instruções contidas no MUS a respeito do assunto, descartando-se os demais.
 
@@ -198,9 +248,19 @@ a) com o código de operação “1054”; [(Incluída pela Instrução Normativ
 
 b) com os códigos de operação “1044”, “1047” ou “1057”; [(Incluída pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 2/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
 
-~~II - na liquidação fracionada das operações de compra ou de venda de títulos, contratadas em oferta pública;~~
+~~II - na liquidação fracionada das operações de compra ou de
+venda de títulos, contratadas em oferta pública;~~
 
-II - nas operações compromissadas contratadas com o Banco Central do Brasil pelos módulos Ofpub e *Ofdealers*, com exceção das operações mencionadas no inciso III, alínea "b" do *caput*; [(Redação dada pela Instrução Normativa BCB nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+~~II - nas operações compromissadas contratadas com o Banco
+Central do Brasil pelos módulos Ofpub e *Ofdealers*, com exceção das
+operações mencionadas no inciso III, alínea "b" do *caput*;~~ [~~(Redação dada pela Instrução Normativa BCB
+nº 683, de 28/11/2025, produzindo efeitos a partir de 1º/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683)
+
+II - nas operações compromissadas
+contratadas com o Banco Central do Brasil pelos módulos Ofpub e *Ofdealers*,
+com exceção das operações mencionadas nos incisos III, alínea "b", e
+IV do *caput*; [(Redação dada, a partir de 27/11/2026, pela
+Instrução Normativa BCB nº 789, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789)
 
 ~~III - nas operações de compra e venda definitiva, à vista ou a termo realizadas entre:~~
 
@@ -241,9 +301,7 @@ III - registro de gravames e ônus; e
 
 ~~IV - contas sem movimentação desde a sua abertura.~~
 
-IV - abertura e manutenção de
-contas. [(Redação dada pela Instrução Normativa BCB nº
-711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
+IV - abertura e manutenção de contas. [(Redação dada pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
 § 1º  A apuração considera o período compreendido entre o penúltimo dia útil do mês anterior ao de referência e o antepenúltimo dia útil do mês de referência.
 
@@ -285,28 +343,17 @@ I - do valor de R$10,00 (dez reais) por cada processo de registro, aditamento ou
 
 II - do valor obtido mediante a aplicação do percentual de 0,00001% (um centésimo de milésimo por cento) sobre os títulos que se encontrem registrados em cada conta de gravames e ônus, calculados no período de apuração, de acordo com o disposto no art. 17, § 2º, e observado o valor mínimo de R$10,00 (dez reais) por cada conta de gravames e ônus.
 
-~~Art. 20.
-Relativamente ao fator definido no art. 16, *caput*, inciso IV, o
-valor corresponde a R$2,00 (dois reais) por cada conta que, após o período de
-sessenta dias corridos contados a partir da data de sua abertura, não tenha
-apresentado qualquer movimentação, o que será verificado no antepenúltimo dia
-útil do mês de referência.~~
+~~Art. 20.  Relativamente ao fator definido no art. 16, *caput*, inciso IV, o valor corresponde a R$2,00 (dois reais) por cada conta que, após o período de sessenta dias corridos contados a partir da data de sua abertura, não tenha apresentado qualquer movimentação, o que será verificado no antepenúltimo dia útil do mês de referência.~~
 
-~~Parágrafo único.  O
-valor mencionado no *caput* é atribuído às contas não bloqueadas:~~
+~~Parágrafo único.  O valor mencionado no *caput* é atribuído às contas não bloqueadas:~~
 
-~~a) de custódia própria de livre movimentação do
-participante;~~
+~~a) de custódia própria de livre movimentação do participante;~~
 
-~~b) de depósito e de garantia do
-participante em câmara; e~~
+~~b) de depósito e de garantia do participante em câmara; e~~
 
-~~c) de qualquer tipo de custódia de cliente individualizado,
-inclusive em câmara.~~
+~~c) de qualquer tipo de custódia de cliente individualizado, inclusive em câmara.~~
 
-Art.
-20.  [(Revogado pela
-Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
+Art. 20.  [(Revogado pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
 Art. 20-A.  Relativamente ao fator definido no art. 16, *caput*, inciso IV, o valor é atribuído ao participante que possui um número de contas superior a cinquenta mil e corresponde à soma: [(Incluído pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
@@ -314,11 +361,7 @@ I - do valor de R$10,00 (dez reais), cobrado, por cada novo processo de abertura
 
 II - do valor de R$1,00 (um real), cobrado mensalmente, por cada conta existente, que exceder o número estabelecido no *caput*.  [(Incluído pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
-Parágrafo único.  Para fins de apuração do número de contas de
-cada participante, serão consideradas todas as contas de custódia normal e
-especial não bloqueadas do participante e de seus clientes individualizados, o
-que será verificado no antepenúltimo dia útil do mês de referência. [(Incluído pela
-Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
+Parágrafo único.  Para fins de apuração do número de contas de cada participante, serão consideradas todas as contas de custódia normal e especial não bloqueadas do participante e de seus clientes individualizados, o que será verificado no antepenúltimo dia útil do mês de referência. [(Incluído pela Instrução Normativa BCB nº 711, de 25/2/2026, produzindo efeitos a partir de 27/3/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=711)
 
 Art. 21.  A cobrança é efetuada até o décimo dia útil do mês seguinte ao de referência, com a transmissão dos comandos da operação, código “1069”, pelo Demab e pelo participante.
 
@@ -337,21 +380,21 @@ Operações do Selic
 | --- | --- | --- |
 | *Depósito voluntário a prazo remunerado no BCB* |  |  |
 | Depósito voluntário a prazo remunerado no BCB – Constituição | 5002 | Art. 29, *caput,* inciso XX. |
-| Depósito voluntário a prazo remunerado no BCB – Liberação antecipada ou parcial | 5006 | Art. 29, *caput,*inciso XX, e §3º. |
-| Depósito voluntário a prazo remunerado no BCB – Liberação | 5012 | Art. 29,*caput,* inciso XX, e art. 52, *caput,* inciso I, alínea “b”. |
+| Depósito voluntário a prazo remunerado no BCB – Liberação antecipada ou parcial | 5006 | Art. 29, *caput,* inciso XX, e §3º. |
+| Depósito voluntário a prazo remunerado no BCB – Liberação | 5012 | Art. 29, *caput,* inciso XX, e art. 52, *caput,* inciso I, alínea “b”. |
 | *Eventos do emissor* |  |  |
-| Evento do emissor – Emissão | 1001 | Art. 29, *caput,*inciso I. |
-| Evento do emissor – Pagamento de cupom de juros | 1060 | Arts. 29,*caput,* inciso II, e art. 31. |
-| Evento do emissor – Amortização | 1010 | Arts. 29,*caput,* inciso II, e art. 31. |
-| Evento do emissor – Resgate | 1012 | Arts. 29,*caput,* inciso II, e art. 31. |
+| Evento do emissor – Emissão | 1001 | Art. 29, *caput,* inciso I. |
+| Evento do emissor – Pagamento de cupom de juros | 1060 | Arts. 29, *caput,* inciso II, e art. 31. |
+| Evento do emissor – Amortização | 1010 | Arts. 29, *caput,* inciso II, e art. 31. |
+| Evento do emissor – Resgate | 1012 | Arts. 29, *caput,* inciso II, e art. 31. |
 | Evento do emissor – Colocação direta ou resgate antecipado | 1070 | Arts. 29, *caput*, inciso XIX, e art. 43. |
 | Evento do emissor – Colocação direta ou resgate antecipado para Programa Tesouro Direto | 1071 | Arts. 29, *caput*, inciso XIX, e 43. |
-| Evento do emissor - Baixa | 1011 | Art. 29, *caput,*inciso I. |
+| Evento do emissor - Baixa | 1011 | Art. 29, *caput,* inciso I. |
 | *Operações compromissadas e Recompras/revendas* |  |  |
-| Compra/venda compromissada com preço de recompra/revenda definido e sem acordo de livre movimentação | 1054 | Arts. 29, *caput,*incisos IV a VII, e arts. 33, 34 e 36. |
-| Compra/venda compromissada com preço de recompra/revenda definido e com acordo de livre movimentação | 1044 | Arts. 29, *caput,*incisos IV a VII, e arts. 33, 34 e 36. |
-| Compra/venda compromissada sem preço de recompra/revenda definido e sem acordo de livre movimentação | 1057 | Arts. 29, *caput,*incisos IV a VII, e arts. 33, 34 e 36. |
-| Compra/venda compromissada sem preço de recompra/revenda definido e com acordo de livre movimentação | 1047 | Arts. 29, *caput,*incisos IV a VII, e arts. 33, 34 e 36. |
+| Compra/venda compromissada com preço de recompra/revenda definido e sem acordo de livre movimentação | 1054 | Arts. 29, *caput,* incisos IV a VII, e arts. 33, 34 e 36. |
+| Compra/venda compromissada com preço de recompra/revenda definido e com acordo de livre movimentação | 1044 | Arts. 29, *caput,* incisos IV a VII, e arts. 33, 34 e 36. |
+| Compra/venda compromissada sem preço de recompra/revenda definido e sem acordo de livre movimentação | 1057 | Arts. 29, *caput,* incisos IV a VII, e arts. 33, 34 e 36. |
+| Compra/venda compromissada sem preço de recompra/revenda definido e com acordo de livre movimentação | 1047 | Arts. 29, *caput,* incisos IV a VII, e arts. 33, 34 e 36. |
 | Recompra/revenda com preço previamente definido | 1056 | Arts. 29, *caput*, inciso IX, e arts. 33, 34 e 36. |
 | Recompra/revenda sem preço previamente definido | 1059 | Arts. 29, *caput*, inciso IX, e arts. 33, 34 e 36. |
 | Recompra/revenda parcial ou recompra/revenda antecipada, total ou parcial | 1055 | Arts. 29, *caput*, inciso IX, e art. 33, §2º. |
@@ -359,32 +402,32 @@ Operações do Selic
 | *Operações definitivas* |  |  |
 | Compra/venda definitiva | 1052 | Art. 29, *caput*, inciso III. |
 | Compra/venda definitiva – Leilão de venda do Tesouro Nacional | 1002 | Art. 29, *caput*, inciso III. |
-| Compra/venda definitiva – Leilão de venda do Banco Central do Brasil | 1005 | Art. 29,*caput*, inciso III. |
+| Compra/venda definitiva – Leilão de venda do Banco Central do Brasil | 1005 | Art. 29, *caput*, inciso III. |
 | Compra/venda definitiva – Leilão de compra do Tesouro Nacional ou do Banco Central do Brasil | 1006 | Art. 29, *caput*, inciso III. |
 | *Operações a termo* |  |  |
-| Termo de definitiva – Títulos em circulação | 4052 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de definitiva – Títulos de oferta pública ainda não liquidada | 3052 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, com preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos em circulação | 4054 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, com preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3054 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, com preço de recompra/revenda definido e com acordo de livre movimentação – Títulos em circulação | 4044 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, com preço de recompra/revenda definido e com acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3044 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, sem preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos em circulação | 4057 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, sem preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3057 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, sem preço de recompra/revenda definido e com acordo de livre movimentação – Títulos em circulação | 4047 | Arts. 29,*caput*, inciso VIII, e art. 37. |
-| Termo de compromissada, sem preço de recompra/revenda definido e com acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3047 | Arts. 29,*caput*, inciso VIII, e art. 37. |
+| Termo de definitiva – Títulos em circulação | 4052 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de definitiva – Títulos de oferta pública ainda não liquidada | 3052 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, com preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos em circulação | 4054 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, com preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3054 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, com preço de recompra/revenda definido e com acordo de livre movimentação – Títulos em circulação | 4044 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, com preço de recompra/revenda definido e com acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3044 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, sem preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos em circulação | 4057 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, sem preço de recompra/revenda definido e sem acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3057 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, sem preço de recompra/revenda definido e com acordo de livre movimentação – Títulos em circulação | 4047 | Arts. 29, *caput*, inciso VIII, e art. 37. |
+| Termo de compromissada, sem preço de recompra/revenda definido e com acordo de livre movimentação – Títulos de oferta pública ainda não liquidada | 3047 | Arts. 29, *caput*, inciso VIII, e art. 37. |
 | *Redesconto* |  |  |
-| Redesconto STR – Contratação | 1024 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IV, e art. 54,*caput*, inciso I. |
+| Redesconto STR – Contratação | 1024 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IV, e art. 54, *caput*, inciso I. |
 | Redesconto STR – Pagamento | 1026 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IX, e art. 54, *caput*, inciso I. |
 | Redesconto STR – Pagamento antecipado, total ou parcial | 1025 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IX, art. 33, §2º e art. 54, *caput*, inciso I. |
-| Redesconto STR – Consolidação | 1028 | Arts. 6º, *caput*, inciso V, art. 29,*caput*, inciso IX, art. 35 e art. 54, *caput*, inciso I. |
+| Redesconto STR – Consolidação | 1028 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IX, art. 35 e art. 54, *caput*, inciso I. |
 | Redesconto SPI – Contratação | 1009 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IV, e art. 63, *caput*, inciso III. |
 | Redesconto SPI – Pagamento | 1016 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IX, e art. 63, *caput*, inciso III. |
-| Redesconto SPI – Pagamento parcial | 1015 | Arts. 6º, *caput*, inciso V, art. 29,*caput*, inciso IX, e art. 63, *caput*, inciso III. |
+| Redesconto SPI – Pagamento parcial | 1015 | Arts. 6º, *caput*, inciso V, art. 29, *caput*, inciso IX, e art. 63, *caput*, inciso III. |
 | *Repasses financeiros* |  |  |
-| Repasse financeiro – Imposto de Renda | 1066 | Arts. 29,*caput*, inciso X, e art. 42. |
-| Repasse financeiro – Imposto sobre operações de Crédito, Câmbio e Seguro, ou relativas a Títulos e Valores Mobiliários (IOF) | 1067 | Arts. 29,*caput*, inciso X, e art. 42. |
-| Repasse financeiro – Cupom de juros ou amortização | 1068 | Arts. 29,*caput*, inciso X, e art. 42. |
-| Repasse financeiro – Ressarcimento do custo Selic | 1069 | Arts. 29,*caput*, inciso XVII, e art. 129. |
+| Repasse financeiro – Imposto de Renda | 1066 | Arts. 29, *caput*, inciso X, e art. 42. |
+| Repasse financeiro – Imposto sobre operações de Crédito, Câmbio e Seguro, ou relativas a Títulos e Valores Mobiliários (IOF) | 1067 | Arts. 29, *caput*, inciso X, e art. 42. |
+| Repasse financeiro – Cupom de juros ou amortização | 1068 | Arts. 29, *caput*, inciso X, e art. 42. |
+| Repasse financeiro – Ressarcimento do custo Selic | 1069 | Arts. 29, *caput*, inciso XVII, e art. 129. |
 | *Transferências de/para câmara* |  |  |
 | Transferência de títulos de/para câmara – Sem financeiro | 1023 | Art. 89. |
 | Transferência de títulos de/para câmara – Liberação ou constituição condicionada de garantia | 1033 | Arts. 89, 91 e 92. |
@@ -396,18 +439,18 @@ Operações do Selic
 | Transferência de títulos sem financeiro – Herança/ meação/legado/doação/dissolução de sociedade conjugal ou união estável | 1061 | Arts. 29, *caput*, inciso XVIII, e art. 43. |
 | Transferência de títulos sem financeiro – Uso exclusivo do administrador do Selic | 1062 | Art. 29, §2º. |
 | Transferência de títulos sem financeiro – Sem alteração de propriedade | 1063 | Arts. 29, *caput*, inciso XI, e art. 43. |
-| Transferência de títulos sem financeiro – Incorporação/ fusão/cisão/extinção | 1064 | Arts. 29,*caput*, inciso XII, e art. 43. |
-| Transferência de títulos sem financeiro – Integralização/ resgate de cotas de fundos | 1065 | Arts. 29,*caput*, inciso XIII, e art. 43. |
+| Transferência de títulos sem financeiro – Incorporação/ fusão/cisão/extinção | 1064 | Arts. 29, *caput*, inciso XII, e art. 43. |
+| Transferência de títulos sem financeiro – Integralização/ resgate de cotas de fundos | 1065 | Arts. 29, *caput*, inciso XIII, e art. 43. |
 | *Vinculações/Desvinculações* |  |  |
-| Vinculação de títulos | 1013 | Arts. 29,*caput*, inciso XIV, e art. 44. |
-| Desvinculação de títulos | 1003 | Arts. 29,*caput*, inciso XIV, e art. 44. |
+| Vinculação de títulos | 1013 | Arts. 29, *caput*, inciso XIV, e art. 44. |
+| Desvinculação de títulos | 1003 | Arts. 29, *caput*, inciso XIV, e art. 44. |
 | *Outras operações/comandos de cancelamento* | | |
 | Cessão fiduciária de títulos | 1021 | Art. 125, §2º, inciso I. |
-| Desmembramento de títulos | 1073 | Arts. 29,*caput*, inciso XVI, e art. 45. |
+| Desmembramento de títulos | 1073 | Arts. 29, *caput*, inciso XVI, e art. 45. |
 | Remembramento de títulos | 1074 | Arts. 29, *caput*, inciso XVI, e art. 45. |
 | Cancelamento de comando, a critério do participante | 1400 | Art. 58. |
 | Cancelamento do compromisso de recompra/revenda | 1456 | Art. 29, *caput*, incisos VI e VII. |
-| Cancelamento da liquidação automática de termo | 3400 | Art. 29,*caput*, inciso VIII, art. 37 e 52,*caput*, inciso II. |
+| Cancelamento da liquidação automática de termo | 3400 | Art. 29, *caput*, inciso VIII, art. 37 e 52, *caput*, inciso II. |
 
 ANEXO II À INSTRUÇÃO NORMATIVA BCB Nº 506, DE 29 de AGOSTO DE 2024
 

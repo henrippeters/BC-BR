@@ -8,12 +8,13 @@ ementa: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo 
 revogada: false
 responsavel: "DINOR"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "1"
+versao_normativo: "2"
 publicacao: "Publicada no DOU de 27/4/2026, Seção 1, p. 35."
-normas_vinculadas: ["RESOLUÇÃO CMN 5222/2025", "RESOLUÇÃO CMN 5051/2022", "RESOLUÇÃO CMN 4950/2021", "RESOLUÇÃO 4616/2017", "RESOLUÇÃO 4557/2017", "RESOLUÇÃO 4553/2017", "RESOLUÇÃO 4401/2015"]
+atualizacoes: ["Resolução CMN nº 5.348/2026 - Alteração a partir da data de publicação."]
+normas_vinculadas: ["RESOLUÇÃO CMN 5348/2026", "RESOLUÇÃO CMN 5222/2025", "RESOLUÇÃO CMN 5051/2022", "RESOLUÇÃO CMN 4950/2021", "RESOLUÇÃO 4616/2017", "RESOLUÇÃO 4557/2017", "RESOLUÇÃO 4553/2017", "RESOLUÇÃO 4401/2015"]
 referencias: ["Lei Complementar nº 130/2009, arts. 1º, § 1º, e 12.", "Lei nº 4.595/1964, arts. 4º, incisos VIII e XI, e 9º.", "Lei nº 4.864/1965, art. 20, § 1º.", "Lei nº 6.099/1974, arts. 7º e 23, \"a\".", "Lei nº 10.194/2001, art. 1º, inciso II.", "Decreto-Lei nº 759/1969, art. 6º.", "Medida Provisória nº 2.192-70/2001, art. 1º, § 2º.", "Cita Resolução CMN nº 4.553/2017, art. 2º.", "Cita Resoluções CMN ns. 4.557/2017 e 4.950/2021.", "Cita Resolução CMN nº 5.051/2022, art. 3º-A, inciso III.", "Altera, a partir de 1º/1/2027, Resolução CMN nº 4.616/2017 - Revoga: art. 6º.", "Altera, a partir de 1º/1/2027, Resolução CMN nº 5.222/2025 - Revoga: art. 2º.", "Revoga, a partir de 1º/1/2027, Resolução CMN nº 4.401/2015."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5296"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-02
 ---
 # Resolução CMN N° 5.296
 
@@ -141,11 +142,19 @@ Art. 8º  As instituições de que
 trata o art. 4º devem, em períodos de ausência de estresse financeiro, observar
 diariamente os seguintes limites mínimos do LCRS:
 
-I - 0,90 (noventa centésimos),
-de 1º de janeiro de 2027 a 30 de junho de 2027; e
+~~I - 0,90 (noventa centésimos), de
+1º de janeiro de 2027 a 30 de junho de 2027; e~~
 
-II - 1 (um), a partir de 1º de julho
-de 2027.
+I - 0,70 (setenta centésimos), de
+1º de julho de 2027 a 30 de junho de 2028; e [(Redação
+dada pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
+
+~~II - 1 (um), a partir de 1º de julho
+de 2027.~~
+
+II - 1 (um), a partir de 1º de
+julho de 2028. [(Redação
+dada pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
 
 § 1º  Para as instituições de
 que trata o *caput* pertencentes a conglomerado prudencial, o LCRS deve
@@ -161,6 +170,20 @@ instituições apresentem LCRS abaixo dos limites estabelecidos neste artigo
 durante períodos de estresse financeiro, de acordo com análise da necessidade
 de liquidez e de utilização dos seus ativos líquidos,
 observado o disposto no art. 10.
+
+§ 4º  Condicionada à
+comunicação ao Banco Central do Brasil até a data de entrada em vigor deste
+artigo, ficam dispensadas do cumprimento dos limites mínimos dispostos no *caput*
+as instituições que não apresentem saldo de captações de que trata o art. 2º, *caput*,
+inciso II, alíneas “a” e “b”, permanecendo obrigatória a apuração diária do
+LCRS. [(Incluído
+pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
+
+§ 5º  A dispensa de que trata o
+§ 4º produzirá efeitos até 31 de dezembro de 2029 ou até a data em que a
+instituição passar a apresentar saldo das captações de que trata o art. 2º, *caput,*
+inciso II, alíneas “a” e “b”, o que ocorrer primeiro. [(Incluído
+pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
 
 CAPÍTULO IV
 
@@ -258,8 +281,20 @@ II - o art. 6º da Resolução nº
 III - o art. 2º da Resolução
 CMN nº 5.222, de 30 de maio de 2025, publicada no DOU de 2 de junho de 2025.
 
+~~Art. 14.  Esta Resolução entra em
+vigor em 1º de janeiro de 2027.~~
+
 Art. 14.  Esta Resolução entra
-em vigor em 1º de janeiro de 2027.
+em vigor: [(Redação
+dada pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
+
+I - em 1º de julho de 2027, em
+relação ao disposto nos arts. 4º, 7º e 8º; e [(Incluído
+pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
+
+II - em 1º de janeiro de 2027,
+quanto aos demais dispositivos. [(Incluído
+pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)
 
 GABRIEL MURICCA GALÍPOLO
 

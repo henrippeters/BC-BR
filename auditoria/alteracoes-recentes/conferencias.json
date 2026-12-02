@@ -1,0 +1,715 @@
+[
+  {
+    "id": "51718",
+    "titulo": "Resolução BCB N° 209",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=209",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 779"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2022/resolucao-bcb-0209.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "bbd34a9d581e956c4e506d9dbec5c6cf45405021b7326b9c5293c14145a2ab24",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": null,
+    "versao": 1.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 7º Fica revogada a Circular nº 3.165, de 4 de dezembro de 2002."
+    ]
+  },
+  {
+    "id": "52424",
+    "titulo": "Resolução BCB N° 424",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=424",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 598"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2024/resolucao-bcb-0424.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "1e209bdf0f6eeaeea6c5166fa5c0131776fe5bde208c32a92b0a20457f43c8c3",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 598/2026 - Alteração a partir da data da publicação.;#",
+    "versao": 2.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 3º Esta Resolução entra em vigor na data de sua publicação."
+    ]
+  },
+  {
+    "id": "51957",
+    "titulo": "Resolução BCB N° 277",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=277",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 599"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2022/resolucao-bcb-0277.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "9baf780a543670071cacc63bc77ffd9d029b0a899da5374f8670cae8753503b1",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 337/2023 - Alteração a partir de 1º/11/2023 - Nova redação: art. 4º, incisos I, II e III e § 2º, inciso II; art. 5º, incisos I e II; denominação Título V; art. 50, caput e § 3º; art. 52, parágrafo único, inciso II; art. 68, incisos I e II; e Anexos I, II, III, IV, V e VIII. Inclusão: arts. 68-A e 80, parágrafo único. Revogação: art. 5º, inciso III; art. 68, inciso III; art. 80, §§ 1º e 2º; e Anexo IX.;#Resolução BCB nº 401/2024 - Alteração a partir de 2/9/2024 - Nova redação: art. 29, inciso II, \"a\".;#Resolução BCB nº 417/2024 - Nova redação: Anexo IV, tabela \"Capitais brasileiros\".;#Resolução BCB nº 521/2025 - Alteração a partir de 2/2/2026 - Nova redação: art. 1º, incisos IV e V; art. 25; art. 29, incisos I, II, \"a\" e \"b\", e III, \"b\", e § 4º; e art. 30, inciso II. Inclusão: art. 1º, inciso VI; art. 29, incisos II, \"c\", e IV e § 5º; art. 30, incisos III e IV e § 2º; denominação Título VIII-A e Capítulo Único; e arts. 76-A e 76-B.;#Resolução BCB nº 521/2025 - Alteração a partir de 4/5/2026 - Nova redação: Anexo V. Inclusão: arts. 76-C e 82-A e Anexo II-A.;#Resolução BCB nº 574/2026 - Nova redação: art. 82-A, caput.;#Resolução BCB nº 561/2026 - Alteração a partir de 1º/10/2026 - Nova redação: art. 49, caput, incisos I, \"b\", e IV e § 2º; art. 50, caput e § 1º; art. 51, caput; denominação Título V, Capítulo II; art. 81, caput; e Anexo V. Inclusão: art. 49, inciso V e §§ 3º e 4º; art. 50, incisos I e II e § 4º; arts. 50-A, 50-B, 50-C e 54-A; Título V, Capítulo III; e arts. 56-A, 56-B, 56-C e 81-A. Revogação: art. 49, § 2º, incisos I, II e III; art. 50, §§ 2º e 3º; arts. 55 e 56; e art. 81, incisos I e II.;#Resolução BCB nº 575/2026 - Alteração a partir de 1º/10/2026 - Nova redação: art. 70, incisos X e XI. Inclusão: art. 70, incisos XII a XVI e parágrafo único; arts. 75-A, 75-B e 80-A; e Anexo X.;#Resolução BCB nº 599/2026 - Alteração a partir da data da publicação.;#Resolução BCB nº 539/2025 - Alteração a partir de 1º/6/2027 - Nova redação: art. 2º, parágrafo único; art. 8º, inciso I; art. 15, inciso II; art. 29, incisos II, \"b', e III, \"b\"; art. 40; denominação do Título VI; denominação do Capítulo I do Título VI; art. 78, incisos I e II e §§ 3º e 4º; Anexos I, V e VIII. Inclusão: art. 15, parágrafo único; art. 15-A; art. 15-B; art. 41-A; art. 41-B; art. 77, parágrafo único; art. 78, §§ 7º, 8º e 9º; art. 79, § 4º; art. 79-A; art. 79-B. Revogação: art. 41, parágrafo único; denominação dos Capítulos I, II e III do Título VI; arts. 57, 58, 59, 60, 61, 62, 63, 64 e 65, § 1º; e art. 78, inciso III.;#",
+    "versao": 10.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 87. Esta Resolução entra em vigor na data de sua publicação, exceto seus seguintes dispositivos, que entram em vigor em 1º de julho de 2023:"
+    ]
+  },
+  {
+    "id": "51996",
+    "titulo": "Resolução BCB N° 297",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=297",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 600"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2023/resolucao-bcb-0297.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "e0a79a194434248ab6b9736db54981764898ac20bf89c4b8c0d83df66fb39547",
+    "revogado": true,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 600/2026 - Revogação total.;#",
+    "versao": 2.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 19. Esta Resolução entra em vigor em 3 de abril de 2023."
+    ]
+  },
+  {
+    "id": "51314",
+    "titulo": "Instrução Normativa BCB N° 81",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=81",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 783"
+    ],
+    "arquivo_compilacao": "instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0081.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "ed5e74c7bc5cac46c0fd46df0ca092006b857537dcbdc6af54a4c5b4902b5099",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Instrução Normativa BCB nº 329/2022 - Alteração a partir de 1º/12/2022 - Inclusão: art. 8º-A.;# Instrução Normativa BCB nº 396/2023 - Alteração a partir de 1º/7/2023 - Nova redação: art. 6º, inciso I. Inclusão: art. 6º, §§ 1º, 2º e 3º. Revogação: art. 6º, parágrafo único.;#Instrução Normativa BCB nº 402/2023 - Nova redação: art. 5º, § 2º. Inclusão: art. 5º, § 3º.;#Instrução Normativa BCB nº 396/2023 - Alteração a partir de 1º/10/2023 - Nova redação: art. 6º, inciso II. Inclusão: art. 6º, inciso III.;#Instrução Normativa BCB nº 750/2026 - Alteração a partir de 1º/7/2026 - Nova redação: art. 2º, inciso IX.;#",
+    "versao": 6.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 10. Esta Instrução Normativa BCB entra em vigor em 1º de março de 2021."
+    ]
+  },
+  {
+    "id": "51330",
+    "titulo": "Instrução Normativa BCB N° 85",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=85",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 784"
+    ],
+    "arquivo_compilacao": "instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0085.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "3226f9998bea70dbd7ad1f19a22ed8f065ca99ce7147ec959fd929d1d1b9bde0",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Instrução Normativa BCB nº 413/2023 - Nova redação: art. 2º, inciso III. Inclusão: art. 2º, inciso IV; e art. 3º, §§ 1º ao 4º. Revogação: art. 3º, parágrafo único.;#Instrução Normativa BCB nº 617/2025 - Nova redação: art. 2º, inciso II.;#Instrução Normativa BCB nº 721/2026 - Alteração a partir de 1º/7/2026 - Nova redação: preâmbulo; art. 2º, incisos I, II e IV; e art. 4º, parágrafo único. Inclusão: art. 2º, incisos V, VI e VII.;#Instrução Normativa BCB nº 749/2026 - Alteração a partir de 1º/7/2026 - Nova redação: art. 2º, incisos I, III, IV, V, VI e VII. Inclusão: art. 2º, §§ 1º e 2º. Revogação: art. 2º, parágrafo único.;#",
+    "versao": 5.0,
+    "somente_espacos": false,
+    "clausulas_temporais": []
+  },
+  {
+    "id": "51304",
+    "titulo": "Resolução BCB N° 69",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=69",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 784"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0069.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "7abcca227c22b040fff17e645dfed4cbeaaded6895b206d0ffb028080cea93be",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 326/2023 - Alteração a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I; e art. 7º, caput e parágrafo único. Inclusão: art. 2º, §§ 1º, 2º e 3º; art. 4º, §§ 1º e 2º; e art. 7º, incisos I e II. Revogação: art. 2º, parágrafo único, e art. 4º, parágrafo único.;# Resolução BCB nº 326/2023 - Alteração a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II; e art. 3º, inciso III. Inclusão: art. 2º, inciso III, art. 3º, incisos IV e V, e art. 4º, § 3º.;#Resolução BCB nº 421/2024 - Alteração a partir de 1º/11/2024 - Nova redação: art. 3º, incisos IV e V. Inclusão: art. 3º, incisos VI e VII.;#Resolução BCB nº 573/2026 - Alteração a partir de 1º/7/2026 - Nova redação: art. 1º, inciso IX; art. 3º, incisos I, VI e VII; e art. 7º, inciso I, \"e\" e \"f\". Inclusão: art. 3º, incisos VIII a XI e parágrafo único; e art. 7º, inciso I, \"g\". Revogação: art. 7º, inciso I, \"d\".;#",
+    "versao": 5.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 11. Esta Resolução entra em vigor:"
+    ]
+  },
+  {
+    "id": "51028",
+    "titulo": "Resolução Conjunta Nº 1",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=1",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução Conjunta N° 21"
+    ],
+    "arquivo_compilacao": "resolucoes-conjuntas/2020/resolucao-conjunta-0001.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "bf9c523c029c6a0016029298e222ca99e6f8c72d9865a561177b664cb5c0959f",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução Conjunta BCB/CMN nº 2/2020 - Nova redação: art. 55, caput e incisos I, II, III e IV.;#Resolução Conjunta BCB/CMN nº 3/2021 - Nova redação: arts. 6º, inciso III e § 1º; 10, § 1º, inciso VII; 25; 30, inciso III; 47; 48, inciso I; 51, incisos VIII e IX; e 55. Inclusão: art. 51, inciso X. Revogação: arts. 25, §§ 1º e 2º; 47, incisos I a IV e parágrafo unico; e 55, incisos I a IV. ;#Resolução Conjunta BCB/CMN nº 4/2022 - Alteração, a partir de 2/5/2022 - Nova redação: ementa; art. 1º; art. 2º, incisos I e VII; art. 3º, caput; art. 4º, incisos V e VI; denominação do Capítulo III; art. 5º, caput e § 1º; denominação da Seção II do Capítulo III; art. 6º, caput e inciso III; art. 36; art. 44, incisos VII e VIII e § 1º, inciso IV; art. 46, inciso I; art. 49, incisos IX e X e parágrafo único; e art. 51, incisos III, IX e X, \"b\". Inclusão: art. 4º, inciso VI, \"a\" e \"b\"; art. 5º, § 6º; art. 6º, § 4º; art. 44, incisos VIII, \"a\" e \"b\", IX a XIII e §§ 4º a 7º; art. 49, inciso XI; e art. 51, inciso XI. Revogação: art. 49, inciso III.;#Resolução Conjunta BCB/CMN nº 7/2023 - Nova redação: art. 10, § 1º, inciso III, e § 2º; art. 13, §§ 1º e 4º; e art. 22, § 1º. Inclusão: art. 10, §§ 7º e 8º. Revogação: art. 10, § 6º.;#Resolução Conjunta BCB/CMN nº 10/2024: Nova redação: arts. 2º, inciso XI; 6º, inciso II, \"a\" e \"b\"; 10, § 7º; 16, parágrafo único, inciso I; 17, § 2º; 19, caput; 20, parágrafo único, inciso I; 40, § 2º, inciso III; 43, inciso I; e 46, incisos I e II. Inclusão: arts. 6º, inciso II, \"a\", 1 a 3; 9º, parágrafo único; 13-A; 16-A; 20-A; 40, § 3º; e 46, incisos III a V. Revogação: art. 19, incisos I e II.;#Resolução Conjunta BCB/CMN nº 10/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 6º, inciso I, \"a\". Inclusão: art. 6º, inciso I, \"a\", 1 e 2, e §§ 5º e 6º.;#Resolução Conjunta BCB/CMN nº 10/2024 - Alteração, a partir de 1º/7/2025 - Inclusão: art. 6º, § 7º.;#Resolução Conjunta BCB/CMN nº 15/2025 - Nova redação: art. 2º, incisos XI e XII; e art. 6º, inciso I, \"a\", item 1, e § 4º. Inclusão: art. 2º, incisos XIII, XIV e XV; art. 5º, inciso II, \"c\"; art. 6º, incisos I, \"a\", item 3, e IV e § 8º; Capítulo IV, Seção IV-A; e arts. 22-A a 22-E. Revogação: art. 5º, inciso II, \"b\"; e art. 6º, inciso III.;#Resolução Conjunta BCB/CMN nº 21/2026 - Alteração a partir da data da publicação.;#",
+    "versao": null,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 55. Esta Resolução Conjunta entra em vigor em 1º de junho de 2020, com observância dos seguintes prazos:"
+    ]
+  },
+  {
+    "id": "51393",
+    "titulo": "Resolução BCB N° 100",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=100",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 785"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0100.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "8deee6cd5d0b9378239b1eca0225c597bad99d7870d13d308451000934db4fb4",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 325/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I. Inclusão: art. 1º, §§ 1º e 2º; e art. 2º, §§ 1º e 2º.;#Resolução BCB nº 325/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II. Inclusão: art. 2º, inciso III.;#",
+    "versao": 3.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 7º Esta Resolução entra em vigor em 1º de julho de 2021."
+    ]
+  },
+  {
+    "id": "51414",
+    "titulo": "Instrução Normativa BCB N° 118",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=118",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 785"
+    ],
+    "arquivo_compilacao": "instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0118.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "9041a8157c039586d772d34e31a8766176416376d35f332ab0b5d9ffd26b0d56",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Instrução Normativa BCB nº 395/2023 - Alteração a partir de 1º/7/2023 - Nova redação: art. 3º, inciso I. Inclusão: art. 1º, §§ 3º e 4º; e art. 3º, §§ 1º e 2º.;#Instrução Normativa BCB nº 395/2023 - Alteração a partir de 1º/10/2023 - Nova redação: art. 3º, inciso II. Inclusão: art. 3º, inciso III.;#",
+    "versao": 3.0,
+    "somente_espacos": false,
+    "clausulas_temporais": []
+  },
+  {
+    "id": "51118",
+    "titulo": "Resolução BCB N° 1",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=1",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida",
+      "Resolução BCB N° 603"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2020/resolucao-bcb-0001.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "84052a772c16ffb370de125b691376726400ec29b3652469f41cbe178682aae2",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 30/2020 - Alteração no Regulamento anexo, a partir de 3/11/2020 - Nova redação: art. 6º, parágrafo único; denominação da Seção II do Capítulo V; art. 23, § 3º, inciso III; art. 37, caput; art. 54, inciso VIII; art. 79; art. 80, caput; e art. 92, incisos VII e VIII. Inclusão: art. 3º, inciso XXIII; art. 5º, §§ 1º, 2º e 3º; art. 6º, parágrafo único, incisos I e II; denominação da Subseção I da Seção II do Capítulo V; Subseção II da Seção II do Capítulo V; Subseção III da Seção III do Capítulo V; art. 26, parágrafo único; art. 31-A; art. 37, parágrafo único; art. 38, parágrafo único; art. 39-A; art. 87-A; art. 87-B; art. 87-C, art. 87-D; e Capítulo XIX-A. Revogação: art. 5º, parágrafo único; art. 38, inciso III; e art. 92, inciso IX.;#Resolução BCB nº 39/2020 - Alteração no Regulamento anexo - Nova redação: art. 3º, inciso VI. Inclusão: art. 3º, inciso VI, “a”, “b”, “c” e “d”; art. 4º-A.;#Resolução BCB nº 42/2020 - Alteração no Regulamento anexo - Nova redação: art. 3º, inciso VI, “c” e “d”; e art. 4º-A, inciso I. Inclusão: art. 3º, inciso VI, “e”; art. 112, parágrafo único; e Seção VI do Capítulo XXII.;#Resolução BCB nº 79/2021 - Alteração no Regulamento anexo - Nova redação: arts. 11-C, parágrafo único; e 25, §§ 2º, incisos III e IV, e 3º. Inclusão: art. 25, § 2º, inciso V; e Seções VII e VIII do Capítulo XXII. Alteração no Regulamento anexo, a partir de 1º/4/2021 - Nova redação: arts. 54, incisos III, VII e VIII; e 59, incisos VI, VII e VIII; denominação da Subseção III da Seção III do Capítulo XIII; arts. 64; 65; e 67, caput e inciso I. Inclusão: arts. 37-A; 54, inciso IX; e 59, inciso IX; e Subseção VIII da Seção III do Capítulo XIII.;#Resolução BCB nº 88/2021 - Alteração no Regulamento anexo - Inclusão: arts. 11-D, 101-A, 101-B e 101-C. Revogação: art. 11.;#Resolução BCB nº 95/2021 - Alteração no Regulamento anexo - Nova redação: art. 113, inciso I.;#Resolução BCB nº 118/2021 - Alteração, a partir de 2/8/2021, produzindo efeitos, para fins da iniciação de um Pix por meio de serviço de iniciação de transação de pagamento, a partir de 30/8/2021 - Nova redação: art. 3º, § 3º, inciso II. Inclusão: art. 3º, § 3º, incisos III e IV. Alteração, a partir de 2/8/2021, no Regulamento anexo à Resolução BCB nº 1/2020, produzindo efeitos, para fins da iniciação de um Pix por meio de serviço de iniciação de transação de pagamento, a partir de 30/8/2021 - Nova redação: art. 3º, inciso XXIII; art. 6º, parágrafo único, inciso I, art. 9º, caput; art. 12, incisos II e III; art. 14, caput; art. 23, incisos II e III; art. 38, caput e inciso II; art. 48, § 2º; art. 54, caput; art. 87-A, inciso I, \"a\" e \"b\"; art. 87-B, incisos I, \"b\", e II, \"b\"; art. 101, caput e § 1º, e art. 101-C. Inclusão: art. 3º, inciso XXIV; art. 7º, §§ 1º e 2º; art. 9º, incisos I e II; art. 11-E; art. 12, inciso IV; art. 15, parágrafo único; Seção IV; art. 15-C; art. 23, inciso IV e § 4º; art. 37, §§ 1º e 2º; art. 38-A; art. 48, §§ 4º, 5º e 6º; art. 54-A; art. 87-B, inciso II, \"b\", itens 1 e 2; art. 91, parágrafo único; art. 98-A; arts. 101-D; 101-E; e 101-F. Revogação: art. 7º parágrafo único; e art. 37, parágrafo único.;#Resolução BCB nº 103/2021 - Alteração no Regulamento anexo, a partir de 1º/11/2021, produzindo efeitos a partir de 16/11/2021 - Nova redação: arts. 40, §§ 1º e 2º; 41, caput; 54, incisos VIII e IX; 79; e 80, caput. Inclusão: denominação das Seções I e II do Capítulo XI; arts. 41-A, 41-B; 41-C; 41-D; 41-E; 41-F; 41-G; 41-H; 41-I; 54, inciso X; denominação das Subseções IX e X da Seção III do Capítulo XIII; arts. 78-F; 78-G; 78-H; 78-I e 78-J. Revogação: arts. 42 e 59, inciso II.;#Resolução BCB nº 135/2021 - Alteração no Regulamento anexo, a partir de 1º/11/2021 - Nova redação: art. 3º, inciso XXIV; art. 11-A, incisos I e II; art. 41-A, inciso II; e art. 96. Inclusão: art. 3º, incisos XXV, XXVI e XXVII; art. 11-A, inciso III; Capítulo V, Seção II, Subseção III; art. 15-A, §§ 1º e 2º; art. 20-A; art. 40-A; art. 41, §§ 1º, 2º e 3º; art. 87-E; e art. 96-A. Revogação: art. 11-A, parágrafo único; art. 15-A, parágrafo único; e art. 41, parágrafo único.;#Resolução BCB nº 147/2021 - Alteração no Regulamento anexo - Nova redação: art. 37, § 1º, caput. Inclusão: art. 37, § 1º, incisos I, II e III.;#Resolução BCB nº 147/2021 - Alteração no Regulamento anexo, a partir de 28/9/2021, produzindo efeitos a partir de 16/11/2021 - Nova redação: arts. 32, incisos V e VI; 41-C, inciso I; 54, incisos IX e X; 60, parágrafo único, incisos II e III; 78-F, caput; e 101-D, caput. Inclusão: arts. 32, inciso VII; 39-B; 54, inciso XI; 59, §§ 1º e 2º; 78-F, parágrafo único; Subseção XI da Seção III do Capítulo XIII; arts. 78-K; 78-L; 78-M; 84-A; 84-B; 95-A, § 4º; e 101-D, incisos I, II e III. Revogação: arts. 59, parágrafo único; 60, parágrafo único, inciso IV; 101-E e 101-F.;#Resolução BCB nº 161/2021 - Alteração no Regulamento anexo - Nova redação: denominação do Capítulo XIX. Inclusão: arts. 91-A, 91-B e 93-A.;#Resolução BCB nº 167/2021 - Alteração no Regulamento anexo - Nova redação: art. 3º, inciso XXVII; art. 11-G; art. 11-L, inciso III e § 1º, incisos VIII e IX; art. 11-N; art. 41, § 2º; art. 41-A, inciso II; e art. 96-A, § 2º, inciso II. Inclusão: art. 3º, inciso XXVII, “a”, “b” e “c”, e parágrafo único; art. 7º, § 3º; art. 11-L, § 1º, incisos X, XI, XII, XIII e XIV; art. 11-P; art. 41, § 4º; art. 41-B, §§ 1º e 2º; e art. 87-F. Revogação: art. 41-B, parágrafo único; e art. 96-A, §§ 5º e 6º.;#Resolução BCB nº 172/2021 - Alteração no Regulamento anexo - Nova redação: art. 3º, incisos XXV, XXVI, “c”, e XXVII; art. 11-A, inciso III; arts. 11-F e 11-G; art. 11-I, § 2º; art. 11-K; art. 11-L, caput e inciso II, § 1º, incisos I, II, “a”, “b” e “d”, III, V, VII, IX, X, XI, XII, XIII e XIV, §§ 2º, 3º e 4º; arts. 11-N e 20-A; art. 40-A, caput e inciso I e §§ 1º e 2º; art. 41, §§ 2º e 4º; art. 87-F; e denominação do Capítulo XX. Inclusão: art. 96-B. Revogação: art. 96-A.;#Resoluçao BCB nº 176/2021 - Alteração no Regulamento anexo - Nova redação: art. 91-B, §§ 1º, 2º, 3º e 4º; art. 92, inciso III; e art. 93-A, caput e inciso I. Inclusão: art. 93-B.;#Resolução BCB nº 181/2022 - Alteração no Regulamento anexo, a partir de 1º/2/2022 - Nova redação: art. 4º, caput; art. 9º, caput; art. 38, incisos IV e V; e art. 39, incisos I e II. Inclusão: art. 9º, § 3º; art. 11-E, parágrafo único; art. 38, inciso VI; e art. 39, inciso III. Revogação: art. 9º, incisos I e II. ;#Resolução BCB nº 269/2022 - Alteração no Regulamento anexo, a partir de 1º/1/2023 - Nova redação: art. 3º, inciso VI, “d” e “e”; art. 11-C, parágrafo único; art. 39-B, § 1º, inciso I; art. 41-C, incisos I e II e § 1º; art. 41-D, parágrafo único; art. 41-I, inciso I; art. 75, caput; arts. 78, caput, e 79; art. 91, caput e parágrafo único, inciso II; art. 92, caput; art. 93-A, inciso I; e art. 101-D, caput. Inclusão: art. 15-B, §§ 1º e 2º; denominação da Seção I do Capítulo XI; art. 41-D, parágrafo único, incisos I e II; art. 75, incisos I, II e III; art. 91-B, § 5º; e art. 92, §§ 1º, 2º e 3º. Revogação: art. 7º, § 3º; art. 15-B, parágrafo único; art. 41-C, § 2º; art. 78, incisos I, II e III; e arts. 78-D, 78-E e 81.;#Resolução BCB nº 269/2022 - Alteração no Regulamento anexo, a partir de 1º/3/2023 - Nova redação: art. 90, caput. Inclusão: arts. 90-A, 90-B e 90-C.;#Resolução BCB nº 293/2023 - Alteração no Regulamento anexo, a partir de 1º/3/2023 - Nova redação: denominação do Capítulo XVII. Inclusão: art. 90-D e Seção IX do Capítulo XXII. Revogação: arts. 90-B e 90-C.;#Resolução BCB nº 269/2022 - Alteração no Regulamento anexo, a partir de 3/7/2023 - Inclusão: art. 3º, inciso VI, \"f\".;#Resolução BCB nº 342/2023 - Alteração no Regulamento anexo - Nova redação: art. 32, incisos VI e VII. Inclusão: art. 32, inciso VIII e parágrafo único.;#Resolução BCB nº 402/2024 - Alteração no regulamento anexo - Nova redação: art. 3º, inciso XXIV; art. 6º, § 1º, inciso I; art. 10, incisos I e II; art. 11-D, parágrafo único; art. 12, incisos III e IV; art. 15, caput e parágrafo único; art. 15-B, § 2º; art. 15-C, §§ 1º, incisos I e II, e 2º; art. 32, incisos VII e VIII; art. 38, incisos V e VI; art. 39, incisos II e III; art. 41-B, caput; art. 41-C, inciso II; art. 78-I, caput; art. 86, parágrafo único, inciso VIII; art. 87-B, inciso II, \"a\" e \"b\", item 2; e art. 96. Inclusão: art. 3º, incisos XXIX e XXX; art. 7º, § 4º; art. 9º, §§ 4º, 5º e 6º; art. 10, parágrafo único; Capítulo V, Seção II, Subseção IV, arts. 11-Q, 11-R, 11-S, 11-T, 11-U e 11-V; art. 12, inciso V; art. 15-B, § 2º, incisos I e II; art. 32, inciso IX e § 2º, incisos I e II; art. 38, inciso VII; art. 39, inciso IV; art. 41-A, §§ 1º e 2º, incisos I e II; art. 41-B, incisos I, II e III, \"a\", \"b\" e \"c\"; art. 41-C, inciso II, \"a\", \"b\" e \"c\"; art. 78-I, incisos I, II e III, \"a\", \"b\" e \"c\"; art. 86, parágrafo único, inciso IX; art. 87-B, inciso II, \"c\"; e Capítulo XXII, Seção X, art. 120. Revogação: art. 10, inciso III.;#Resolução BCB nº 403/2024 - Nova redação: art. 3º, § 3º, incisos I e II, e § 5º, inciso I, “a”, “b” e “d”. Revogação: art. 3º, § 3º, incisos III e IV. Alteração no regulamento anexo - Nova redação: art. 3º, inciso XXVII, “c”; art. 6º, caput; art. 11-C, caput; art. 15-C, § 3º, inciso II; art. 23, incisos III e IV e § 3º, inciso I; art. 31, caput e inciso III; art. 41-D, § 1º; art. 48, § 2º; art. 54-A; art. 59, inciso VI; art. 60, § 1º, incisos II e III; art. 90-A, incisos I e II; art. 91-B, caput e §§ 1º, 2º, 4º e 5º; art. 97, caput; e art. 98, caput. Inclusão: art. 3º, inciso XXVIII; art. 6º, §§ 2º e 3º; art. 23, inciso V e §§ 5º e 6º; art. 30, § 3º; art. 31, inciso IV e parágrafo único; art. 41-B, § 3º; art. 41-D, §§ 2º e 3º; art. 56, § 2º; art. 60, §§ 1º, incisos V e VI, e 2º; art. 91-B, §§ 1º, inciso III, 6º e 7º; art. 97, incisos I, II, III e IV; art. 98, parágrafo único; e art. 98-B. Revogação: art. 41-I, inciso II.;#Resolução BCB nº 403/2024 - Alteração no regulamento anexo, produzindo efeitos a partir de 1º/11/2024 - Nova redação: art. 89, incisos II e III. Inclusão: art. 89, incisos IV e V e §§ 1º a 9º.;#Resolução BCB nº 425/2024 - Alteração no regulamento anexo - Nova redação: art. 10, caput e incisos I e II; art. 11-U, incisos II, IV e V, \"f\"; art. 25, caput; art. 30, § 1º; art. 31, incisos III e IV; art. 39, inciso IV; art. 78-G, parágrafo único; e art. 101, § 2º. Inclusão: art. 11-U, incisos II, \"a\", \"b\" e \"c\", e VI; art. 25-A; art. 30, §§ 4º e 5º; e art. 31, inciso V. Revogação: art. 10, parágrafo único; art. 11-S, § 4º; e art. 25, §§ 1º, 2º e 3º.;#Resolução BCB nº 425/2024 - Alteração no regulamento anexo, produzindo efeitos a partir de 1º/11/2024 - Nova redação: art. 89, § 2º. Inclusão: art. 89, § 10. Revogação: art. 89, § 5º.;#Resolução BCB nº 429/2024 - Nova redação: art. 3º, §§ 3º, inciso I, 4º, 5º, incisos I, \"d\", e II. Inclusão: art. 3º, §§ 5º, inciso I, \"g\", 8º, 9º e 10; e art. 3º-A. Revogação: art. 3º, §§ 6º e 7º. Alteração no regulamento anexo - Nova redação: art. 3º, inciso XIII; art. 24, § 1º; art. 27, incisos II e III; art. 31, incisos IV e V e parágrafo único; art. 89, § 2º; e art. 95-A, § 4º. Inclusão: art. 24, § 4º; art. 27, inciso IV; art. 31, incisos VI e VII e parágrafo único, incisos I, II e III; e art. 95-A, § 4º, incisos I e II.;#Resolução BCB nº 429/2024 - Alteração, produzindo efeitos a partir de 1º/7/2025 - Nova redação: art. 3º, § 5º, inciso I, \"e\". Inclusão: art. 3º, § 5º, incisos I, \"f\", e III.;#Resolução BCB nº 457/2025 - Alteração no regulamento anexo - Nova redação: art. 59, inciso IX; art. 60, § 1º, incisos V e VI; art. 67, inciso II; e art. 89, §§ 6º, 7º e 9º. Inclusão: art. 57, § 4º, inciso I; art. 59, § 3º; art. 64, § 2º; e art. 67, inciso II, “a” e “b”. Revogação: art. 60, § 2º.;#Resolução BCB nº 457/2025 - Alteração no regulamento anexo, produzindo efeitos a partir de 1º/4/2025 - Nova redação: art. 66, incisos III e IV; e art. 71, caput. Revogação: art. 66, inciso V; art. 67, parágrafo único; e art. 71, incisos I e II.;#Resolução BCB nº 457/2025 - Alteração no regulamento anexo, produzindo efeitos a partir de 1º/7/2025 - Nova redação: art. 57, incisos I e II. Inclusão: art. 57, caput, inciso III, e § 4º, inciso II; e art. 64, § 1º. ;#Resolução BCB nº 457/2025 - Alteração no regulamento anexo, produzindo efeitos a partir de 1º/10/2025 - Inclusão: art. 68, parágrafo único; e art. 70, parágrafo único. ;#Resolução BCB nº 482/2025 - Nova redação no regulamento anexo: art. 11-E, caput; art. 11-I, caput; art. 12, incisos IV e V; art. 14, caput; art. 15-C, § 1º, inciso II; e art. 87-B, inciso I, \"a\" e \"c\", e inciso II, \"b\", item 2. Inclusão no regulamento anexo: art. 11-DA; art. 11-E, § 2º; art. 12, inciso VI; Capítulo V, Seção II, Subseção IV; e art. 15-BA. Nova redação, produzindo efeitos a partir de 16/6/2025, no regulamento anexo: art. 11-T, § 1º. Inclusão, produzindo efeitos a partir de 16/6/2025, no regulamento anexo: art. 11-T, §§ 1º, incisos I e II, e 7º. Nova redação, produzindo efeitos a partir de 1º/1/2026: art. 3º, § 5º, incisos II e III, \"b\". Inclusão, produzindo efeitos a partir de 1º/1/2026: art. 3º, §§ 5º, inciso IV, 11, 12 e 13.;#Resolução BCB nº 493/2025 - Nova redação: art. 7º, inciso V. Inclusão: art. 6º, §§ 3º, 4º e 5º. Alteração no regulamento anexo - Nova redação: arts. 41-D, inciso II e § 1º; 41-E, caput; 54, incisos X e XI; 66, incisos III e IV; e 78-J. Inclusão: arts. 41-D, § 4º; 41-E, incisos I, II e III; 54, inciso XII; 66, inciso VI; 67, § 2º; 78-F, § 2º; 78-I, parágrafo único; Capítulo XIII, Seção III, Subseção XII; art. 78-N; Capítulo XXII, Seção XI; e art. 121. Revogação, produzindo efeitos a partir de 2/2/2026: art. 78-H, parágrafo único.;#Resolução BCB nº 496/2025 - Nova redação: art. 3º, § 9º, inciso II, \"c\". Alteração no regulamento anexo - Nova redação: art. 46. Inclusão: art. 37, §§ 3º, 4º, 5º e 6º.;#Resolução BCB nº 503/2025 - Alteração no regulamento anexo - Nova redação: art. 37, §§ 4º, incisos I e II, \"a\" e \"b\", e 5º. Inclusão: art. 37, § 4º, inciso I, \"a\" e \"b\".;#Resolução BCB nº 506/2025 - Nova redação: art. 3º, § 9º, incisos I e II. Inclusão: art. 3º, § 9º, inciso III, e § 14. Revogação: art. 3º, § 9º, inciso II, \"a\", \"b\" e \"c\". Alteração no regulamento anexo - Nova redação: art. 16, § 2º; art. 27, inciso IV, \"a\"; denominação da Seção V do Capítulo VII; art. 31, caput, incisos I, VI e VII e § 1º, incisos I e II; art. 37, caput; art. 51; art. 89, § 2º; art. 91-B, § 1º, inciso I, e §§ 2º e 6º, inciso II; art. 92, caput e § 2º; art. 93, incisos I e II; art. 93-A, caput, incisos I e II e § 1º; art. 93-B, caput e parágrafo único; art. 94; art. 95-A, caput e §§ 1º a 4º; denominação da Seção VI do Capítulo XXII; e art. 113, caput, incisos I, II e III e § 1º. Inclusão: art. 16, § 2º, incisos I e II; art. 25-A, §§ 8º e 9º; art. 31, inciso VIII, § 1º, inciso I, \"a\", \"b\" e \"c\", e § 2º; art. 39-C; art. 56, § 3º; art. 68, § 2º; art. 70, § 2º; art. 78-HA; denominação das Seções I e II do Capítulo XIX; art. 91-A, §§ 1º e 2º; art. 91-B, §§ 8º a 12; art. 91-C; art. 93-A, inciso III e § 3º; e art. 94-A. Revogação: art. 31, parágrafo único, inciso III; art. 31-A, art. 37, § 1º, inciso I, e § 4º, inciso II, \"c\" e \"d\"; art. 39-B, § 7º; art. 91-B, § 7º; art. 92, incisos I a VIII e § 1º; art. 95-A, § 4º, incisos I e II; Capítulo XXII, Seções V e X; e arts. 107 a 112 e 120.;#Resolução BCB nº 546/2026 - Alteração no regulamento anexo - Inclusão: art. 113-A.;#Resolução BCB nº 496/2025 - Alteração, a partir de 5/3/2026, no regulamento anexo - Nova redação: art. 26, caput. Inclusão: art. 26, incisos I, II, III e IV.;#Resolução BCB nº 559/2026 - Alteração no regulamento anexo - Nova redação: art. 24, § 1º; art. 27, inciso I; art. 31, incisos VII e VIII; art. 78-F, § 2º; art. 91-B, § 2º; e art. 116, § 2º, inciso I. Inclusão: art. 31, inciso IX; art. 91-A, §§ 3º e 4º; art. 91-B, § 2º, incisos I e II; e art. 91-D. Revogação: art. 24, § 1º, incisos I e II; e art. 78-F, § 2º, incisos I e II. Nova redação, produzindo efeitos a partir de 1º/7/2026: art. 11-L, § 1º, incisos X e XI; art. 15-A, § 2º; art. 41-D, § 1º; e art. 96-B, §§ 2º, incisos I, II e III, 4º e 5º, inciso I. Inclusão, produzindo efeitos a partir de 1º/7/2026: art. 11-L, §§ 5º e 6º; e art. 41-D, § 1º, incisos I e II. Revogação, produzindo efeitos a partir de 1º/7/2026: art. 11-L, § 1º, incisos XII, XIII e XIV; art. 41-D, §§ 2º e 3º; art. 41-G; e art. 96-B, § 3º.;#Resolução BCB nº 587/2026 - Alteração a partir da data de publicação.;#Resolução BCB nº 597/2026 - Alteração a partir da data de publicação.;#Resolução BCB nº 587/2026 - Alteração a partir de 1º/2/2027.;#Resolução BCB nº 587/2026 - Alteração a partir de 1º/7/2027.;#Resolução BCB nº 603/2026 - Alteração a partir de 1º/7/2027.;#",
+    "versao": 43.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 11. Fica revogada a Circular nº 3.985, de 18 de fevereiro de 2020.",
+      "Art. 12. Esta Resolução entra em vigor em 1º de setembro de 2020, produzindo efeitos desde a sua publicação quanto ao disposto no § 7º do art. 3º.",
+      "~~§ 2º Caso o participante decida voluntariamente desligar-se do Pix, nos termos do art. 30, ou caso seja excluído do Pix, nos termos dos art. 31 ou do inciso III do art. 93, fica revogada sua licença de uso da marca Pix.~~",
+      "§ 2º Fica revogada a licença de uso da marca Pix nos casos de:[(Redação dada pela Resolução BCB nº 506, de 26/9/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=506)",
+      "I - produzirá efeitos a partir da comunicação formal ao participante da decisão do Banco Central do Brasil que acolher a solicitação; e [(Incluído pela Resolução BCB nº 496, de 5/9/2025)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=496)"
+    ]
+  },
+  {
+    "id": "51730",
+    "titulo": "Resolução CMN N° 4.995",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4995",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução CMN N° 5.344",
+      "Resolução CMN N° 5.352"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2022/resolucao-cmn-4995.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "48a80019bb98a9d1cfde64950fba4476dd78613842bba15c7d08832273cd37ba",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.041/2022 - Alteração, a partir de 1º/11/2022 - Nova redação: art. 9º, inciso II.;#Resolução CMN nº 5.054/2022 - Alteração, a partir de 1º/1/2023 - Nova redação: arts. 9º, incisos III e IV, 13 e Anexo. Inclusão: art. 9º, incisos V e VI e parágrafo único. Revogação: arts. 10 e 13, incisos I e II.;#Resolução CMN nº 5.059/2022 - Alteração, a partir de 2/1/2023 - Nova redação ao Anexo.;#Resolução CMN nº 5.073/2023 - Alteração, a partir de 1º/6/2023 - Nova redação ao Anexo.;#Resolução CMN nº 5.096/2023 - Alteração, a partir de 1º/9/2023 - Nova redação ao Anexo.;#Resolução CMN nº 5.106/2023 - Alteração, a partir de 1º/11/2023 - Nova redação ao Anexo.;#Resolução CMN nº 5.115/2024 - Alteração, a partir de 1º/3/2024 - Nova redação ao Anexo.;#Resolução CMN nº 5.176/2024 - Alteração, a partir de 1º/10/2024 - Nova redação ao Anexo.;#Resolução CMN nº 5.191/2024 - Alteração a partir de 23/12/2024 - Nova redação ao Anexo.;#Resolução CMN nº 5.201/2025 - Alteração a partir de 17/3/2025 - Nova redação ao Anexo.;#Resolução CMN nº 5.233/2025 - Alteração a partir de 2/7/2025 - Nova redação ao Anexo.;#Resolução CMN nº 5.241/2025 - Nova redação ao Anexo.;#Resolução CMN nº 5.249/2025 - Alteração, a partir de 26/9/2025 - Nova redação ao Anexo.;#Resolução CMN nº 5.264/2025 - Nova redação ao Anexo.;#Resolução CMN nº 5.271/2025 - Nova redação ao Anexo.;#Resolução CMN nº 5.282/2026 - Nova redação ao Anexo.;#Resolução CMN nº 5.302/2026 - Nova redação ao Anexo.;#Resolução CMN nº 5.310/2026 - Nova redação ao Anexo.;#Resolução CMN nº 5.339/2026 - Nova redação ao Anexo.;#Resolução CMN nº 5.342/2026 - Nova redação ao Anexo.;#Resolução CMN nº 5.344/2026 - Nova redação ao Anexo.;#",
+    "versao": 22.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 15. Esta Resolução entra em vigor em 2 de maio de 2022."
+    ]
+  },
+  {
+    "id": "52403",
+    "titulo": "Resolução BCB N° 415",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=415",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 605"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2024/resolucao-bcb-0415.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "654cbe77d77cde65ee06637ddca3b136a7febfc2958f711b58b4ff56ea71a772",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 446/2024 - Alteração do anexo a partir de 1º/1/2025 - Nova redação: art. 57, incisos IV e V. Inclusão: art. 57, inciso VI.;#Resolução BCB nº 545/2026 - Alteração do anexo a partir de 1º/2/2026 - Nova redação: art. 68, inciso XI, e Anexos III e IV. Inclusão: art. 68, inciso XII.;#Resolução BCB nº 581/2026 - Alteração do anexo - Inclusão: Capítulo VII-A, Seções I e II, arts. 60-A a 60-I; art. 67, incisos XV a XVII; art. 68, incisos XIII a XVI; e art. 70, incisos V a VIII. Revogação: art. 68, incisos I e VIII.;#Resolução BCB nº 605/2026 - Alteração a partir de 1º/3/2027.;#",
+    "versao": 4.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 4º Esta Resolução entra em vigor em 1º de outubro de 2024."
+    ]
+  },
+  {
+    "id": "51256",
+    "titulo": "Resolução BCB N° 55",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=55",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 606"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2020/resolucao-bcb-0055.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "1cdabb30f671e2e4989a801f6b19b7af0a41f9217562aa31481172cc77b63710",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 129/2021 - Alteração no Regulamento anexo - Nova redação: arts. 2º, caput; 29, incisos XVIII e XIX; e 52, inciso I. Inclusão: arts. 2º, incisos I e II; 29, inciso XX e § 3º; e 52, inciso I, \"a\" e \"b\".;#Resolução BCB nº 409/2024 - Alteração no Regulamento anexo - Nova redação: arts. 4º, incisos I, II e III; 6º, incisos VIII e XVI; 7º, incisos II e III e § 1º, inciso II; 14, § 1º; 15; 1º; 20, caput e § 1º; 22, parágrafo único, incisos I e II; 23, § 2º; 25, § 2º; 50, incisos II e III; 52, incisos II e III, \"b\"; 57, inciso I e parágrafo único, incisos I, II e III; 69, parágrafo único; 70, § 2º; 80, incisos I, II e III; 81, parágrafo único, inciso I; 115, § 3º, incisos I e II; 116, § 3º; 117, §§ 2º e 3º; 119, parágrafo único; 122, § 1º; 123, § 1º. Inclusão: arts. 6º, incisos XVII-XXI; 7º, inciso IV; 12; 14, § 2º; 15, § 2º; 20, § 3º; 23, §3º; 50, incisos IV e V; 67, § 3º; 69, parágrafo único, incisos I, II e III; 115, § 3º, inciso III; 116, § 4º; 117, § 5º; 118, § 3º; 120, § 6º; 123, § 2º. Revogação: arts. 4º, inciso IV; 22, parágrafo único, inciso III; 40; 52, inciso IV; 57, inciso I, \"a\" e \"b\", e parágrafo único, inciso IV; 80, inciso IV; 83; 132 e 133.;#Resolução BCB nº 606/2026 - Alteração a partir de 27/11/2026.;#",
+    "versao": 4.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 4º Esta Resolução entra em vigor na data de sua publicação.",
+      "Art. 68. O limite operacional inicial, bem como suas alterações, deve ser informado pelo participante liquidante ao Selic por meio de mensagem definida no Catálogo de Serviços do SFN, a qual produzirá efeitos somente a partir do dia útil subsequente ao dia em que for aceita pelo Selic."
+    ],
+    "arquivo_atualizado": "acervo/resolucoes-bcb/2020/resolucao-bcb-0055.md"
+  },
+  {
+    "id": "51389",
+    "titulo": "Resolução CMN N° 4.911",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4911",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução CMN N° 5.345"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2021/resolucao-cmn-4911.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "35436d56fa2698b0b4133db0e88e93234f7ab56b476344118f3e3a4ff7096542",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.066/2023 - Alteração a partir de 1º/5/2023 - Nova redação: art. 4º.;#Resolução CMN nº 5.116/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: art. 1º, § 1º.;#Resolução CMN nº 5.221/2025 - Alteração a partir de 1º/7/2026 - Nova redação: art. 2º, § 1º, incisos I e II. Inclusão: art. 2º, § 1º, inciso III, \"a\" e \"b\".;#Resolução CMN nº 5.317/2026 - Alteração a partir de 1º/1/2028 - Nova redação: arts. 1º, § 1º; e 2º, caput e § 1º, inciso II. Inclusão: arts. 2º-A; 2º-B; 2º-C; 9º-A; e 11, parágrafo único.;#Resolução CMN nº 5.345/2026 - Alteração a partir de 1º/1/2028. ;#",
+    "versao": 4.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 14. Esta Resolução entra em vigor em 1º de janeiro de 2022."
+    ]
+  },
+  {
+    "id": "51596",
+    "titulo": "Resolução CMN N° 4.966",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4966",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida",
+      "Resolução CMN N° 5.346"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2021/resolucao-cmn-4966.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "fb48d0f80bd705c3da8af2087c6ae86d4c503ac6c3d9ad14ec2c45dee362c292",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.019/2022 - Nova redação: art. 76, caput.;#Resolução CMN nº 5.100/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 1º, § 1º, inciso I; art. 2º, incisos XXIV e XXV; art. 23; art. 37, § 5º; art. 74, caput; art. 75, caput; e art. 81, incisos I, \"c\", e II. Inclusão: art. 2º, inciso XXVI e parágrafo único; art. 13, §§ 1º, 2º, 3º e 4º; art. 17, §§ 1º e 2º; art. 20, § 4º; art. 40, § 5º; e art. 81, incisos II, \"a\" e \"b\", e III. Revogação: art. 13, parágrafo único; art. 17, parágrafo único; e art. 23, incisos I e II.;#Resolução CMN nº 5.146/2024 - Alteração, a partir de 1º/8/2024 - Nova redação: art. 3º, caput; art. 12, § 1º, inciso I; art. 51, § 4º; art. 77, caput; art. 80, incisos XVIII e XIX; e art. 81, inciso II, “b”. Inclusão: art. 50, §§ 5º e 6º; arts. 71-A, 72-A e 72-B; e art. 80, incisos XX a XXV.;#Resolução CMN nº 5.244/2025 - Alteração a partir de 1º/9/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II.;#Resolução CMN nº 5.346/2026 - Alteração a partir da data de publicação.;#Resolução CMN nº 5.346/2026 - Alteração a partir de 1º/1/2027.;#",
+    "versao": 6.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 81. Esta Resolução entra em vigor:"
+    ],
+    "arquivo_atualizado": "acervo/resolucoes-cmn/2021/resolucao-cmn-4966.md"
+  },
+  {
+    "id": "51111",
+    "titulo": "Resolução CMN N° 4.842",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4842",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida",
+      "Resolução CMN N° 5.346"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2020/resolucao-cmn-4842.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "8f06d7d4736b268d2a7a8e0bf0c35b9716202d173a44c68219816572a183ca49",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.116/2024 - Alteração a partir de 1º/3/2024 - Nova redação: art. 1º, parágrafo único.;#Resolução CMN nº 5.346/2026 - Alteração a partir de 1º/1/2027.;#",
+    "versao": 2.0,
+    "somente_espacos": false,
+    "clausulas_temporais": []
+  },
+  {
+    "id": "52879",
+    "titulo": "Resolução CMN N° 5.296",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5296",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução CMN N° 5.348"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2026/resolucao-cmn-5296.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "84d0f26e8ab809d1750081974dbd58f3300a6b2fe163d4058199ab7bdb95d931",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.348/2026 - Alteração a partir da data de publicação.;#",
+    "versao": 2.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "§ 5º A dispensa de que trata o § 4º produzirá efeitos até 31 de dezembro de 2029 ou até a data em que a instituição passar a apresentar saldo das captações de que trata o art. 2º, *caput,* inciso II, alíneas “a” e “b”, o que ocorrer primeiro. [(Incluído pela Resolução CMN nº 5.348, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348)"
+    ],
+    "arquivo_atualizado": "acervo/resolucoes-cmn/2026/resolucao-cmn-5296.md"
+  },
+  {
+    "id": "52882",
+    "titulo": "Resolução BCB N° 560",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=560",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 607"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2026/resolucao-bcb-0560.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "8d8d7da6229a56325c703e204348aafcfc4884056b7441f7a583bba547bf8deb",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 607/2026 - Alteração a partir da data de publicação.;#",
+    "versao": 2.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "§ 5º A dispensa de que trata o § 4º produzirá efeitos até 31 de dezembro de 2029 ou até a data em que a instituição passar a apresentar saldo das captações de que trata o art. 2º, *caput*, inciso II, alíneas “a” e “b”, o que ocorrer primeiro. [(Incluído pela Resolução BCB nº 607, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)",
+      "~~Art. 13. Esta Resolução entra em vigor em 1º de janeiro de 2027.~~",
+      "Art. 13. Esta Resolução entra em vigor: [(Redação dada pela Resolução BCB nº 607, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)"
+    ],
+    "arquivo_atualizado": "acervo/resolucoes-bcb/2026/resolucao-bcb-0560.md"
+  },
+  {
+    "id": "52374",
+    "titulo": "Instrução Normativa BCB N° 506",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=506",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Instrução Normativa BCB N° 789"
+    ],
+    "arquivo_compilacao": "instrucoes-normativas-bcb/2024/instrucao-normativa-bcb-0506.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "8659417b4fee513b4433bd6359bfbfff2906b6c2b34ffe0fe05dac4d3193d7b1",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Instrução Normativa BCB nº 683/2025 - Alteração, produzindo efeitos a partir de 1º/12/2025 - Nova redação: art. 15, incisos III, IV, V e VI e § 2º, incisos I, II, III e IV, \"a\" e \"b\"; e Anexo II. Inclusão: art. 15, inciso III, \"a\" e \"b\", e § 2º, incisos I, \"a\", e V. Produzindo efeitos a partir de 2/3/2026 - Inclusão: art. 15, § 2º, inciso I, \"b\".;#Instrução Normativa BCB nº 711/2026 - Alteração, produzindo efeitos a partir de 27/3/2026 - Nova redação: art. 16, inciso IV. Inclusão: art. 20-A. Revogação: arts. 12, 13 e 20.;#Instrução Normativa BCB nº 789/2026 - Alteração a partir de 27/11/2026.;#",
+    "versao": 4.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 22. Esta Instrução Normativa entra em vigor na data de sua publicação, quando ficará revogada a Instrução Normativa BCB nº 452, de 29 de janeiro de 2024."
+    ],
+    "arquivo_atualizado": "acervo/instrucoes-normativas-bcb/2024/instrucao-normativa-bcb-0506.md"
+  },
+  {
+    "id": "51614",
+    "titulo": "Resolução BCB N° 173",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=173",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Comunicado N° 46.362"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0173.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "de6e93f3602818c2878bf454c2475eadb299aae275e7b253a43c3d50d6657025",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": null,
+    "versao": 1.0,
+    "somente_espacos": false,
+    "clausulas_temporais": []
+  },
+  {
+    "id": "51739",
+    "titulo": "Resolução CMN N° 5.004",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5004",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução CMN N° 5.350"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2022/resolucao-cmn-5004.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "2a0d4cb907d730686b510d193d7de2d3aecf8ebd5b01e39026947dbe8d746746",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.112/2023 - Alteração, a partir de 1º/7/2024 - Inclusão: art. 4º, §§ 3º, 4º e 5º.;#Resolução CMN nº 5.350/2026 - Alteração a partir de 1º/7/2027.;#",
+    "versao": 2.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 12. Esta Resolução entra em vigor em 2 de maio de 2022."
+    ]
+  },
+  {
+    "id": "51805",
+    "titulo": "Resolução BCB N° 229",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=229",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 609"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2022/resolucao-bcb-0229.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "a86e356e137160779608d8dc705f8eaadce9989cd414fc4ca9a8882f280d4a31",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 258/2022 - Alteração, a partir de 1º/12/2022 - Nova redação: art. 89.;#Resolução BCB nº 240/2022 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 40, parágrafo único, inciso I, \"c\"; art. 46, § 5º, inciso II; art. 68, caput; art. 81, inciso II, \"b\"; e art. 85, caput. ;#Resolução BCB nº 266/2022 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 4º, § 1º, incisos XIII e XIV. Inclusão: art. 4º, § 1º, inciso XV.;#Resolução BCB nº 323/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 11, incisos I, “b”, e II e § 2º; art. 18, caput e §§ 1º, 2º, 3º, 4º e 6º; art. 21, caput e § 4º, incisos I e II; art. 29, inciso I; art. 30, incisos IV e V e § 1º;  art. 33, caput; art. 35, §§ 1º, incisos I, II, III, IV e V, e 3º; art. 40, parágrafo único, inciso V, “a” e “b”; art. 54, § 1º, inciso II, “a”, item 2; art. 66, incisos I, II, “a”, e III; e Anexo II, art. 3º, § 1º. Inclusão: art. 4º, § 10; art. 21, § 4º, inciso III; art. 30, inciso VI, § 1º, incisos I e II, §§ 4 e 5º; art. 35, §§ 3º, incisos I e II, e 4º; art. 49, §§ 9º e 10; e art. 65, § 3º. Revogação: art. 31, §1º.;#Resolução BCB nº 363/2023 - Alteração, a partir de 1º/1/2024 - Nova redação: art. 4º, § 1º, inciso XV, \"a\" e \"b\".;#Resolução BCB nº 346/2023 - Alteração, a partir de 2/1/2024 - Inclusão: art. 84-A.;#Resolução BCB nº 384/2024 - Nova redação: art. 49, § 1º, inciso III, \"b\", e § 8º. Inclusão: art. 49, §§ 11 e 12.;#Resolução BCB nº 313/2023 - Alteração, a partir de 1º/7/2024 - Inclusão: Anexo I, art. 1º, parágrafo único; e Anexo II, art. 1º, parágrafo único.;#Resolução BCB nº 395/2024 - Alteração, a partir de 1º/7/2024 - Nova redação: art. 3º, caput. Inclusão: art. 3º, caput, incisos I e II, e § 3º.;#Resolução BCB nº 447/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 4º, inciso IX; art. 19, inciso IV; art. 21, § 2º, inciso II; art. 22, §§ 1º e 3º, incisos II e III; art. 29, parágrafo único; art. 32, § 1º; art. 35, § 1º, inciso III; art. 49, §§ 1º, inciso VI, 2º e 3º, inciso III; art. 59, § 1º; art. 62, § 1º; art. 63, inciso II, “b”; e art. 66, caput.;#Resolução BCB nº 438/2024 - Alteração, a partir de 2/1/2025 - Nova redação: art. 4º, § 1º, inciso III; art. 6º, caput; art. 8º, caput; art. 9º, caput e incisos I e II; art. 22, inciso II; e art. 66, incisos I, II, \"a\", e III e parágrafo único. Inclusão: art. 6º, § 3º; art. 8º, incisos I e II; art. 49, § 13; e art. 66, parágrafo único, incisos I e II. Revogação: art. 8º, parágrafo único; e art. 9º, §§ 1º e 2º.;#Resolução BCB nº 452/2025 - Alteração, a partir de 31/1/2025 - Nova redação: art. 4º, incisos X e XI. Inclusão: art. 4º, inciso XII; e arts. 21-A e 82-A.;#Resolução BCB nº 609/2026 - Alteração a partir de 1º/7/2027.;#",
+    "versao": 13.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "~~Art. 89. Esta Resolução entra em vigor em 1º de janeiro de 2023.~~",
+      "Art. 89. Esta Resolução entra em vigor em 1º de julho de 2023. [(Redação dada, a partir de 1º/12/2022, pela Resolução BCB nº 258, de 18/11/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=258)"
+    ]
+  },
+  {
+    "id": "51926",
+    "titulo": "Resolução BCB N° 265",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=265",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 608"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2022/resolucao-bcb-0265.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "e84ebd63fa66ec029f5c9453728eef5bb54245c0d9b16b92bc60de7c3dc1bd2f",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 331/2023 - Nova redação: art. 67, inciso XVI.;#Resolução BCB nº 306/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: arts. 21, inciso III, \"a\" e \"b\"; 39, inciso III; 56, inciso II, \"g\" e \"h\"; e 66, inciso IX. Inclusão: art. 56, inciso II, \"i\".;#Resolução BCB nº 319/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 52, § 1º, inciso IV. Inclusão: art. 52, § 1º, inciso V.;#Resolução BCB nº 332/2023 - Alteração, a partir de 1º/1/2024 - Nova redação: art. 4º, inciso IX. Inclusão: art. 4º, inciso X, Seção IX e arts. 46-A e 46-B. Revogação: arts. 19, § 3º, incisos II e III, e 21, § 3º, I.;#Resolução BCB nº 332/2023 - Alteração, a partir de 1º/1/2025 - Nova redação: arts. 19, § 1º, inciso II, 21, § 1º, inciso IV, 22, caput. Inclusão: art. 21, § 1º, inciso V. Revogação: arts. 19, § 2º, e 22, incisos I e II e §§ 1º, 2º e 3º.;#Resolução BCB nº 447/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: ementa, art. 1º; art. 2º, caput e § 3º; art. 5º, inciso X e § 1º, inciso I; art. 16; art. 48, inciso VII; art. 50; art. 52, caput e §§ 4º, 6º, 7º e 8º; art. 53, caput e § 8º; art. 55, caput e § 2º; art. 56, caput; e arts. 57, 64 e 65. Inclusão: art. 2º, § 5º.;#Resolução BCB nº 470/2025 - Nova redação: art. 58, caput. Inclusão: art. 58, incisos I, II e III.;#Resolução BCB nº 477/2025 - Alteração, a partir de 1º/9/2025 - Nova redação: art. 40, inciso I, \"c\" e \"d\". Inclusão: art. 40, inciso I, \"e\", e §§ 4º e 5º.;#Resolução BCB nº 484/2025 - Alteração, a partir de 1º/12/2025 - Inclusão: art. 17, §§ 1º e 2º.;#Resolução BCB nº 470/2025 - Alteração, a partir de 1º/1/2027 - Nova redação: art. 23, parágrafo único, inciso I.;#",
+    "versao": 10.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 71. Esta Resolução entra em vigor em 1º de julho de 2023."
+    ]
+  },
+  {
+    "id": "51705",
+    "titulo": "Resolução BCB N° 201",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=201",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 608"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2022/resolucao-bcb-0201.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "41c9553747de502c3e522d23dc444036ca35f25e94b958beaa9f40cf9488bb01",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 258/2022 - Alteração, a partir de 1º/12/2022 - Nova redação: arts. 12, inciso I; 13, inciso I; e 41.;#Resolução BCB nº 319/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 35, § 1º, incisos II e III. Inclusão: art. 35, § 1º, inciso IV.;#Resolução BCB nº 332/2023 - Alteração, a partir de 1º/1/2025 - Nova redação: arts. 28, § 1º, inciso II, 30, caput. Revogação: arts. 28, § 2º, e 30, incisos I e II e §§ 1º, 2º e 3º.;#Resolução BCB nº 447/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: ementa; art. 1º, caput e §§ 1º e 2º; art. 2º, caput; art. 3º, § 1º, inciso II; art. 8º, inciso III; art. 9º, caput e § 2º; art. 10; art. 11; art. 15; art. 19, caput e incisos I a III; art. 20, inciso VII; art. 21, parágrafo único; art. 22, § 1º; art. 23, incisos III e IV, § 1º, incisos I e III, “c”, e § 2º, inciso II; art. 29, inciso II; art. 35, caput; art. 36, inciso VI; e art. 37. Inclusão: art. 1º, § 3º; art. 3º, §§ 2º e 3º; Seção I-A; art. 6º-A; art. 9º, § 4º; art. 19, § 2º; e art. 23, § 1º, inciso IV, e § 3º. Revogação: arts. 12, 13 e 23, caput, incisos V a XXI.;#Resolução BCB nº 448/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 7º, inciso I, “e”. Inclusão: art. 7º, inciso I, “g”, e §§ 3º e 4º.;#Resolução BCB nº 580/2026 - Nova redação: art. 4º, inciso V, \"j\", e inciso VI. Inclusão: art. 4º, inciso VII.;#",
+    "versao": 7.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "~~Art. 41. Esta Resolução entra em vigor em 1º de janeiro de 2023.~~",
+      "Art. 41. Esta Resolução entra em vigor em 1º de julho de 2023. [(Redação dada, a partir de 1º/12/2022, pela Resolução BCB nº 258, de 18/11/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=258)"
+    ]
+  },
+  {
+    "id": "51702",
+    "titulo": "Resolução BCB N° 198",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=198",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 608"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2022/resolucao-bcb-0198.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "68a8350955d805023c82772a15a31aa1d2176132363f73fb0361f025c3b75040",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 258/2022 - Alteração, a partir de 1º/12/2022 - Nova redação: arts. 8º, inciso I; 9º, inciso I, 10, inciso I; 11, inciso I; e 29.;#Resolução BCB nº 363/2023 - Alteração, a partir de 1º/1/2024 - Nova redação: art. 7º, § 3º, inciso I, \"b\", e § 9º.;#Resolução BCB nº 434/2024 - Nova redação: art. 4º, § 4º, incisos I e II. Inclusão: art. 4º, § 5º.;#Resolução BCB nº 448/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 3º, inciso I, “e”. Inclusão: art. 3º, inciso I, “g”, e §§ 3º e 4º.;#",
+    "versao": 5.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "~~Art. 29. Esta Resolução entra em vigor em 1º de janeiro de 2023.~~",
+      "Art. 29. Esta Resolução entra em vigor em 1º de julho de 2023. [(Redação dada, a partir de 1º/12/2022, pela Resolução BCB nº 258, de 18/11/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=258)"
+    ]
+  },
+  {
+    "id": "51384",
+    "titulo": "Resolução BCB N° 96",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=96",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 610"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0096.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "647af496189cc4899d5947e43649e5dca5e706091ee718affb7d22f109a5f75b",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 365/2023 - Alteração a partir de 1º/7/2024 - Nova redação: art. 6º, incisos VIII e IX; art. 9º, caput e incisos I, II e III; art. 10, caput e § 4º; e denominação do Capítulo V. Inclusão: art. 6º, inciso X; art. 6º-A; art. 9º, §§ 3º a 9º; art. 10, incisos I a IV e §§ 5º e 6º; e arts. 11-A, 11-B e 11-C. Revogação: art. 9º, caput, incisos IV a XIII e § 2º.;#Resolução BCB nº 476/2025 - Alteração a partir de 1º/12/2025 - Inclusão: art. 4º-A.;#Resolução BCB nº 518/2025 - Alteração a partir de 1º/12/2025 - Nova redação: art. 13, caput e § 1º. Inclusão: art. 13, incisos I e II e §§ 2º, 3º, 4º e 5º.;#",
+    "versao": 4.0,
+    "somente_espacos": false,
+    "clausulas_temporais": []
+  },
+  {
+    "id": "51520",
+    "titulo": "Resolução BCB N° 146",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=146",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 611"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0146.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "9a30b258c4fc2d7787e960113b087a51a3a208464fe080fe82fe71becdae5b64",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 168/2021 - Alteração a partir de 1º/1/2022 - Nova redação: art. 4º, caput. Revogação: art. 16, § 2º.;#Resolução BCB nº 311/2023 - Alteração a partir de 1º/5/2023 - Inclusão: art. 20-A. Nova redação: art. 16, § 3º.;#Resolução BCB nº 311/2023 - Alteração a partir de 1º/7/2023 - Inclusão: art. 4º, §§ 3º e 4º. Nova redação: art. 5º, caput. Revogação: art. 5º, incisos I e II.;#Resolução BCB nº 367/2024 - Alteração a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, inciso I; denominação Título II, Capítulo I; art. 5º, caput; art. 6º; art. 7º; art. 9º, caput; e art. 10. Inclusão: art. 1º, inciso I, \"a\" a \"e\"; art. 2º-A; e art. 12-A.;#Resolução BCB nº 553/2026 - Nova redação: ementa; art. 1º, inciso I; denominação Título II; art. 2º-A, caput; e art. 12-A, caput. Revogação: art. 1º, inciso I, \"a\" a \"e\".;#Resolução BCB nº 579/2026 - Nova redação: art. 16, § 3º. Revogação: art. 16, inciso II, “c”, “d”, “f”, “i” e “l”.;#Resolução BCB nº 483/2025 - Alteração a partir de 1º/7/2026 - Inclusão: art. 4º-A.;#Resolução BCB nº 579/2026 - Alteração a partir de 1º/1/2028 - Nova redação: arts. 2º, caput e § 1º; 2º-A, caput e § 1º, inciso II; e 4º, caput. Inclusão: arts. 4º-B, 5º-A, 5º-B e 12-B. ;#Resolução BCB nº 611/2026 - Alteração a partir de 1º/1/2028.;#",
+    "versao": 8.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 22. Esta Resolução entra em vigor em 1º de janeiro de 2022."
+    ]
+  },
+  {
+    "id": "51376",
+    "titulo": "Resolução BCB N° 92",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=92",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução BCB N° 611"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0092.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "311a1fd78cf7eadee06596fbe93a2ee20f5e55edf407d16547b969a375394414",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, inciso I; denominação Capítulo II; art. 2º, caput; e art. 3º. Inclusão: art. 1º, inciso I, \"a\" a \"e\"; e art. 2º, §§ 1º e 2º. Revogação: art. 2º, parágrafo único.;#Resolução BCB nº 390/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 6º, caput, art. 7º, caput, art. 10, incisos I e II. Inclusão: art. 6º, §§ 1º e 2º. Revogação: art. 5º, art. 6º, parágrafo único, art. 9º e Anexo I.;#Resolução BCB nº 553/2026 - Nova redação: ementa; art. 1º, inciso I, \"d\" e \"e\"; e denominação Capítulo II. Inclusão: art. 1º, inciso I, \"f\".;#Resolução BCB nº 390/2024 - Alteração, a partir de 1º/1/2030 - Nova redação: art. 4º, caput e incisos II e III. Inclusão: art. 4º, §§ 4º e 5º. Revogação: art. 4º, §§ 2º e 3º.;#",
+    "versao": 4.0,
+    "somente_espacos": false,
+    "clausulas_temporais": []
+  },
+  {
+    "id": "52121",
+    "titulo": "Resolução CMN N° 5.095",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5095",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Resolução CMN N° 5.353"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2023/resolucao-cmn-5095.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "a3db64070a0251d61b05147faa27dced8d401280d6ba07414f406bf696d41b21",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução CMN nº 5.190/2024 - Nova redação: art. 2º, incisos II, \"a\", \"b\", itens 1 e 2, e III, \"d\", \"e\" e \"f\". Inclusão: art. 2º, inciso III, \"g\". Revogação: art. 3º.;#Resolução CMN nº 5.240/2025 - Nova redação: art. 2º, incisos I e II, \"a\", \"b\", itens 1 e 2, e \"c\". Inclusão: art. 2º, § 3º.;#",
+    "versao": 3.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 4º Fica revogada a Resolução nº 4.267, de 2013.",
+      "Art. 5º Esta Resolução entra em vigor em 1º de setembro de 2023."
+    ]
+  },
+  {
+    "id": "53048",
+    "titulo": "Resolução CMN N° 5.346",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5346",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida"
+    ],
+    "arquivo_compilacao": "resolucoes-cmn/2026/resolucao-cmn-5346.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "d6da8f432107bbe15e63f338caa216e0cac97db6e404f7de5bbed071b808c9bb",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": null,
+    "versao": 1.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 3º Fica revogado o § 3º do art. 4º da Resolução CMN nº 4.842, de 30 de julho de 2020, publicada no Diário Oficial da União de 3 de agosto de 2020.",
+      "Art. 4º Esta Resolução entra em vigor:"
+    ],
+    "arquivo_atualizado": "acervo/resolucoes-cmn/2026/resolucao-cmn-5346.md"
+  },
+  {
+    "id": "53060",
+    "titulo": "Resolução BCB N° 611",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=611",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2026/resolucao-bcb-0611.md",
+    "redacao": "alteracao_de_texto_ou_formatacao",
+    "sha256_resposta": "fb9a8f90cba1c0abbd276b0a95416a5a02b0dec21e3fd6290d9d4e2afea57532",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": null,
+    "versao": 1.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 2º Fica revogado o art. 2º, *caput*, inciso I, da Resolução BCB nº 579, de 25 de junho de 2026, publicada no Diário Oficial da União de 29 de junho de 2026.",
+      "Art. 3º Esta Resolução entra em vigor:"
+    ],
+    "arquivo_atualizado": "acervo/resolucoes-bcb/2026/resolucao-bcb-0611.md"
+  },
+  {
+    "id": "52633",
+    "titulo": "Instrução Normativa BCB N° 636",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=636",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida"
+    ],
+    "arquivo_compilacao": "instrucoes-normativas-bcb/2025/instrucao-normativa-bcb-0636.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "0ee4cd723136a54a0fdc64515c122464f94496f6d788608e34463271c19dba94",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": null,
+    "versao": 1.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 6º Fica revogada a Carta-Circular nº 3.454, de 14 de junho de 2010.",
+      "Art. 7º Esta Instrução Normativa entra em vigor em 1º de dezembro de 2026."
+    ]
+  },
+  {
+    "id": "49600",
+    "titulo": "Carta Circular Nº 3.454",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Carta%20Circular&p2=3454",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida"
+    ],
+    "arquivo_compilacao": "cartas-circulares/2010/carta-circular-3454.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "f2638b3c1490e81843563707a96ebb3d13e2bffd1e4a5de47a677f9ccb42737e",
+    "revogado": true,
+    "cancelado": false,
+    "atualizacoes": "Instrução Normativa BCB nº 636/2025 - Revogação total, a partir de 1º/12/2026.;#",
+    "versao": null,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "13. Fica revogada a Carta-Circular nº 3.254, de 8 de dezembro de 2006."
+    ]
+  },
+  {
+    "id": "51341",
+    "titulo": "Resolução BCB N° 80",
+    "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=80",
+    "consulta": "2026-12-02",
+    "citacoes": [
+      "Conferência dirigida"
+    ],
+    "arquivo_compilacao": "resolucoes-bcb/2021/resolucao-bcb-0080.md",
+    "redacao": "coincidente",
+    "sha256_resposta": "6cd2feff9a91532a1b65a1e7544d1e110f9b0c59eb7e4e3316912a6f52eb1b04",
+    "revogado": false,
+    "cancelado": false,
+    "atualizacoes": "Resolução BCB nº 155/2021 - Alteração, a partir de 1º/3/2022, produzindo efeitos a partir de 1º/10/2022 - Revogação: art. 25, inciso I. ;#Resolução BCB nº 257/2022 - Alteração, a partir de 1º/12/2022 - Nova redação: arts. 4º, parágrafo único, inciso III; 5º, § 1º; 10, incisos II e III, e §§ 1º a 5º; 16, incisos IV, V e VI; e 18, parágrafo único. Inclusão: art. 10, incisos III, \"a\" e \"b\", IV, V, VI e VII.;#Resolução BCB nº 260/2022 - Alteração, a partir de 1º/1/2023 - Revogação: art. 25, inciso III.;#Resolução BCB nº 296/2023 - Alteração, a partir de 3/4/2023 - Nova redação: art. 2º, inciso II. Inclusão: art. 2º, inciso II, \"a\" e \"b\".;#Resolução BCB nº 407/2024 - Nova redação: denominação Capítulo II; art. 4º, parágrafo único, inciso III; denominação Capítulo VII; art. 17, caput, incisos I e II e § 1º; e art. 20. Inclusão: art. 4º-A; art. 16, § 4º; art. 17, inciso III e §§ 2º a 4º; art. 22, § 6º-A; e art. 25-A.;#Resolução BCB nº 494/2025 - Nova redação: art. 9º, caput. Inclusão: arts. 9º, parágrafo único, e 9º-A. Revogação: arts. 9º, incisos I e II, 10, 11, 12 e 13.;#Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: arts. 17, 20 e 21.;#",
+    "versao": 8.0,
+    "somente_espacos": false,
+    "clausulas_temporais": [
+      "Art. 27. Esta Resolução entra em vigor em 3 de maio de 2021."
+    ]
+  }
+]

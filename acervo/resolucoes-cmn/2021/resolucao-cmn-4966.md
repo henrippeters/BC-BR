@@ -8,13 +8,13 @@ ementa: "Dispõe sobre os conceitos e os critérios contábeis aplicáveis a ins
 revogada: false
 responsavel: "SECRE"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "5"
+versao_normativo: "6"
 publicacao: "Publicada no DOU de 29/11/2021, Seção 1, p. 393-400."
-atualizacoes: ["Resolução CMN nº 5.019/2022 - Nova redação: art. 76, caput.", "Resolução CMN nº 5.100/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 1º, § 1º, inciso I; art. 2º, incisos XXIV e XXV; art. 23; art. 37, § 5º; art. 74, caput; art. 75, caput; e art. 81, incisos I, \"c\", e II. Inclusão: art. 2º, inciso XXVI e parágrafo único; art. 13, §§ 1º, 2º, 3º e 4º; art. 17, §§ 1º e 2º; art. 20, § 4º; art. 40, § 5º; e art. 81, incisos II, \"a\" e \"b\", e III. Revogação: art. 13, parágrafo único; art. 17, parágrafo único; e art. 23, incisos I e II.", "Resolução CMN nº 5.146/2024 - Alteração, a partir de 1º/8/2024 - Nova redação: art. 3º, caput; art. 12, § 1º, inciso I; art. 51, § 4º; art. 77, caput; art. 80, incisos XVIII e XIX; e art. 81, inciso II, “b”. Inclusão: art. 50, §§ 5º e 6º; arts. 71-A, 72-A e 72-B; e art. 80, incisos XX a XXV.", "Resolução CMN nº 5.244/2025 - Alteração a partir de 1º/9/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II."]
-normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 643/2025", "INSTRUÇÃO NORMATIVA BCB 609/2025", "INSTRUÇÃO NORMATIVA BCB 607/2025", "INSTRUÇÃO NORMATIVA BCB 601/2025", "INSTRUÇÃO NORMATIVA BCB 570/2024", "INSTRUÇÃO NORMATIVA BCB 563/2024", "INSTRUÇÃO NORMATIVA BCB 560/2024", "INSTRUÇÃO NORMATIVA BCB 545/2024", "INSTRUÇÃO NORMATIVA BCB 544/2024", "INSTRUÇÃO NORMATIVA BCB 531/2024", "INSTRUÇÃO NORMATIVA BCB 522/2024", "INSTRUÇÃO NORMATIVA BCB 503/2024", "INSTRUÇÃO NORMATIVA BCB 502/2024", "INSTRUÇÃO NORMATIVA BCB 487/2024", "INSTRUÇÃO NORMATIVA BCB 474/2024", "INSTRUÇÃO NORMATIVA BCB 473/2024", "INSTRUÇÃO NORMATIVA BCB 469/2024", "INSTRUÇÃO NORMATIVA BCB 464/2024", "INSTRUÇÃO NORMATIVA BCB 438/2023", "INSTRUÇÃO NORMATIVA BCB 414/2023", "INSTRUÇÃO NORMATIVA BCB 236/2022", "RESOLUÇÃO BCB 485/2025", "RESOLUÇÃO BCB 478/2025", "RESOLUÇÃO BCB 397/2024", "RESOLUÇÃO BCB 352/2023", "RESOLUÇÃO BCB 309/2023", "RESOLUÇÃO BCB 219/2022", "RESOLUÇÃO CMN 5244/2025", "RESOLUÇÃO CMN 5146/2024", "RESOLUÇÃO CMN 5137/2024", "RESOLUÇÃO CMN 5134/2024", "RESOLUÇÃO CMN 5133/2024", "RESOLUÇÃO CMN 5100/2023", "RESOLUÇÃO CMN 5089/2023", "RESOLUÇÃO CMN 5019/2022", "RESOLUÇÃO CMN 4858/2020", "RESOLUÇÃO CMN 4855/2020", "RESOLUÇÃO CMN 4846/2020", "RESOLUÇÃO 4818/2020", "RESOLUÇÃO 4803/2020", "RESOLUÇÃO 4524/2016", "RESOLUÇÃO 4512/2016", "RESOLUÇÃO 4175/2012", "RESOLUÇÃO 4036/2011", "RESOLUÇÃO 3534/2008", "RESOLUÇÃO 3533/2008", "RESOLUÇÃO 3181/2004", "RESOLUÇÃO 2697/2000", "RESOLUÇÃO 2682/1999", "CIRCULAR 3150/2002", "CIRCULAR 3129/2002", "CIRCULAR 3123/2002", "CIRCULAR 3082/2002", "CIRCULAR 3068/2001", "CIRCULAR 2106/1991", "CIRCULAR 1273/1987", "INSTRUÇÃO NORMATIVA BCB 657/2025", "RESOLUÇÃO BCB 543/2025", "INSTRUÇÃO NORMATIVA BCB 733/2026", "RESOLUÇÃO BCB 592/2026"]
+atualizacoes: ["Resolução CMN nº 5.019/2022 - Nova redação: art. 76, caput.", "Resolução CMN nº 5.100/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 1º, § 1º, inciso I; art. 2º, incisos XXIV e XXV; art. 23; art. 37, § 5º; art. 74, caput; art. 75, caput; e art. 81, incisos I, \"c\", e II. Inclusão: art. 2º, inciso XXVI e parágrafo único; art. 13, §§ 1º, 2º, 3º e 4º; art. 17, §§ 1º e 2º; art. 20, § 4º; art. 40, § 5º; e art. 81, incisos II, \"a\" e \"b\", e III. Revogação: art. 13, parágrafo único; art. 17, parágrafo único; e art. 23, incisos I e II.", "Resolução CMN nº 5.146/2024 - Alteração, a partir de 1º/8/2024 - Nova redação: art. 3º, caput; art. 12, § 1º, inciso I; art. 51, § 4º; art. 77, caput; art. 80, incisos XVIII e XIX; e art. 81, inciso II, “b”. Inclusão: art. 50, §§ 5º e 6º; arts. 71-A, 72-A e 72-B; e art. 80, incisos XX a XXV.", "Resolução CMN nº 5.244/2025 - Alteração a partir de 1º/9/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II.", "Resolução CMN nº 5.346/2026 - Alteração a partir da data de publicação.", "Resolução CMN nº 5.346/2026 - Alteração a partir de 1º/1/2027."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 733/2026", "INSTRUÇÃO NORMATIVA BCB 657/2025", "INSTRUÇÃO NORMATIVA BCB 643/2025", "INSTRUÇÃO NORMATIVA BCB 609/2025", "INSTRUÇÃO NORMATIVA BCB 607/2025", "INSTRUÇÃO NORMATIVA BCB 601/2025", "INSTRUÇÃO NORMATIVA BCB 570/2024", "INSTRUÇÃO NORMATIVA BCB 563/2024", "INSTRUÇÃO NORMATIVA BCB 560/2024", "INSTRUÇÃO NORMATIVA BCB 545/2024", "INSTRUÇÃO NORMATIVA BCB 544/2024", "INSTRUÇÃO NORMATIVA BCB 531/2024", "INSTRUÇÃO NORMATIVA BCB 522/2024", "INSTRUÇÃO NORMATIVA BCB 503/2024", "INSTRUÇÃO NORMATIVA BCB 502/2024", "INSTRUÇÃO NORMATIVA BCB 487/2024", "INSTRUÇÃO NORMATIVA BCB 474/2024", "INSTRUÇÃO NORMATIVA BCB 473/2024", "INSTRUÇÃO NORMATIVA BCB 469/2024", "INSTRUÇÃO NORMATIVA BCB 464/2024", "INSTRUÇÃO NORMATIVA BCB 438/2023", "INSTRUÇÃO NORMATIVA BCB 414/2023", "INSTRUÇÃO NORMATIVA BCB 236/2022", "RESOLUÇÃO BCB 592/2026", "RESOLUÇÃO BCB 543/2025", "RESOLUÇÃO BCB 485/2025", "RESOLUÇÃO BCB 478/2025", "RESOLUÇÃO BCB 397/2024", "RESOLUÇÃO BCB 352/2023", "RESOLUÇÃO BCB 309/2023", "RESOLUÇÃO BCB 219/2022", "RESOLUÇÃO CMN 5346/2026", "RESOLUÇÃO CMN 5244/2025", "RESOLUÇÃO CMN 5146/2024", "RESOLUÇÃO CMN 5137/2024", "RESOLUÇÃO CMN 5134/2024", "RESOLUÇÃO CMN 5133/2024", "RESOLUÇÃO CMN 5100/2023", "RESOLUÇÃO CMN 5089/2023", "RESOLUÇÃO CMN 5019/2022", "RESOLUÇÃO CMN 4858/2020", "RESOLUÇÃO CMN 4855/2020", "RESOLUÇÃO CMN 4846/2020", "RESOLUÇÃO 4818/2020", "RESOLUÇÃO 4803/2020", "RESOLUÇÃO 4524/2016", "RESOLUÇÃO 4512/2016", "RESOLUÇÃO 4175/2012", "RESOLUÇÃO 4036/2011", "RESOLUÇÃO 3534/2008", "RESOLUÇÃO 3533/2008", "RESOLUÇÃO 3181/2004", "RESOLUÇÃO 2697/2000", "RESOLUÇÃO 2682/1999", "CIRCULAR 3150/2002", "CIRCULAR 3129/2002", "CIRCULAR 3123/2002", "CIRCULAR 3082/2002", "CIRCULAR 3068/2001", "CIRCULAR 2106/1991", "CIRCULAR 1273/1987", "RESOLUÇÃO CMN 5350/2026"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, incisos VIII e XII; e 9º.", "Lei nº 11.941/2009, art. 61.", "Cita Resolução CMN nº 4.818/2020.", "Altera, a partir de 1º/1/2022, Resolução CMN nº 4.858/2020 - Revoga: art. 13.", "Altera, a partir de 1º/1/2025, Resolução CMN nº 4.846/2020 - Revoga: arts. 6º e 7º.", "Altera, a partir de 1º/1/2025, Circular BCB nº 3.082/2002 - Revoga: art. 1º, §§ 2º, 3º, 4º e 5º; e art. 3º, § 4º.", "Revoga, a partir de 1º/1/2025, Resoluções CMN ns. 2.682/1999, 2.697/2000, 3.181/2004, 3.533/2008, 3.534/2008, 4.036/2011, 4.175/2012, 4.512/2016,  4.803/2020, 4.855/2020, 5.133/2024, 5.134/2024 e 5.137/2024.", "Revoga, a partir de 1º/1/2025, Circulares BCB ns. 1.273/1987, 2.106/1991, 3.068/2001, 3.123/2002, 3.129/2002 e 3.150/2002.", "Revoga, a partir de 1º/1/2027, Resolução CMN nº 4.524/2016.", "Revoga, a partir de 1º/1/2027, Circular BCB nº 3.082/2002."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4966"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-02
 ---
 # Resolução CMN N° 4.966
 
@@ -224,9 +224,7 @@ III - cumprimento das demais obrigações contratuais por período suficiente pa
 
 IV - evidências de que a obrigação será integralmente honrada nas condições originalmente pactuadas ou modificadas, no caso de renegociação, sem que seja necessário recorrer a garantias ou a colaterais.
 
-§ 5º  A instituição deve estabelecer critérios consistentes e
-passíveis de verificação, devidamente documentados, para a descaracterização do
-instrumento como ativo com problema de recuperação de crédito.
+§ 5º  A instituição deve estabelecer critérios consistentes e passíveis de verificação, devidamente documentados, para a descaracterização do instrumento como ativo com problema de recuperação de crédito.
 
 § 6º  Fica dispensada, excepcionalmente, a observância do requisito de que trata o inciso II do § 4º aos instrumentos financeiros que, em razão de sua natureza e estrutura de pagamento, tenham previsão de pagamentos periódicos com intervalos iguais ou superiores a três meses, desde que comprovado que as evidências de que trata o inciso IV do § 4º foram observadas durante, no mínimo, os noventa dias anteriores à data de descaracterização do ativo como com problema de recuperação de crédito. [(Incluído, a partir de 1º/9/2025, pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
 
@@ -411,7 +409,7 @@ Parágrafo único.  [(Revogado, a partir de 1º/10/2023, pela Resolução CMN n�
 
 § 1º  As receitas de que trata o **caput** somente podem ser apropriadas ao resultado quando do seu efetivo recebimento. [(Incluído, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
-§ 2º  O disposto no **caput**e no § 1º não se aplicam às receitas geradas pela recuperação de ativos baixados de que trata o art. 49. [(Incluído, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
+§ 2º  O disposto no **caput** e no § 1º não se aplicam às receitas geradas pela recuperação de ativos baixados de que trata o art. 49. [(Incluído, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
 Art. 18.  A instituição deve voltar a reconhecer as receitas relativas ao ativo de que trata o art. 17, conforme previsto no art. 15, prospectivamente, a partir do período em que o instrumento deixar de ser caracterizado como ativo financeiro com problema de recuperação de crédito.
 
@@ -427,7 +425,7 @@ II - de outros resultados abrangentes, pelo valor líquido dos efeitos tributár
 
 § 1º  A instituição deve reconhecer os ganhos ou as perdas com a valorização ou a desvalorização mencionadas no **caput** de forma segregada da despesa de provisão para perdas associadas ao risco de crédito, caso seja aplicável.
 
-§ 2º  Os ganhos ou perdas não realizados registrados em outros resultados abrangentes, nos termos do inciso II do**caput**, devem ser transferidos, quando da baixa, total ou parcial, na proporção correspondente, para:
+§ 2º  Os ganhos ou perdas não realizados registrados em outros resultados abrangentes, nos termos do inciso II do **caput**, devem ser transferidos, quando da baixa, total ou parcial, na proporção correspondente, para:
 
 I - a conta representativa de lucros ou prejuízos acumulados, sem efeito sobre o resultado do período, caso seja utilizada a faculdade prevista no art. 6º; e
 
@@ -543,7 +541,7 @@ II - a instituição vendedora ou cedente retém substancialmente todos os risco
 
 § 2º  Presume-se que os riscos e benefícios do ativo financeiro foram retidos pelo vendedor ou cedente quando o valor da garantia prestada, por qualquer forma, para compensação de perdas de crédito, for superior à perda esperada ou ainda quando o valor das cotas subordinadas de fundos de investimento adquiridas for superior à perda esperada.
 
-§ 3º  A avaliação definida no **caput**não pode ser divergente entre as instituições referidas no art. 1º que sejam contraparte em uma mesma operação.
+§ 3º  A avaliação definida no **caput** não pode ser divergente entre as instituições referidas no art. 1º que sejam contraparte em uma mesma operação.
 
 Art. 28.  Para o registro contábil da venda ou da transferência de ativos financeiros classificada na categoria operações com transferência substancial dos riscos e benefícios, devem ser observados os seguintes procedimentos:
 
@@ -920,27 +918,13 @@ Art. 49.  O ativo financeiro deve ser baixado em virtude de perdas esperadas ass
 
 § 1º  A instituição deve manter controles para identificação dos ativos financeiros baixados nos termos deste artigo enquanto não forem esgotados todos os procedimentos para cobrança, observado prazo mínimo de 5 (cinco) anos.
 
-~~§ 2º  Os
-instrumentos baixados nos termos deste artigo que forem renegociados devem ser alocados,
-na data da renegociação, no terceiro estágio, com provisão para perdas
-esperadas associadas ao risco de crédito igual a 100% (cem por cento) do valor
-do instrumento.~~
+~~§ 2º  Os instrumentos baixados nos termos deste artigo que forem renegociados devem ser alocados, na data da renegociação, no terceiro estágio, com provisão para perdas esperadas associadas ao risco de crédito igual a 100% (cem por cento) do valor do instrumento.~~
 
-§ 2º  Os instrumentos baixados nos termos deste
-artigo que deixem de atender a condição de que trata o *caput* devem ser:[(Redação dada, a partir de
-1º/9/2025, pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
+§ 2º  Os instrumentos baixados nos termos deste artigo que deixem de atender a condição de que trata o *caput* devem ser:[(Redação dada, a partir de 1º/9/2025, pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
 
-I
-- reconhecidos conforme os arts. 22 e 23, no caso de reestruturação ou
-renegociação, ou pelo valor presente da melhor estimativa dos montantes a serem
-recebidos, nos demais casos; e [(Incluído, a partir de 1º/9/2025,
-pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
+I - reconhecidos conforme os arts. 22 e 23, no caso de reestruturação ou renegociação, ou pelo valor presente da melhor estimativa dos montantes a serem recebidos, nos demais casos; e [(Incluído, a partir de 1º/9/2025, pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
 
-II
-- caracterizados como ativo com problemas de recuperação de crédito, com
-provisão para perdas esperadas associadas ao risco de crédito igual a 100% (cem
-por cento) do valor do instrumento. [(Incluído, a partir de 1º/9/2025,
-pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
+II - caracterizados como ativo com problemas de recuperação de crédito, com provisão para perdas esperadas associadas ao risco de crédito igual a 100% (cem por cento) do valor do instrumento. [(Incluído, a partir de 1º/9/2025, pela Resolução CMN nº 5.244, de 28/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5244)
 
 § 3º  O disposto no § 2º também se aplica a instrumentos financeiros utilizados para liquidação ou refinanciamento de instrumentos baixados na forma deste artigo.
 
@@ -1099,7 +1083,7 @@ I - a relação econômica entre o item objeto de **hedge** e o instrumento de *
 
 II - o efeito do risco de crédito não é predominante nas variações de valor que resultem dessa relação econômica; e
 
-III - o índice de **hedge**, medido pela relação entre a quantidade do instrumento de **hedge**e a quantidade do item protegido em termos de sua ponderação relativa, atende ao nível de proteção definido na estratégia de gerenciamento de riscos da instituição.
+III - o índice de **hedge**, medido pela relação entre a quantidade do instrumento de **hedge** e a quantidade do item protegido em termos de sua ponderação relativa, atende ao nível de proteção definido na estratégia de gerenciamento de riscos da instituição.
 
 § 2º  Para análise dos requisitos de efetividade, é permitida a realização de avaliação qualitativa quando os termos críticos do instrumento de **hedge** e do item objeto de **hedge**, valor nominal, vencimento e risco subjacente, são idênticos ou estão estreitamente alinhados.
 
@@ -1355,7 +1339,36 @@ I - a designação de que trata o art. 6º; e
 
 II - a opção de que trata o art. 7º.
 
-Art. 71-A.  Fica facultado, até 31 de dezembro de 2026, o uso da taxa de juros efetiva repactuada para a apuração do valor presente dos fluxos de caixa contratuais reestruturados de que trata o art. 22. [(Incluído, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
+~~Art. 71-A.  Fica
+facultado, até 31 de dezembro de 2026, o uso da taxa de juros efetiva
+repactuada para a apuração do valor presente dos fluxos de caixa contratuais
+reestruturados de que trata o art. 22.~~ [~~(Incluído,
+a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
+
+Art. 71-A.  Fica
+facultado, até 31 de dezembro de 2027, o uso da taxa de juros efetiva
+repactuada para a apuração do valor presente dos fluxos de caixa contratuais
+reestruturados de que trata o art. 22. [(Redação
+dada pela Resolução CMN nº 5.346, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5346)
+
+§ 1º  As
+instituições mencionadas no art. 1º que utilizarem a faculdade de que trata o *caput*
+devem, até 30 de junho de 2027, elaborar e manter à disposição do Banco Central
+do Brasil plano específico para adoção plena do método de que trata o art. 22. [(Incluído
+pela Resolução CMN nº 5.346, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5346)
+
+§ 2º  O
+plano de que trata o § 1º deve ser: [(Incluído
+pela Resolução CMN nº 5.346, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5346)
+
+I - submetido à auditoria interna ou à
+entidade responsável pela realização da atividade de auditoria interna; e [(Incluído
+pela Resolução CMN nº 5.346, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5346)
+
+II
+- aprovado pelo conselho de administração ou, na sua inexistência, pela
+diretoria da instituição. [(Incluído
+pela Resolução CMN nº 5.346, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5346)
 
 Art. 72.  Fica facultado às instituições mencionadas no art. 1º alocar os instrumentos financeiros mantidos em suas carteiras na data de entrada em vigor desta Resolução no primeiro estágio, exceto:
 
@@ -1369,7 +1382,7 @@ II - instrumentos financeiros com problema de recuperação de crédito, que dev
 
 Art. 72-A.  Para fins de caracterização de instrumento financeiro como ativo com problema de recuperação de crédito de que trata o art. 3º, a reestruturação de operação de crédito realizada no período de 1º de maio a 31 de dezembro de 2024, em virtude das consequências econômicas derivadas de eventos climáticos no estado do Rio Grande do Sul, não é indicativo de que a respectiva obrigação não será integralmente honrada nas condições pactuadas, sem que seja necessário recorrer a garantias ou a colaterais, nos termos do disposto no art. 3º, § 2º, inciso II. [(Incluído, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
 
-§ 1º  O disposto no *caput*não se aplica às operações: [(Incluído, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
+§ 1º  O disposto no *caput* não se aplica às operações: [(Incluído, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
 
 I - já caracterizadas como ativos problemáticos na data da reestruturação; ou [(Incluído, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
 
@@ -1385,13 +1398,13 @@ II - às instituições integrantes de sistema cooperativo de dois ou de três n
 
 Art. 73.  Fica vedado o registro no ativo de instrumentos baixados a prejuízo, em observância ao disposto na regulamentação vigente antes da data de entrada em vigor desta Resolução, exceto quando houver renegociação do instrumento, observado o disposto nos §§ 2º a 4º do art. 49.
 
-~~Art. 74.  As operações de **hedge**reconhecidas contabilmente pelas instituições mencionadas no art. 1º devem ser reclassificadas, em 1º de janeiro de 2025, para as novas categorias.~~
+~~Art. 74.  As operações de **hedge** reconhecidas contabilmente pelas instituições mencionadas no art. 1º devem ser reclassificadas, em 1º de janeiro de 2025, para as novas categorias.~~
 
 Art. 74.  As operações de **hedge** reconhecidas contabilmente pelas instituições mencionadas no art. 1º devem ser reclassificadas, em 1º de janeiro de 2027, para as novas categorias. [(Redação dada, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
 Parágrafo único.  A instituição deve descontinuar o reconhecimento contábil das operações de **hedge** que não atenderem aos critérios estabelecidos nesta Resolução.
 
-~~Art. 75.  Fica facultada a redefinição das operações de **hedge**reconhecidas contabilmente pelas instituições mencionadas no art. 1º em 1º de janeiro de 2025, inclusive quanto à:~~
+~~Art. 75.  Fica facultada a redefinição das operações de **hedge** reconhecidas contabilmente pelas instituições mencionadas no art. 1º em 1º de janeiro de 2025, inclusive quanto à:~~
 
 Art. 75.  Fica facultada a redefinição das operações de **hedge** reconhecidas contabilmente pelas instituições mencionadas no art. 1º em 1º de janeiro de 2027, inclusive quanto à: [(Redação dada, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
@@ -1490,13 +1503,19 @@ b) aos arts. 76 a 78; e
 
 c) ao inciso XIX do art. 80; [(Redação dada, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
-~~II - em 1º de janeiro de 2025, em relação aos demais dispositivos.~~
+~~II - em 1º de janeiro de 2025, em relação aos demais
+dispositivos.~~
 
-II - em 1º de janeiro de 2027, em relação: [(Redação dada, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
+~~II - em 1º de janeiro de 2027, em relação:~~ [~~(Redação
+dada, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
+
+II
+- em 1º de janeiro de 2028, em relação: [(Redação
+dada pela Resolução CMN nº 5.346, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5346)
 
 a) ao Capítulo V; e [(Incluída, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
-~~b) ao inciso XV do art. 80; e~~[~~(Incluída, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
+~~b) ao inciso XV do art. 80; e~~ [~~(Incluída, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5100)
 
 b) ao art. 80, *caput*, incisos IX e XV; e [(Redação dada, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5146)
 

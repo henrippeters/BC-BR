@@ -8,12 +8,13 @@ ementa: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo 
 revogada: false
 responsavel: "DINOR"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "1"
+versao_normativo: "2"
 publicacao: "Publicada no DOU de 27/4/2026, Seção 1, p. 160."
-normas_vinculadas: ["RESOLUÇÃO BCB 436/2024", "RESOLUÇÃO BCB 265/2022", "RESOLUÇÃO BCB 168/2021", "RESOLUÇÃO 4282/2013", "RESOLUÇÃO BCB 580/2026"]
+atualizacoes: ["Resolução BCB nº 607/2026 - Alteração a partir da data de publicação."]
+normas_vinculadas: ["RESOLUÇÃO BCB 607/2026", "RESOLUÇÃO BCB 580/2026", "RESOLUÇÃO BCB 436/2024", "RESOLUÇÃO BCB 265/2022", "RESOLUÇÃO BCB 168/2021", "RESOLUÇÃO 4282/2013"]
 referencias: ["Lei nº 4.728/1965, art. 9º-A.", "Lei nº 12.865/2013, arts. 9º, incisos II e IX, “b”, e 15.", "Resolução CMN nº 4.282/2013.", "Cita Resoluções BCB ns. 168/2021 e 265/2022.", "Cita Resolução BCB nº 436/2024, art. 5º."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=560"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-02
 ---
 # Resolução BCB N° 560
 
@@ -119,10 +120,17 @@ Art. 8º  As instituições de que trata o art. 4º devem, em
 períodos de ausência de estresse financeiro, observar diariamente os seguintes limites
 mínimos do LCRS:
 
-I - 0,90 (noventa centésimos), de 1º de janeiro de 2027 a 30 de
-junho de 2027; e
+~~I - 0,90 (noventa centésimos), de 1º de janeiro de 2027 a 30 de
+junho de 2027; e~~
 
-II - 1 (um), a partir de 1º de julho de 2027.
+I - 0,70 (setenta centésimos), de 1º de julho de 2027 a 30 de junho
+de 2028; e [(Redação dada pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
+
+~~II - 1 (um), a partir de 1º de julho de 2027.~~
+
+II - 1 (um), a partir de 1º de julho de 2028. [(Redação dada pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
 
 § 1º  Para as instituições de que trata o *caput*
 pertencentes a conglomerado prudencial, o LCRS deve ser calculado e observado considerando o escopo do subconglomerado prudencial,
@@ -135,6 +143,18 @@ prudencial, o cálculo do LCRS não deve incluir as agências no exterior.
 limites estabelecidos neste artigo durante períodos de estresse financeiro, de
 acordo com análise da necessidade de liquidez e de utilização dos seus ativos
 líquidos, observado o disposto no art. 10.
+
+§ 4º  Condicionada à comunicação ao Banco Central do Brasil até a data de entrada em vigor deste artigo,
+ficam dispensadas do cumprimento dos limites mínimos dispostos no *caput*
+as instituições que não apresentem saldo de captações de que trata o art. 2º, *caput*,
+inciso II, alíneas “a” e “b”, permanecendo obrigatória a apuração diária do
+LCRS. [(Incluído pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
+
+§ 5º  A dispensa de que trata o § 4º produzirá efeitos até 31 de
+dezembro de 2029 ou até a data em que a instituição passar a apresentar saldo
+das captações de que trata o art. 2º, *caput*, inciso II, alíneas “a” e “b”, o que ocorrer primeiro. [(Incluído pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
 
 CAPÍTULO IV
 
@@ -211,7 +231,17 @@ divulgação de informações do LCR e do LCRS.
 Parágrafo único.  A metodologia e os requisitos de que trata o *caput*
 observarão as diretrizes estabelecidas no art. 7º, parágrafo único.
 
-Art. 13.  Esta Resolução entra em vigor em 1º de janeiro de 2027.
+~~Art. 13.  Esta Resolução entra em vigor em 1º de janeiro de 2027.~~
+
+Art. 13.  Esta Resolução entra em vigor: [(Redação dada pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
+
+I - em 1º de julho de 2027, em relação ao disposto nos arts. 4º,
+7º e 8º; e [(Incluído pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
+
+II - em 1º de janeiro de 2027, quanto aos demais dispositivos. [(Incluído pela Resolução BCB nº 607,
+de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607)
 
 GILNEU FRANCISCO ASTOLFI VIVAN
 
