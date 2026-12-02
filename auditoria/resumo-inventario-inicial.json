@@ -1,0 +1,13 @@
+{
+  "data_consulta": "2026-12-02",
+  "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas",
+  "total_identificadores": 61154,
+  "marcadores_oficiais": {
+    "revogacao_assinalada": 12692,
+    "sem_marca_de_revogacao_ou_cancelamento": 48301,
+    "cancelamento_assinalado": 161
+  },
+  "arquivos_compilacao": 61139,
+  "adicionais_identificados": 15,
+  "divergencias_revogacao_cancelamento_na_compilacao": 1
+}
