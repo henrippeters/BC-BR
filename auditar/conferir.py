@@ -140,7 +140,9 @@ def main():
         return last.get("redacao") == "pendente" or markers_changed
 
     changed = [row for row in rows if needs_refresh(row)]
-    todo.extend(changed)
+    reserve = min(len(changed), max(1, args.limite // 20)) if args.limite > 0 else 0
+    changed.sort(key=lambda row: (done[row["id"]].get("consulta", ""), str(row["id"])))
+    todo = changed[:reserve] + todo + changed[reserve:]
     if not todo:
         # Rotação por antiguidade também alcança alterações sem marcador no índice.
         todo = sorted((row for row in rows if done[row["id"]].get("consulta", "") < TODAY),
