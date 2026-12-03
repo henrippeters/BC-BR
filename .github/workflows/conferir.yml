@@ -35,8 +35,10 @@ jobs:
           if [[ ! -s auditoria/inventario.jsonl || "$GITHUB_EVENT_NAME" == push || "$ultima_consulta" != "$(date -u +%F)" ]]; then
             python auditar/conferir.py --indice --limite 0
           fi
+          tamanho=60
+          if (( $(date -u +%s) < $(date -u -d '2026-12-04 19:00 UTC' +%s) )); then tamanho=240; fi
           for lote in $(seq 1 24); do
-            python -u auditar/conferir.py --limite 60
+            python -u auditar/conferir.py --limite "$tamanho"
             git add auditoria
             if ! git diff --cached --quiet; then
               git commit -m "Registrar conferências individuais e pendências no BCB"

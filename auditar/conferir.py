@@ -8,6 +8,7 @@ import time
 import urllib.error
 import urllib.parse as url
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from pathlib import Path
 import conversor
@@ -133,13 +134,26 @@ def main():
     if not todo:
         todo=[r for r in rows if done[r["id"]].get("redacao")=="pendente" and done[r["id"]].get("consulta","")<TODAY]
     block=[];blocked=None
-    for r in todo[:args.limite]:
-        try:block.append(verify(r))
-        except Exception as ex:
-            if isinstance(ex,PermissionError) or getattr(ex,"code",0) in (403,429):
-                blocked=str(ex);break
-            block.append(dict(id=r["id"],arquivo_acervo=r["arquivo_acervo"],consulta=TODAY,redacao="pendente",vigencia="indeterminada",erro=str(ex)))
-        time.sleep(1.5)
+    def attempt(row):
+        try:
+            return verify(row), None
+        except Exception as exc:
+            if isinstance(exc, PermissionError) or getattr(exc, "code", 0) in (403, 429, 503):
+                return None, str(exc)
+            return dict(id=row["id"], arquivo_acervo=row["arquivo_acervo"], consulta=TODAY,
+                        redacao="pendente", vigencia="indeterminada", erro=str(exc)), None
+
+    pending = todo[:args.limite]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for offset in range(0, len(pending), 4):
+            for result, error in pool.map(attempt, pending[offset:offset + 4]):
+                if error:
+                    blocked = error
+                else:
+                    block.append(result)
+            if blocked:
+                break
+            time.sleep(0.5)
     if block:
         write(OUT/"lotes"/(TODAY+"-"+str(block[0]["id"])+".jsonl"),block)
         done.update({r["id"]:r for r in block})
