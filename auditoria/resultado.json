@@ -3,11 +3,11 @@
   "total_indice": 61162,
   "comparacoes_marcadores": 61154,
   "marcadores_divergentes": 0,
-  "fichas_processadas": 8160,
-  "faltam_fichas": 53002,
+  "fichas_processadas": 8400,
+  "faltam_fichas": 52762,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "texto_coincidente": 8117,
+    "texto_coincidente": 8357,
     "texto_divergente": 33,
     "ocr_requer_revisao_visual": 10
   }
