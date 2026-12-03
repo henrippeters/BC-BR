@@ -31,7 +31,8 @@ jobs:
           set -euo pipefail
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          if [[ ! -e auditoria/inventario.jsonl || "$GITHUB_EVENT_NAME" == push ]]; then
+          ultima_consulta=$(jq -r '.consulta // empty' auditoria/resultado.json 2>/dev/null || true)
+          if [[ ! -s auditoria/inventario.jsonl || "$GITHUB_EVENT_NAME" == push || "$ultima_consulta" != "$(date -u +%F)" ]]; then
             python auditar/conferir.py --indice --limite 0
           fi
           for lote in $(seq 1 24); do
