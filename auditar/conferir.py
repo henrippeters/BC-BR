@@ -131,8 +131,20 @@ def main():
             if r.get("consulta","")>=previous.get("consulta",""):done[r["id"]]=r
     # Recuperar falhas transitórias após a primeira passagem e preservar o histórico de consultas.
     todo=[r for r in rows if r["id"] not in done]
+    def needs_refresh(row):
+        last = done.get(row["id"], {})
+        if not last or last.get("consulta", "") >= TODAY:
+            return False
+        markers_changed = (last.get("revogado") != row["revogado"]
+                           or last.get("cancelado") != row["cancelado"])
+        return last.get("redacao") == "pendente" or markers_changed
+
+    changed = [row for row in rows if needs_refresh(row)]
+    todo.extend(changed)
     if not todo:
-        todo=[r for r in rows if done[r["id"]].get("redacao")=="pendente" and done[r["id"]].get("consulta","")<TODAY]
+        # Rotação por antiguidade também alcança alterações sem marcador no índice.
+        todo = sorted((row for row in rows if done[row["id"]].get("consulta", "") < TODAY),
+                      key=lambda row: done[row["id"]].get("consulta", ""))
     block=[];blocked=None
     def attempt(row):
         try:
@@ -157,10 +169,11 @@ def main():
     if block:
         write(OUT/"lotes"/(TODAY+"-"+str(block[0]["id"])+".jsonl"),block)
         done.update({r["id"]:r for r in block})
+    active = [done[r['id']] for r in rows if r['id'] in done]
     report=dict(consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
                 marcadores_divergentes=sum(bool(r.get("divergencia_marcadores")) for r in rows),
-                fichas_processadas=len(done),faltam_fichas=len(rows)-len(done),interrupcao_portal=blocked,
-                resultados_redacao=dict(Counter(r["redacao"] for r in done.values())))
+                fichas_processadas=len(active),faltam_fichas=len(rows)-len(active),interrupcao_portal=blocked,
+                resultados_redacao=dict(Counter(r["redacao"] for r in active)))
     (OUT/"resultado.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
     print(report)
 if __name__=="__main__":main()
