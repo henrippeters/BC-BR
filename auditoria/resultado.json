@@ -3,12 +3,12 @@
   "total_indice": 61162,
   "comparacoes_marcadores": 61154,
   "marcadores_divergentes": 0,
-  "fichas_processadas": 7440,
-  "faltam_fichas": 53722,
+  "fichas_processadas": 7680,
+  "faltam_fichas": 53482,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "texto_coincidente": 7401,
-    "texto_divergente": 31,
+    "texto_coincidente": 7640,
+    "texto_divergente": 32,
     "ocr_requer_revisao_visual": 8
   }
 }
