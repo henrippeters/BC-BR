@@ -1,15 +1,15 @@
 {
-  "consulta": "2026-12-07",
-  "total_indice": 61181,
+  "consulta": "2026-12-08",
+  "total_indice": 61190,
   "comparacoes_marcadores": 61154,
-  "marcadores_divergentes": 0,
-  "fichas_processadas": 48887,
-  "faltam_fichas": 12294,
+  "marcadores_divergentes": 1,
+  "fichas_processadas": 48944,
+  "faltam_fichas": 12246,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "ausente_no_acervo": 27,
-    "texto_coincidente": 48510,
-    "texto_divergente": 323,
+    "ausente_no_acervo": 36,
+    "texto_coincidente": 48557,
+    "texto_divergente": 324,
     "ocr_requer_revisao_visual": 24,
     "pendente": 3
   }
