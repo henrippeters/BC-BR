@@ -36,14 +36,19 @@ jobs:
             python auditar/conferir.py --indice --limite 0
           fi
           tamanho=60
-          if (( $(date -u +%s) < $(date -u -d '2026-12-04 19:00 UTC' +%s) )); then tamanho=240; fi
+          if jq -e '.faltam_fichas > 0' auditoria/resultado.json >/dev/null; then tamanho=240; fi
           for lote in $(seq 1 24); do
             python -u auditar/conferir.py --limite "$tamanho"
             git add auditoria
             if ! git diff --cached --quiet; then
               git commit -m "Registrar conferências individuais e pendências no BCB"
               git pull --rebase origin main
-              git push origin HEAD:main
+              for tentativa in 1 2 3; do
+                if git push origin HEAD:main; then break; fi
+                if (( tentativa == 3 )); then exit 1; fi
+                sleep $((10 * tentativa))
+                git pull --rebase origin main
+              done
             fi
             if jq -e '.interrupcao_portal != null' auditoria/resultado.json >/dev/null; then exit 1; fi
             if jq -e '.faltam_fichas == 0' auditoria/resultado.json >/dev/null; then break; fi
