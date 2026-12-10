@@ -1,0 +1,22 @@
+{
+  "consulta": "2026-12-10",
+  "ato": "Instrução Normativa BCB 792",
+  "id": "53067",
+  "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=792",
+  "sha256_resposta": "3b4c98170020c9878ddbc20139f39a664767a4a8caf45ecdbe92de3bcd7a3930",
+  "texto_conferido": "auditoria/redacoes/53067.md",
+  "inicio_vigencia": "2027-01-01",
+  "fundamento_vigencia": "art. 6º",
+  "data_base_dlo": "2027-01",
+  "fundamento_data_base": "art. 1º",
+  "revogacao": {
+    "fundamento": "art. 5º",
+    "ato": "IN BCB 81/2021",
+    "dispositivo": "art. 4º",
+    "texto_historico": "acervo/instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0081.md",
+    "efeito": "2027-01-01"
+  },
+  "pendencias": [
+    "Confirmar publicação no exemplar do DOU e confrontar as versões das instruções e do leiaute do documento 2061 na página do BCB."
+  ]
+}
