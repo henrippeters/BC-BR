@@ -1,13 +1,13 @@
 {
-  "consulta": "2026-12-10",
-  "total_indice": 61205,
+  "consulta": "2026-12-11",
+  "total_indice": 61218,
   "comparacoes_marcadores": 61154,
   "marcadores_divergentes": 1,
-  "fichas_processadas": 61205,
+  "fichas_processadas": 61218,
   "faltam_fichas": 0,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "ausente_no_acervo": 51,
+    "ausente_no_acervo": 64,
     "texto_coincidente": 60802,
     "texto_divergente": 325,
     "ocr_requer_revisao_visual": 24,
