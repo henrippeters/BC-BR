@@ -41,7 +41,17 @@ def index():
     while True:
         params=dict(querytext="ContentType:normativo AND contentSource:normativos",rowlimit=500,
                     sortlist="Data1OWSDATE:ascending",refinementfilters="",startrow=start)
-        data=json.loads(fetch(conversor.BUSCA+"?"+url.urlencode(params,quote_via=url.quote)))
+        address = conversor.BUSCA+"?"+url.urlencode(params,quote_via=url.quote)
+        for attempt in range(3):
+            try:
+                data=json.loads(fetch(address))
+                if not isinstance(data,dict) or not isinstance(data.get("Rows"),list) or not data.get("TotalRows"):
+                    raise ValueError("Índice incompleto")
+                break
+            except (ValueError, TimeoutError) as exc:
+                if attempt == 2:
+                    raise ValueError(f"Falha no índice em startrow={start}") from exc
+                time.sleep(3 * (attempt+1))
         for raw in data["Rows"]:
             row=conversor.linha_indice(raw);key=str(row["id"])
             if key in found:raise ValueError("Identificador oficial duplicado "+key)
@@ -61,6 +71,7 @@ def index():
     rows=sorted(found.values(),key=lambda r:(r["tipo"]=="Comunicado",not r["arquivo_acervo"] is None,r["data"],r["id"]))
     write(OUT/"inventario.jsonl",rows)
     write(OUT/"fora-do-indice.jsonl",({"arquivo":str(p)} for p in sorted(set(files.values())-{Path(r["arquivo_acervo"]) for r in rows if r["arquivo_acervo"]})))
+    write(OUT/"divergencias-marcadores.jsonl",(r for r in rows if r.get("divergencia_marcadores")))
     return rows
 
 def verify(row):
@@ -147,6 +158,11 @@ def main():
         # Rotação por antiguidade também alcança alterações sem marcador no índice.
         todo = sorted((row for row in rows if done[row["id"]].get("consulta", "") < TODAY),
                       key=lambda row: done[row["id"]].get("consulta", ""))
+    if args.limite > 0 and len(todo) < args.limite:
+        selected = {r["id"] for r in todo}
+        more = [r for r in rows if r["id"] not in selected and done.get(r["id"],{}).get("consulta","") < TODAY]
+        more.sort(key=lambda r: done.get(r["id"],{}).get("consulta",""))
+        todo.extend(more[:args.limite-len(todo)])
     block=[];blocked=None
     def attempt(row):
         try:
@@ -169,7 +185,10 @@ def main():
                 break
             time.sleep(0.5)
     if block:
-        write(OUT/"lotes"/(TODAY+"-"+str(block[0]["id"])+".jsonl"),block)
+        dest=OUT/"lotes"/(TODAY+"-"+str(block[0]["id"])+".jsonl")
+        if dest.exists():
+            dest=dest.with_name(dest.stem+"-"+dt.datetime.now().strftime("%H%M%S%f")+".jsonl")
+        write(dest,block)
         done.update({r["id"]:r for r in block})
     active = [done[r['id']] for r in rows if r['id'] in done]
     report=dict(consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
