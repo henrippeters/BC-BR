@@ -374,7 +374,14 @@
           "cláusula geral",
           null
         ]
-      ]
+      ],
+      "comprovacao": {
+        "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=620",
+        "sha256_resposta": "ff41dd7d642bacff9cb77e52844ca243852dafdf7561980d24aa0e720626b4ea",
+        "data_do_ato": "2026-12-10",
+        "dou": null,
+        "resultado": "Texto divulgado pelo BCB. O campo DOU não informa a publicação. Não usar data de assinatura ou cadastro para determinar eficácia."
+      }
     },
     {
       "id": "53075",
@@ -398,7 +405,14 @@
           "cláusula geral",
           null
         ]
-      ]
+      ],
+      "comprovacao": {
+        "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=621",
+        "sha256_resposta": "301fe2621e25464e0fbdd059548311e973480d044b6205b5b012903a987c5a81",
+        "data_do_ato": "2026-12-10",
+        "dou": null,
+        "resultado": "Texto divulgado pelo BCB. O campo DOU não informa a publicação. Não usar data de assinatura ou cadastro para determinar eficácia."
+      }
     },
     {
       "id": "53076",
@@ -467,12 +481,15 @@
       "campos_distintos": [],
       "publicacao": null,
       "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
-      "entrada_em_vigor": [
+      "entrada_em_vigor": [],
+      "cancelado": true,
+      "clausula_sem_aplicacao": [
         [
           "cláusula geral",
           "2027-02-15"
         ]
-      ]
+      ],
+      "bloqueio": "Cancelado pelo BCB. Não aplicar alterações nem revogações."
     },
     {
       "id": "53081",
@@ -488,12 +505,15 @@
       "campos_distintos": [],
       "publicacao": null,
       "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
-      "entrada_em_vigor": [
+      "entrada_em_vigor": [],
+      "cancelado": true,
+      "clausula_sem_aplicacao": [
         [
           "cláusula geral",
           "2027-02-15"
         ]
-      ]
+      ],
+      "bloqueio": "Cancelado pelo BCB. Não aplicar alterações nem revogações."
     },
     {
       "id": "53082",
@@ -509,12 +529,15 @@
       "campos_distintos": [],
       "publicacao": null,
       "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
-      "entrada_em_vigor": [
+      "entrada_em_vigor": [],
+      "cancelado": true,
+      "clausula_sem_aplicacao": [
         [
           "cláusula geral",
           "2027-02-15"
         ]
-      ]
+      ],
+      "bloqueio": "Cancelado pelo BCB. Não aplicar alterações nem revogações."
     },
     {
       "id": "53083",
@@ -530,12 +553,15 @@
       "campos_distintos": [],
       "publicacao": null,
       "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
-      "entrada_em_vigor": [
+      "entrada_em_vigor": [],
+      "cancelado": true,
+      "clausula_sem_aplicacao": [
         [
           "cláusula geral",
           "2027-02-15"
         ]
-      ]
+      ],
+      "bloqueio": "Cancelado pelo BCB. Não aplicar alterações nem revogações."
     },
     {
       "id": "53084",
@@ -551,12 +577,15 @@
       "campos_distintos": [],
       "publicacao": null,
       "clausula": "Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
-      "entrada_em_vigor": [
+      "entrada_em_vigor": [],
+      "cancelado": true,
+      "clausula_sem_aplicacao": [
         [
           "cláusula geral",
           "2027-02-15"
         ]
-      ]
+      ],
+      "bloqueio": "Cancelado pelo BCB. Não aplicar alterações nem revogações."
     },
     {
       "id": "53085",
@@ -572,12 +601,15 @@
       "campos_distintos": [],
       "publicacao": null,
       "clausula": "Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
-      "entrada_em_vigor": [
+      "entrada_em_vigor": [],
+      "cancelado": true,
+      "clausula_sem_aplicacao": [
         [
           "cláusula geral",
           "2027-02-15"
         ]
-      ]
+      ],
+      "bloqueio": "Cancelado pelo BCB. Não aplicar alterações nem revogações."
     },
     {
       "id": "53086",

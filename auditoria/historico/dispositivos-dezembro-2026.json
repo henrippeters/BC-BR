@@ -1,0 +1,807 @@
+{
+  "alcance": "Comandos por artigo afetado e por rubrica, sem presumir substituição integral do artigo. Datas das cláusulas do lote, sujeitas a atos posteriores. Identificadores de prova no formato dia-página da seção 1 de dezembro de 2026. Canceladas as Resoluções 623 a 628, sem efeitos atribuídos a esses textos.",
+  "provas": {
+    "07-365": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=365&data=07/12/2026&captchafield=firstAccess",
+      "sha256": "17a138fbfedb53f4756dc3f211344252e35efe6b628d01b340047a21dbe347d2"
+    },
+    "07-366": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=366&data=07/12/2026&captchafield=firstAccess",
+      "sha256": "db066bcf85ce9ffe401d4a182b03e31962fb4da84a264e73d7e5f5fd81973531"
+    },
+    "14-228": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=228&data=14/12/2026&captchafield=firstAccess",
+      "sha256": "ce8d90b129b4d24bee84de4b3e3dcd4bb74a5361d1898adcd02c003e04787c38"
+    },
+    "17-176": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=176&data=17/12/2026&captchafield=firstAccess",
+      "sha256": "36110501d3d1c6390154f9310a796f360001fd3256b507fc014a0220ba60d068"
+    },
+    "21-174": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=174&data=21/12/2026&captchafield=firstAccess",
+      "sha256": "dbd0e279de5ca9aacf0cce2590358026cf55a3b66da69c62a7266149b2f5b30e"
+    },
+    "21-175": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=175&data=21/12/2026&captchafield=firstAccess",
+      "sha256": "6b3509cfb6a7c475dca04924f1de515138a76ccf016515158259d1420799cc4c"
+    },
+    "21-176": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=176&data=21/12/2026&captchafield=firstAccess",
+      "sha256": "b919699e132f4b155df0264addd12dbf348e5733fd290291e752dee496e05765"
+    },
+    "21-178": {
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=178&data=21/12/2026&captchafield=firstAccess",
+      "sha256": "d9f3c3acef734a09654ca962fa472a2c9d0fc8e27f1300690ef86f235c2b72a7"
+    }
+  },
+  "atos": {
+    "612": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=612",
+      "provas": [
+        "07-365"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 16",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 21",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 85",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 88",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 89",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 91",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 92",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 131",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 132",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 90, III, a",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 93, III, a",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Regimento anexo à Res. BCB 340",
+          "dispositivo": "art. 130, II",
+          "inicio": "2026-12-07"
+        }
+      ]
+    },
+    "613": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=613",
+      "provas": [
+        "07-366"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 3",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 97-A",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 116-A",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 123",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 137",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 145",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 148",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 150",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 3,
+          "operacao": "revogação",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 137, § 1º",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 3,
+          "operacao": "revogação",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 137, § 2º",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 3,
+          "operacao": "revogação",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 150, § 2º, I",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 3,
+          "operacao": "revogação",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 150, § 2º, II",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 3,
+          "operacao": "revogação",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 150, § 2º, III",
+          "inicio": "2026-12-07"
+        },
+        {
+          "artigo": 3,
+          "operacao": "revogação",
+          "alvo": "Regulamento anexo à Res. BCB 304",
+          "dispositivo": "art. 150, § 2º, IV",
+          "inicio": "2026-12-07"
+        }
+      ],
+      "adequacao": {
+        "artigo": 2,
+        "ate": "2027-03-31",
+        "escopo": "IOSMF com sistemas autorizados ou pedido protocolado antes da entrada em vigor."
+      }
+    },
+    "618": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=618",
+      "provas": [
+        "14-228"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 95-A",
+          "inicio": "2026-12-14"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 108",
+          "inicio": "2026-12-14"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 22",
+          "inicio": "2027-01-01"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 52",
+          "inicio": "2027-01-01"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 98",
+          "inicio": "2027-01-01"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 99",
+          "inicio": "2027-01-01"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 352",
+          "dispositivo": "art. 100",
+          "inicio": "2027-01-01"
+        },
+        {
+          "artigo": 2,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 15",
+          "dispositivo": "art. 4",
+          "inicio": "2027-01-01"
+        },
+        {
+          "artigo": 2,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 15",
+          "dispositivo": "art. 6-A",
+          "inicio": "2027-01-01"
+        }
+      ]
+    },
+    "622": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=622",
+      "provas": [
+        "17-176"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 339",
+          "dispositivo": "art. 40",
+          "inicio": "2026-12-17"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 339",
+          "dispositivo": "art. 40, caput, I",
+          "inicio": "2026-12-17"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 339",
+          "dispositivo": "art. 40, caput, II",
+          "inicio": "2026-12-17"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 339",
+          "dispositivo": "art. 3º, § 5º",
+          "inicio": "2027-07-05"
+        }
+      ],
+      "transicao": {
+        "ate": "2027-04-30",
+        "escopo": "art. 40, prévio cadastro do sacado"
+      }
+    },
+    "633": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=633",
+      "provas": [
+        "21-174"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 80",
+          "dispositivo": "art. 18",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 80",
+          "dispositivo": "art. 19",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 80",
+          "dispositivo": "art. 22",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 80",
+          "dispositivo": "art. 19, parágrafo único",
+          "inicio": "2027-02-15"
+        }
+      ]
+    },
+    "634": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=634",
+      "provas": [
+        "21-174",
+        "21-175"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 2",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 3",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 6",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 9",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 11",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 17",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 19",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 21",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 22",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 23",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 6º, III, d",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 81",
+          "dispositivo": "art. 8º, parágrafo único",
+          "inicio": "2027-02-15"
+        }
+      ]
+    },
+    "635": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=635",
+      "provas": [
+        "21-175"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 2",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 3",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 7",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 8",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 10",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 17",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 18",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 20",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 233",
+          "dispositivo": "art. 7º, III, d",
+          "inicio": "2027-02-15"
+        }
+      ]
+    },
+    "636": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=636",
+      "provas": [
+        "21-175"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 234",
+          "dispositivo": "art. 7",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 2,
+          "operacao": "revogação",
+          "alvo": "Res. BCB 234",
+          "dispositivo": "art. 7º, parágrafo único",
+          "inicio": "2027-02-15"
+        }
+      ]
+    },
+    "637": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=637",
+      "provas": [
+        "21-175",
+        "21-176"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 519",
+          "dispositivo": "art. 2",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 519",
+          "dispositivo": "art. 3",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 519",
+          "dispositivo": "art. 17",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 519",
+          "dispositivo": "art. 18",
+          "inicio": "2027-02-15"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 519",
+          "dispositivo": "art. 21",
+          "inicio": "2027-02-15"
+        }
+      ]
+    },
+    "638": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=638",
+      "provas": [
+        "21-176"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 520",
+          "dispositivo": "art. 18",
+          "inicio": "2027-02-15"
+        }
+      ]
+    },
+    "639": {
+      "tipo": "Resolução BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "provas": [
+        "21-176"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 142",
+          "dispositivo": "art. 2-C",
+          "inicio": "2027-03-01"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 142",
+          "dispositivo": "art. 3",
+          "inicio": "2027-03-01"
+        },
+        {
+          "artigo": 1,
+          "operacao": "alteração",
+          "alvo": "Res. BCB 142",
+          "dispositivo": "art. 6-B",
+          "inicio": "2027-03-01"
+        }
+      ],
+      "transicao": {
+        "artigo": 2,
+        "de": "2027-01-01",
+        "ate": "2027-02-28",
+        "deveres": [
+          "informar limites",
+          "facultar adoção antecipada"
+        ],
+        "obrigatoriedade": "2027-03-01"
+      }
+    },
+    "796": {
+      "tipo": "IN BCB",
+      "fonte": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=796",
+      "provas": [
+        "21-178"
+      ],
+      "comandos": [
+        {
+          "artigo": 1,
+          "alvo": "IN BCB 426, anexo VIII",
+          "operacao": "inclusão",
+          "codigo": "1.8.8.45.50.00-5",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 1,
+          "alvo": "IN BCB 426, anexo VIII",
+          "operacao": "inclusão",
+          "codigo": "1.8.8.45.50.10-8",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 1,
+          "alvo": "IN BCB 426, anexo VIII",
+          "operacao": "inclusão",
+          "codigo": "1.8.8.45.50.20-1",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 1,
+          "alvo": "IN BCB 426, anexo VIII",
+          "operacao": "inclusão",
+          "codigo": "1.8.8.45.50.90-2",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.00-6",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.10-8",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.20-1",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.30-4",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.40-7",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.50-0",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.10.99-5",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 2,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "inclusão",
+          "codigo": "4.9.4.30.50.00-3",
+          "data_base": "2027-01"
+        },
+        {
+          "artigo": 3,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "exclusão",
+          "codigo": "4.9.4.30.20.00-2",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 3,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "exclusão",
+          "codigo": "4.9.4.30.30.00-9",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 3,
+          "alvo": "IN BCB 429, anexo IX",
+          "operacao": "exclusão",
+          "codigo": "4.9.4.30.99.00-2",
+          "data_base": "2026-12"
+        },
+        {
+          "artigo": 4,
+          "alvo": "IN BCB 432, anexo I",
+          "operacao": "inclusão",
+          "codigo": "8.1.9.26.00.00-4",
+          "data_base": "2027-01"
+        }
+      ],
+      "vigencia": "2026-12-21",
+      "reclassificacao": "Art. 5º, parágrafo único, a partir da data-base correspondente."
+    }
+  }
+}
