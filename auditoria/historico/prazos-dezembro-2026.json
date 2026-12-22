@@ -1,0 +1,140 @@
+{
+  "alcance": "Resoluções BCB de dezembro de 2026. As referências de página correspondem à seção 1 do DOU. Os prazos condicionais dependem do evento indicado. Não usar a publicação como substituto desse evento.",
+  "provas": {
+    "173": {
+      "sha256": "f58e89e449d203d14d776269d0fdefde6f8b84bff2e635cdd252110cd849bdb6",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=173&data=21/12/2026&captchafield=firstAccess"
+    },
+    "174": {
+      "sha256": "dbd0e279de5ca9aacf0cce2590358026cf55a3b66da69c62a7266149b2f5b30e",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=174&data=21/12/2026&captchafield=firstAccess"
+    },
+    "227": {
+      "sha256": "70e01003c3980bbde650a64c67804d87361253cc12fd0fbf64d9f05a21e83854",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=227&data=14/12/2026&captchafield=firstAccess"
+    },
+    "228": {
+      "sha256": "ce8d90b129b4d24bee84de4b3e3dcd4bb74a5361d1898adcd02c003e04787c38",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=228&data=14/12/2026&captchafield=firstAccess"
+    }
+  },
+  "atos": {
+    "615": {
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=615",
+      "sha256": "acc7da54c1fa0bc7f37735f6a28b25e9485ad668b426db1eb961ff701e8f322b",
+      "paginas": [
+        227,
+        228
+      ],
+      "alvo": "Resolução BCB 69",
+      "inicio": "2026-12-14",
+      "regras": [
+        {
+          "dispositivo": "art. 3º, § 2º",
+          "incisos": [
+            "XII",
+            "XIII",
+            "XIV"
+          ],
+          "primeira_data_base": "2027-03"
+        },
+        {
+          "dispositivo": "art. 7º, I, g",
+          "escopo": "Sociedades prestadoras de serviços de ativos virtuais",
+          "dispensa_antes_de": "2027-01"
+        },
+        {
+          "dispositivo": "art. 7º, § 2º",
+          "escopo": "Instituições de pagamento em conglomerado Tipo 1 S1 ou S2, ou Tipo 3 S2",
+          "fim_dispensa_II_b_desde": "2027-04"
+        }
+      ]
+    },
+    "616": {
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=616",
+      "sha256": "e17fc4812d425bc8958343b4ae3a12f77558c2bc0d99b5dfb9c73dc7608888de",
+      "paginas": [
+        228
+      ],
+      "alvo": "Resolução BCB 616, instituições S1, S2 e S3 nos termos do art. 1º",
+      "inicio": "2027-01-01",
+      "regras": [
+        {
+          "dispositivo": "art. 2º, caput e § 1º",
+          "frequencia": "mensal, último dia útil",
+          "ressalva": "BCB pode solicitar periodicidade e datas-base distintas"
+        },
+        {
+          "dispositivo": "art. 2º, § 2º",
+          "primeira_data_base": "2027-01",
+          "condicao": "Se posterior, primeira data-base de efetivo funcionamento"
+        },
+        {
+          "dispositivo": "art. 2º, § 3º",
+          "de": "2027-01",
+          "ate": "2027-06",
+          "remessa_admitida_ate": "2027-07-30"
+        },
+        {
+          "dispositivo": "art. 4º",
+          "guarda_anos": 5
+        }
+      ]
+    },
+    "617": {
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=617",
+      "sha256": "48978c08ad75fd2aba3760e129ef873de6bc60197c35f68da80c4ceaafeec0f7",
+      "paginas": [
+        228
+      ],
+      "alvo": "Resolução BCB 443, boleto de cobrança dinâmico",
+      "inicio": "2026-12-14",
+      "regras": [
+        {
+          "dispositivo": "art. 23, I",
+          "evento": "Aprovação pelo BCB do primeiro sistema elegível do primeiro ativo financeiro vinculável",
+          "dias_apos": 300
+        },
+        {
+          "dispositivo": "art. 23, II",
+          "evento": "Aprovação pelo BCB do primeiro sistema elegível de cada um dos demais tipos de ativo",
+          "dias_apos": 180
+        }
+      ]
+    },
+    "631": {
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=631",
+      "sha256": "5f48a4dbd05edf3a267173ccedff3cc0c12a5b0a5f113e18b6cd4ef45b8a8166",
+      "paginas": [
+        173
+      ],
+      "alvo": "Resolução BCB 51",
+      "inicio": "2026-12-21",
+      "regras": [
+        {
+          "dispositivo": "art. 2º-A, § 2º",
+          "prazo_geral_literal": "2026-01-01",
+          "ressalva": "Anterior à publicação da alteração. Consultar redação antecedente para fatos anteriores.",
+          "excecao": "Tributos, convênios de serviços públicos e planos de saúde",
+          "prazo_excecao": "2028-01-01"
+        }
+      ]
+    },
+    "632": {
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=632",
+      "sha256": "aafee1b9199f56ac4ab4b9c4927578ce9d6718457b9c476ed084d593e5faef15",
+      "paginas": [
+        174
+      ],
+      "alvo": "Resolução BCB 2",
+      "inicio": "2026-12-21",
+      "regras": [
+        {
+          "dispositivo": "art. 12-A, § 2º-A",
+          "faculdade": "Asseguração limitada por auditor independente",
+          "ate_exercicio_social_de_adocao_obrigatoria": 2
+        }
+      ]
+    }
+  }
+}
