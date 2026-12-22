@@ -74,7 +74,7 @@ def index():
     write(OUT/"divergencias-marcadores.jsonl",(r for r in rows if r.get("divergencia_marcadores")))
     return rows
 
-def verify(row):
+def verify(row, capture=None):
     kind,number=row["tipo"],row["numero"]
     query=url.urlencode({"p1":kind,"p2":number},quote_via=url.quote)
     views=["exibenormativo","exibeoutrasnormas"]
@@ -118,6 +118,10 @@ def verify(row):
             except Exception as exc:result["erro_extracao"]=str(exc)
         else:official=""
     if len(re.sub(r"\W","",official))<20:return result
+    if capture is not None:
+        capture.update(doc=c, raw=raw, view=view, body=official)
+        if result.get("sha256_pdf"):
+            capture["pdf"]=binary
     result["clausulas_temporais"]=[s.strip()[:1100] for s in official.splitlines() if re.search(r"entra(?:rá)? em vigor|produz(?:irá)? efeitos|fica revogad",s,re.I)][:25]
     result["redacao"]=("ausente_no_acervo" if not archived else "ocr_requer_revisao_visual" if header(meta,"ocr") or result.get("ocr")
                        else "texto_coincidente" if " ".join(original.split())==" ".join(official.split()) else "texto_divergente")

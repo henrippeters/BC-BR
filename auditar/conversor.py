@@ -279,14 +279,18 @@ def tem_md(linha):
     return any((RAIZ / pasta_do_tipo(linha["tipo"])).glob(f"*/{nome_arquivo(linha['tipo'], linha['numero'])}"))
 
 
-def montar(linha, d, hoje):
+def montar(linha, d, hoje, extracao=None):
     c = d["conteudo"][0]
     tipo = c.get("Tipo") or linha["tipo"]
     numero = linha["numero"]
     data = data_local(c, linha)
     corpo, ocr, arquivo, sha = html_para_md(c.get("Texto")), False, "", ""
     versao = "texto do portal do BCB"
-    if len(re.sub(r"\W", "", corpo)) < 200 and c.get("Documentos"):
+    if extracao is not None:
+        corpo, arquivo, sha = extracao
+        if arquivo:
+            versao = "PDF do portal do BCB"
+    elif len(re.sub(r"\W", "", corpo)) < 200 and c.get("Documentos"):
         for nome in pdfs_em_ordem(c["Documentos"]):
             url = url_pdf(nome, data[:4])
             cache = FONTE / "pdf" / nome

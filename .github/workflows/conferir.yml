@@ -2,7 +2,7 @@ name: Conferência documental BCB
 on:
   workflow_dispatch:
   push:
-    paths: [auditar/conferir.py, .github/workflows/conferir.yml]
+    paths: [auditar/reparar.py, auditar/conferir.py, .github/workflows/conferir.yml]
   schedule:
     - cron: '17 * * * *'
 permissions:
@@ -32,8 +32,18 @@ jobs:
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           ultima_consulta=$(jq -r '.consulta // empty' auditoria/resultado.json 2>/dev/null || true)
-          if [[ ! -s auditoria/inventario.jsonl || "$GITHUB_EVENT_NAME" == push || "$ultima_consulta" != "$(date -u +%F)" ]]; then
+          if [[ ! -s auditoria/inventario.jsonl || "$ultima_consulta" != "$(date -u +%F)" ]]; then
             python auditar/conferir.py --indice --limite 0
+          fi
+          if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then
+            python -u auditar/reparar.py
+            python auditar/conferir.py --limite 0
+            git add acervo auditoria
+            if ! git diff --cached --quiet; then
+              git commit -m "Integrar redações reconferidas com o BCB e preservar evidências"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
           fi
           tamanho=60
           if jq -e '.faltam_fichas > 0' auditoria/resultado.json >/dev/null; then tamanho=240; fi
