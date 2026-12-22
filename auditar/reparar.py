@@ -33,7 +33,23 @@ def apply(row):
         return None,"extracao_inconclusiva"
     if (uri!=res["fonte"] or title!="# "+evidence["doc"]["Titulo"]
         or norm(text)!=norm(evidence["body"]) or prior.get("fonte")!=uri):
-        return None,"fonte_ou_redacao_alterada"
+        # Uma publicação pode mudar. Reconferir a resposta atual e reter o material anterior.
+        second={}
+        time.sleep(1)
+        try:
+            repeat=c.verify(row,second)
+        finally:
+            if proof.read_bytes()!=original:
+                proof.write_bytes(original)
+        if (not second or repeat.get("ocr") or repeat.get("erro_extracao")
+            or any(res.get(k)!=repeat.get(k) for k in ("fonte","sha256_pdf","versao","revogado","cancelado"))
+            or evidence["body"]!=second["body"] or evidence["doc"]["Titulo"]!=second["doc"]["Titulo"]):
+            return None,"consultas_oficiais_nao_coincidem"
+        if len(norm(evidence["body"])) < len(norm(text))*.55:
+            return None,"revisar_reducao_textual"
+        (dest/(ident+"-anterior.md")).write_bytes(original)
+        res["sha256_segunda_resposta"]=repeat["sha256_resposta"]
+        text=evidence["body"]
     for k in ("revogado","cancelado"):
         if bool(row[k])!=bool(res[k]):
             return None,"marcador_indice_divergente"
@@ -59,6 +75,8 @@ def apply(row):
         if raw:
             (dest/(ident+"."+suffix)).write_bytes(raw)
     path.parent.mkdir(parents=True,exist_ok=True)
+    if "sha256_segunda_resposta" in res:
+        proof.write_text("# "+evidence["doc"]["Titulo"]+"\n\n"+res["fonte"]+"\n\n"+text,encoding="utf8")
     path.write_bytes(md.encode())
     if path.read_bytes()!=md.encode():raise RuntimeError("Falha de escrita")
     row.update(arquivo_acervo=path.as_posix(),revogada_acervo=bool(res["revogado"]),
