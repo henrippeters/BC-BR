@@ -1,6 +1,6 @@
 {
   "base": "auditoria/historico/versoes.jsonl.gz",
-  "escopo": "41 pares de respostas fora do confronto de PDFs. Comparação dos campos coletados. As respostas podem divergir sem mudança de redação. Para os 34 atos a partir do ID 53065, leitura da cláusula no arquivo integral com espaços normalizados. Datas por publicação são as informadas pelo BCB. Nulo indica prova insuficiente. A vigência geral não resolve todos os efeitos, transições e remissões.",
+  "escopo": "41 pares de respostas fora do confronto de PDFs. Comparação dos campos coletados. As respostas podem divergir sem mudança de redação. Para os 34 atos a partir do ID 53065, leitura da cláusula no arquivo integral com espaços normalizados. Datas por publicação são as informadas pelo BCB. Nulo indica prova insuficiente. A vigência geral não resolve todos os efeitos, transições e remissões. Em 53089 a data vem da prova do DOU, preservado o campo de publicação original do cadastro.",
   "atos": [
     {
       "id": "48569",
@@ -673,9 +673,18 @@
       "entrada_em_vigor": [
         [
           "cláusula geral",
-          null
+          "2026-12-21"
         ]
-      ]
+      ],
+      "prova_dou": {
+        "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=178&data=21/12/2026&captchafield=firstAccess",
+        "edicao": 239,
+        "secao": 1,
+        "pagina": 178,
+        "codigo": "05152026122100178",
+        "data": "2026-12-21",
+        "sha256": "d9f3c3acef734a09654ca962fa472a2c9d0fc8e27f1300690ef86f235c2b72a7"
+      }
     },
     {
       "id": "53091",
