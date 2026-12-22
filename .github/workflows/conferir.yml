@@ -2,7 +2,7 @@ name: Conferência documental BCB
 on:
   workflow_dispatch:
   push:
-    paths: [auditar/reparar.py, auditar/conferir.py, .github/workflows/conferir.yml]
+    paths: [auditar/historico.py, auditar/reparar.py, auditar/conferir.py, .github/workflows/conferir.yml]
   schedule:
     - cron: '17 * * * *'
 permissions:

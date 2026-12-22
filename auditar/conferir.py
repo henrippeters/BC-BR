@@ -12,6 +12,8 @@ from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from pathlib import Path
 import conversor
+import historico
+from collections import defaultdict
 
 OUT=Path("auditoria")
 OUT.mkdir(exist_ok=True)
@@ -139,9 +141,11 @@ def main():
     if args.indice:index()
     rows=[json.loads(l) for l in (OUT/"inventario.jsonl").open(encoding="utf8")]
     done={}
+    history=defaultdict(dict)
     for p in sorted((OUT/"lotes").glob("*.jsonl")):
         for l in p.open(encoding="utf8"):
             r=json.loads(l)
+            historico.record(history,r)
             previous=done.get(r["id"],{})
             if r.get("consulta","")>=previous.get("consulta",""):done[r["id"]]=r
     # Recuperar falhas transitórias após a primeira passagem e preservar o histórico de consultas.
@@ -193,9 +197,11 @@ def main():
         if dest.exists():
             dest=dest.with_name(dest.stem+"-"+dt.datetime.now().strftime("%H%M%S%f")+".jsonl")
         write(dest,block)
+        for r in block:historico.record(history,r)
         done.update({r["id"]:r for r in block})
     active = [done[r['id']] for r in rows if r['id'] in done]
-    report=dict(consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
+    consolidation=historico.consolidate(active,history)
+    report=dict(historico=consolidation,consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
                 marcadores_divergentes=sum(bool(r.get("divergencia_marcadores")) for r in rows),
                 fichas_processadas=len(active),faltam_fichas=len(rows)-len(active),interrupcao_portal=blocked,
                 resultados_redacao=dict(Counter(r["redacao"] for r in active)))

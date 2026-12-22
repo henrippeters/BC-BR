@@ -1,0 +1,93 @@
+"""Consolidação das provas por ato. A ordem de coleta não fixa a data jurídica."""
+import gzip
+import hashlib
+import json
+import re
+from collections import defaultdict, Counter
+from pathlib import Path
+from zipfile import ZipFile
+
+ROOT = Path("auditoria")
+
+def read(path):
+    return json.loads((ROOT/path).read_bytes())
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+def revisar(active, directory):
+    visuals = {"acervo/"+x["arquivo"]:x for x in read("ocr/comparacao-visual.json")}
+    special = {x["id"]:x for x in read("recuperacao-textos/resultado.json")
+               if x["resultado"] in ("numero_nao_utilizado_confirmado_no_pdf","cancelado_sem_texto_no_portal")}
+    evidence = []
+    for item in active:
+        key = item["id"]
+        path = item.get("arquivo_acervo")
+        if not path or item.get("erro") or item.get("erro_extracao"):
+            continue
+        v = visuals.get(path)
+        e = special.get(key)
+        if not (v or e):
+            continue
+        doc = Path(path).read_text(encoding="utf8")
+        pdf = item.get("sha256_pdf")
+        before = item["redacao"]
+        status = None
+        if v and v.get("pdf_identico") and pdf and pdf==v["sha256_oficial"]==v["sha256_compilacao"]:
+            if v.get("transcricao_conferida")=="Número não utilizado." and v["transcricao_conferida"] in doc and v.get("sha256_pixels_pagina"):
+                status = "ocr_conferido_visualmente"
+        if e and path==e["arquivo_atualizado"] and item.get("cancelado") is True and item.get("fonte")==e["fonte"]:
+            if pdf and pdf==e.get("sha256_pdf") and "Número não utilizado." in doc:
+                status = "numero_nao_utilizado_confirmado_no_pdf"
+            elif not item.get("documentos") and item.get("sha256_resposta")==e["sha256_resposta"] and e["resultado"]=="cancelado_sem_texto_no_portal":
+                status = "cancelado_sem_texto_no_portal"
+        if status:
+            item["redacao"]=status
+        evidence.append(dict(id=key,arquivo=path,consulta=item.get("consulta"),fonte=item.get("fonte"),
+                             sha256_resposta=item.get("sha256_resposta"),sha256_pdf=pdf,
+                             fonte_pdf=item.get("arquivo_oficial"),sha256_acervo=digest(doc.encode()),
+                             revisao_visual=v.get("consulta") if v else None,
+                             sha256_pixels=v.get("sha256_pixels_pagina") if v else None,
+                             classificacao_bruta=before,resultado=status or "reabrir"))
+    (directory/"excecoes.json").write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    return Counter(r["resultado"] for r in evidence)
+
+def record(history, r):
+    if not r.get("sha256_resposta"):
+        return
+    key=(r["sha256_resposta"],r.get("sha256_pdf"),r.get("versao"))
+    states=history[r["id"]]
+    if key not in states:
+        states[key]=dict(primeira_coleta=r["consulta"],ultima_coleta=r["consulta"],
+            fonte=r.get("fonte"),pdf=r.get("arquivo_oficial"),sha256_resposta=key[0],
+            sha256_pdf=key[1],versao=key[2],revogado=r.get("revogado"),
+            cancelado=r.get("cancelado"),publicacao=r.get("publicacao"),
+            alteracoes=r.get("atualizacoes"),clausulas=r.get("clausulas_temporais",[]))
+    states[key]["ultima_coleta"]=max(states[key]["ultima_coleta"],r["consulta"])
+
+def consolidate(active,history):
+    directory=ROOT/"historico"
+    directory.mkdir(exist_ok=True)
+    stats=revisar(active,directory)
+    pdfs=defaultdict(list)
+    for x in read("versoes-pdf/manifesto.json"):
+        pdfs[str(x["id"])].append(x)
+    changes={str(x["id"]):x for x in read("alteracoes-recentes/conferencias.json")}
+    specific=read("alteracoes-recentes/IN-792-2026.json")
+    counts=Counter()
+    with (directory/"versoes.jsonl.gz").open("wb") as raw, gzip.GzipFile(fileobj=raw,mode="wb",mtime=0,compresslevel=4) as stream:
+        for r in sorted(active,key=lambda x:int(x["id"])):
+            i=r["id"]
+            versions=list(history.get(i,{}).values())
+            counts["atos"]+=1
+            counts["respostas_distintas_por_ato"]+=len(versions)
+            counts["atos_com_variacao_de_resposta"]+=int(len(versions)>1)
+            counts["atos_com_clausula_nos_lotes"]+=int(any(x["clausulas"] for x in versions))
+            counts["atos_com_historico_pdf"]+=int(bool(pdfs.get(i)))
+            counts["sem_resposta_com_hash"]+=int(not versions)
+            data=dict(id=i,arquivo=r.get("arquivo_acervo"),resultado=r["redacao"],
+                respostas=versions,pdfs=pdfs.get(i,[]),confronto=changes.get(i),
+                efeitos_documentados=specific if i==str(specific["id"]) else None)
+            stream.write((json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n").encode())
+    return dict(indicadores=counts,excecoes=stats,arquivo="auditoria/historico/versoes.jsonl.gz",
+        alcance="Respostas e cláusulas dos lotes, com referências a versões e efeitos documentados. Mudança de hash não implica mudança normativa. Ausência de revogação não comprova vigência. A data da coleta não substitui a data de eficácia.")
