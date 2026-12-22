@@ -1,0 +1,122 @@
+{
+  "criterio": "Comparação alfanumérica do primeiro ao último artigo, sem distinção de caixa, acentos, espaços e pontuação. Nas Resoluções 5.354 e 5.355 também coincide a sequência alfanumérica dos anexos, sem certificação do alinhamento das colunas. Em 5.360 foi separado o cabeçalho do CONFAZ intercalado na extração entre os incisos III e IV. Intervalos e prazos exigem a leitura das condições de cada dispositivo.",
+  "atos": [
+    {
+      "numero": 5354,
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5354.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5354",
+      "sha256": "30b46cd2028764ab68b503e6e8da63cf18f5397c27a4e11116a8f9acab7e5dbb",
+      "artigo_vigencia": 3,
+      "publicacao": "2026-12-14",
+      "vigencia": "2026-12-14",
+      "efeitos": {
+        "art_1": "CMN 4.995, art. 12, I",
+        "art_2": "Alteração do anexo de limites anuais de crédito ao setor público. Preservar o ano de cada linha."
+      },
+      "provas": [
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=64&data=14/12/2026&captchafield=firstAccess",
+          "sha256": "dc5365225dc5f4c398e958582c97dac3c2899192a61d3f93f01e08deceb8791e"
+        },
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=65&data=14/12/2026&captchafield=firstAccess",
+          "sha256": "25c035bd78b29579572a80fc17a9478c103c774ca207b489f0cf112b63ec859b"
+        }
+      ]
+    },
+    {
+      "numero": 5355,
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5355.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5355",
+      "sha256": "967103a964f62c2adad0b93cee6bd5e12f8fe8e18ce545593d670ce54c2d07cf",
+      "artigo_vigencia": 2,
+      "publicacao": "2026-12-21",
+      "vigencia": "2027-01-10",
+      "efeitos": {
+        "art_1": "PGPAF, MCR 10-15, Anexo I, Tabela 1",
+        "vencimento_de": "2027-01-10",
+        "vencimento_ate": "2028-01-09"
+      },
+      "provas": [
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=58&data=21/12/2026&captchafield=firstAccess",
+          "sha256": "8d34c5e47b2ea51a38734a718930c4c6efe381cd8528d1a66a3062aff6ebd985"
+        }
+      ]
+    },
+    {
+      "numero": 5356,
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5356.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5356",
+      "sha256": "40a622dea79d768ca37e13e65bbc74b58c6c654db79163ed83374cbc217372c6",
+      "artigo_vigencia": 2,
+      "publicacao": "2026-12-21",
+      "vigencia": "2026-12-21",
+      "efeitos": {
+        "art_1": "Resolução 4.790, art. 2º-A, § 2º",
+        "prazo_geral_reproduzido": "2026-01-01",
+        "excecao_ate": "2028-01-01",
+        "escopo": "Tributos, convênios de serviços públicos e planos de saúde. Não projetar a nova redação sobre fatos anteriores à sua publicação."
+      },
+      "provas": [
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=58&data=21/12/2026&captchafield=firstAccess",
+          "sha256": "8d34c5e47b2ea51a38734a718930c4c6efe381cd8528d1a66a3062aff6ebd985"
+        }
+      ]
+    },
+    {
+      "numero": 5358,
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5358.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5358",
+      "sha256": "453fe1b914b562ed46b525b6771fe557834a5f3631144ec85e4b7c0d44d130cf",
+      "artigo_vigencia": 2,
+      "publicacao": "2026-12-21",
+      "vigencia": "2026-12-21",
+      "efeitos": {
+        "art_1": "Resolução 4.818, art. 12-A, § 2º-A",
+        "faculdade": "Asseguração limitada por auditor independente até o segundo exercício social de adoção obrigatória. Requer identificar o exercício inicial."
+      },
+      "provas": [
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=59&data=21/12/2026&captchafield=firstAccess",
+          "sha256": "45dd1aea46dfcde12ea0950faced49ef049a2ca9cf8503380ca6c464d8e3ab01"
+        }
+      ]
+    },
+    {
+      "numero": 5360,
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5360.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5360",
+      "sha256": "ea9a1febb8010ba9377922d5d7bb0a0b64f59b3c572b2005b9315c1c1dc720f3",
+      "artigo_vigencia": 3,
+      "publicacao": "2026-12-18",
+      "vigencia": "2026-12-18",
+      "efeitos": {
+        "contratacao_ate": "2027-04-16",
+        "alvos": [
+          "CMN 5.330, art. 1º, § 4º, IV",
+          "CMN 5.330, art. 2º, § 2º, III",
+          "CMN 5.340, art. 2º, § 4º, III"
+        ],
+        "prorrogacao_facultativa": {
+          "alvo": "CMN 5.330, art. 4º",
+          "adimplencia_em": "2026-12-08",
+          "vencimento_ate": "2027-01-07",
+          "maximo_dias": 30,
+          "condicoes": "Exigir também todos os critérios cumulativos do artigo."
+        }
+      },
+      "provas": [
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=205&data=18/12/2026&captchafield=firstAccess",
+          "sha256": "1f73aafb27d2c49c1c023ddef1691ca50a2542c821de4f9774d94966de0b76c0"
+        },
+        {
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=206&data=18/12/2026&captchafield=firstAccess",
+          "sha256": "b113750d1989844bbd908bc87c5d56745ffac2995a59d26d673e1e4077b3ce37"
+        }
+      ]
+    }
+  ]
+}
