@@ -1,0 +1,119 @@
+{
+  "criterio": "Comparação contínua do art. 1º ao último artigo com o DOU, seção 1, removendo o cabeçalho das páginas e normalizando caixa, acentos, espaços e pontuação. Não compara assinaturas, notas ou formatação. O início de efeitos por evento exige prova específica da ocorrência.",
+  "atos": [
+    {
+      "id": 53068,
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0614.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=614",
+      "sha256_resposta": "9d7ec3ac9ef7368d84b66436fa6cdab4bea4f38c954a84ac8f4f97f8080abb4a",
+      "artigos_confrontados": 38,
+      "caracteres_normalizados": 43502,
+      "publicacao": "2026-12-14",
+      "paginas": [
+        {
+          "sha256": "438cd5ef9f155b48a112a279976aef82650798a45f5a51966728d0754d21df1d",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=223&data=14/12/2026&captchafield=firstAccess"
+        },
+        {
+          "sha256": "cf29e2fc9c4d9f27eb26d3db32a0f89308577e42dc6ae8a19b5cfa99bd0467e0",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=224&data=14/12/2026&captchafield=firstAccess"
+        },
+        {
+          "sha256": "8a07e53c2a82172c91780a111de7547236747bf1bc60d9780753e9bbbf5b4b55",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=225&data=14/12/2026&captchafield=firstAccess"
+        },
+        {
+          "sha256": "32a451df4909344ad65857f2a8ae7d63e1ac34c04510e02b1ed2ca8e9225f5de",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=226&data=14/12/2026&captchafield=firstAccess"
+        },
+        {
+          "sha256": "70e01003c3980bbde650a64c67804d87361253cc12fd0fbf64d9f05a21e83854",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=227&data=14/12/2026&captchafield=firstAccess"
+        }
+      ],
+      "vigencia": "2027-07-01",
+      "efeitos": {
+        "art_38": "Início geral em 01/07/2027. Não antecipar os efeitos à edição de dezembro.",
+        "art_36": {
+          "alvo": "Circular 3.749/2015",
+          "artigos_alterados": [
+            4,
+            6,
+            11,
+            22,
+            23,
+            27,
+            29,
+            32,
+            35,
+            36,
+            38,
+            39
+          ]
+        },
+        "art_37": "Revogação do art. 17, § 2º, da Circular 3.749/2015."
+      }
+    },
+    {
+      "id": 53087,
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0630.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=630",
+      "sha256_resposta": "ac36f5bf6f3442d704d76818bd5642fbeec7cd8a5acfdf28fa4b52a9987eff96",
+      "artigos_confrontados": 3,
+      "caracteres_normalizados": 2900,
+      "publicacao": "2026-12-17",
+      "paginas": [
+        {
+          "sha256": "d7a29cab820d4e3ece306b350afb6ab67eaf00544bc520737991e747fc5462f6",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=178&data=17/12/2026&captchafield=firstAccess"
+        }
+      ],
+      "vigencia": "2026-12-17",
+      "efeitos": {
+        "art_1": {
+          "alvo": "Anexo I da Resolução BCB 150",
+          "dispositivos": [
+            "20-A",
+            "35-C, §§ 3º, 3º-A e 4º"
+          ]
+        },
+        "art_2": {
+          "alvo": "Resolução BCB 522, art. 4º-A",
+          "evento": "Comunicação pelo BCB da autorização das alterações do art. 3º, caput, I",
+          "data_evento": null,
+          "limite_dias": 90,
+          "comunicacao_participantes_dias": 3,
+          "cessacao": "Por subcredenciador quando comunicada formalmente ao credenciador, respeitado o limite máximo.",
+          "restricoes": "Somente regras de monitoramento vigentes na comunicação e anexadas ao regulamento atualizado. Preservar responsabilidades do instituidor."
+        },
+        "art_3": "Vigência na publicação. Não fixa o dia da autorização."
+      }
+    },
+    {
+      "id": 53088,
+      "arquivo": "acervo/instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0795.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=795",
+      "sha256_resposta": "0cacf48155d62ac2555d807b97345f16b043ae57a5f5ec547f3cf19e5073c1d4",
+      "artigos_confrontados": 3,
+      "caracteres_normalizados": 743,
+      "publicacao": "2026-12-17",
+      "paginas": [
+        {
+          "sha256": "d7a29cab820d4e3ece306b350afb6ab67eaf00544bc520737991e747fc5462f6",
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=178&data=17/12/2026&captchafield=firstAccess"
+        }
+      ],
+      "vigencia": "2026-12-17",
+      "efeitos": {
+        "art_1": "Nova versão das instruções e leiaute do documento 2090.",
+        "art_2": [
+          "seção 2.2",
+          "seção 3.2",
+          "seção 4",
+          "anexo I"
+        ],
+        "art_3": "Vigência na publicação. A validação do arquivo técnico de leiaute é separada."
+      }
+    }
+  ]
+}
