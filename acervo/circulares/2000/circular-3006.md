@@ -13,13 +13,14 @@ atualizacoes: ["Circular BCB nº 3.788/2016 - Revogação total."]
 normas_vinculadas: ["CARTA CIRCULAR 3372/2009", "CIRCULAR 3788/2016", "RESOLUÇÃO 2747/2000", "RESOLUÇÃO 2078/1994", "RESOLUÇÃO 2025/1993"]
 referencias: ["Resolução CMN nº 2.025/1993, arts. 17 e 12.", "Resolução CMN nº 2.078/1994, art. 5º.", "Decreto nº 3.000/1999.", "Instrução Normativa SRF nº 70/2000.", "Cita Resolução CMN nº 2.747/2000."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3006"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2000/pdf/circ_3006_v1_o.pdf"
-sha256_arquivo: ba9aa7c7619c40a44d697fe5a0614df492b49f9398756c45145ddc4c3c7005eb
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47261/Circ_3006_v2_L.pdf"
+sha256_arquivo: 7fe92c9676cada6a9022a95e7ff5a94b6d68933bfd3b801cec91a4f0ef6e799f
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.006
 
 CIRCULAR Nº 3.006
+Documento normativo revogado pela Circular nº 3.788, de 7/4/2016.
 Estabelece procedimentos e condições
 complementares
 para
@@ -58,14 +59,14 @@ base na Instrução Normativa nº 70, de 5 de julho de 2000, da Secretaria da Re
 Ministério da Fazenda, a instituição deverá notificar o titular da conta de depósitos em situação
 irregular, concedendo prazo de:
 I - dez dias, para que se apresente à instituição;
-II - vinte dias, a partir da data de apresentação, para regularização.
 
+II - vinte dias, a partir da data de apresentação, para regularização.
 Art. 5º Esta Circular entra em vigor na data de sua publicação.
 Brasília, 5 de setembro de 2000
 
 Sérgio Darcy da Silva Alves
 Diretor
-Este texto não substitui o publicado no DOU e no Sisbacen.
+Este texto não substitui o publicado no DOU de 6/9/2000, Ed. Extra, p. 12, e no Sisbacen.
 
 Circular nº 3.006, de 5 de setembro de 2000
 

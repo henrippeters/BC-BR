@@ -13,20 +13,22 @@ atualizacoes: ["Resolução BCB nº 214/2022 - Revogação total, a partir de 2/
 normas_vinculadas: ["RESOLUÇÃO BCB 214/2022", "RESOLUÇÃO 4193/2013", "CIRCULAR 3647/2013", "CIRCULAR 3640/2013"]
 referencias: ["Lei nº 4.595/1964, art. 9º; art. 10, IX; art. 11, VII.", "Resolução CMN nº 4.193/2013, art. 3º, § 2º; art. 15.", "Cita Circular BCB nº 3.640/2009.", "Altera, a partir de 1º/1/2014, a Circular BCB nº 3.647/2013: Dá nova redação a: art. 1º, I e II; art. 4º, caput (fórmula); art. 13, § 2º; art. 61, §§ 1º e 2º; art. 62, III; art. 71, § 2º; art. 72, I e II; art. 76, II, \"b\"; art. 81, parágrafo único, I e II; art. 87, parágrafo único, I e II. Inclui: art. 3º, parágrafo único; art. 4º, III, IV e V; art. 4º, parágrafo único; art. 62, IV. Revoga: arts. 73 e 74."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3676"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3676_v1_o.pdf"
-sha256_arquivo: 28d03872e63b8747e0525cfedf3f194d5a44f38e087654cee83fa385c683fdd1
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48845/Circ_3676_v2_L.pdf"
+sha256_arquivo: 4afe1389992a00fc120373d6e0fc9d2e3baa8dffbba39c645998e99b482a3391
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.676
 
 CIRCULAR Nº 3.676, DE 31 DE OUTUBRO DE 2013
+Documento normativo revogado, a partir de 2/5/2022, pela Resolução BCB nº 214, de
+30/3/2022.
 Altera dispositivos da Circular nº 3.647, de 4 de
 março de 2013.
 A Diretoria Colegiada do Banco Central do Brasil, em sessão extraordinária
 realizada em 31 de outubro de 2013, com base no disposto nos arts. 9º, 10, inciso IX, e 11, inciso
 VII, da Lei nº 4.595, de 31 de dezembro de 1964, e nos arts. 3º, § 2º, e 15 da Resolução nº 4.193,
 de 1º de março de 2013,
-RESOLVE:
+RESOLV E:
 Art. 1º Os arts. 1º, 3º, 4º, 13, 61, 62, 71, 72, 76, 81 e 87 da Circular nº 3.647, de 4
 de março de 2013, passam a vigorar com a seguinte redação:
 “Art. 1º ..........................................................................................................
@@ -40,18 +42,18 @@ pelo menos, uma das instituições mencionadas no inciso I.” (NR)
 .........................................................................................................................
 Parágrafo único. A critério do Banco Central do Brasil, a instituição pode
 ser requerida a manter capital para risco operacional em montante
-equivalente ao apurado segundo a Abordagem do Indicador Básico definida
+equivalente ao apurado segundo a Abordagem do Indicador Básico definid a
 na Circular nº 3.640, de 2013, em virtude de eventual necessidade de
 correção ou aprimoramento do modelo AMA.” (NR)
-“Art. 4º O cálculo da parcela RWAOAMA deve ser efetuado com base na
+“Art. 4º O cálculo da parcela RWA OAMA deve ser efetuado com base na
 seguinte fórmula:
 ,
 em que:
 ..........................................................................................................................
+
 III - RWAOPAD = parcela relativa ao cálculo do capital requerido para risco
 operacional mediante abordagem padronizada, apurada na forma
 estabelecida na Circular nº 3.640, de 4 de março de 2013;
-
 IV - RWAOAMA(Parcial) = valor da parcela do RWA relativa ao risco
 operacional calculada por conglomerado que faz uso parcial do modelo
 AMA, conforme disposto no art. 72; e
@@ -72,7 +74,7 @@ contínua relevância dos dados internos de perda no modelo AMA.
 ...............................................................................................................” (NR)
 “Art. 61. O modelo AMA pode considerar o reconhecimento da efetiva
 transferência do risco operacional por meio de seguro, limitado a 20% (vinte
-por cento) do valor da parcela RWAOAMA calculado sem esse
+por cento) do valor da parcela RWA OAMA calculado sem esse
 reconhecimento.
 § 1º A solicitação do reconhecimento de que trata o caput deve ser
 acompanhada de documentação que demonstre a efetividade dos
@@ -84,14 +86,13 @@ operacional.” (NR)
 ..........................................................................................................................
 III - a entidade seguradora não deve integrar o mesmo conglomerado da
 instituição que transfere o risco operacional, exceto quando comprovada a
-integral transferência do risco para entidade não integrante do consolidado,
-observados os critérios de elegibilidade previstos neste artigo;
-
 Circular nº 3.676, de 31 de outubro de 2013
 
 Página 2 de 4
 
-IV - a entidade seguradora deve ser financeiramente sólida, solvente e deter
+integral transferência do risco para entidade não integrante do consolidado,
+observados os critérios de elegibilidade previstos neste artigo;
+IV - a entidade seguradora deve ser financeiramente sólida, solvente e d eter
 alta qualidade de crédito.
 ...............................................................................................................” (NR)
 “Art. 71. ..........................................................................................................
@@ -117,16 +118,15 @@ faculdade de uso parcial do modelo, conforme art. 72;
 “Art. 81. ..........................................................................................................
 ..........................................................................................................................
 Parágrafo único. ..............................................................................................
-I - de três anos, para solicitações de autorização realizadas no período de 1º
+I - de três anos, para solicitações de autorização realizadas no perío do de 1º
 de outubro de 2013 a 30 de setembro de 2014; e
 II - de quatro anos, para solicitações de autorização realizadas no período de
 1º de outubro de 2014 a 30 de setembro de 2015.” (NR)
-“Art. 87. ..........................................................................................................
-
 Circular nº 3.676, de 31 de outubro de 2013
 
 Página 3 de 4
 
+“Art. 87. ..........................................................................................................
 Parágrafo único. ..............................................................................................
 I - completude e conformidade dos documentos mencionados no art. 86, aos
 requisitos estabelecidos nesta Circular;

@@ -11,16 +11,18 @@ atualizacoes: ["Instrução Normativa BCB nº 187/2021 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 187/2021", "CIRCULAR 914/1985"]
 referencias: ["Circular BCB nº 914/1985."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1243"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1985/pdf/c_circ_1243_v1_o.pdf"
-sha256_arquivo: 93ff98ac28228a7876522fc814a0a3b07a9e7cee318cc82073d3c3548dd177c9
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/39008/C_Circ_1243_v2_L.pdf"
+sha256_arquivo: 5c63f368bfa37580dc089734e8b826b91736cd0d1998f42c09d54a7be161f3d2
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.243
 
 CARTA-CIRCULAR Nº 1.243
+Documento normativo revogado, a partir de 1º/1/2022, pela Instrução Normativa BCB nº 187, de
+25/11/2021.
 Às Instituições Financeiras Públicas e Privadas
 Comunicamos que em decorrência do disposto na Circular nº 914, de 08.02.85, e
-com vistas ao aperfeiçoamento de procedimentos operacionais e maior clareza das normas,
+com vistas ao aperfeiçoamento de procedimentos operacionais e maior clareza das no rmas,
 foram introduzidas alterações no Manual de Crédito Agroindustrial (MCA).
 2. Em decorrência, encontram-se anexas as folhas necessárias à atualização
 daquele Manual.

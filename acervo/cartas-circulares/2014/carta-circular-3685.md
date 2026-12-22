@@ -13,13 +13,15 @@ atualizacoes: ["Carta Circular BCB nº 3.774/2016 - Revogação total (a partir 
 normas_vinculadas: ["CARTA CIRCULAR 3774/2016", "CARTA CIRCULAR 3565/2012", "CIRCULAR 3547/2011", "RESOLUÇÃO 4192/2013"]
 referencias: ["Portaria BCB nº 29.971/2005, Anexo (Regimento Interno do BCB), art. 22, I, \"a\" .", "Cita Resolução CMN nº 4.192/2013.", "Cita Circular BCB nº 3.547/2011, art. 3º.", "Revoga, a partir de 1º/1/2015, Carta Circular BCB nº 3.565/2012."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3685"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2014/pdf/c_circ_3685_v1_o.pdf"
-sha256_arquivo: a91018fa8ad1f059f4e15981f904b2a6bf38bf1e4bebdcad40e20b6ae418edd9
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48603/C_Circ_3685_v2_L.pdf"
+sha256_arquivo: 6a20bb9fddc44b98ab8453c548f347737f8674d041992573a963658b5eb2c00a
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.685
 
 CARTA CIRCULAR Nº 3.685, DE 19 DE DEZEMBRO DE 2014
+Documento normativo revogado, a partir de 1º/8/2016, pela Carta Circular nº 3.774, de
+14/7/2016.
 Divulga o modelo de relatório do Processo Interno
 de Avaliação da Adequação de Capital (Icaap) de
 que trata a Circular nº 3.547, de 7 de julho de 2011.
@@ -42,7 +44,7 @@ de 19/1/2015, Seção 1, p.31-33, e no Sisbacen.
 
 ANEXO
 1.
-O Icaap1 compreende dois aspectos principais: a identificação e mensuração dos riscos
+O Icaap 1 compreende dois aspectos principais: a identificação e mensuração dos riscos
 incorridos (cálculo da necessidade de capital) e a avaliação da suficiência do capital para
 suportar tais riscos (comparação entre o capital efetivamente mantido pela instituição e a sua
 necessidade de capital), considerando os objetivos estratégicos da instituição. Para o
@@ -66,7 +68,7 @@ d) Nível de abrangência do Icaap: individual ou conglomerado prudencial, apres
 caso, a relação de todas as entidades (empresas e fundos de investimento) que integram o
 conglomerado abrangido no Icaap.
 2 - Perfil de risco da instituição
-Breve descrição do apetite a riscos2 da instituição e de suas métricas e limites, analisando a sua
+Breve descrição do apetite a riscos 2 da instituição e de suas métricas e limites, analisando a sua
 relação com as estratégias estabelecidas pela alta administração.
 
 1

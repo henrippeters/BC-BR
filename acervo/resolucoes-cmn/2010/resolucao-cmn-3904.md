@@ -13,9 +13,9 @@ atualizacoes: ["Resolução CMN nº 4.367/2014 - Revogação total."]
 normas_vinculadas: ["RESOLUÇÃO 4367/2014"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Altera MCR 10-18-1."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3904"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3904_v2_l.pdf"
-sha256_arquivo: 60e3c5c6ba95277d1e1e5c8a55b53d008402b47d3dd43772e6553ee67e21fb5d
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49540/Res_3904_v2_L.pdf"
+sha256_arquivo: 87f5c2827aa308a19ecae5b1442ce9a5f5734ec790ca6f36b72a5bc851d93bc9
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.904
 
@@ -46,7 +46,7 @@ leite, caprinocultura, ovinocultura, pesca e suinocultura.
 Art. 2º Esta resolução entra em vigor na data de sua publicação.
 Brasília, 30 de setembro de 2010.
 
-Antonio Augusto Matos do Vale
+Antonio Gustavo Matos do Vale
 Presidente, substituto
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

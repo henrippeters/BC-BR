@@ -6,34 +6,54 @@ numero: "5352"
 data: 2026-11-26
 ementa: "Altera o anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
-responsavel: "SECRE"
+responsavel: "MF"
 versao_texto: "texto do portal do BCB"
+versao_normativo: "1"
+publicacao: "Publicada no DOU extra de 27/11/2026, Seção 1, p. 1/2."
+normas_vinculadas: ["RESOLUÇÃO CMN 4995/2022"]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5352"
-baixado_em: 2026-11-27
+baixado_em: 2026-12-22
 ---
 # Resolução CMN N° 5.352
 
-O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão extraordinária realizada em 26 de novembro
-de 2026, tendo em vista as disposições dos arts. 3º, *caput*, incisos IV, VI e VII, e 4º,
-*caput*, incisos VI, VIII e X, da mencionada Lei,
+Voto
 
-R E S O L V E U :
+RESOLUÇÃO CMN Nº 5.352, DE 26 DE
+NOVEMBRO DE 2026
 
-Art. 1º  O anexo à Resolução CMN nº 4.995, de 24 de março de 2022, publicada no Diário Oficial da União de 28 de março de 2022, passa a vigorar com as alterações constantes no anexo a esta
-Resolução.
+Altera o anexo à Resolução CMN nº 4.995, de
+24 de março de 2022.
 
-Art. 2º  Esta Resolução entra em vigor na data de sua publicação.
+O
+Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
+de 1964, torna público que o Conselho Monetário Nacional, em sessão
+extraordinária realizada em 26 de novembro de 2026, tendo em vista as
+disposições dos arts. 3º, *caput*, incisos IV, VI e VII, e 4º, *caput*,
+incisos VI, VIII e X, da mencionada Lei,
+
+R
+E S O L V E U :
+
+Art.
+1º  O anexo à Resolução CMN nº 4.995, de 24 de março de 2022, publicada no
+Diário Oficial da União de 28 de março de 2022, passa a vigorar com as
+alterações constantes no anexo a esta Resolução.
+
+Art.
+2º  Esta Resolução entra em vigor na data de sua publicação.
 
 GABRIEL MURICCA GALÍPOLO
-
 Presidente do Banco Central do Brasil
 
 ANEXO
 
-(Anexo à Resolução CMN nº 4.995, de 24 de março de 2022)
+(Anexo à Resolução CMN nº 4.995, de 24
+de março de 2022)
 
-**Limite anual para contratação de operações de crédito para os órgãos e entidades do setor público a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco
-Central do Brasil.**
+**Limite anual para contratação de
+operações de crédito para os órgãos e entidades do setor público a ser
+observado pelas instituições financeiras e demais instituições autorizadas a
+funcionar pelo Banco Central do Brasil.**
 
 |  |  |  |  |
 | --- | --- | --- | --- |

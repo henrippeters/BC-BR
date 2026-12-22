@@ -12,13 +12,15 @@ atualizacoes: ["Circular BCB nº 3.560/2011 - Revogação art. 1º, incisos III 
 normas_vinculadas: ["RESOLUÇÃO BCB 146/2021", "CIRCULAR 3560/2011", "CIRCULAR 3097/2002"]
 referencias: ["Lei nº 4.595/1964, art. 10, inciso IX.", "Lei nº 7.730/1989.", "Lei nº 8.177/1991, art. 33.", "Altera Circular BCB nº 3.097/2002 - Revoga art. 1º, inciso I, \"b\", itens 1 a 4."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3212"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2003/pdf/circ_3212_v2_l.pdf"
-sha256_arquivo: d28074b5f87186c79b45b1bbca16cd7828b8a5d0a9aa1306987cea1fdc292646
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46502/Circ_3212_v3_L.pdf"
+sha256_arquivo: d23a0bcfa94324a936a8566c510b87fbe570594026118f6312f71afd00f50d7b
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.212
 
 CIRCULAR Nº 3212
+Documento normativo revogado, a partir de 1º/1/2022, pela Resolução BCB nº 146, de
+28/9/2021.
 Dispõe sobre prazo para
 demonstrações financeiras.
 

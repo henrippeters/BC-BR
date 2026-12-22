@@ -13,13 +13,15 @@ atualizacoes: ["Resolução BCB nº 230/2022 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 230/2022", "RESOLUÇÃO 4193/2013", "RESOLUÇÃO 4192/2013", "RESOLUÇÃO 2921/2002", "CARTA CIRCULAR 3635/2014", "CIRCULAR 3644/2013"]
 referencias: ["Lei nº 4.595/1964, art. 9º; art. 10, IX; art. 11, VII.", "Resolução CMN nº 4.193/2013, art. 15, I e II.", "Cita Lei nº 10.214/2001.", "Cita Medida Provisória nº 2.158-35/2001.", "Cita Resoluções CMN ns. 2.921/2002, 4.192/2013.", "Altera, a partir de 1º/12/2013, Circular BCB nº 3.644/2013: Dá nova redação a: art. 13, § 1º; art. 15, § 1º; art. 21, X; art. 23, I, II. III e IV; art. 24, § 1º, II; art. 26,  III e IV; art. 27, II; art. 30; art. 33, II; art. 35, II, \"a\"; denominações do Capítulo VI do Título III e da Seção II do Capítulo III do Título IV. Inclui: art. 9º, § 2º, I e II; art. 24-A; art. 26, parágrafo único, V e VI; art. 33, VI; art. 36, § 1º, IV e V; art. 36, § 3º, V, \"e\"; art. 36, § 4º; art. 37, §§ 5º, 6º e 7º; art. 37-A. Revoga: art. 36, § 3º, IV; art. 37, I."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3679"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3679_v1_o.pdf"
-sha256_arquivo: 2b0072ac8a00462c90f908e29ec865d0de513b22ae1e13c9c8c97031dcf3cc93
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48842/Circ_3679_v2_L.pdf"
+sha256_arquivo: 571edfdfbcc7195fd70ddd64a5d3553058b95f6cdfe6e0572ae9898c8be09475
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.679
 
 CIRCULAR Nº 3.679, DE 31 DE OUTUBRO DE 2013
+Documento normativo revogado, a partir de 1º/7/2023, pela Resolução BCB nº 230, de
+27/7/2022.
 Altera a Circular nº 3.644, de 4 de março de 2013,
 que estabelece os procedimentos para o cálculo da
 parcela dos ativos ponderados por risco (RWA)
@@ -50,9 +52,9 @@ apuração do ganho potencial futuro.
 convertido em moeda nacional com base na taxa de câmbio da data da
 apuração do ganho potencial futuro.
 ...............................................................................................................” (NR)
+
 “Art. 21. ..........................................................................................................
 ..........................................................................................................................
-
 X - operações com vencimento em até três meses realizadas com
 instituições financeiras sediadas nos países de que trata o inciso IX, com as
 quais não sejam elaboradas demonstrações contábeis em bases consolidadas,
@@ -85,12 +87,12 @@ exposições de varejo.
 ..........................................................................................................................
 II - assumam a forma de instrumento financeiro destinado às contrapartes
 citadas no inciso I, com exceção de títulos e valores mobiliários;
-...............................................................................................................” (NR)
 
 Circular nº 3.679, de 31 de outubro de 2013
 
 Página 2 de 7
 
+...............................................................................................................” (NR)
 “Art. 26. ..........................................................................................................
 ..........................................................................................................................
 III - financiamento para aquisição de veículo automotor, com prazo

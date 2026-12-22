@@ -12,16 +12,14 @@ atualizacoes: ["Circular BCB nº 3.498/2010 - Nova redação, a partir de 1º/1/
 normas_vinculadas: ["CARTA CIRCULAR 3499/2011", "CARTA CIRCULAR 3350/2008", "CARTA CIRCULAR 3310/2008", "CIRCULAR 3636/2013", "CIRCULAR 3568/2011", "CIRCULAR 3498/2010", "CIRCULAR 3478/2009", "CIRCULAR 3477/2009", "CIRCULAR 3388/2008", "RESOLUÇÃO 3490/2007", "RESOLUÇÃO 3464/2007"]
 referencias: ["Lei nº 4.595/1964, arts. 10, inciso IX, e 11, inciso VII.", "Lei nº 7.730/1989.", "Resolução CMN nº 3.490/2007, art. 6º.", "Cita Resolução CMN nº 3.464/2007."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3363"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2007/pdf/circ_3363_v3_l.pdf"
-sha256_arquivo: 5f4716a504010629e1f2f9db56d612a5f950eaee9e6f36c99c978d012f677faf
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48036/Circ_3363_v3_L.pdf"
+sha256_arquivo: 54a9a309994ea8501bf7a5ae8a094f9075a12807e7e3041d63edd56790737235
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.363
 
 CIRCULAR Nº 3.363
 Documento normativo revogado, a partir de 1º/10/2013, pela Circular nº 3.636, de 4/3/2013.
-Observação: As citações a esta Circular passam a ter como referência a Circular nº 3.636, de
-4/3/2013.
 Estabelece os procedimentos para o cálculo da
 parcela do Patrimônio de Referência Exigido
 (PRE) referente às exposições sujeitas à
@@ -49,14 +47,13 @@ DHZj = descasamento horizontal no cupom de índice de preços "p" dentro da zona
 de vencimento "j"; e
 DHE = descasamento horizontal no cupom de índice de preços "p" entre as zonas
 de vencimento.
-
+Parágrafo único. O cálculo referido no caput aplica-se às operações classificadas
+na carteira de negociação, na forma da Resolução nº 3.464, de 26 de junho de 2007, inclusive aos
+instrumentos financeiros derivativos, e sujeitas à variação de taxas de cupons de índices de
 Circular nº 3.363, de 12 de setembro de 2007
 
 1
 
-Parágrafo único. O cálculo referido no caput aplica-se às operações classificadas
-na carteira de negociação, na forma da Resolução nº 3.464, de 26 de junho de 2007, inclusive aos
-instrumentos financeiros derivativos, e sujeitas à variação de taxas de cupons de índices de
 preços, definidas como taxas de juros prefixadas dos instrumentos referenciados no mencionado
 cupom de índice de preços "p".
 Art. 2º Para a apuração do valor diário da parcela PJUR[3], define-se cada fluxo de
@@ -93,13 +90,13 @@ Com base na composição proporcional de suas carteiras; ou na sua
 
 II - Como uma posição em um cupom de índices de preços, alocada no vértice P11
 definido no art. 3º.
+Art. 3º Os fluxos de caixa devem ser agrupados nos seguintes vértices (Pi),
+conforme o número de dias úteis remanescentes até a data do vencimento (Ti):
 
 Circular nº 3.363, de 12 de setembro de 2007
 
 2
 
-Art. 3º Os fluxos de caixa devem ser agrupados nos seguintes vértices (Pi),
-conforme o número de dias úteis remanescentes até a data do vencimento (Ti):
 I - P1, correspondente a 1 dia útil;
 II - P2, correspondente a 21 dias úteis;
 III - P3, correspondente a 42 dias úteis;
@@ -125,33 +122,33 @@ deve ser alocada no vértice de prazo Pj.
 Art. 4º A exposição no índice de preços "p", no vértice Pi, é definida pela
 alocação de cada posição no referido índice, seja ela comprada ou vendida, no referido vértice,
 devendo ser ponderada pelos seguintes fatores Yi:
-I - para posições no vértice P1, o Y1 é de 0% (zero por cento); (Redação dada pela
-Circular nº 3.498, de 28/6/2010.)
+I - para posições no vértice P1, o Y1 é de 0% (zero por cento); (Redação dada, a
+partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
 II - para posições no vértice P2, o Y2 é de 0,50% (cinquenta centésimos por
-cento); (Redação dada pela Circular nº 3.498, de 28/6/2010.)
+cento); (Redação dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
+III - para posições no vértice P3, o Y3 é de 0,70% (setenta centésimos por cento);
+(Redação dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
 
 Circular nº 3.363, de 12 de setembro de 2007
 
 3
 
-III - para posições no vértice P3, o Y3 é de 0,70% (setenta centésimos por cento);
-(Redação dada pela Circular nº 3.498, de 28/6/2010.)
 IV - para posições no vértice P4, o Y4 é de 0,80% (oitenta centésimos por cento);
-(Redação dada pela Circular nº 3.498, de 28/6/2010.)
+(Redação dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
 V - para posições no vértice P5, o Y5 é de 1,20% (um inteiro e vinte centésimos
-por cento); (Redação dada pela Circular nº 3.498, de 28/6/2010.)
-VI - para posições no vértice P6, o Y6 é de 2% (dois por cento); (Redação dada
-pela Circular nº 3.498, de 28/6/2010.)
-VII - para posições no vértice P7, o Y7 é de 4% (quatro por cento); (Redação dada
-pela Circular nº 3.498, de 28/6/2010.)
-VIII - para posições no vértice P8, o Y8 é de 6% (seis por cento); (Redação dada
-pela Circular nº 3.498, de 28/6/2010.)
-IX - para posições no vértice P9, o Y9 é de 8% (oito por cento); (Redação dada
-pela Circular nº 3.498, de 28/6/2010.)
-X - para posições no vértice P10, o Y10 é de 10% (dez por cento); e (Redação dada
-pela Circular nº 3.498, de 28/6/2010.)
+por cento); (Redação dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
+VI - para posições no vértice P6, o Y6 é de 2% (dois por cento); (Redação dada, a
+partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
+VII - para posições no vértice P7, o Y7 é de 4% (quatro por cento); (Redação
+dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
+VIII - para posições no vértice P8, o Y8 é de 6% (seis por cento); (Redação dada,
+a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
+IX - para posições no vértice P9, o Y9 é de 8% (oito por cento); (Redação dada, a
+partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
+X - para posições no vértice P10, o Y10 é de 10% (dez por cento); e (Redação
+dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
 XI - para posições no vértice P11, o Y11 é de 18% (dezoito por cento). (Redação
-dada pela Circular nº 3.498, de 28/6/2010.)
+dada, a partir de 1º/1/2012, pela Circular nº 3.498, de 28/6/2010.)
 Art. 5º Os vértices mencionados no art. 3º são agrupados em três zonas de
 vencimento, cada qual associada a um fator Wj:
 I - A Zona 1 compreende os vértices P1 a P5, cujo W1 é 40% (quarenta por cento);
@@ -169,12 +166,12 @@ Art. 8º O valor do descasamento horizontal dentro das zonas de vencimento DHZj
 corresponde ao menor valor entre a soma das ELi positivas e a soma dos valores absolutos das
 ELi negativas de cada vértice Pi pertencente à zona "j", multiplicado pelo fator Wj, para o índice
 de preços "p".
+Art. 9º O valor do descasamento horizontal entre as zonas de vencimento DHE
+corresponde à soma dos seguintes valores:
 Circular nº 3.363, de 12 de setembro de 2007
 
 4
 
-Art. 9º O valor do descasamento horizontal entre as zonas de vencimento DHE
-corresponde à soma dos seguintes valores:
 I - 40% (quarenta por cento) do menor valor absoluto entre as exposições totais
 da Zona 1 e da Zona 2, se tiverem exposições totais contrárias;
 II - 40% (quarenta por cento) do menor valor absoluto entre as exposições totais

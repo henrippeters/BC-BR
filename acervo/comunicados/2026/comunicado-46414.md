@@ -9,7 +9,7 @@ revogada: false
 responsavel: "DEORF"
 versao_texto: "texto do portal do BCB"
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46414"
-baixado_em: 2026-12-02
+baixado_em: 2026-12-22
 ---
 # Comunicado N° 46.414
 
@@ -27,9 +27,19 @@ Instituição: Aproms Net Instituição de Pagamento Ltda. (CNPJ 37.168.145)
 Órgão estatutário: Diretoria.
 **Nome:** Silvana Salviano, CPF \*\*\*.406.881-\*\*.
 
-Eventuais objeções à aprovação dos referidos nomes devem ser apresentadas diretamente a este Banco Central do Brasil, no prazo de até quinze (15) dias, contados da data de publicação deste Comunicado, desde
-que encaminhadas via Protocolo Digital do Banco Central, com o assunto "Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB", e informando a equipe responsável no campo "destino", com a devida identificação dos autores,
-acompanhada da documentação comprobatória. Lembramos que as pessoas acima referidas têm o direito a vistas do processo respectivo.
+Equipe responsável: Gerência Técnica em São Paulo (GTSP2)
+Instituição: NuPay for Business Instituição de Pagamento Ltda. (CNPJ 32.219.232)
+Órgão estatutário: Diretoria.
+Nome: Paulo Ricardo Plaza de Almeida, CPF 387.483.308-92.
+
+Equipe responsável: Gerência Técnica em São Paulo (GTSP2)
+Instituição: Nu Pagamentos S.A. – Instituição de Pagamento (CNPJ 18.236.120)
+Órgão estatutário: Diretoria.
+Nome: Bruno Simioni, CPF 334.543.198-03.
+
+Eventuais objeções à aprovação dos referidos nomes devem ser apresentadas diretamente a este Banco Central do Brasil, no prazo de até quinze (15) dias, contados da data de publicação deste Comunicado, desde que
+encaminhadas via Protocolo Digital do Banco Central, com o assunto "Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB", e informando a equipe responsável no campo "destino", com a devida identificação dos autores, acompanhada
+da documentação comprobatória. Lembramos que as pessoas acima referidas têm o direito a vistas do processo respectivo.
 
                Carolina Pancotto Bohrer
             Chefe do Departamento de Organização do Sistema Financeiro

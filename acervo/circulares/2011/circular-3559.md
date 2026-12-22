@@ -13,13 +13,14 @@ atualizacoes: ["Circular BCB nº 3.562/2011 - Prorrogação de prazo.", "Resolu�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 2883/2001", "CIRCULAR 3562/2011"]
 referencias: ["Lei nº 4.131/1962, arts. 55, 56, 57, 58.", "Lei nº 9.069/1995, arts. 55 e 72.", "Medida Provisória nº 2.224/2001, art. 3º.", "Resolução CMN nº 2.883/2001."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3559"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2011/pdf/circ_3559_v2_l.pdf"
-sha256_arquivo: 81f256b74259b5f5cb7471eab35c3c398f36bbe74f09557c0895f96b7b366fb3
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49328/Circ_3559_v3_L.pdf"
+sha256_arquivo: a92219fe6bfe6ebd5b93da987dcbf78227436f04e86f12ef6729ff660f0e9ac0
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.559
 
 CIRCULAR N° 3.559, DE 19 DE SETEMBRO DE 2011
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de 28/10/2021.
 Divulga a realização do Censo de Capitais
 Estrangeiros no País 2011.
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 14 de
@@ -52,8 +53,8 @@ I - as pessoas físicas;
 II - os órgãos da administração direta da União, Estados, Distrito Federal e Municípios;
 III - as pessoas jurídicas devedoras de repasses de créditos externos concedidos por
 instituições sediadas no País; e
-IV - as entidades sem fins lucrativos mantidas por contribuição de não residentes.
 
+IV - as entidades sem fins lucrativos mantidas por contribuição de não residentes.
 Art. 5º Os responsáveis pela prestação de informações devem manter, pelo prazo de
 cinco anos contados a partir da data-base da declaração, a documentação comprobatória das
 informações prestadas para apresentação ao Banco Central do Brasil, quando solicitada.
@@ -67,6 +68,8 @@ Art. 8º Esta Circular entra em vigor na data de sua publicação.
 Altamir Lopes
 Diretor de Administração
 Diretor de Política Econômica, substituto
-Este texto não substitui o publicado no DOU de 1º/11/2011, Seção 1, p. 41, e no Sisbacen.
+Este texto não substitui o publicado no DOU de 20/9/2011, Seção 1, p. 22, e no Sisbacen.
 
 Circular nº 3.559, de 19 de setembro de 2011.
+
+2

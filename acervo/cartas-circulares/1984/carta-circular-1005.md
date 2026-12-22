@@ -12,14 +12,14 @@ atualizacoes: ["Circular BCB nº 906/1984 - Revogação total, a partir de 1º/3
 normas_vinculadas: ["CIRCULAR 906/1984", "CIRCULAR 850/1984", "CIRCULAR 816/1983", "CIRCULAR 349/1977", "RESOLUÇÃO 898/1984", "RESOLUÇÃO 890/1983", "RESOLUÇÃO 851/1983", "RESOLUÇÃO 351/1975"]
 referencias: ["Resoluções CMN ns. 890/1984 e 898/1984.", "Circular BCB nº 850/1984.", "Cita Resoluções CMN ns. 351/1975 e 851/1983.", "Cita Circulares BCB ns. 349/1977 e 816/1983."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1005"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1005_v2_l.pdf"
-sha256_arquivo: 08314fa89b727450c481be0acfbc2ad3b83bf6a514c3ac8648bd6ce6daaa1393
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38771/C_Circ_1005_v2_L.pdf"
+sha256_arquivo: f214e29411a6bc2d2d489d5963bd7973184d5c8cfe092c1d8c3977f15600d69e
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.005
 
 CARTA-CIRCULAR Nº 1005
-Documento normativo revogado pela Circular 906, de 21/12/1984.
+Documento normativo revogado, a partir de 1º/3/1985, pela Circular nº 906, de 21/12/1984.
 Aos Estabelecimentos Bancários
 Comunicamos que, tendo em vista as disposições da Resolução nº 898, e da
 Circular nº 850, de desta data, ficam criados o subtítulo “73-7 – Banco Central – Operações sob

@@ -13,13 +13,14 @@ atualizacoes: ["Circular BCB nº 3.630/2013 - Revogação: art. 5º.", "Circular
 normas_vinculadas: ["CARTA CIRCULAR 3648/2014", "CARTA CIRCULAR 3471/2010", "CARTA CIRCULAR 3441/2010", "CARTA CIRCULAR 3415/2009", "CARTA CIRCULAR 3368/2008", "CIRCULAR 3764/2015", "CIRCULAR 3717/2014", "CIRCULAR 3630/2013", "CIRCULAR 3097/2002", "CIRCULAR 2990/2000", "CIRCULAR 2984/2000", "RESOLUÇÃO 2723/2000"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso XII, e 37.", "Cita Resolução CMN  nº 2.723/2000.", "Altera Circular BCB nº 2.984/2000 - Dá nova redação ao art. 2º, produzindo efeitos a partir da data-base de 31/1/2009.", "Altera Circular BCB nº 2.990/2000 - Dá nova redação ao art. 3º,  produzindo efeitos a partir da data-base de 31/1/2009.", "Revoga, a partir de 31/1/2009, a Circular BCB nº 3.097/2002."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3402"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2008/pdf/circ_3402_v3_l.pdf"
-sha256_arquivo: 7dfdc0542694012fb5a122e18f82a25db389ea539bbd24202afaf6c246be1a36
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47844/Circ_3402_v4_L.pdf"
+sha256_arquivo: da5ac088270cd95da17b2e95a522ca8e2c1cc91622067930a14d5c4a60a584de
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.402
 
 CIRCULAR Nº 3.402
+Documento normativo revogado pela Circular nº 3.764, de 26/8/2015.
 Dispõe sobre a remessa de demonstrações
 financeiras ao Banco Central do Brasil.
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 26 de
@@ -42,7 +43,7 @@ total devem ser apurados na data-base de 30 de setembro do ano anterior.
 Art. 2º As demonstrações financeiras para datas diversas das datas-base
 estabelecida no anexo 2 desta circular devem ser remetidas sempre que solicitadas pelo
 Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação (Desig).
-Art. 3º (Revogado pela Circular nº 3.717, de 11/9/2014.)
+Art. 3º (Revogado, a partir de 1º/4/2015, pela Circular nº 3.717, de 11/9/2014.)
 Art. 4º Fica alterado o art. 2º da Circular nº 2.984, de 15 de junho de 2000, que
 passa a vigorar com a seguinte redação:
 "Art. 2º O Conef deve ser remetido trimestralmente, com o código
@@ -50,8 +51,8 @@ passa a vigorar com a seguinte redação:
 Parágrafo único. A remessa do Conef somente deve ser realizada pelas
 instituições financeiras e pelas demais instituições autorizadas a funcionar
 pelo Banco Central do Brasil que detiverem participações em empresas nãofinanceiras, nos termos da Resolução nº 2.723, de 2000. (NR)"
-Art. 5º (Revogado pela Circular nº 3.630, de 19/2/2013.)
 
+Art. 5º (Revogado pela Circular nº 3.630, de 19/2/2013.)
 Art. 6º Fica o Desig autorizado a atualizar as tabelas referidas no art. 1º, quando da
 criação de novos documentos ou da introdução de novas modalidades de instituição autorizada a
 funcionar pelo Banco Central do Brasil.

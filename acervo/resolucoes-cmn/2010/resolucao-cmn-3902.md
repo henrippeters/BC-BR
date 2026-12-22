@@ -13,13 +13,15 @@ atualizacoes: ["Resolução CMN nº 4.999/2022 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4999/2022"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, incisos VI, e 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Lei nº 10.186/2001, art. 5º.", "Cita MCR 6-2 e 6-4."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3902"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3902_v1_o.pdf"
-sha256_arquivo: 7f1c4ea4131fbcf51ac3378480e31d9f5c230c71e8e97ac8f4a1df3a982a51ab
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49542/Res_3902_v2_L.pdf"
+sha256_arquivo: 323628f61461e8778d377a30128d883888f69341d70d24e76e1a0b2ce0288099
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.902
 
 RESOLUÇÃO Nº 3902
+Documento normativo revogado, a partir de 2/5/2022, pela Resolução CMN nº 4.999, de
+24/3/2022.
 Autoriza a renegociação de dívidas de crédito
 rural de custeio de maçã da safra 2009/2010.
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
@@ -30,15 +32,15 @@ de fevereiro de 2001,
 RESOLVEU:
 Art. 1º Fica autorizado, a critério da instituição financeira e mediante solicitação
 do mutuário até 15 de outubro de 2010, a reprogramação dos pagamentos das parcelas vencidas e
-vincendas em 2010 de operações de crédito rural de custeio de maçã da safra 2009/2010,
+vincendas em 2010 de operações de crédito rural de custeio de maçã da safra 2009/2 010,
 contratadas com recursos obrigatórios de que trata o Manual de Crédito Rural – MCR 6-2 ou
 equalizados da poupança rural ao abrigo do MCR 6-4 ou ao amparo do Programa Nacional de
-Apoio ao Médio Produtor Rural (Pronamp), para reembolso em até três parcelas, com
+Apoio ao Médio Produtor Rural (Pronamp), para reembolso em até três parce las, com
 vencimento nos meses de outubro, novembro e dezembro de 2010.
 Art. 2º Esta resolução entra em vigor na data de sua publicação.
 Brasília, 30 de setembro de 2010.
 
-Antonio Augusto Matos do Vale
+Antonio Gustavo Matos do Vale
 Presidente, substituto
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

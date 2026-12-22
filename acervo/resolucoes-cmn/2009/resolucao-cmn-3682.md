@@ -12,20 +12,22 @@ atualizacoes: ["Resolução CMN nº 3.856/2010 - Revogação: arts. 1º e 3º.",
 normas_vinculadas: ["RESOLUÇÃO CMN 4999/2022", "RESOLUÇÃO 3856/2010", "RESOLUÇÃO 3785/2009", "RESOLUÇÃO 3665/2008", "RESOLUÇÃO 3451/2007"]
 referencias: ["Lei nº 4.594/1964, arts. 4º, inciso VI, e 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Lei nº 10.186/2001, art. 6º.", "Cita Resolução CMN nº 3.451/2007, art. 3º, parágrafo único; art. 4º, \"d\".", "Cita Resolução CMN nº 3.665/2008.", "Altera Resolução CMN nº 3.451/2007 - Inclui art. 4º, inciso VII, \"e\"."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3682"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2009/pdf/res_3682_v2_l.pdf"
-sha256_arquivo: 45317bc2b55658d1112ee4502fa7ee40c8d8b78a982dec1c596f11bb4b72e24e
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47693/Res_3682_v3_L.pdf"
+sha256_arquivo: 2464e98c148e5b52656be1fcab2345ba3385ce2f04f625b398c2782ccd4f1573
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.682
 
 RESOLUÇÃO Nº 3682
+Documento normativo revogado, a partir de 2/5/2022, pela Resolução CMN nº 4.999, de
+24/3/2022.
 Dispõe sobre as operações de crédito para café
 ao amparo de recursos do Fundo de Defesa da
 Economia Cafeeira (Funcafé).
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
 de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 29 de
 janeiro de 2009, tendo em vista as disposições dos arts. 4º, inciso VI, da Lei nº 4.595, de 1964, 4º
-e 14 da Lei nº 4.829, de 5 de novembro de 1965, e 6º da Lei nº 10.186, de 12 de fevereiro de
+e 14 da Lei nº 4.829, de 5 de novembro de 1965, e 6º da Lei nº 10.186, de 12 de f evereiro de
 2001,
 RESOLVEU:
 Art. 1º Revogado. (Revogado pela Resolução 3.856, de 27/5/2010)
@@ -33,7 +35,7 @@ Art. 2º Às operações de custeio e/ou colheita de café, contratadas ao ampar
 recursos do Funcafé a partir de junho de 2007, vencidas ou vincendas entre 1º de dezembro de
 2008 e 31 de março de 2009, fica permitida:
 I - a prorrogação da data de vencimento para 31 de março de 2009;
-II - a exigência do pagamento, até a nova data de vencimento prevista no inciso
+II - a exigência do pagamento, até a nova data de vencimento prevista no inc iso
 anterior, de no mínimo vinte por cento do saldo devedor da operação atualizado;
 III - o reescalonamento do saldo devedor remanescente da operação em até quatro
 parcelas anuais, iguais e sucessivas, com vencimento da primeira em 2010, no período de

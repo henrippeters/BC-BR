@@ -13,15 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.367/2014 - Revogação total."]
 normas_vinculadas: ["RESOLUÇÃO 4367/2014", "RESOLUÇÃO 3856/2010", "CARTA CIRCULAR 3472/2010"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI e VIII; art. 9º.", "Lei nº 4.829/1965, arts. 4º, 5º e 14.", "Lei nº 8.171/1991, art. 49, § 1º.", "Lei nº 10.186/2001, art. 6º.", "Altera Resolução CMN nº 3.856/2010: Altera: art. 5º, III e X; art. 5º, §§ 1º e 2º; art. 6º, II e III. Inclui: art. 6º, §§ 1º a 4º.", "Altera MCR 4-1, itens 9, 16 e 20; 4-5, itens 5, 8, 9 e 11."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3901"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3901_v2_l.pdf"
-sha256_arquivo: 3a801477030b937a4450bb42666afb79573abfd550c80ad15cfba9b1b91df45a
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49543/Res_3901_v2_L.pdf"
+sha256_arquivo: e62d3d098a611a230bbf526c782ec6848f4ca82c3530a5eb7f08db8d282f623c
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.901
 
 RESOLUÇÃO Nº 3.901
 Documento normativo revogado pela Resolução nº 4.367, de 11/9/2014.
-
 Ajusta as normas das linhas de crédito
 destinadas aos financiamentos para Aquisição
 de Café (FAC) ao amparo de recursos do
@@ -55,6 +54,7 @@ Federação (UF) da origem do produto;
 b) se a compra for realizada de cooperativa de produtores rurais: relação que
 indique, para cada cooperado que vendeu para a cooperativa o produto
 objeto do financiamento, o número de inscrição no CPF ou CNPJ, a
+
 Resolução nº 3.901, de 30 de setembro de 2010
 
 1
@@ -86,7 +86,7 @@ cinquenta mil reais) por cooperado, observado o disposto no § 2º;
 III - 50% (cinquenta por cento) da capacidade anual de beneficiamento ou
 industrialização no caso de créditos de FAC ou EGF, para indústrias e
 beneficiadores, respeitados os limites de R$30.000.000,00 (trinta milhões de
-reais) por beneficiário, observado o disposto no MCR 3-4-3, e de
+reais) por beneficiário, observado o disposto no MCR 3 -4-3, e de
 R$750.000,00 (setecentos e cinquenta mil reais) por produtor rural,
 respeitado o disposto no § 2º.
 § 1º Para fins de obtenção do crédito pelos beneficiários de que tratam os
@@ -128,7 +128,7 @@ b) limite de crédito: 50% (cinquenta por cento) da capacidade anual da
 unidade de beneficiamento ou industrialização, observado que, no caso das
 unidades de beneficiamento ou industrialização não vinculadas a
 cooperativa de produtores rurais, o valor dos créditos fica limitado a
-R$30.000.000,00 (trinta milhões de reais), respeitado o disposto no MCR 34-3 e o limite por produtor rural e produto constante no item 9 desta Seção,
+R$30.000.000,00 (trinta milhões de reais), respeitado o disposto no MCR 3 4-3 e o limite por produtor rural e produto constante no item 9 desta Seção,
 observado ainda que:
 I - para fins de obtenção do crédito pelos beneficiários de que trata este
 item, o limite por produtor rural e produto, constante no item 9 desta seção,
@@ -212,7 +212,7 @@ da capacidade anual da unidade de beneficiamento ou industrialização,
 observado o disposto na alínea "f", sendo que:
 I - para unidades de beneficiamento ou industrialização não vinculadas a
 cooperativa de produtores rurais, o valor dos créditos fica limitado a
-R$30.000.000,00 (trinta milhões de reais), observado o disposto no MCR 34-3 e o limite por produtor rural e produto constante nas alíneas "a", "b" e
+R$30.000.000,00 (trinta milhões de reais), observado o disposto no MCR 3 4-3 e o limite por produtor rural e produto constante nas alíneas "a", "b" e
 "c" deste item;
 II - nas aquisições efetuadas de produtores rurais devem ser observados, no
 mínimo, os valores de referência estabelecidos no item 4 e os limites
@@ -286,7 +286,7 @@ informações de que trata a alínea "d", na forma acordada por ambos." (NR)
 Art. 4° Esta resolução entra em vigor na data de sua publicação.
 Brasília, 30 de setembro de 2010.
 
-Antonio Augusto Matos do Vale
+Antonio Gustavo Matos do Vale
 Presidente, substituto
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

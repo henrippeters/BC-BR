@@ -13,13 +13,14 @@ atualizacoes: ["Resolução BCB nº 14/2020 - Revogação total, a partir de 1º
 normas_vinculadas: ["RESOLUÇÃO BCB 14/2020", "RESOLUÇÃO 4172/2012"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Resolução CMN nº 4.172/2012.", "Cita Lei nº 12.414/2011.", "Cita Decreto nº 7.829/2012."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3670"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3670_v1_o.pdf"
-sha256_arquivo: 9b75663b25fe848c69d8fb555b18eb7f2af0d454264420574f0064380cbe5234
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48864/Circ_3670_v2_L.pdf"
+sha256_arquivo: 570e67bdc9eaeac794927a09ee7d0b1d4f2b952f3b3bad7f19beb67cb75688fb
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.670
 
 CIRCULAR Nº 3.670, DE 2 DE OUTUBRO DE 2013
+Documento normativo revogado, a partir de 1º/10/2020, pela Resolução BCB nº 14, de 9/9/2020.
 Estabelece procedimentos relativos ao fornecimento
 de informações pelas administradoras de consórcio
 para formação do histórico das operações de que trata a Resolução nº 4.172, de 20 de dezembro de 2012.

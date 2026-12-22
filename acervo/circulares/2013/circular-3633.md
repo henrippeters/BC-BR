@@ -13,27 +13,28 @@ atualizacoes: ["Resolução BCB nº 191/2022 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 191/2022", "CIRCULAR 3529/2011", "CIRCULAR 3094/2002"]
 referencias: ["Lei nº 9.069/1995, art. 66.", "Circular BCB nº 3.529/2011.", "Revoga Circular BCB nº 3.094/2002."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3633"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3633_v1_o.pdf"
-sha256_arquivo: 6fa688eacb6914f22d3e9fb63dae42e2a2392bed3c8aa0de6d4854416f83be9c
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49012/Circ_3633_v2_L.pdf"
+sha256_arquivo: 68400f6fc0423a746318a15f35b416042717d79df36c40a7b941c2590998e487
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.633
 
 CIRCULAR Nº 3.633, DE 21 DE FEVEREIRO DE 2013
+Documento normativo revogado, a partir de 1º/7/2022, pela Resolução BCB nº 191, de
+23/2/2022.
 Define as regras da cobrança de custo financeiro
 sobre deficiência no cumprimento de exigibilidade
 de recolhimento compulsório, encaixe obrigatório ou
 direcionamento obrigatório.
-A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 14 de
+A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 1 4 de
 fevereiro de 2013, com base no art. 66 da Lei nº 9.069, de 29 de junho de 1995, tendo em vista o
 disposto na Circular nº 3.529, de 29 de março de 2011,
-RESOLVE:
-Art. 1º O custo financeiro sobre deficiência na posição diária dos recolhimentos
+RESOLV E:
+Art. 1º O custo financeiro sobre deficiência na posição diária dos recolhimento s
 compulsórios, do encaixe obrigatório e dos direcionamentos obrigatórios (Cvt) é devido no dia
 útil seguinte à data em que verificada a deficiência e calculado com a utilização da seguinte
 fórmula:
-1/252...............1/252
-Cvt ={[(1+ s)...............(1+ r).............]-1}x dvt, onde:
+Cvt ={[(1+s)1/252(1+ r)1/252]-1}x dvt, onde:
 Cvt = custo financeiro sobre deficiência na posição diária verificada no dia "t",
 expresso com duas casas decimais, com arredondamento matemático;
 s = Taxa Selic da data da deficiência ("t"), expressa de forma unitária, com quatro
@@ -41,11 +42,12 @@ casas decimais;
 r = acréscimo à Taxa Selic, correspondendo a 4% (quatro por cento) ao ano, expresso
 com quatro casas decimais;
 
-dvt = deficiência na posição diária do recolhimento compulsório, do encaixe
+dvt = deficiência na posição diária do recolhimento compulsório , do encaixe
 obrigatório ou do direcionamento obrigatório no dia "t", onde dvt = p x E - St, para todo St < p x
 E, sendo:
 St = posição do dia "t" ou saldo de encerramento da respectiva conta de
 recolhimento no dia útil "t";
+
 p = percentual mínimo diário exigido do recolhimento compulsório, do encaixe
 obrigatório ou do direcionamento obrigatório, expresso sob a forma unitária;
 E = exigibilidade apurada para o respectivo período de movimentação.
@@ -54,22 +56,30 @@ recolhimento compulsório sobre recursos à vista (Cvp) é devido no dia útil s
 encerramento do respectivo período de movimentação e calculado com a utilização da seguinte
 fórmula:
 
-n/252...............n/252
-Cvp ={[(1+ s)...............(1+ r).............]-1}x Dvp, onde:
+Circular nº 3.633, de 21 de fevereiro de 2013
+
+Página 1 de 3
+
+Cvp ={[(1+s)n/252(1+r)n/252]-1}x Dvp, onde:
 Cvp = custo financeiro sobre deficiência na média das posições diárias, expresso
 com duas casas decimais, com arredondamento matemático;
-s = Taxa Selic do último dia útil do período de movimentação, expressa de forma
+s = Taxa Selic do último dia útil do período de movimentação, expressa de f orma
 unitária, com quatro casas decimais;
 r = acréscimo à Taxa Selic, correspondendo a 4% (quatro por cento) ao ano, expresso
 com quatro casas decimais;
 
 n = número de dias úteis do respectivo período de movimentação;
 Dvp = deficiência na média das posições diárias, sendo:
-n……..n......................................... n
-[(Z St)+(Z dvt)]............................... (Z St)
-t = 1....t = 1 ....................................t = 1
-Dvp=E - ---------------------, para todo E> -------------, onde:
-.n.............................................. n
+n
+n
+n
+[(Z St)+(Z dvt)]
+(Z St)
+t=1 t=1
+t=1
+Dvp=E - ---------------------, para todo E > -------------, onde:
+n
+n
 St = posição do dia útil ("t") do respectivo período de movimentação;
 E = exigibilidade apurada para o respectivo período de movimentação;
 dvt = deficiência na posição diária do recolhimento sobre recursos à vista no dia
@@ -91,10 +101,6 @@ Art. 6º A devolução de custo previsto nesta Circular, em decorrência de
 pagamento indevido, será feita com atualização do valor, desde a data do pagamento até a data
 de devolução, com base na Taxa Selic.
 
-Circular nº 3.633, de 21 de fevereiro de 2013
-
-Página 2 de 3
-
 Art. 7º Toda a movimentação relativa à cobrança ou à devolução dos custos
 financeiros de que trata esta Circular será efetuada por meio do Sistema de Lançamentos do
 Banco Central (SLB).
@@ -109,7 +115,3 @@ Art. 9º Fica revogada a Circular nº 3.094, de 1º de março de 2002.
 Altamir Lopes
 Diretor de Política Monetária, substituto
 Este texto não substitui o publicado no DOU de 25/2/2013, Seção 1, p. 28, e no Sisbacen.
-
-Circular nº 3.633, de 21 de fevereiro de 2013
-
-Página 3 de 3

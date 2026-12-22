@@ -13,13 +13,15 @@ atualizacoes: ["Carta Circular BCB nº 3.710/2015 - Alteração: parágrafo 66."
 normas_vinculadas: ["CARTA CIRCULAR 3914/2018", "CARTA CIRCULAR 3785/2016", "CARTA CIRCULAR 3753/2016", "CARTA CIRCULAR 3710/2015", "CARTA CIRCULAR 3497/2011", "CARTA CIRCULAR 3440/2010", "CARTA CIRCULAR 3250/2006", "CARTA CIRCULAR 3227/2006", "RESOLUÇÃO 4410/2015", "RESOLUÇÃO 3932/2010", "RESOLUÇÃO 3841/2010", "RESOLUÇÃO 3347/2006", "RESOLUÇÃO 2623/1999", "RESOLUÇÃO 2458/1997", "CARTA CIRCULAR 3939/2019", "INSTRUÇÃO NORMATIVA BCB 4/2020", "INSTRUÇÃO NORMATIVA BCB 455/2024", "INSTRUÇÃO NORMATIVA BCB 692/2025"]
 referencias: ["Resolução CMN nº 3.932/2010.", "Cita Lei nº 10.150/2000, art. 10.", "Cita Lei nº 11.922/2009.", "Cita Resolução CMN nº 2.458/1997.", "Cita Resolução CMN nº 2.623/1999, art. 2º.", "Cita Resolução CMN nº 3.347/2006, Regulamento anexo, arts. 2º, incisos III e IV, e 3º, incisos III e IV.", "Cita Resolução CMN nº 3.841/2010, arts. 1º e 2º, incisos I e II.", "Cita Resolução CMN nº 4.410/2015, art. 3º.", "Revoga Cartas Circulares BCB ns. 3.227/2006, 3.250/2006, 3.440/2010."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3492"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2011/pdf/c_circ_3492_v2_l.pdf"
-sha256_arquivo: 46854e4e7b99422e25f9cdeaae598e304c94515a517effed53d2df32ca25e2b1
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49444/C_Circ_3492_v4_L.pdf"
+sha256_arquivo: 279b8c5fcb8a1df6613f59278b5908910f350d91c433ea31cd1cfdd41f2aa03c
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.492
 
 CARTA-CIRCULAR Nº 3.492
+Documento normativo revogado, a partir de 1º/2/2019, pela Carta Circular nº 3.914, de
+6/11/2018.
 Esclarece sobre procedimentos para a
 prestação de informações relativas ao
 direcionamento dos recursos captados em
@@ -33,7 +35,7 @@ remessa das informações ao Banco Central do Brasil, destinadas à verificaçã
 do referido direcionamento, deve ser efetuada por meio da mensagem "RCO0002 - IF informa
 demonstrativo", do grupo de serviços recolhimento compulsório (RCO), do Catálogo de
 Mensagens e de Arquivos da Rede do Sistema Financeiro Nacional (RSFN), observando-se, a
-partir da posição relativa ao mês de março de 2011, os procedimentos estabelecidos nesta cartacircular.
+partir da posição relativa ao mês de março de 2011, os procedimentos estabelecidos nesta carta circular.
 2.
 O valor informado no CodItem "6001 - DEPOSITOS POUPANCA/MES DE
 REFERENCIA" deve corresponder à média aritmética dos saldos diários dos depósitos de
@@ -58,12 +60,12 @@ O valor informado no CodItem "6161 - SFH EMP.QUIT.FIN.HAB- ART.2-III
 RES 3932" deve corresponder ao saldo devedor bruto dos empréstimos contratados, nas
 condições do SFH, para quitação de financiamentos habitacionais, de que trata o art. 2º, inciso
 III, do Regulamento anexo à Resolução nº 3.932, de 2010.
+
 7.
 O valor informado no CodItem "6101 - SFH FIN.PROD(EXCT.DES.) ART.2-IV
 RES 3932" deve corresponder ao saldo devedor bruto dos financiamentos para a produção de
 imóveis residenciais, de que trata o art. 2º, inciso IV, do Regulamento anexo à Resolução nº
 3.932, de 2010.
-
 8.
 O valor informado no CodItem "6102 - SFH DES.PRG.(MED.TIT.)- ART.2-V
 RES 3932" deve corresponder ao valor total dos desembolsos programados, no mês de
@@ -103,14 +105,13 @@ do SFH, de que trata o art. 2º, inciso VIII, do Regulamento anexo à Resoluçã
 13.
 O valor informado no CodItem "6122 - SFH LH EMITIDAS-ART.9- II-B RES
 3932" deve corresponder à média aritmética dos saldos credores diários, no mês de referência,
-das letras hipotecárias (LH) emitidas, garantidas ou lastreadas por operações de financiamento
-habitacional no âmbito do SFH, de que trata o art. 9º, inciso II, alínea "b", do Regulamento
-anexo à Resolução nº 3.932, de 2010.
-
 Carta-Circular nº 3.492, de 11 de março de 2011
 
 2
 
+das letras hipotecárias (LH) emitidas, garantidas ou lastreadas por operações de financiamento
+habitacional no âmbito do SFH, de que trata o art. 9º, inciso II, alínea "b", do Regulamento
+anexo à Resolução nº 3.932, de 2010.
 14.
 O valor informado no CodItem "6124 - SFH LCI -ART.2-VIII RES 3932" deve
 corresponder à média aritmética dos saldos diários, no mês de referência, das letras de crédito
@@ -156,14 +157,14 @@ O valor informado no CodItem "6115 - SFH OP.FAIXA ESPECIAL- ART.2-XII
 RES 3932" deve corresponder ao saldo devedor bruto dos financiamentos computados como de
 faixa especial durante a vigência da Resolução nº 2.458, de 18 de dezembro de 1997, de que trata
 o art. 2º, inciso XII, do Regulamento anexo à Resolução nº 3.932, de 2010.
-22.
-O valor informado no CodItem "6111 - SFH SALDO DEP.FAHBRE- ART.2-XIII
-RES 3932" deve corresponder à média aritmética dos saldos diários, no mês de referência, dos
-depósitos no Fundo de Apoio à Produção de Habitações para a População de Baixa Renda
 Carta-Circular nº 3.492, de 11 de março de 2011
 
 3
 
+22.
+O valor informado no CodItem "6111 - SFH SALDO DEP.FAHBRE- ART.2-XIII
+RES 3932" deve corresponder à média aritmética dos saldos diários, no mês de referência, dos
+depósitos no Fundo de Apoio à Produção de Habitações para a População de Baixa Renda
 (Fahbre), de que trata o art. 2º, inciso XIII, do Regulamento anexo à Resolução nº 3.932, de
 2010.
 23.
@@ -204,13 +205,13 @@ que trata o art. 2º, inciso XX, do Regulamento anexo à Resolução nº 3.932, 
 30.
 O valor informado no CodItem "6140 - SFH PROJ.INVEST.SAN - ART.2-XXI
 RES 3932" deve corresponder ao saldo devedor bruto dos financiamentos a projetos de
-investimento de concessionárias privadas do setor de saneamento, de que trata o art. 2º, inciso
-XXI, do Regulamento anexo à Resolução nº 3.932, de 2010.
 
 Carta-Circular nº 3.492, de 11 de março de 2011
 
 4
 
+investimento de concessionárias privadas do setor de saneamento, de que trata o art. 2º, inciso
+XXI, do Regulamento anexo à Resolução nº 3.932, de 2010.
 31.
 O valor informado no CodItem "6141 - SFH EST.PPP.SAN.AMB. - ART.2-XXII
 RES 3932" deve corresponder ao saldo devedor bruto dos financiamentos de estudos técnicos
@@ -255,13 +256,13 @@ Os valores de que trata o art. 1º da Resolução nº 3.841, de 25 de fevereiro 
 2010, e os valores de que trata o art. 2º, inciso I, da mesma resolução, referentes aos descontos
 concedidos pelas instituições integrantes do SBPE nas renegociações dos contratos de
 financiamento habitacional nos termos da Lei nº 11.922, de 13 de abril de 2009, de que trata o
-art. 2º, inciso XXVII, do Regulamento anexo à Resolução nº 3.932, de 2010, devem ser
-informados nos seguintes CodItens, observada a forma estabelecida nos mencionados arts. 1º e
-2º, inciso I, da Resolução nº 3.841, de 2010:
 Carta-Circular nº 3.492, de 11 de março de 2011
 
 5
 
+art. 2º, inciso XXVII, do Regulamento anexo à Resolução nº 3.932, de 2010, devem ser
+informados nos seguintes CodItens, observada a forma estabelecida nos mencionados arts. 1º e
+2º, inciso I, da Resolução nº 3.841, de 2010:
 I - no CodItem "6162 - SFH DESC. SEM FCVS-ART.2-XXVII RES 3932",
 quando decorrentes das renegociações de contratos de financiamento habitacional sem cobertura
 do FCVS; e
@@ -294,12 +295,24 @@ Os valores acumulados, até o mês de referência, dos créditos imobiliários
 mencionados no parágrafo 41 devem ser informados no CodItem "6167 - SFH
 VL.ORIG.CR.CED-ART.2-XXVIII RES 3932", levando-se em consideração a soma dos valores
 apurados na data de formalização dos contratos de cessão de créditos.
+42-A.
+O valor informado no CodItem '6176 - SFH.FIN.VLR.AVAL.ATE.1.5 MIART2-XXIX RES3932' deve corresponder ao saldo devedor bruto dos financiamentos para a
+aquisição de imóveis residenciais novos, com valor de avaliação de até R$1.500.000,00 (um
+milhão e quinhentos mil reais), contratados entre 30 de setembro de 2016 e 30 de setembro de
+2017, de que trata o art. 2º, inciso XXIX, do Regulamento anexo à Resolução nº 3.932, de 2010,
+não podendo ser informado, concomitantemente, em outro CodItem. (Incluído pela Carta
+Circular nº 3.785, de 7/10/2016.)
 43.
 O valor informado no CodItem "6700 - IMERC FIN.AQUIS.IMOV - ART.3-I
 RES 3932" deve corresponder ao saldo devedor bruto dos financiamentos para a aquisição, a
 construção, a reforma ou a ampliação de imóveis, comerciais ou residenciais, novos, usados ou
 em construção, a taxas de mercado, de que trata o art. 3º, inciso I, do Regulamento anexo à
 Resolução nº 3.932, de 2010.
+
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+6
+
 44.
 O valor informado no CodItem "6726 - IMERC EMP.QUIT.FIN.IMOB ART3-II
 RES 3932" deve corresponder ao saldo devedor bruto dos empréstimos contratados a taxas de
@@ -312,10 +325,6 @@ imóveis comerciais ou residenciais a taxas de mercado, de que trata o art. 3º,
 Regulamento anexo à Resolução nº 3.932, de 2010.
 46.
 O valor informado no CodItem "6702 - IMERC DES.PRG(MED.TIT) - ART.3IV RES 3932" deve corresponder ao valor total dos desembolsos programados, no mês de
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-6
-
 referência, para liberação até o final dos contratos de financiamento para construção ou produção
 de imóveis, a taxas de mercado, de que trata o art. 3º, inciso IV, do Regulamento anexo à
 Resolução nº 3.932, de 2010.
@@ -346,6 +355,11 @@ II - da média aritmética dos saldos diários das cédulas hipotecárias e das 
 de crédito imobiliário (CCI) representativas de operações de financiamento imobiliário
 pactuadas a taxas de mercado, de que trata o art. 3º, inciso VI, do Regulamento anexo à
 Resolução nº 3.932, de 2010, adquiridas no mês de referência.
+
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+7
+
 50.
 O valor informado no CodItem "6707 - IMERC LH-ART.3-VII RES 3932" deve
 corresponder à média aritmética dos saldos diários, no mês de referência, das letras hipotecárias
@@ -358,11 +372,6 @@ RES 3932" deve corresponder à média aritmética dos saldos credores diários, 
 referência, das letras hipotecárias (LH) emitidas, garantidas ou lastreadas operações de
 financiamento imobiliário pactuadas a taxas de mercado, de que trata o art. 9º, inciso II, alínea
 "b", do Regulamento anexo à Resolução nº 3.932, de 2010.
-
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-7
-
 52.
 O valor informado no CodItem "6722 - IMERC LCI-ART.3-VII RES 3932" deve
 corresponder à média aritmética dos saldos diários, no mês de referência, das letras de crédito
@@ -395,6 +404,11 @@ O valor informado no CodItem "6711 - IMERC COTAS FII-ART3-IX RES 3932"
 deve corresponder à média aritmética dos saldos diários, no mês de referência, das cotas de
 fundos de investimento imobiliário (FII), de que trata o art. 3º, inciso IX, do Regulamento anexo
 à Resolução nº 3.932, de 2010.
+
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+8
+
 58.
 O valor informado no CodItem "6721 - IMERC COTAS FIDC-ART3- IX RES
 3932" deve corresponder à média aritmética dos saldos diários, no mês de referência, das cotas
@@ -407,11 +421,6 @@ debêntures com garantia real vinculadas a operações de financiamento imobili�
 art. 3º, inciso X, do Regulamento anexo à Resolução nº 3.932, de 2010.
 60.
 O valor informado no CodItem "6712 - IMERC ARREND.MERCANTIL ART.3-XI RES 3932" deve corresponder ao saldo devedor bruto das operações de arrendamento
-
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-8
-
 mercantil de bens imóveis adquiridos para fins de uso próprio da entidade arrendatária, de que
 trata o art. 3º, inciso XI, do Regulamento anexo à Resolução nº 3.932, de 2010.
 61.
@@ -448,6 +457,10 @@ apurados na data de formalização dos contratos de cessão de créditos.
 Os certificados de recebíveis imobiliários (CRI) devem ser informados nos
 seguintes CodItens, considerando-se o valor da média aritmética dos respectivos saldos diários
 no mês de referência:
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+9
+
 I - os computados até 27 de maio de 2015;
 a) no caso de CRI com lastro em operações de crédito originadas pela própria
 instituição adquirente do certificado ou por outra instituição do mesmo conglomerado:
@@ -455,11 +468,6 @@ instituição adquirente do certificado ou por outra instituição do mesmo cong
 de multiplicação 1,2 (um inteiro e dois décimos), se o lastro for composto por financiamentos
 imobiliários ou por outros créditos imobiliários, observado o disposto no art. 4º, parágrafo único,
 da Resolução nº 3.932, de 2010, e no art. 3º da Resolução nº 4.410, de 28 de maio de 2015;
-
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-9
-
 2) no CodItem "6169 - SFH CRI AQUIS-ART.2-XXVIII RES 3932", sem a
 aplicação do fator de multiplicação 1,2 (um inteiro e dois décimos), se o lastro for composto
 pelos créditos de que trata o art. 1º da Resolução nº 3.932, de 2010, contratados nas condições do
@@ -492,6 +500,10 @@ RES 3932" deve corresponder ao saldo devedor bruto dos financiamentos concedidos
 aquisição de imóvel residencial novo, no período de 30 de julho de 1999 a 31 de dezembro de
 2004, nas condições do SFH, computados com fator de multiplicação 1,5 (um inteiro e cinco
 décimos), na forma do art. 10 do Regulamento anexo à Resolução nº 3.932, de 2010, não
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+10
+
 podendo ser informado, concomitantemente, no CodItem "6100 - SFH FIN.AQUIS.IMOV.RES.ART.2-I RES 3932".
 68.
 O valor informado no CodItem "6716 - IMERC FIN.BAIXO VL. MULT-ART.10
@@ -500,10 +512,6 @@ aquisição de imóvel residencial novo, no período de 30 de julho de 1999 a 31
 2004, a taxas de mercado, computados com fator de multiplicação 1,5 (um inteiro e cinco
 décimos), na forma do art. 10 do Regulamento anexo à Resolução nº 3.932, de 2010, não
 podendo ser informado, concomitantemente, no CodItem "6700 - IMERC FIN.AQUIS.IMOVART.3-I RES 3932".
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-10
-
 69.
 O valor informado no CodItem "6143 - SFH FIN.AQUIS. C/MULT.- ART.11
 RES 3932" deve corresponder à soma do saldo devedor bruto, computado com o fator de
@@ -538,6 +546,11 @@ O valor informado no CodItem "6142 - SFH VL.FIN.AQUIS.ORIG.- ART.11
 RES 3932" deve corresponder ao valor informado no CodItem "6143 - SFH FIN.AQUIS.
 C/MULT.-ART.11 RES 3932", deduzido do adicional resultante da aplicação do fator de
 multiplicação de que trata o art. 11 do Regulamento anexo à Resolução nº 3.932, de 2010.
+
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+11
+
 74.
 O valor informado no CodItem "6147 - SFH VL.FIN.PROD.ORIG.- ART.11 RES
 3932" deve corresponder ao valor informado no CodItem "6148 - SFH FIN.PROD.C/MULT.ART.11 RES 3932", deduzido do adicional resultante da aplicação do fator de multiplicação de
@@ -548,11 +561,6 @@ RES 3932" deve corresponder ao valor informado no CodItem "6172 - SFH
 FIN.CONST.C/MULT.-ART.11 RES 3932", deduzido do adicional resultante da aplicação do
 fator de multiplicação de que trata o art. 11 do Regulamento anexo à Resolução nº 3.932, de
 2010.
-
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-11
-
 76.
 Os fatores de multiplicação a que se referem os parágrafos 67, 68, 69, 71 e 72
 devem ser aplicados ao saldo devedor bruto dos mencionados financiamentos, inclusive aos
@@ -588,6 +596,11 @@ informados no CodItem "6148 - SFH FIN.PROD.C/MULT.-ART.11 RES 3932"
 82.
 O valor informado no CodItem "6150 - SFH QTD.IMOV.PROD.- ART.11 RES
 3932" deve corresponder à quantidade de unidades residenciais dos empreendimentos cujos
+
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+12
+
 respectivos financiamentos para produção estão informados no CodItem "6148 - SFH
 FIN.PROD.C/MULT.-ART.11 RES 3932".
 83.
@@ -599,11 +612,6 @@ CodItem "6171 - SFH VL.FIN.CONST.ORIG.-ART.11 RES 3932".
 84.
 O valor informado no CodItem "6175 - SFH VL.AVAL.ORIG.CONST. ART.11
 RES 3932" deve corresponder à soma dos valores Vi, a que se refere o art. 11 do Regulamento
-
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-12
-
 anexo à Resolução nº 3.932, de 2010, cujos respectivos financiamentos para construção estão
 informados no CodItem "6172 - SFH FIN.CONST.C/MULT.-ART.11 RES 3932".
 85.
@@ -647,6 +655,10 @@ O valor informado no CodItem "6703 – IMERC FIN.IM.PRO(MED.TIT)ART3III
 RES3347" deve corresponder ao montante, no mês de referência, dos financiamentos a serem
 concedidos aos adquirentes de unidades habitacionais ou comerciais em fase de produção, sob
 condições livremente pactuadas entre as partes, na forma prevista no art. 3º, inciso III, do
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+13
+
 Regulamento anexo à Resolução nº 3.347, de 2006, cujas promessas foram formalizadas até 28
 de fevereiro de 2011, observado o disposto no art. 4º, parágrafo único, da Resolução nº 3.932, de
 2010.
@@ -664,10 +676,6 @@ unidades habitacionais e para a aquisição, a construção, a reforma, ou a amp
 residenciais novos, usados ou em construção, a taxas de mercado, na forma prevista no art. 3º,
 inciso IV, do Regulamento anexo à Resolução nº 3.347, de 2006, observado o disposto no art. 4º,
 parágrafo único, da Resolução nº 3.932, de 2010.
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-13
-
 92.
 O valor informado no CodItem "6156 - SFH FIN. TAXAS PREFIXADAS-RES
 3409/06" deve corresponder ao saldo devedor bruto das operações computadas para atendimento
@@ -703,6 +711,10 @@ O valor informado no CodItem "6005 - SFH - PERC MEDIA MENSAL 12
 MESES ANTER." deve corresponder à média aritmética dos percentuais de aplicação efetiva, no
 âmbito do SFH, verificados nos doze meses anteriores ao mês de referência, calculados em
 relação às respectivas bases de cálculo.
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+14
+
 99.
 O percentual de aplicação efetiva em cada um dos doze meses anteriores ao mês
 de referência, de cuja média aritmética trata o parágrafo 98, corresponde à razão entre as
@@ -714,11 +726,6 @@ regulamento anexo. 100. O valor informado no CodItem "6006 - TOTAL - PERC MEDIA
 MENSAL 12 MESES ANTER." deve corresponder à média aritmética dos percentuais de
 aplicação efetiva em financiamentos imobiliários, verificados nos doze meses anteriores ao mês
 de referência, calculados em relação às respectivas bases de cálculo.
-
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-14
-
 101.
 O percentual de aplicação efetiva em cada um dos doze meses anteriores ao mês
 de referência, de cuja média aritmética trata o parágrafo 100, corresponde à razão entre as
@@ -755,6 +762,11 @@ A soma dos valores informados nos CodItens a que se referem os parágrafos 30,
 A soma dos valores informados nos CodItens a que se referem os parágrafos 34 e
 35 não pode exceder 5% (cinco por cento) do valor apurado na forma do art. 1º, § 1º, do
 Regulamento anexo à Resolução nº 3.932, de 2010.
+
+Carta-Circular nº 3.492, de 11 de março de 2011
+
+15
+
 108.
 O acréscimo decorrente da eventual aplicação do fator de multiplicação a que se
 refere o parágrafo 66, inciso II, está limitado a 5% (cinco por cento) do limite previsto no art. 1º,
@@ -767,10 +779,11 @@ Regulamento anexo à Resolução nº 3.932, de 2010.
 A soma dos valores informados nos CodItens a que se referem os parágrafos 89 e
 91 não pode exceder 3% (três por cento) do valor apurado na forma do art. 1º, § 1º, do
 Regulamento anexo à Resolução nº 3.932, de 2010.
-Carta-Circular nº 3.492, de 11 de março de 2011
-
-15
-
+110-A.
+O valor informado no CodItem a que se refere o parágrafo 42-A não pode exceder
+12,5% (doze inteiros e cinco décimos por cento) do limite previsto no art. 1º, inciso I, alínea 'a',
+do Regulamento anexo à Resolução nº 3.932, de 2010. (Incluído pela Carta Circular nº 3.785, de
+7/10/2016.)
 111.
 Ficam revogadas as Cartas-Circulares nºs 3.227, de 13 de fevereiro de 2006,
 3.250, de 27 de novembro de 2006, e 3.440, de 8 de abril de 2010.

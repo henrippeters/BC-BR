@@ -7,52 +7,50 @@ data: 2016-12-21
 ementa: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF)."
 revogada: true
 responsavel: "SECRE"
-versao_texto: "extração oficial conferida em 2026-12-02"
+versao_texto: "PDF do portal do BCB"
 publicacao: "Publicada no DOU de 23/12/2016, Seção 1, p. 110."
 atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 1º/5/2021."]
 normas_vinculadas: ["RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI; e 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Lei nº 11.326/2006, art. 3º, § 4º.", "Decreto nº 5.996/2006, art. 5º.", "Altera MCR 10-15, Anexo I, tabela 3."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4544"
-baixado_em: 2026-11-11
-fonte_texto_conferido: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50314/Res_4544_v2_L.pdf"
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50314/Res_4544_v2_L.pdf"
+sha256_arquivo: 8a98f8c7753f89441ebcfaf409ad604790346142ab6ebcd53aae5ffa762fb6c3
+baixado_em: 2026-12-22
 ---
 # Resolução N° 4.544
 
- 
-RESOLUÇÃO Nº 4.544, DE 21 DE DEZEMBRO DE 2016 
-Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021. 
-Ajusta as normas do Programa Nacional de 
-Fortalecimento da Agricultura Familiar (Pronaf) e 
-do Programa de Garantia de Preços para a 
-Agricultura Familiar (PGPAF). 
-O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro 
-de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 21 de 
-dezembro de 2016, tendo em vista as disposições do art. 4º, inciso VI, da Lei nº 4.595, de 1964, 
-dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, do § 4º do art. 3º da Lei nº 11.326, 
-de 24 de julho de 2006, e do art. 5º do Decreto nº 5.996, de 20 de dezembro de 2006, 
-R E S O L V E U : 
-Art. 1º  Ficam aprovados os preços garantidores constantes da tabela 3 “Preços 
-garantidores que incidirão sobre as operações de custeio e de investimento com vencimento de 
-10/1/2017 até 9/1/2018, a ser incluída no “Anexo I - Tabelas de preços de garantia para produtos 
-amparados pelo PGPAF” da Seção 15 (Programa de Garantia de Preços para Agricultura 
-Familiar - PGPAF) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura 
-Familiar - Pronaf) do Manual de Crédito Rural (MCR), conforme folha anexa a esta Resolução. 
-Art. 2º  Esta Resolução entra em vigor na data de sua publicação. 
-Ilan Goldfajn 
-Presidente do Banco Central do Brasil 
-Este texto não substitui o publicado no DOU de 23/12/2016, Seção 1, p. 110, e no Sisbacen. 
+RESOLUÇÃO Nº 4.544, DE 21 DE DEZEMBRO DE 2016
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
+Ajusta as normas do Programa Nacional de
+Fortalecimento da Agricultura Familiar (Pronaf) e
+do Programa de Garantia de Preços para a
+Agricultura Familiar (PGPAF).
+O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
+de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 21 de
+dezembro de 2016, tendo em vista as disposições do art. 4º, inciso VI, da Lei nº 4.595, de 1964,
+dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, do § 4º do art. 3º da Lei nº 11.326,
+de 24 de julho de 2006, e do art. 5º do Decreto nº 5.996, de 20 de dezembro de 2006,
+RESOLVEU:
+Art. 1º Ficam aprovados os preços garantidores constantes da tabela 3 “Preços
+garantidores que incidirão sobre as operações de custeio e de investimento com vencimento de
+10/1/2017 até 9/1/2018, a ser incluída no “Anexo I - Tabelas de preços de garantia para produtos
+amparados pelo PGPAF” da Seção 15 (Programa de Garantia de Preços para Agricultura
+Familiar - PGPAF) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura
+Familiar - Pronaf) do Manual de Crédito Rural (MCR), conforme folha anexa a esta Resolução.
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
 
- 
-Resolução nº 4.544, de 21 de dezembro de 2016 
-Página 2 de 2 
-Anexo I – Tabelas de preços de garantia para produtos amparados pelo PGPAF. 
- 
-................................................................................................................................................... 
- 
+Ilan Goldfajn
+Presidente do Banco Central do Brasil
+Este texto não substitui o publicado no DOU de 23/12/2016, Seção 1, p. 110, e no Sisbacen.
+
+Anexo I – Tabelas de preços de garantia para produtos amparados pelo PGPAF.
+...................................................................................................................................................
+Tabela 3. Preços garantidores vigentes sobre as operações de custeio e de investimento com vencimento de 10/1/2017 até
+9/1/2018.
+Preço Garantidor
 Produtos
 Regiões e Estados
 Unidade
-Preço Garantidor 
 (R$)
 Abacaxi
 Brasil
@@ -69,11 +67,14 @@ sc (25kg)
 Sul (exceto PR)
 sc (50 kg)
 34,97
+Arroz em casca natural
 Sudeste, Centro-Oeste, Nordeste, Norte e PR
 sc (60 kg)
 41,97
 Brasil (exceto SC e MT)
 11,39
+Banana
+cx (20 kg)
 SC e MT
 6,68
 Batata
@@ -134,6 +135,8 @@ kg
 1,14
 Sul, Sudeste e Centro-Oeste (exceto MT)
 19,21
+Milho
+sc (60 kg)
 MT e RO
 16,50
 Pimenta do Reino
@@ -142,6 +145,8 @@ kg
 3,05
 Centro-Oeste, Sudeste e Sul
 187,40
+Raiz de Mandioca
+t
 Norte e Nordeste
 207,00
 Soja
@@ -150,6 +155,8 @@ sc (60 kg)
 30,17
 Sul, Sudeste e Centro-Oeste (exceto MT)
 16,62
+Sorgo
+sc (60 kg)
 MT e RO
 12,13
 Tangerina
@@ -164,16 +171,7 @@ Uva
 Sul, Sudeste e Nordeste
 kg
 0,92
-Raiz de Mandioca
-t
-Sorgo
-sc (60 kg)
-Tabela 3. Preços garantidores vigentes sobre as operações de custeio e de investimento com  vencimento de 10/1/2017 até 
-9/1/2018.
-Arroz em casca natural
-Banana
-cx (20 kg)
-Milho
-sc (60 kg)
- 
 
+Resolução nº 4.544, de 21 de dezembro de 2016
+
+Página 2 de 2

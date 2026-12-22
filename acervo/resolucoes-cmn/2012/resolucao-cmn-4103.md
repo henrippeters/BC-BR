@@ -13,13 +13,14 @@ atualizacoes: ["Resolução BCB nº 277/2022 - Revogação total."]
 normas_vinculadas: ["RESOLUÇÃO BCB 277/2022", "RESOLUÇÃO 2524/1998"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Lei nº 9.069/1995, art. 65, §2º.", "Altera Resolução CMN nº 2.524/1998 - Inclui art. 7º-A."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4103"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2012/pdf/res_4103_v1_o.pdf"
-sha256_arquivo: 6ac2a63294a4f7e44d536995cb1a48ec43bdd509a627b0ee8fd1e813d4651353
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49151/Res_4103_v2_L.pdf"
+sha256_arquivo: 1dc898732cd89025eb5966b14ed1deeabe865066d584b1be4de137bfbe9a9622
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.103
 
 RESOLUÇÃO Nº 4.103, DE 28 DE JUNHO DE 2012
+Documento normativo revogado pela Resolução BCB nº 277, de 31/12/2022.
 Altera a Resolução nº 2.524, de 30 de julho de 1998,
 que estabelece normas para declaração de porte e de
 transporte de moeda nacional e estrangeira.

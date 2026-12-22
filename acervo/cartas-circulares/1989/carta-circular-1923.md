@@ -11,13 +11,15 @@ atualizacoes: ["Resolução BCB nº 314/2023 - Revogação total, a partir de 2/
 normas_vinculadas: ["RESOLUÇÃO BCB 314/2023", "CARTA CIRCULAR 1989/1989", "CIRCULAR 1451/1989"]
 referencias: ["Cita Circular BCB nº 1.451/1989."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1923"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1989/pdf/c_circ_1923_v1_o.pdf"
-sha256_arquivo: cc12a66c5957c98e63fc88c74765a655e663dd40a6d9c527dac2e063ac3dbbc9
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/39684/C_Circ_1923_v2_L.pdf"
+sha256_arquivo: 1fb112d20116030a86b35aa26ce852a6418f039327efbf966008b49c73cd8255
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.923
 
 CARTA–CIRCULAR Nº 1.923
+Documento normativo revogado, a partir de 2/10/2023, pela Resolução BCB nº 314, de
+26/4/2023.
 Aos
 Bancos Comerciais
 Esclarecemos que, tendo em vista a faculdade estabelecida na Circular nº 1.451,

@@ -8,12 +8,13 @@ ementa: "Altera a Resolução BCB nº 146, de 28 de setembro de 2021, que dispõ
 revogada: false
 responsavel: "DINOR"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "1"
+versao_normativo: "2"
 publicacao: "Publicada no DOU de 29/06/2026, Seção 1, p. 199."
-normas_vinculadas: ["RESOLUÇÃO BCB 146/2021", "RESOLUÇÃO BCB 92/2021", "RESOLUÇÃO CMN 4911/2021"]
-referencias: ["Lei nº 4.595/1964, art. 9º.", "Lei nº 4.728/1965, art. 9º-A, incisos I e II.", "Lei nº 11.795/2008, arts. 6º e 7º, inciso III.", "Lei nº 12.865/2013, arts. 9º, inciso II, e 15.", "Lei nº 14.478/2022, arts. 4º e 6º.", "Decreto nº 11.563/2023, arts. 1º e 2º.", "Resolução CMN nº 4.911/2021, art. 12.", "Resolução BCB nº 92/2021.", "Altera Resolução BCB nº 146/2021 - Dá nova redação: art. 16, § 3º. Revoga: art. 16, inciso II, “c”, “d”, “f”, “i” e “l”.", "Altera, a partir de 1º/1/2028, Resolução BCB nº 146/2021 - Dá nova redação: arts. 2º, caput e § 1º; 2º-A, caput e § 1º, inciso II; e 4º, caput. Inclui: arts. 4º-B, 5º-A, 5º-B e 12-B. Revoga: art. 15, inciso II, “a”."]
+atualizacoes: ["Resolução BCB nº 611/2026 - Alteração a partir da data da publicação."]
+normas_vinculadas: ["RESOLUÇÃO BCB 611/2026", "RESOLUÇÃO BCB 146/2021", "RESOLUÇÃO BCB 92/2021", "RESOLUÇÃO CMN 4911/2021"]
+referencias: ["Lei nº 4.595/1964, art. 9º.", "Lei nº 4.728/1965, art. 9º-A, incisos I e II.", "Lei nº 11.795/2008, arts. 6º e 7º, inciso III.", "Lei nº 12.865/2013, arts. 9º, inciso II, e 15.", "Lei nº 14.478/2022, arts. 4º e 6º.", "Decreto nº 11.563/2023, arts. 1º e 2º.", "Resolução CMN nº 4.911/2021, art. 12.", "Resolução BCB nº 92/2021.", "Altera Resolução BCB nº 146/2021 - Dá nova redação: art. 16, § 3º. Revoga: art. 16, inciso II, “c”, “d”, “f”, “i” e “l”.", "Altera, a partir de 1º/1/2028, Resolução BCB nº 146/2021 - Dá nova redação: arts. 2º, caput e § 1º; 2º-A, caput e § 1º, inciso II; e 4º, caput. Inclui: arts. 4º-B, 5º-A, 5º-B e 12-B."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=579"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-22
 ---
 # Resolução BCB N° 579
 
@@ -155,8 +156,11 @@ Art. 2º  Ficam revogados os
 seguintes dispositivos da Resolução BCB nº 146, de 28 de setembro de 2021,
 publicada no Diário Oficial da União de 30 de setembro de 2021:
 
-I - a alínea “a” do inciso
-II do *caput* do art. 15; e
+~~I - a alínea “a” do inciso
+II do *caput* do art. 15; e~~
+
+I - [(Revogado pela Resolução BCB nº 611,
+de 26/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=611)
 
 II - as alíneas “c”, “d”, “f”,
 “i” e “l” do inciso II do *caput* do art. 16.

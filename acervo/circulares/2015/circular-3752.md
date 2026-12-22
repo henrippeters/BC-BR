@@ -13,13 +13,14 @@ atualizacoes: ["Resolução BCB nº 278/2022 - Revogação total."]
 normas_vinculadas: ["RESOLUÇÃO BCB 278/2022", "RESOLUÇÃO 4373/2014", "RESOLUÇÃO 4198/2013", "RESOLUÇÃO 4104/2012", "RESOLUÇÃO 4033/2011", "RESOLUÇÃO 3954/2011", "RESOLUÇÃO 3854/2010", "RESOLUÇÃO 3844/2010", "RESOLUÇÃO 3568/2008", "RESOLUÇÃO 3312/2005", "RESOLUÇÃO 3222/2004", "RESOLUÇÃO 2901/2001", "RESOLUÇÃO 2248/1996", "RESOLUÇÃO 2247/1996", "CARTA CIRCULAR 2702/1996", "CARTA CIRCULAR 2285/1992", "CIRCULAR 3750/2015", "CIRCULAR 3691/2013", "CIRCULAR 3690/2013", "CIRCULAR 3689/2013", "CIRCULAR 3492/2010", "CIRCULAR 2963/2000", "CIRCULAR 2459/1994"]
 referencias: ["Lei nº 4.595/1964, arts. 9º; 10, inciso VII; e 11, inciso III.", "Lei nº 9.069/1995, art. 65, § 2º.", "Lei nº 4.131/1962.", "Lei nº 7.738/1989, art. 12.", "Medida Provisória nº 2.224/2001.", "Decretos ns. 55.762/1965, 93.872/1986.", "Resolução CMN nº 2.901/2001, art. 16, inciso III.", "Resolução CMN nº 3.222/2004, art. 1º.", "Resolução CMN nº 3.312/2005, art. 6º.", "Resolução CMN nº 3.568/2008, art. 38.", "Resolução CMN nº 3.844/2010, art. 10.", "Resolução CMN nº 3.854/2010, art. 2º, § 2º; art. 11.", "Resolução CMN nº 3.954/2011, art. 21.", "Resolução CMN nº 4.033/2011, art. 4º.", "Resoluções CMN ns. 4.104/2012 e 4.373/2014.", "Resolução CMN nº 4.198/2013, art. 2º.", "Resolução CMN nº 4.373/2014.", "Cita Lei nº 11.371/2006.", "Cita Resoluções CMN ns. 2.247/1996 e 2.248/1996.", "Altera, a partir de 30/3/2015, Circular BCB nº 3.689/2013 - Dá nova redação a: art. 18, caput; art. 18, incisos IV e V. Inclui: art. 18, inciso VI; art. 22-A; Título II, Capítulo V. Revoga: arts. 25 e 28.", "Altera, a partir de 30/3/2015, Circular BCB nº 3.690/2013 - Dá nova redação ao Anexo IX.", "Altera, a partir de 30/3/2015, Circular BCB nº 3.691/2013 - Dá nova redação ao art. 186. Revoga art. 30, §§ 1º e 3º.", "Altera, a partir de 3/11/2015, Circular BCB nº 3.750/2015 - Dá nova redação ao art. 1º.", "Revoga, a partir de 30/3/2015, Circulares BCB ns. 2.459/1994, 2.963/2000, 3.492/2010.", "Revoga, a partir de 30/3/2015, Cartas Circulares BCB ns. 2.285/1992, 2.702/1996."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3752"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2015/pdf/circ_3752_v1_o.pdf"
-sha256_arquivo: a585bf2278c7dd3c9fdad1fd487baa3c0c0991148f5c5ae7c11dc23b0dd8b3da
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48561/Circ_3752_v2_L.pdf"
+sha256_arquivo: 51699ceff20c11d74383f7c3e4ee14829aef3f72b92d11686e2ab167fb92d97a
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.752
 
 CIRCULAR Nº 3.752, DE 27 DE MARÇO DE 2015
+Documento normativo revogado pela Resolução BCB nº 278, de 31/12/2022.
 Regulamenta a Resolução nº 4.373, de 29 de
 setembro de 2014, com o objetivo de uniformizar,
 simplificar procedimentos e conferir maior clareza
@@ -38,9 +39,9 @@ de 30 de novembro de 2011, na Resolução nº 4.104, de 28 de junho de 2012, no 
 nº 4.198, de 15 de março de 2013, e no art. 9º da Resolução nº 4.373, de 29 de setembro de 2014,
 tendo em vista o disposto na Lei nº 4.131, de 3 de setembro de 1962, no art. 12 da Lei nº 7.738, de 9
 de março de 1989, na Medida Provisória nº 2.224, de 4 de setembro de 2001 , e no art. 1º da
-Resolução nº 3.222, de 29 de julho de 2004,
 
-RESOLVE:
+Resolução nº 3.222, de 29 de julho de 2004,
+RESOLV E:
 Art. 1º O art. 18 da Circular nº 3.689, de 16 de dezembro de 2013, passa a vigorar
 com a seguinte redação:
 “Art. 18. Este título trata das normas e dos procedimentos relativos ao
@@ -57,8 +58,8 @@ VI - aplicações de investidor não residente no Brasil nos mercados
 financeiro e de capitais, inclusive as realizadas por meio do mecanismo de
 Depositary Receipts (DR).” (NR)
 Art. 2º A Circular nº 3.689, de 2013, passa a vigorar acrescida do art. 22-A, com
-a seguinte redação:
 
+a seguinte redação:
 “Art. 22-A. Para os fins do registro de que trata esta Circular, sujeitam-se à
 realização de operações simultâneas de câmbio ou de transferências
 internacionais em reais, independentemente de prévia autorização do Banco
@@ -96,19 +97,24 @@ Art. 108-B. O registro do investimento de que trata este capítulo,
 observadas as disposições legais e regulamentares vigentes, deve ser
 efetuado no módulo Portfólio do RDE pelo responsável indicado nas seções
 específicas, compreendendo as aplicações, resgates, rendimentos, ganhos de
-capital, transferências e outras movimentações decorrentes dos
-investimentos de que trata este capítulo.
 
 Circular nº 3.752, de 27 de março de 2015
 
 Página 2 de 9
 
-Art. 108-C. São condições precedentes ao registro no módulo Portfólio do
+capital, transferências e outras movimentações
+investimentos de que trata este capítulo.
+
+decorrentes
+
+dos
+
+Art. 108-C. São condições precedentes ao registro no módulo Portf ólio do
 RDE:
 I - o credenciamento no Sisbacen, conforme instruções contidas na página
 do Banco Central do Brasil na internet (www.bcb.gov.br); e
 II - a prestação de informações das partes, residentes e não residentes,
-envolvidas na operação, e de seus representantes e custodiantes, quando for
+envolvidas na operação, e de seus representantes e custodiantes, quando f or
 o caso, no Cademp, mediante utilização das transações PEMP500 e
 PEMP600 do Sisbacen, conforme instruções contidas no "Cademp – Manual
 do Declarante", disponível em www.bcb.gov.br >> Câmbio e Capitais
@@ -140,12 +146,11 @@ do registro constituem requisito para qualquer movimentação de recursos
 com o exterior.
 Art. 108-J. As instituições mencionadas nos incisos I e II do art. 4° do
 Regulamento Anexo I à Resolução n° 4.373, de 2014, devem transmitir ao
-Banco Central do Brasil as informações de que trata o art. 6° daquele
-
 Circular nº 3.752, de 27 de março de 2015
 
 Página 3 de 9
 
+Banco Central do Brasil as informações de que trata o art. 6° daquele
 regulamento por meio do aplicativo STA, até o quinto dia útil do mês
 subsequente.
 Parágrafo único. As informações mencionadas no caput devem ser
@@ -173,7 +178,7 @@ Art. 108-O. A incorporação em carteira de não residente no País de
 certificado de depósito de valores mobiliários - Brazilian Depositary
 Receipts (BDR) emitidos por instituição depositária, cujo lastro seja valor
 mobiliário de propriedade do mesmo investidor não residente e depositado
-junto à instituição custodiante de programa de BDR, deve ser efetuada por
+junto à instituição custodiante de programa de BDR, deve ser efetu ada por
 meio de contratação simultânea de câmbio ou lançamentos simultâneos de
 transferência internacional de reais, utilizando-se o código de grupo 46, da
 seguinte forma:
@@ -185,12 +190,12 @@ Art. 108-P. Os investimentos registrados no módulo portfólio do RDE do
 Sisbacen, decorrentes de aplicações realizadas ao amparo das Resoluções
 ns. 2.247 e 2.248, ambas de 8 de fevereiro de 1996, devem ser transferidos,
 sem necessidade de contratação de operação simultânea de câmbio, para a
-sistemática de registro dos investimentos de que trata esta seção no prazo
 
 Circular nº 3.752, de 27 de março de 2015
 
 Página 4 de 9
 
+sistemática de registro dos investimentos de que trata esta seção no praz o
 estabelecido no parágrafo único do art. 8º do Regulamento Anexo I da
 Resolução nº 4.373, de 2014.
 Seção III
@@ -227,15 +232,16 @@ Art. 108-W. A instituição custodiante deve, mensalmente, até o quinto dia
 útil do mês subsequente, utilizando a transação PRDE510 do Sisbacen,
 prestar informações sobre a situação do portfólio no último dia útil do mês
 anterior, relativas ao patrimônio líquido do programa.
-Art. 108-X. No prazo de até cinco dias úteis da data de cada movimentação
-da conta de custódia, a instituição custodiante providenciará a atualização
-do registro de capital estrangeiro.
+
 Circular nº 3.752, de 27 de março de 2015
 
 Página 5 de 9
 
+Art. 108-X. No prazo de até cinco dias úteis da data de cada movimentação
+da conta de custódia, a instituição custodiante providenciará a atualização
+do registro de capital estrangeiro.
 Art. 108-Y. O valor do registro em outra modalidade de investimento
-decorrente das transferências de que tratam os incisos II e III do art. 7º da
+decorrente das transferências de que tratam os incisos II e III do art. 7 º da
 Resolução nº 4.373, de 2014, bem como o art. 108-M desta Circular deve ter
 como base o preço de mercado, ou na ausência deste, o valor atualizado dos
 ativos ou títulos de crédito.” (NR)
@@ -268,12 +274,11 @@ Art. 8º Ficam revogados:
 I - os arts. 25 e 28 da Circular nº 3.689, de 16 de dezembro de 2013;
 II - os §§ 1º e 3º do art. 30 da Circular nº 3.691, de 16 de dezembro de 2013; e
 III - as Circulares ns. 2.459, de 4 de agosto de 1994, 2.963, de 26 de janeiro de
-2000, e 3.492, de 24 de março de 2010; e
-
 Circular nº 3.752, de 27 de março de 2015
 
 Página 6 de 9
 
+2000, e 3.492, de 24 de março de 2010; e
 IV - as Cartas Circulares ns. 2.285, 15 de junho de 1992, e 2.702, de 28 de
 novembro de 1996.
 

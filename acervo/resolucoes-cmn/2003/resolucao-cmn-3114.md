@@ -12,13 +12,13 @@ publicacao: "Publicada no DOU de 1º/8/2003, p. 19-20. "
 normas_vinculadas: ["RESOLUÇÃO 3080/2003", "RESOLUÇÃO 2963/2002", "RESOLUÇÃO 2666/1999", "RESOLUÇÃO 2471/1998"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI, e 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Lei nº 10.437/2002, art. 12.", "Lei nº 10.696/2003, art. 20.", "Resoluções CMN ns. 2.471/1998, 2.666/1999, e 2.963/2002.", "Cita Medida Provisória nº 2.196-3/2001.", "Cita MCR 2-6-9.", "Altera Resolução CMN nº 2.963/2002 - Dá nova redação arts. 2º e 8º.", "Revoga Resolução CMN nº 3.080/2003."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3114"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2003/pdf/res_3114_v1_o.pdf"
-sha256_arquivo: 154ba725db6a84672f6add9f573d4200327fca54f6d4396f565a0cb3c3672d73
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46561/Res_3114_v1_O.pdf"
+sha256_arquivo: 9c64a2dbb7f42554aa8d5c324848067d20270cf2c819932f8152543f284ec90f
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.114
 
-RESOLUÇÃO Nº 3114
+RESOLUÇÃO Nº 3.114
 Dispõe sobre alterações nas condições
 aplicáveis às operações renegociadas ao
 amparo das Resoluções 2.471, de 1998, 2.666,
@@ -85,12 +85,14 @@ IV - aplicação dos benefícios previstos no art. 2º, inciso I, da Resolução
 2002, sobre cada parcela de juros das operações refinanciadas paga até a data do respectivo
 vencimento.
 Art. 3º Esta resolução entra em vigor na data de sua publicação.
-Art. 4º Fica revogada a Resolução 3.080, de 24 de abril de 2003.
-Brasília, 31 de julho de 2003.
-Henrique de Campos Meirelles
-Presidente
+
 Resolução nº 3114 de 31 de julho de 2003.
 
+Art. 4º Fica revogada a Resolução 3.080, de 24 de abril de 2003.
+Brasília, 31 de julho de 2003.
+
+Henrique de Campos Meirelles
+Presidente
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
 Resolução nº 3114 de 31 de julho de 2003.

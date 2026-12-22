@@ -12,13 +12,14 @@ atualizacoes: ["Resolução CMN nº 2.953/2002 - Alteração: art. 1º, caput e 
 normas_vinculadas: ["RESOLUÇÃO 4753/2019", "RESOLUÇÃO 3919/2010", "RESOLUÇÃO 3203/2004", "RESOLUÇÃO 2953/2002", "RESOLUÇÃO 2554/1998", "RESOLUÇÃO 2025/1993"]
 referencias: ["Lei nº 4.595/1964, arts. 3º, inciso V; 4º, inciso VIII; e 9º.", "Lei nº 4.728/1965.", "Cita Lei nº 8.383/1991, art. 64.", "Cita Lei nº 9.613/1998.", "Cita Resolução CMN nº 2.025/1993, arts. 1º, 3º, e 15.", "Cita Resolução CMN nº 2.554/1998."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2817"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2001/pdf/res_2817_v2_l.pdf"
-sha256_arquivo: 4f77c7528ebc23fac5cdee1f796ce852dab7944128e6a299a43d9f5a94591a2c
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47175/Res_2817_v3_L.pdf"
+sha256_arquivo: 4438b1360a0dc996e820f279eadf907692319665fe0acd22e32a10fe61fbbd1a
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 2.817
 
-RESOLUÇÃO Nº 2817
+RESOLUÇÃO Nº 2.817
+Documento normativo revogado, a partir de 1º/1/2020, pela Resolução nº 4.753, de 26/9/2019.
 Dispõe sobre a abertura e a movimentação de
 contas de depósitos exclusivamente por meio
 eletrônico, bem como acerca da utilização
@@ -32,7 +33,7 @@ Art. 1º Facultar às instituições financeiras e demais instituições autoriz
 funcionar pelo Banco Central do Brasil a abertura e movimentação de contas de depósitos
 exclusivamente por meio eletrônico, observadas as formalidades previstas na Resolução 2.025,
 de 24 de novembro de 1993, e alterações posteriores, bem como nas normas complementares
-relativas à matéria. (Redação dada pela Resolução 2.953, de 25/04/2002.)
+relativas à matéria. (Redação dada pela Resolução nº 2.953, de 25/4/2002.)
 Parágrafo 1º Para efeito do disposto nesta Resolução, consideram-se meios
 eletrônicos a Internet, os terminais de autoatendimento, o telefone e outros meios de
 comunicação à distância tornados disponíveis pela instituição para fins de relacionamento com
@@ -54,8 +55,9 @@ II - créditos relativos à liquidação de investimentos realizados por conta e
 dos titulares das contas de depósitos, efetuados pela própria instituição que as mantenham.
 Parágrafo 4º Para efeito do disposto neste artigo, a titularidade das contas de
 depósitos referidas no caput deve ser verificada:
+Resolução nº 2.817, de 22 de fevereiro de 2001
 
-Resolução nº 2817, de 22 de fevereiro de 2001
+1
 
 I - no caso de conta individual, em relação ao mesmo titular de conta individual
 ou conjunta de depósitos à vista ou de poupança;
@@ -68,7 +70,7 @@ trânsito dos recursos por meio de contas de depósitos à vista da própria ins
 Parágrafo 6º O disposto neste artigo não desonera o gerente responsável pela
 abertura da conta de depósito e o diretor designado nos termos do art. 15 da Resolução 2.025, de
 1993, da responsabilidade pelo cumprimento das disposições previstas na legislação e na
-regulamentação em vigor. (Redação dada pela Resolução 2.953, de 25/04/2002.)
+regulamentação em vigor. (Redação dada pela Resolução nº 2.953, de 25/4/2002.)
 Parágrafo 7º Às instituições nas quais abertas contas de depósitos referidas no
 caput também se aplica a responsabilidade pela observância dos procedimentos relativos à
 prevenção e ao combate às atividades relacionadas com os crimes previstos na Lei nº. 9.613, de 3
@@ -93,7 +95,9 @@ mensagens eletrônicas, cujo recebimento deverá ser objeto de confirmação, ob
 prazo máximo de 5 dias para a formulação de resposta a pedidos de esclarecimentos e a
 reclamações feitos por titulares das contas de depósitos de que trata esta Resolução;
 
-Resolução nº 2817, de 22 de fevereiro de 2001
+Resolução nº 2.817, de 22 de fevereiro de 2001
+
+2
 
 III - assumir, por sua diretoria, nos termos da Resolução nº. 2.554, de 24 de
 setembro de 1998, a responsabilidade pelos sistemas de controles que garantam o sigilo e a
@@ -125,8 +129,11 @@ Resolução, bem como tornar sem efeito a suspensão ou a restrição, quando re
 situação.
 Art. 5º Esta Resolução entra em vigor na data de sua publicação.
 Brasília, 22 de fevereiro de 2001.
-Arminio Fraga Neto
+
+Armínio Fraga Neto
 Presidente
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Resolução nº 2817, de 22 de fevereiro de 2001
+Resolução nº 2.817, de 22 de fevereiro de 2001
+
+3

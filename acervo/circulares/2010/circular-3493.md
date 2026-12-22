@@ -13,13 +13,13 @@ atualizacoes: ["Circular BCB nº 3.691/2013 - Revogação total, a partir de 3/2
 normas_vinculadas: ["CIRCULAR 3691/2013", "CIRCULAR 3280/2005", "RESOLUÇÃO 3757/2009", "RESOLUÇÃO 3568/2008", "RESOLUÇÃO 2828/2001"]
 referencias: ["Lei nº 4.131/1962, art. 23.", "Lei nº 4.595/1964, arts. 9º, 10 e 11.", "Resolução CMN nº 2.828/2001; 3.568/2008; 3.757/2009.", "Circular BCB nº 3.280/2005, art. 2º.", "Altera RMCCI 1-Índice, 1-1, 1-2, 1-3-5, 1-4-2, 1-6, 1-8-2-24, 1-9-1, 1-10-4, 1-11-2, 1-11-9, 1-12-1, 1-12-4, 1-13-1, 1-14-8, 1-14-10, 2-1, 2-3-1.", "Inclui RMCCI 1-13-3.", "Revoga RMCCI 1-9-2, 1-9-5."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3493"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2010/pdf/circ_3493_v2_l.pdf"
-sha256_arquivo: 57e4298e0b7baaa481d535b7661e7b551fe5ab4d2114c74d6183fdff2585b5a3
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49645/Circ_3493_v2_L.pdf"
+sha256_arquivo: e45175cad93d143df65d85c937ed5dc3fcf2237b3a67d081f4f19acbe1e5af19
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.493
 
-CIRCULAR N° 3.493
+CIRCULAR Nº 3.493
 Documento normativo revogado, a partir de 3/2/2014, pela Circular nº 3.691, de 16/12/2013.
 Altera o Regulamento do Mercado de Câmbio
 e Capitais Internacionais (RMCCI).
@@ -28,7 +28,7 @@ março de 2010, com base no art. 23 da Lei n° 4.131, de 3 de setembro de 1962, 
 11 da Lei n° 4.595, de 31 de dezembro de 1964, e tendo em vista o disposto na Resolução nº
 2.828, de 30 de março de 2001, na Resolução n° 3.568, de 29 de maio de 2008, na Resolução n°
 3.757, de 1º de julho de 2009, e no art. 2° da Circular 3.280, de 9 de março de 2005,
-D E C I D I U:
+DECIDIU:
 Art. 1º As disposições abaixo enumeradas do Regulamento do Mercado de
 Câmbio e Capitais Internacionais (RMCCI), divulgado pela Circular n° 3.280, de 2005, passam a
 vigorar com a redação das folhas anexas a esta Circular:
@@ -48,7 +48,7 @@ XII - capítulo 13, seção 1;
 XIII - capítulo 14, seções 8 e 10;
 B - título 2:
 I - capítulo 1;
-Circular nº 3.308, de 4 de janeiro de 2006
+Circular nº 3.493, de 24 de março de 2010
 
 1
 
@@ -60,16 +60,17 @@ Brasília, 24 de março de 2010.
 
 Carlos Hamilton Vasconcelos Araújo
 Diretor
-Este texto não substitui o publicado no DOU e no Sisbacen.
-
-Circular nº 3.308, de 4 de janeiro de 2006
-
-2
 
 Alvir Alberto Hoffmann
 Diretor
 
-1
+Este texto não substitui o publicado no DOU de 26/03/2010, Seção 1, p. 45-51, e no Sisbacen.
+
+Circular nº 3.493, de 24 de março de 2010
+
+2
+
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -157,12 +158,15 @@ Comissão de Agente - 5
 (Revogado) Circular nº 3.401/2008 - 6
 Cancelamento e Baixa de Contrato de Câmbio - 7
 (Revogado) Circular nº 3.454/2009 - 8
+Câmbio Simplificado - 9
 
 11
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-2
+3
+
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -172,7 +176,6 @@ TÍTULO
 
 Índice do Título
 
-Câmbio Simplificado - 9
 Exportações Financiadas - 10
 Importação
 Disposições Gerais - 1
@@ -232,9 +235,11 @@ Registros e Compensação Diária - 8
 
 16
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
 17
+
+4
 
 3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -341,9 +346,11 @@ CCR - Modelo de comunicação sobre "operação triangular"
 
 23
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+3
+
+4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -426,9 +433,11 @@ compromissos em moeda nacional, de qualquer natureza, firmados entre pessoas fí
 jurídicas residentes, domiciliadas ou com sede no País e pessoas físicas ou jurídicas residentes,
 domiciliadas ou com sede no exterior, mediante apresentação da documentação pertinente.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-2
+4
+
+4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -511,9 +520,17 @@ cumprimento da ordem por parte de seu correspondente no exterior.
 As operações de câmbio são formalizadas por meio de contrato de câmbio a partir dos dados
 registrados no Sisbacen, consoante o disposto na seção 2 do capítulo 3.
 
-Circular nº 3.493, de 24.3.2010
+19.
 
-3
+A taxa de câmbio é livremente pactuada entre os agentes autorizados a operar no mercado de
+câmbio ou entre estes e seus clientes, podendo as operações de câmbio ser contratadas para
+liquidação pronta ou futura e, no caso de operações interbancárias, a termo, observado que:
+
+Circular nº 3.493, de 24 de março de 2010
+
+5
+
+4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -527,18 +544,12 @@ CAPÍTULO
 
 1 - Disposições Gerais
 
-19.
-
-A taxa de câmbio é livremente pactuada entre os agentes autorizados a operar no mercado de
-câmbio ou entre estes e seus clientes, podendo as operações de câmbio ser contratadas para
-liquidação pronta ou futura e, no caso de operações interbancárias, a termo, observado que:
 a) nas operações para liquidação pronta ou futura, a taxa de câmbio deve refletir exclusivamente
 o preço da moeda negociada para a data da contratação da operação de câmbio, sendo
 facultada a pactuação de prêmio ou bonificação nas operações para liquidação futura;
 b) nas operações para liquidação a termo, a taxa de câmbio é livremente pactuada entre as
 partes e deve espelhar o preço negociado da moeda estrangeira para a data da liquidação da
 operação de câmbio.
-
 20.
 
 Sujeita-se às penalidades e demais sanções previstas na legislação e regulamentação em vigor, a
@@ -586,8 +597,20 @@ crédito em conta de depósito titulada pelo vendedor;
 c) cheque emitido pelo comprador, nominativo ao vendedor, cruzado e não endossável.
 
 25-A (Revogado) Circular nº 3.493/2010.
+26.
 
-Circular nº 3.493, de 24.3.2010
+Excetuam-se do disposto nos itens 24 e 25 as compras e as vendas de moeda estrangeira cujo
+contravalor em moeda nacional não ultrapasse R$10.000,00 (dez mil reais), por cliente, podendo
+nessa situação ser aceito o pagamento ou o recebimento dos reais por meio de qualquer
+instrumento de pagamento em uso no mercado financeiro, inclusive em espécie.
+
+27.
+
+(Revogado) Circular nº 3.390/2008.
+
+Circular nº 3.493, de 24 de março de 2010
+
+6
 
 4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -602,17 +625,6 @@ CAPÍTULO
 :
 
 1 - Disposições Gerais
-
-26.
-
-Excetuam-se do disposto nos itens 24 e 25 as compras e as vendas de moeda estrangeira cujo
-contravalor em moeda nacional não ultrapasse R$10.000,00 (dez mil reais), por cliente, podendo
-nessa situação ser aceito o pagamento ou o recebimento dos reais por meio de qualquer
-instrumento de pagamento em uso no mercado financeiro, inclusive em espécie.
-
-27.
-
-(Revogado) Circular nº 3.390/2008.
 
 28.
 
@@ -667,9 +679,11 @@ consideradas, para todos os efeitos, operações efetivas, devendo ser adotados 
 operacionais previstos na regulamentação e comprovado o recolhimento dos tributos incidentes
 nas operações.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+7
+
+4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -763,9 +777,11 @@ objetivos operacionais básicos e as ações desenvolvidas para assegurar a obse
 regulamentação cambial e prevenir e coibir os crimes tipificados na Lei n° 9.613, de 3 de
 março de 1998.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-2
+8
+
+4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -862,9 +878,11 @@ viagem.
 
 (Revogado) Circular nº 3.390/2008.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-3
+9
+
+4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -947,7 +965,9 @@ compradora e vendedora, com uso de código de natureza específico.
 
 (Revogado) Circular nº 3.390/2008.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+10
 
 4
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -972,7 +992,9 @@ a) vender o saldo em moeda estrangeira registrado no Sisbacen a instituição fi
 operar no mercado de câmbio; e
 b) solicitar ao Banco Central do Brasil a revogação de sua autorização.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+11
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1043,9 +1065,11 @@ venda referentes a obrigações previstas no art. 1° da Resolução n° 3.217, 
 As operações de câmbio interbancárias podem ser contratadas para liquidação a termo em até
 750 dias.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+12
+
+5
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1124,9 +1148,11 @@ b) o banco comprador da moeda estrangeira registra os dados da operação em tel
 transação PCAM380, aberta até as 17h (dezessete horas), devendo efetuar tal registro em até
 trinta minutos após o ajuste das condições com o banco vendedor da moeda estrangeira;
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-2
+13
+
+5
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1192,9 +1218,11 @@ e) quatro contratos de câmbio são gerados na forma do item 4 desta seção, e 
 evento de liquidação de cada contrato de câmbio é efetuado automaticamente pelo Sisbacen
 na transação PCAM383;
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-3
+14
+
+5
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1267,9 +1295,11 @@ b) as operações que tenham por finalidade a passagem de linha.
 
 Para efeitos do disposto no item anterior, consideram-se:
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-4
+15
+
+5
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1333,7 +1363,9 @@ Os dados relativos aos volumes diários nas respectivas moedas das operações e
 ponderadas estão disponíveis, na transação PCOT390, inclusive para as operações
 interbancárias a termo, para consulta pelos bancos autorizados a operar no mercado de câmbio.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+16
 
 5
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1379,9 +1411,11 @@ Pode ser impedida de atuar sob a sistemática de que trata esta seção a instit
 para a ineficiência ou dificulte o funcionamento regular da referida sistemática, sem prejuízo das
 sanções legais e regulamentares cabíveis.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+17
+
+2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1473,7 +1507,9 @@ validade dos certificados digitais envolvidos.
 
 (Revogado) Circular nº 3.493/2010.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+18
 
 2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1493,7 +1529,9 @@ CAPÍTULO
 
 (Revogado) Circular nº 3.493/2010.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+19
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1606,9 +1644,11 @@ Para uso em registro de transferência internacional em reais, de valor igual ou
 R$10.000,00 (dez mil reais), com débito de conta de instituição bancária do exterior em benefício de
 terceiros.(NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+20
+
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1692,9 +1732,11 @@ conforme o caso;
 b) a indenização é paga com recursos das contas tratadas no capítulo 14, seção 8, diretamente,
 mediante ordem de pagamento interna ou externa ao beneficiário. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-2
+21
+
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1758,7 +1800,9 @@ pertinente; ou
 b) devolver ao exterior os valores ingressados no País a título de capitais estrangeiros,
 observada a regulamentação tributária aplicável a recursos não destinados à exportação. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+22
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1780,7 +1824,9 @@ SEÇÃO
 
 2 - (Revogado) Circular 3.493/2010
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+23
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1802,7 +1848,9 @@ SEÇÃO
 
 5 - (Revogado) Circular 3.493/2010
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+24
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1870,9 +1918,11 @@ vendedor, em seus arquivos, cópia do comprovante relativo à venda efetuada em 
 Alternativamente, as receitas previstas no item 6 desta seção podem ser creditadas à conta em
 moeda estrangeira a que se refere o item 3 desta seção. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+25
+
+2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -1958,7 +2008,9 @@ a) nome empresarial e número de inscrição no Cadastro Nacional da Pessoa Jur�
 vendedor da moeda estrangeira, se pessoa jurídica, ou nome e número de inscrição no Cadastro
 de Pessoas Físicas (CPF), se pessoa física;
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+26
 
 2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -1989,7 +2041,9 @@ relativos a embarques de mercadorias e prestações de serviço realizados a par
 observado que os dados da espécie relativos ao período compreendido entre 01.03.2007 e
 30.04.2009 devem ser fornecidos ao Banco Central do Brasil até 31.08.2009.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+27
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2055,9 +2109,11 @@ fato-natureza específico, inclusive para o caso de recebimento antecipado, com 
 no mesmo dia da contratação do câmbio, observado que o referido contrato não é passível de
 alteração, cancelamento ou baixa. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+28
+
+2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -2135,7 +2191,10 @@ mercado internacional.
 12. É facultada a antecipação do pagamento de importação registrada para pagamento a prazo de até
 360 dias, observada a regulamentação de competência de outros órgãos, em especial do Ministério
 do Desenvolvimento, Indústria e Comércio Exterior (MDIC).
-Circular nº 3.493, de 24.3.2010
+
+Circular nº 3.493, de 24 de março de 2010
+
+29
 
 2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2183,7 +2242,9 @@ crédito internacional emitido no País ou, para operações de até US$50.000,0
 dólares dos Estados Unidos), ou o seu equivalente em outras moedas, por meio de vale postal
 internacional, devendo ser observadas, no que couber, as disposições do capítulo 10.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+30
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2259,9 +2320,11 @@ c) (Revogado) Circular nº 3.401/2008.
 
 10. (Revogado) Circular nº 3.454/2009.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+31
+
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -2346,9 +2409,11 @@ lavagem de dinheiro ou com o financiamento do terrorismo;
 b) avaliar os controles adotados pela instituição correspondente destinados ao combate à lavagem
 de dinheiro e ao financiamento do terrorismo;
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-2
+32
+
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -2403,7 +2468,10 @@ Central do Brasil, o número do respectivo documento ou do registro deve ser con
 19. (Revogado) Circular 3.493/2010
 20. (Revogado) Circular 3.493/2010
 21. (Revogado) Circular 3.493/2010
-Circular nº 3.493, de 24.3.2010
+
+Circular nº 3.493, de 24 de março de 2010
+
+33
 
 3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2423,7 +2491,9 @@ SEÇÃO
 
 22. (Revogado) Circular 3.493/2010
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+34
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2483,9 +2553,11 @@ conta de instituição bancária do exterior, deve ser utilizado código de grup
 observados os procedimentos existentes sobre a movimentação das contas tratadas neste
 capítulo.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
 
-1
+35
+
+2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -2569,7 +2641,9 @@ nesta seção.
 seção.
 11. (Revogado) Circular 3.376/2008.
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+36
 
 2
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2617,7 +2691,9 @@ mês, por meio de celebração simultânea de contratos de câmbio tipo 3, class
 "55567 - CAPITAIS BRASILEIROS A CURTO PRAZO - Depósitos em conta no País em Moeda
 Estrangeira", e tipo 4, classificado sob a natureza "25119 - SEGUROS - Demais Seguros Indenizações".
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+37
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2674,7 +2750,9 @@ As operações de que tratam os incisos II e III da alínea "b" do item 4 desta 
 precedidas da correspondente compra da moeda estrangeira por banco autorizado a operar no
 mercado de câmbio. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+38
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2752,7 +2830,9 @@ aspectos tributários aplicáveis, cabendo à instituição interveniente verifi
 dessas condições, mantendo a respectiva documentação em arquivo no dossiê da operação, na
 forma da regulamentação em vigor. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+39
 
 1
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -2840,4 +2920,6 @@ Central do Brasil, e que não detêm o controle direto ou indireto de instituiç
 Financeiro Nacional, cujos investimentos no exterior devem obedecer aos critérios previstos em
 regulamentação específica. (NR)
 
-Circular nº 3.493, de 24.3.2010
+Circular nº 3.493, de 24 de março de 2010
+
+40

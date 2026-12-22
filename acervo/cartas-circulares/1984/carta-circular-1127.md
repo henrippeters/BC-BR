@@ -11,15 +11,17 @@ atualizacoes: ["Instrução Normativa BCB nº 187/2021 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 187/2021", "RESOLUÇÃO 909/1984"]
 referencias: ["Resolução CMN nº 909/1984.", "Altera MNI 11-9-13 e 17-9-5."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1127"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1127_v1_o.pdf"
-sha256_arquivo: bf5588fae6aefaea554adab25c0ede58844e03be679a69b187612eab8f18f9eb
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38892/C_Circ_1127_v2_L.pdf"
+sha256_arquivo: 96f2cd5e118c92ad4afeee95685169949423200d9917e5dcc6d82d6e30dacd79
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.127
 
 CARTA-CIRCULAR Nº 1127
+Documento normativo revogado, a partir de 1º/1/2022, pela Instrução Normativa BCB nº 187, de
+25/11/2021.
 Em decorrência da Resolução nº 909, de 05.04.84, que dispõe sobre rescisão de
-contratos de depósitos a prazo fixo, ficam alteradas as seções 11-9-13 e 17-9-5 do Manual de
+contratos de depósitos a prazo fixo, ficam alteradas as seções 11-9-13 e 17 -9-5 do Manual de
 Normas e Instruções (MNI).
 2. A documentação referente à rescisão de contratos será mantida, pela instituição
 depositária, à disposição do Banco Central, para eventual consulta.

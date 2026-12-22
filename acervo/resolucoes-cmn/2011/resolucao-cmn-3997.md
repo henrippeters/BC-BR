@@ -12,13 +12,15 @@ atualizacoes: ["Resolução CMN nº 5.003/2022 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 5003/2022", "RESOLUÇÃO 3568/2008"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, incisos V e XXXI; e 9º.", "Lei nº 4.131/1962, art. 23.", "Altera Resolução CMN nº 3.568/2008 - Dá nova redação: art. 1º, parágrafo único; art. 6º e art. 17."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3997"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2011/pdf/res_3997_v1_o.pdf"
-sha256_arquivo: b3eb5da74d8229704a40a9a1f23d2c5df62c8b77d8baa8af0101e964faec7f24
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49354/Res_3997_v2_L.pdf"
+sha256_arquivo: 7ff82d514d39c943db55622fdc228f048f7c124bbbfb5355044e78346c05b79e
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.997
 
-RESOLUÇÃO Nº 3.997, DE 28 DE JULHO DE 2011.
+RESOLUÇÃO Nº 3.997, DE 28 DE JULHO DE 2011
+Documento normativo revogado, a partir de 2/5/2022, pela Resolução CMN nº 5.003, de
+24/3/2022.
 Altera a Resolução nº 3.568, de 29 de maio de
 2008, que dispõe sobre o mercado de câmbio e
 dá outras providências.

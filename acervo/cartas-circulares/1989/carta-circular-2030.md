@@ -11,13 +11,15 @@ atualizacoes: ["Instrução Normativa BCB nº 277/2022 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 277/2022", "CIRCULAR 1540/1989"]
 referencias: ["Lei nº 4.595/1964, art. 4º, inciso XII.", "Cita Circular BCB nº 1.540/1989, item 4."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2030"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1989/pdf/c_circ_2030_v1_o.pdf"
-sha256_arquivo: 5df97ba9841a9a314f4cb0213d5a58b676a02fe78dc4eb80d2536eefd1775003
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/39790/C_Circ_2030_v2_L.pdf"
+sha256_arquivo: eb0b5d2047c9c7948aaef169e0afceb5deb9c97a0e1c97c59eda18e91ff878fa
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 2.030
 
-CARTA-CIRCULAR N° 2.030
+CARTA-CIRCULAR Nº 2.030
+Documento normativo revogado, a partir de 1º/7/2022, pela Instrução Normativa BCB nº 277, de
+5/4/2022.
 REVISÃO E ATUALIZAÇÃO DO PLANO
 CONTÁBIL DAS INSTITUIÇÕES DO
 SISTEMA
@@ -54,24 +56,24 @@ País do Capítulo: Demonstrações Financeiras - 4;
 d) eliminar o documento n° 14 - Sistema de Aglutinação das Contas dos Modelos
 Analíticos de Balancete e Balanço para a Estatística Bancária e incluir o documento Posição
 Atualizada da Rede de Agências, com o mesmo número;
-e) atualizar a Seção "Função e Funcionamento das Contas - 2", do Capítulo
-"Elenco de Contas - 2";
 Carta-Circular nº 2030, de 06 de novembro de 1989
 
+e) atualizar a Seção "Função e Funcionamento das Contas - 2", do Capítulo
+"Elenco de Contas - 2";
 f) alterar a denominação do título OPERAÇÕES COM ATIVOS FINANCEIROS
 A LIQUIDAR para OPERAÇÕES COM MERCADORIAS E ATIVOS FINANCEIROS A
 LIQUIDAR, códigos 1.8.4.40.00-9 e 4.9.5.40.00-2;
 g) eliminar os títulos DEVEDORES - CLIENTES ATIVOS FINANCEIROS,
 código 1.8.4.20.00-5, DEVEDORES - CLIENTES MERCADORIAS, código 1.8.4.25.00-0,
-OPERAÇÕES COM MERCADORIAS A LIQUIDAR, códigos 1.8.4.45.00-4 e 4.9.5.45.00-7,
+OPERAÇÕES COM MERCADORIAS A LIQUIDAR, códigos 1.8.4.45.00 -4 e 4.9.5.45.00-7,
 CREDORES - CLIENTES ATIVOS FINANCEIROS, código 4.9.5.20.00-8 e CREDORES CLIENTES MERCADORIAS, código 4.9.5.25.00-3;
 h) eliminar os itens 15 e 16 e alterar os itens 1, 2, 3 e 14 da Seção "Estatística
 Econômico-Financeira - 19" que passam a ter a seguinte redação:
 "1 - Os títulos e subtítulos contábeis constantes do COSIF 2.1 - Relação de Contas
-- 1, que estejam indicados na coluna "F" (Estatística Econômico-Financeira) do campo
+- 1, que estejam indicados na coluna "F" (Estatística Econômico -Financeira) do campo
 "AGLUTINAÇÃO" com os números 1, 2 e 3 sujeitam-se ao desdobramento estatístico
-(documento nº 15), segundo a classificação econômica do tomador ou beneficiário da operação,
-de conformidade com as instruções contidas nos itens 5 a 14 desta seção, observando-se a
+(documento nº 15), segundo a classificação econômica do tomador ou b eneficiário da operação,
+de conformidade com as instruções contidas nos itens 5 a 14 desta seção, observando -se a
 aglutinação a seguir indicada:
 1 - Créditos Normais
 2 - Créditos em Atraso
@@ -89,15 +91,15 @@ dos títulos indicados no Documento n° 1 e os totais correspondentes no Documen
 citados no item anterior."
 "14 - Os direitos creditórios adquiridos de operações de crédito com coobrigação
 do cedente, e os adquiridos com e sem coobrigação do cedente de operações de arrendamento
-mercantil, não estão sujeitos à segregação para fins de Estatística Econômico-Financeira."
-2. Os saldos das contas, cujos códigos constam do Anexo 1-A, estão sujeitos à
-segregação para efeito de elaboração da Estatística Econômico-Financeira. Para fins de
+mercantil, não estão sujeitos à segregação para fins de Estatística Econômico -Financeira."
+2. Os saldos das contas, cujos códigos constam do Anexo 1 -A, estão sujeitos à
+segregação para efeito de elaboração da Estatística Econômico -Financeira. Para fins de
 Estatística Bancária, os códigos de contas passam a adotar novos verbetes de aglutinação, de
 acordo com o Anexo I-B.
-3. Em conseqüência dessas modificações, encontram-se anexas as folhas
-necessárias à atualização do Plano Contábil, das Instituições do Sistema Financeiro Nacional
 Carta-Circular nº 2030, de 06 de novembro de 1989
 
+3. Em conseqüência dessas modificações, encontram-se anexas as folhas
+necessárias à atualização do Plano Contábil, das Instituições do Sistema Financeiro Nacional
 (COSIF).
 4. As alterações de que trata o item 2 desta Carta-Circular entrarão em vigor em
 02.01.90.
@@ -120,10 +122,7 @@ ATUALIZAÇÃO COSIF Nº. 008
 normativo
 Carta-Circular
 
-TÍTULO
-
-CAPÍTULO
-
+TÍTULO CAPÍTULO
 COSIF
 
 1
@@ -275,14 +274,12 @@ Incluir
 
 2
 
-PARA
+PARA PAGAMENTO
 
 APROPRIAR
 
 AMORTIZAÇÃO
 DIFERIDO
-
-PAGAMENTO
 
 LETRAS
 LETRAS
@@ -310,28 +307,35 @@ POUPANÇA
 POUPANÇA
 
 PROGRAMADA
-APE - DEPÓSITOS DE
+APE - DEPÓSITOS DE POUPANÇA –
 VALORES MÚLTIPLOS
 
-–
+1
 
-POUPANÇA
+Incluir
+
+APE - DEPÓSITOS
+VINCULADA
 
 1
 
 Incluir
 
-1
-
-Incluir
+APE - DEPÓSITOS ESPECIAIS
 
 1
 
 Incluir
 
+APE - DESPESAS A APROPRIAR DE
+DEPÓSITOS ESPECIAIS
+
 1
 
 Incluir
+
+APE - DESPESAS DE DEPÓSITOS DE
+POUPANÇA A INCORPORAR
 
 1
 
@@ -394,33 +398,36 @@ DE OBRIGAÇÕES
 
 Incluir
 
-BANCO CENTRAL - GARANTIAS
+BANCO CENTRAL - GARANTIAS EM
 ASSISTÊNCIA FINANCEIRA
 
-EM
 1
 
 Incluir
 
-BANCO CENTRAL - GARANTIAS
+BANCO CENTRAL - GARANTIAS EM
 EMPRÉSTIMOS DE LIQUIDEZ
 
-EM
 1
 
 Retirar
 
-BANCO CENTRAL
+BANCO CENTRAL - LIQUIDAÇÃO DE
 OBRIGAÇÕES
 
-DE
 1
 
 Incluir
 
+BANCO CENTRAL – OPERAÇÕES DA ÁREA
+BANCÁRIA
+
 1
 
 Incluir
+
+BANCO CENTRAL – OPERAÇÕES DE
+CÂMBIO
 
 1
 
@@ -440,66 +447,35 @@ DO GOVERNO FEDERAL
 
 Incluir
 
-APE - DEPÓSITOS
-VINCULADA
+BANCO
+CENTRAL
+FINANCEIRA
+
+Atualização COSIF nº 008, de 06.11.89
 
 DE
-
-POUPANÇA
-
-APE - DEPÓSITOS ESPECIAIS
-APE - DESPESAS A
-DEPÓSITOS ESPECIAIS
-
-APROPRIAR
-
-APE - DESPESAS DE DEPÓSITOS
-POUPANÇA A INCORPORAR
 
 OU
 
 A
 
-BANCO
-CENTRAL
-FINANCEIRA
-
--
-
-DE
+POUPANÇA
 
 PREJUÍZOS
 
 RECEBER
 -
 
-DE
-
 EM
 
 ASSISTÊNCIA
 
-LIQUIDAÇÃO
-
-BANCO CENTRAL – OPERAÇÕES DA ÁREA
-BANCÁRIA
-BANCO CENTRAL
-CÂMBIO
-
-Atualização COSIF nº 008, de 06.11.89
-
-–
-
-OPERAÇÕES
-
-DE
-
 BANCO
 CENTRAL
 –
+RESERVAS
 COMPULSÓRIAS EM ESPÉCIE
 
-RESERVAS
 1
 
 Substituir
@@ -511,7 +487,7 @@ ESPÉCIE
 
 Substituir
 
-BANCO CENTRAL – SUBSCRIÇÃO
+BANCO CENTRAL – SUBSCRIÇÃO DE
 OBRIGAÇÕES DO TESOURO
 
 1
@@ -554,17 +530,28 @@ Retirar
 
 Incluir
 
+CÂMBIO DE CONTA DO BANCO CENTRAL
+
 1
 
 Incluir
 
+CARTEIRA DE DESENVOLVIMENTO –
+CONTA DE MOVIMENTO
+
 1
 
 Substituir
 
+CARTEIRA DE DESENVOLVIMENTO –
+DOTAÇÃO ESTATUTÁRIA
+
 1
 
 Substituir
+
+COBAL – CONTA VINCULADA
+EMPRÉSTIMOS SOB ADMINISTRAÇÃO
 
 1
 
@@ -598,7 +585,7 @@ DE CAPITAL
 
 Substituir
 
-CORREÇÃO MONETÁRIA
+CORREÇÃO MONETÁRIA DO CAPITAL
 REALIZADO
 
 1
@@ -630,38 +617,11 @@ ESTATUTÁRIA
 BÔNUS DO
 FUNDHAB
 
-DE
-
-DE
-
 COMERCIAL-DOTAÇÃO
 
 SFH
 
-A
-
-APROPRIAR
-
-AO
-
-CÂMBIO DE CONTA DO BANCO CENTRAL
-CARTEIRA DE DESENVOLVIMENTO
-CONTA DE MOVIMENTO
-
-–
-
-CARTEIRA DE DESENVOLVIMENTO
-DOTAÇÃO ESTATUTÁRIA
-
-–
-
-COBAL
-–
-CONTA
-VINCULADA
-EMPRÉSTIMOS SOB ADMINISTRAÇÃO
-
-A
+A APROPRIAR
 
 COBAL
 –
@@ -674,15 +634,16 @@ Atualização COSIF nº 008, de 06.11.89
 
 DE
 
+DE
+
+AO
+
+A
 SOB
 
 ARRENDAMENTO
 
-DO
-
 A
-
-CAPITAL
 
 CRÉDITOS
 DE
@@ -968,21 +929,35 @@ Substituir
 
 Retirar
 
+DESPESAS DE REPASSES – TESOURO
+NACIONAL
+
 1
 
 Incluir
 
+DESTAQUE DE PATRIMÔNIO LÍQUIDO
+
 1
 
 Incluir
+
+DEVEDORES
+–
+FINANCEIROS
 
 1
 
 Retirar
 
+DEVEDORES – CLIENTES MERCADORIAS
+
 1
 
 Retirar
+
+DEVEDORES –
+PENDENTES
 
 1
 
@@ -991,55 +966,33 @@ Substituir
 DESPESAS
 CENTRAL
 
+Atualização COSIF nº 008, de 06.11.89
+
+DE
+
+DE
+
 CÉDULAS
-
-DE
-
-DE
 
 E
 
-EMPRÉSTIMOS
-
-–
-
-REPASSES
-
-DESPESAS DE
-NACIONAL
-
 LETRAS
 
+EMPRÉSTIMOS
+
 REPASSES
+
+CLIENTES
 
 –
 
 NO
 
 BANCO
-TESOURO
-
-DESTAQUE DE PATRIMÔNIO LÍQUIDO
-–
-
-DEVEDORES
-FINANCEIROS
-
-CLIENTES
 
 ATIVOS
 
-DEVEDORES – CLIENTES MERCADORIAS
-DEVEDORES
-PENDENTES
-
-Atualização COSIF nº 008, de 06.11.89
-
-–
-
-CONTA
-
-LIQUIDAÇÕES
+CONTA LIQUIDAÇÕES
 
 DEVEDORES LOTÉRICOS – LOTERIA DE
 NÚMEROS
@@ -1051,6 +1004,9 @@ Incluir
 1
 
 Incluir
+
+DEVEDORES LOTÉRICOS – LOTERIAS
+FEDERAL E ESTADUAL
 
 1
 
@@ -1127,6 +1083,9 @@ FINANCIAMENTOS HIPOTECÁRIOS
 
 Incluir
 
+FINANCIAMENTOS IMOBILIÁRIOS EM
+ATRASO
+
 1
 
 Substituir
@@ -1182,28 +1141,16 @@ ESPORTIVA
 
 LOTÉRICOS
 
-DEVEDORES LOTÉRICOS
-FEDERAL E ESTADUAL
-
-FINANCIAMENTOS
-ATRASO
-
-–
 –
 
 A
 
 LOTERIA
-LOTERIAS
 
 DE
 DE
 
 AGENTES
-
-IMOBILIÁRIOS
-
-EM
 
 A
 
@@ -1222,20 +1169,33 @@ PARA APLICAÇÕES ESPECIAIS
 
 Incluir
 
-GOVERNO FEDERAL,
+GOVERNO FEDERAL, CRÉDITOS SOB
 ADMINISTRAÇÃO
 
 1
 
 Incluir
 
+GOVERNO FEDERAL – DESEMBOLSOS
+PARA
+OPERAÇÕES
+ESPECIAIS,
+A
+TRANSFERIR
+
 1
 
 Incluir
 
+GOVERNO FEDERAL – DESPESAS DA
+UNIÃO
+
 1
 
 Incluir
+
+GOVERNO FEDERAL – FUNDO
+INDENIZAÇÕES (DECRETO 25.147/48)
 
 1
 
@@ -1354,29 +1314,7 @@ LETRAS DE CÂMBIO EM CARTEIRA
 
 Substituir
 
-GOVERNO FEDERAL
-PARA
-OPERAÇÕES
-TRANSFERIR
-GOVERNO
-UNIÃO
-
-CRÉDITOS
-–
-
-FEDERAL –
-
-DESEMBOLSOS
-ESPECIAIS,
-A
-DESPESAS DA
-
-GOVERNO FEDERAL – FUNDO
-INDENIZAÇÕES (DECRETO 25.147/48)
-
 Atualização COSIF nº 008, de 06.11.89
-
-SOB
 
 DE
 
@@ -1462,7 +1400,7 @@ NACIONAL
 
 Incluir
 
-OBRIGAÇÕES VINCULADAS AO TESOURO
+OBRIGAÇÕES VINCULADAS AO TESOUR O
 NACIONAL
 
 1
@@ -1493,12 +1431,17 @@ OPERAÇÕES DA CARTEIRA DE CÂMBIO
 
 Incluir
 
-OPERAÇÕES VINCULADAS
+OPERAÇÕES VINCULADAS A FUNDOS
 ADMINISTRADOS
 
 1
 
 Incluir
+
+PAGAMENTOS
+EM
+TRÂNSITO
+TERCEIROS (código 1.5.1.65.00-2)
 
 1
 
@@ -1539,31 +1482,20 @@ REPASSES
 
 MERCADORIAS
 
+A
+
 OPERAÇÕES COM MERCADORIAS
 ATIVOS FINANCEIROS A LIQUIDAR
 
-A
-
-A
 E
-
-FUNDOS
-
-PAGAMENTOS
-EM
-TRÂNSITO
-TERCEIROS (código 1.5.1.65.00-2)
 
 DE
 
 PASEP – APLICAÇÕES FINANCEIRAS
-PASEP
-–
+PASEP – APROVISIONAMENTOS
 RECURSOS
 
 Atualização COSIF nº 008, de 06.11.89
-
-APROVISIONAMENTOS
 
 DE
 
@@ -1579,7 +1511,7 @@ PASEP – RECURSOS REPASSADOS
 
 Incluir
 
-PASEP – RECURSOS TRANSFERIDOS PARA
+PASEP – RECURSOS TRANSFERIDOS PAR A
 O BNDES
 
 1
@@ -1778,20 +1710,14 @@ AGENTES FINANCEIROS
 
 Incluir
 
-RENDAS
-DE
-FINANCIAMENTOS
-DE
+RENDAS DE FINANCIAMENTOS DE
 INFRAESTRUTURA E DESENVOLVIMENTO
 
 1
 
 Incluir
 
-RENDAS
-DE
-FINANCIAMENTOS
-DE
+RENDAS DE FINANCIAMENTOS DE
 INFRAESTRUTURA E DESENVOLVIMENTO
 A INCORPORAR
 
@@ -1847,8 +1773,8 @@ ATRASO
 
 Substituir
 
-SUPRIMENTOS
-EXPORTAÇÃO
+SUPRIMENTOS PARA PROGRAMAS DE
+EXPORTAÇÃO COM RECURSOS DO
 MINIFAZ
 
 1
@@ -1916,18 +1842,11 @@ ESTABILIZAÇÃO
 
 Atualização COSIF nº 008, de 06.11.89
 
-PARA
-COM
-
 DE
 
 FUNDO
 
 DE
-
-PROGRAMAS DE
-RECURSOS
-DO
 
 DE RECURSOS DO CRÉDITO RURAL
 TÍTULOS PATRIMONIAIS
@@ -2480,7 +2399,7 @@ CONTAS DE RESULTADO CREDORAS - Receitas
 Operacionais - Rendas de Operações de Crédito
 SUBTÍTULOS:
 FUNÇÃO:
-Registrar as rendas de financiamentos de infraestrutura e desenvolvimento, que
+Registrar as rendas de financiamentos de infraestrutura e desenvolvimen to, que
 constituam receita efetiva da instituição, no período.
 FUNCIONAMENTO:
 Creditada pelo valor das rendas auferidas, recebidas ou não.
@@ -2534,17 +2453,8 @@ CÓDIGO:
 CLASSIFICAÇÃO:
 
 7.1.1.75.00-5
-CONTAS DE
+CONTAS DE RESULTADO CREDORAS – Receitas
 Operacionais – Rendas de Operações de Crédito
-
-RESULTADO
-
-CREDORAS
-
-–
-
-Receitas
-
 SUBTÍTULO:
 FUNÇÃO:
 Registrar as rendas de financiamentos hipotecários, que constituam receita efetiva
@@ -2607,17 +2517,8 @@ CÓDIGO:
 CLASSIFICAÇÃO:
 
 7.1.9.75.00-9
-CONTAS DE
+CONTAS DE RESULTADO CREDORAS – Receitas
 Operacionais – Outras Receitas Operacionais
-
-RESULTADO
-
-CREDORAS
-
-–
-
-Receitas
-
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar as rendas do desdobramento do subgrupo Operações Especiais que não
@@ -2815,7 +2716,7 @@ Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada ao registro das receitas, despesas e prejuízos das operações vinculadas
-aos recursos provenientes dos 2/3 da arrecadação de que cuida o Decreto-lei 1.416/75.
+aos recursos provenientes dos 2/3 da arrecadação de que cuida o Decreto -lei 1.416/75.
 FUNCIONAMENTO:
 Debitada pelas despesas e transferências de saldos.
 Creditada pelas receitas e transferências de saldos.
@@ -2843,7 +2744,7 @@ admissão de empregados novos.
 FUNCIONAMENTO:
 Creditada pelo recebimento por parte das Unidades Operacionais, das taxas de
 inscrição do concurso público.
-Debitada pela amortização dos gastos efetuados com o concurso, e transferência
+Debitada pela amortização dos gastos efetuados com o concurso, e transf erência
 para a conta de Resultado Credora.
 OBSERVAÇÕES:
 
@@ -3029,11 +2930,7 @@ Modelo Sintético de Publicação e remessa ao Banco Central impresso
 DEMONSTRAÇÃO
 SEMESTRE
 
-DAS
-
-MUTAÇÕES
-
-DO
+DAS MUTAÇÕES DO
 
 PATRIMÔNIO
 
@@ -3044,11 +2941,7 @@ DO
 DEMONSTRAÇÃO
 EXERCÍCIO
 
-DAS
-
-MUTAÇÕES
-
-DO
+DAS MUTAÇÕES DO
 
 PATRIMÔNIO
 
@@ -3169,11 +3062,8 @@ ATIVO
 
 CÓDIGO
 
-CIRCULANTE E REALIZÁVEL A LONGO
+CIRCULANTE E REALIZÁVEL A LONGO 1.0.0.00.00-7
 PRAZO
-
-1.0.0.00.00-7
-
 DISPONIBILIDADES
 
 1.1.0.00.00-6
@@ -3195,14 +3085,10 @@ BANCO DO BRASIL S.A. - CONTA DEPÓSITOS
 1.1.2.10.00-9
 
 CAIXA ECONÔMICA FEDERAL - CONTA
-DEPÓSITOS
-
 1.1.2.20.00-6
-
+DEPÓSITOS
 OUTROS BANCOS
 DEPÓSITOS
-
-1.1.2.60.00-4
 
 OFICIAIS
 
@@ -3217,6 +3103,7 @@ EM
 CONTA
 MOEDAS
 
+1.1.2.60.00-4
 1.1.2.70.00-1
 
 BANCOS PRIVADOS - CONTA DEPÓSITOS
@@ -3232,10 +3119,8 @@ Reservas Livres
 1.1.3.00.00-5
 
 BANCO CENTRAL - RESERVAS LIVRES EM
-ESPÉCIE
-
 1.1.3.10.00-2
-
+ESPÉCIE
 Aplicações em Ouro
 
 1.1.4.00.00-8
@@ -3317,9 +3202,7 @@ CONTRIBUIÇÃO DOS ESTADOS
 
 SFH - PARCELAS DE FINANCIAMENTOS A
 LIBERAR
-
 3.0.9.80.00-4
-
 SFH - PROMESSAS DE FINANCIAMENTO
 
 3.0.9.85.00-9
@@ -3388,9 +3271,7 @@ DEPÓSITOS DE PESSOAS JURÍDICAS
 DEPÓSITOS DE EMPRESAS LOCALIZADAS
 EM ZONAS DE PROCESSAMENTO PARA
 EXPORTAÇÃO - ZPE
-
 4.1.1.25.00-9
-
 DEPÓSITOS DE INSTITUIÇÕES FINANCEIRAS
 
 4.1.1.30.00-1
@@ -3399,8 +3280,7 @@ Bancos de Investimento e de Desenvolvimento
 
 4.1.1.30.10-4
 
-Sociedades
-de
+Sociedades de
 Investimento
 
 Crédito,
@@ -3428,17 +3308,14 @@ e
 –
 –
 
-–
-
 COOPERAÇÃO FINANCEIRA DOS ESTADOS
 
+–
 9.0.9.70.00-9
 
 SFH – FINANCIAMENTOS CONTRATADOS A
 LIBERAR
-
 9.0.9.80.00-6
-
 SFH – FINANCIAMENTOS COMPROMETIDOS
 
 9.0.9.85.00-1
@@ -3537,8 +3414,6 @@ Aplicações Voluntárias no Banco Central................................
 
 )
 
-(
-
 )
 
 TÍTULOS E VALORES MOBILIÁRIOS................................
@@ -3569,7 +3444,7 @@ Vinculados ao Banco Central....................................................
 
 138
 
-(Provisões para Desvalorizações)..............................................
+(Provisões para Desvalorizações).............................................. (
 RELAÇÕES INTERFINANCEIRAS.......................................
 
 141
@@ -3649,23 +3524,17 @@ Direitos Creditórios de Operações de Crédito Adquiridos.......
 
 (Operações de Crédito Cedidas com Coobrigação)..................
 
+(
+
+)
+
 168
 
 Operações de Crédito de Liquidação Duvidosa........................
 
 169
 
-(Provisão para Créditos de Liquidação Duvidosa)....................
-
-(
-
-)
-
-(
-
-)
-
-(
+(Provisão para Créditos de Liquidação Duvidosa).................... (
 
 )
 
@@ -3692,7 +3561,7 @@ Direitos Creditórios de Arrendamento Mercantil Adquiridos...
 
 175
 
-(Rendas a Apropriar de Arrendamento Mercantil)....................
+(Rendas a Apropriar de Arrendamento Mercantil).................... (
 
 176
 
@@ -3700,6 +3569,8 @@ Créditos de Arrendamento Mercantil de Liquidação
 Duvidosa...................................................................................
 
 Carta-Circular nº 2.030, de 06.11.89
+
+)
 
 COSIF – 4 DOCUMENTO Nº. 2
 
@@ -3711,20 +3582,6 @@ Liquidação Duvidosa)..........................................................
 (
 
 )
-
-(
-
-)
-
-(
-
-)
-
-(
-
-)
-
-(
 
 )
 
@@ -3763,7 +3620,7 @@ Créditos de Liquidação Duvidosa.............................................
 
 189
 
-(Provisão para Outros Créditos de Liquidação Duvidosa)........
+(Provisão para Outros Créditos de Liquidação Duvidosa)........ (
 OUTROS VALORES E BENS.................................................
 
 191
@@ -3774,13 +3631,19 @@ Investimentos Temporários......................................................
 
 (Provisões para Perdas).............................................................
 
+(
+
+)
+
 194
 
 Outros Valores e Bens...............................................................
 
 197
 
-(Provisões para Desvalorizações)..............................................
+(Provisões para Desvalorizações).............................................. (
+
+)
 
 199
 
@@ -3809,9 +3672,11 @@ Outros Investimentos............................................................
 
 319
 
-(Provisão para Perdas)...............................................................
+(Provisão para Perdas)............................................................... (
 
 Carta-Circular nº 2.030, de 06.11.89
+
+)
 
 COSIF – 4 DOCUMENTO Nº. 2
 
@@ -3826,17 +3691,7 @@ Outras Imobilizações de Uso...................................................
 
 329
 
-(Depreciações Acumuladas)......................................................
-
-(
-
-)
-
-(
-
-)
-
-(
+(Depreciações Acumuladas)...................................................... (
 
 )
 
@@ -3847,9 +3702,11 @@ Bens Arrendados.................................................................
 
 339
 
-(Depreciações Acumuladas)......................................................
-DIFERIDO................................................................................
+(Depreciações Acumuladas)...................................................... (
 
+)
+
+DIFERIDO................................................................................
 341
 
 Gastos de Organização e Expansão...........................................
@@ -3906,6 +3763,10 @@ Matriz e Congêneres no Exterior em Moeda Nacional..............
 RELAÇÕES INTERDEPENDÊNCIAS....................................
 
 Carta-Circular nº 2.030, de 06.11.89
+
+(
+
+)
 
 COSIF – 4 DOCUMENTO Nº. 2
 
@@ -3966,7 +3827,7 @@ Outras Instituições...........................................................
 
 471
 
-(Despesas a Apropriar de Repasses)...........................................
+(Despesas a Apropriar de Repasses)........................................... (
 OBRIGAÇÕES POR REPASSES DO EXTERIOR...................
 
 481
@@ -4011,8 +3872,6 @@ Fundos e Programas Sociais......................................................
 Fundos Financeiros e de Desenvolvimento.................................
 
 Carta-Circular nº 2.030, de 06.11.89
-
-(
 
 )
 
@@ -4077,15 +3936,7 @@ Lucros ou Prejuízos Acumulados ...............................................
 
 619
 
-(Ações em Tesouraria)................................................................
-
-)
-
-(
-
-)
-
-(
+(Ações em Tesouraria)................................................................ (
 
 )
 
@@ -4098,7 +3949,7 @@ Receitas operacionais...........................................................
 
 805
 
-(Despesas Operacionais).............................................................
+(Despesas Operacionais)............................................................. (
 
 828
 
@@ -4118,29 +3969,27 @@ Ajustes de Programas de Estabilização Econômica....................
 
 890
 
-(Imposto de Renda).....................................................................
-
-(
+(Imposto de Renda)..................................................................... (
 
 )
 
 891
 
-(Contribuição Social)..................................................................
-
-(
+(Contribuição Social).................................................................. (
 
 )
 
 Carta-Circular nº 2.030, de 06.11.89
 
+)
+
+)
+
 COSIF – 4 DOCUMENTO Nº. 2
 
 893
 
-(Participações no Lucro).............................................................
-
-(
+(Participações no Lucro)............................................................. (
 
 )
 
@@ -4186,9 +4035,7 @@ CÓDIGO
 
 CIRCULANTE E REALIZÁVEL A
 LONGO PRAZO
-
 1.0.0.00.00-7
-
 DISPONIBILIDADES
 
 1.1.0.00.00-6
@@ -4210,12 +4057,11 @@ DEPÓSITOS
 1.1.2.10.00-9
 CAIXA ECONÔMICA FEDERAL –
 CONTA DEPÓSITOS
+1.1.2.20.00-6
 OUTROS BANCOS
 CONTA DEPÓSITOS
 
 OFICIAIS
-
-1.1.2.20.00-6
 
 –
 1.1.2.60.00-4
@@ -4234,11 +4080,10 @@ CONTA
 
 BANCÁRIOS
 
-1.1.2.80.00-8
-NO
-
 Reservas Livres
 
+1.1.2.80.00-8
+NO
 1.1.2.90.00-5
 1.1.3.00.00-5
 
@@ -4251,9 +4096,7 @@ Aplicações em Ouro
 
 APLICAÇÕES TEMPORÁRIAS EM
 OURO
-
 1.1.4.10.00-5
-
 Carta-Circular nº 2.030, de 06.11.89
 
 AGLUTINADO
@@ -4274,9 +4117,7 @@ Em Garantia
 ( – ) PROVISÃO PARA PERDAS EM
 APLICAÇÕES TEMPORÁRIAS EM
 OURO
-
 1.1.4.99.00-2 (
-
 –
 
 –
@@ -4358,7 +4199,9 @@ Carta-Circular nº 2.030, de 06.11.89
 3.0.9.99.00-2
 3.9.9.99.99-3
 
-) (
+)
+
+(
 
 )
 
@@ -4429,9 +4272,7 @@ INSTITUIÇÕES
 4.1.1.25.00-9
 4.1.1.30.00-1
 
-Bancos
-de
-Investimento
+Bancos de Investimento
 Desenvolvimento
 
 e
@@ -4441,21 +4282,22 @@ de
 
 Sociedades de Crédito, Financiamento e
 Investimento
+–
+
+–
+–
+
+–
+–
+
+–
+
+–
+–
+
+–
+
 4.1.1.30.20-7
-–
-
-–
-–
-
-–
-–
-
-–
-
-–
-–
-
-–
 
 –
 –
@@ -4474,7 +4316,9 @@ FINANCIAMENTOS 9.0.9.80.00-6
 Carta-Circular nº 2.030, de 06.11.89
 
 AGLUTI
--NADO AJUSTES
+-NADO
+
+AJUSTES
 
 CONSOLIDADO
 
@@ -4607,13 +4451,9 @@ Resultado de Câmbio.....................................................(18)
 
 Carta-Circular nº 2.030, de 06.11.89
 
-SEMESTRE/
-EXERCÍCIO
-CORRENTE
-
-SEMESTRE/
-EXERCÍCIO
-ANTERIOR
+SEMESTRE/ SEMESTRE/
+EXERCÍCIO EXERCÍCIO
+CORRENTE ANTERIOR
 
 COSIF – 4 DOCUMENTO Nº. 8
 
@@ -4875,7 +4715,7 @@ pela área contábil
 
 Assinatura de Diretor
 
-Assinatura de Profissional de Contabilidade
+Assinatura de Profissional d e Contabilidade
 CRC ( ) Nº.
 
 Carta-Circular nº 2.030, de 06.11.89
@@ -4907,7 +4747,7 @@ ATIVO
 
 CÓD.
 
-ENCAIXE..............................................................................................
+ENCAIXE......................................................................................... .....
 
 110
 
@@ -5439,10 +5279,8 @@ Nº. DE AGÊNCIAS EM ATIVIDADE NO MÊS (F = A + B + C + D – E)
 2. Sobre as agências que iniciaram ou reiniciaram suas atividades, bem como
 sobre aquelas que tiveram suas atividades paralisadas ou encerradas definitivamente no mês,
 prestamos as seguintes informações:
-11 Código
+11 Código da 12 Nº. da Carta- 13 Endereço da Agência
 Agência
-
-da 12 Nº. da Carta- 13 Endereço da Agência
 Patente da Agência
 
 Diretor Responsável pela Área Contábil
@@ -5486,15 +5324,15 @@ ESTBAN-Estatística Bancária Global.
 Campo 05 -
 
 Nº. DE AGÊNCIAS EM ATIVIDADE NO MÊS ANTERIOR(A): preencher
-com o número de agências da instituição em efetivo funcionamento no País na
+com o número de agências da instituição em efetivo funcionamento no Pa ís na
 data-base anterior à indicada no "CAMPO 04 - DATA-BASE DA POSIÇÃO".
 
 Campo 06 -
 
 Nº. DE AGÊNCIAS QUE INICIARAM SUAS ATIVIDADES NO MÊS (B):
-preencher com o número de agências da instituição que iniciaram suas
+preencher com o número de agências da instituição qu e iniciaram suas
 atividades, no País, no período compreendido entre a data-base anterior e a
-indicada no "CAMPO 04 - DATA-BASE DA POSIÇÃO‖.
+indicada no "CAMPO 04 - DATA-BASE DA POSIÇÃO”.
 
 Campo 07 -
 
@@ -5528,7 +5366,7 @@ ao total dos documentos Estatística Bancária Mensal - CADOC nº 4500.
 
 Para cada agência computada nos totais indicados nos campos 06 a 09, deve ser
 preenchida uma linha no quadro de descrição das alterações ocorridas na rede de
-agências (campos 11 a 15), observados os critérios abaixo. Se, para a
+agências (campos 11 a 15), observados os critérios ab aixo. Se, para a
 discriminação das agências, o número de linhas de um documento for
 
 Carta-Circular nº 2.030, de 06.11.89
@@ -5579,7 +5417,7 @@ Em ___/___/___
 Instituição:
 C.G.C.:
 
-Código Cadoc:
+Código C adoc:
 
 DIRECIONAMENTO DO CRÉDITO/
 
@@ -5977,7 +5815,7 @@ Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures
 Letras Hipotecárias
 SUBTÍTULOS:
 FUNÇÃO:
-Registrar as obrigações representadas por letras hipotecárias emitidas pela
+Registrar as obrigações representadas por letras hipotecárias emitidas p ela
 instituição, colocadas e a colocar no mercado.
 FUNCIONAMENTO:
 Creditada pelo valor das obrigações da espécie e dos encargos apropriados.
@@ -6044,9 +5882,9 @@ FUNCIONAMENTO:
 Creditada pelo valor das obrigações da espécie, principal e encargos.
 Debitada pelas baixas procedidas.
 OBSERVAÇÕES:
-1 – No subtítulo ―Outros Recursos‖ registram-se, inclusive, repasses
+1 – No subtítulo “Outros Recursos” registram-se, inclusive, repasses
 intercooperativas.
-2 – O subtítulo ―Recursos do Crédito Rural‖ é próprio para o registro de recursos
+2 – O subtítulo “Recursos do Crédito Rural” é próprio para o registro de recursos
 obrigatórios do crédito rural na forma do MCR – 18.
 
 Carta-Circular nº 2.030, de 06.11.89
@@ -6100,7 +5938,7 @@ SUBTÍTULOS:
 FUNÇÃO:
 Registrar as responsabilidades (Avais Honrados, Adicionais de Imposto de Renda
 – Lei 1.474/51, Fundo Nacional de Investimentos – Lei 4.242/63, Adicionais Imposto de Renda
-– Lei 62/66 e Outros) do BNDES junto ao Tesouro Nacional pendentes de resolução.
+– Lei 62/66 e Outros) do BNDES junto ao Tesouro Nacional pendentes de resolu ção.
 FUNCIONAMENTO:
 Creditada pelas responsabilidades do banco, reajustes monetários e outros
 encargos.
@@ -6118,15 +5956,7 @@ OPERAÇÕES
 
 COM
 
-MERCADORIAS
-
-E
-
-ATIVOS
-
-FINANCEIROS
-
-A
+MERCADORIAS E ATIVOS FINANCEIROS A
 
 LIQUIDAR
 CÓDIGO:
@@ -6264,7 +6094,7 @@ Creditada pela correspondência dos pagamentos na agência detentora da
 respectiva conta de depósito.
 OBSERVAÇÕES:
 1 – Conta de balanceamento obrigatório por ocasião de balancetes e balanços.
-2 – Exclusivamente nos balancetes e balanços de agências, adota-se, em caráter
+2 – Exclusivamente nos balancetes e balanços de agências, adota -se, em caráter
 obrigatório, o título PAGAMENTOS EM TRÂNSITO DE TERCEIROS (código 4.5.1.60.00-8),
 do Passivo Circulante – Relações Interdependências – Recursos em Trânsito de Terceiros, para
 consignar eventuais saldos credores.
@@ -6394,7 +6224,7 @@ Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada aos seguintes registros: juros e reajuste monetário incidentes sobre
-conta de empréstimos; recuperações de crédito e acessórios efetivamente realizadas, referente a
+conta de empréstimos; recuperações de crédito e acessórios efetivamente realizadas, refere nte a
 financiamento de capital de trabalho e a operação de investimento; das receitas provenientes das
 aplicações financeiras; das anulações de despesas de exercícios anteriores; dos recolhimentos
 especiais relativos a ressarcimento de prejuízos causados a participantes.
@@ -6629,15 +6459,14 @@ SEÇÃO: Função e Funcionamento das Contas – 2
 TÍTULO:
 PROVISÃO PARA IMPOSTO DE RENDA DIFERIDO
 CÓDIGO:
-4.9.4.30.00-2
-Fiscais e Previdenciárias
 
 CLASSIFICAÇÃO:
-PASSIVO EXIGÍVEL A LONGO PRAZO – Outras Obrigações –
 
+4.9.4.30.00-2 PASSIVO EXIGÍVEL A LONGO PRAZO – Outras Obrigações –
+Fiscais e Previdenciárias
 SUBTÍTULOS:
 FUNÇÃO:
-Registrar o valor do Imposto de Renda incidente sobre receitas e lucros
+Registrar o valor do Imposto de Renda incidente sobre receitas e luc ros
 inflacionários somente pagáveis em períodos posteriores.
 FUNCIONAMENTO:
 Creditada pelo valor do imposto cujo pagamento esteja diferido.
@@ -6662,17 +6491,14 @@ DE
 
 CRÉDITO
 
-DE
-
-LIQUIDAÇÃO
+DE LIQUIDAÇÃO
 
 DUVIDOSA
 CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.6.9.99.00-2
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.6.9.99.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Operações de Crédito – Retificadora de Operações de Crédito em Liquidação
 SUBTÍTULOS:
 FUNÇÃO:
@@ -6680,7 +6506,7 @@ Registrar os valores provisionados que se destinem a amparar eventuais perdas
 com créditos de liquidação duvidosa.
 FUNCIONAMENTO:
 Creditada pelas provisões constituídas e ajustes por complemento.
-Debitada pelos valores utilizados para compensar créditos considerados
+Debitada pelos valores utilizados para compensar créditos considerad os
 incobráveis ou prescritos e ajustes por excesso.
 OBSERVAÇÕES:
 A instituição, no cálculo desta provisão, deve observar as características e reais
@@ -6715,7 +6541,7 @@ reais condições de liquidez de cada uma das operações, de modo quer a mesma 
 adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independentemente de
 limites fiscais.
 2 – Esta conta se expressa, no Balancete Analítico da Carteira de Câmbio, pelo
-saldo apresentado no subtítulo de uso interno ―Câmbio‖, que deve ser utilizado para
+saldo apresentado no subtítulo de uso interno “Câmbio”, que deve ser utilizado para
 identificação dos valores que se vinculem a operações conduzidas pela Carteira de Câmbio.
 
 Carta-Circular nº 2.030, de 06.11.89
@@ -6792,8 +6618,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.7.1.98.00-8
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.7.1.98.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Operações de Arrendamento Mercantil – Retificadora de Arrendamento a Receber
 SUBTÍTULOS:
 FUNÇÃO:
@@ -6845,8 +6670,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.4.2.95.00-7
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.4.2.95.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Relações Interfinanceiras Retificadora de Créditos Vinculados
 SUBTÍTULOS:
 FUNÇÃO:
@@ -6953,17 +6777,8 @@ CÓDIGO:
 CLASSIFICAÇÃO:
 
 7.1.9.85.00-6
-CONTAS DE
+CONTAS DE RESULTADO CREDORAS – Receitas
 Operacionais – Outras Receitas Operacionais
-
-RESULTADO
-
-CREDORAS
-
-–
-
-Receitas
-
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar as rendas do desdobramentos do subgrupo Créditos Específicos que não
@@ -7005,7 +6820,7 @@ Debitada mensalmente, para registro das rendas a incorporar, segundo o regime de
 competência.
 Creditada pela incorporação do seu valor ao principal.
 OBSERVAÇÕES:
-Esta conta está sujeita à segregação para efeito da estatística econômicofinanceira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
+Esta conta está sujeita à segregação para efeito da estatística econômico financeira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
 
 Carta-Circular nº 2.030, de 06.11.89
 
@@ -7020,17 +6835,8 @@ CÓDIGO:
 CLASSIFICAÇÃO:
 
 7.1.1.18.00-0
-CONTAS DE
+CONTAS DE RESULTADO CREDORAS – Receitas
 Operacionais – Rendas de Operações de Crédito
-
-RESULTADO
-
-CREDORAS
-
-–
-
-Receitas
-
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar as rendas de financiamentos a agentes financeiros, que constituam
@@ -7221,8 +7027,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.5.16.00-5
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.8.5.16.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Outros Créditos – Créditos Específicos
 SUBTÍTULOS:
 FUNÇÃO:
@@ -7247,12 +7052,11 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.5.13.00-8
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.8.5.13.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Outros Créditos – Créditos Específicos
 SUBTÍTULOS:
 FUNÇÃO:
-Registrar, após o processamento dos acertos de contas dos revendedores lotéricos,
+Registrar, após o processamento dos acertos de contas dos reven dedores lotéricos,
 as diferenças de prêmios pagos cobrados a maior da CEF, e outros débitos de responsabilidade
 dos revendedores junto à Caixa Econômica Federal.
 FUNCIONAMENTO:
@@ -7279,7 +7083,7 @@ SUBTÍTULOS:
 FUNÇÃO:
 Registrar, após o processamento dos acertos de contas dos revendedores lotéricos,
 as diferenças de prêmios pagos cobrados a maior da Caixa Econômica, os bilhetes entregues em
-consignação, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica.
+consignação, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômic a.
 FUNCIONAMENTO:
 Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios
 pagos, pelos contratos de liberação de bilhetes especiais e sob consignação. E, pelos débitos a
@@ -7351,8 +7155,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.4.3.60.00-4
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.4.3.60.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Relações Interfinanceiras – Repasses Interfinanceiros
 SUBTÍTULOS:
 Esta conta requer os seguintes subtítulos de uso interno:
@@ -7378,9 +7181,11 @@ NACIONAL – COSIF
 CAPÍTULO: Elenco de Contas – 2
 SEÇÃO: Função e Funcionamento das Contas – 2
 TÍTULO:
-DEVEDORES POR REPASSES DE RECURSOS RESULTANTES DE
+DEVEDORES POR
 EMPRÉSTIMOS EXTERNOS
 CÓDIGO:
+
+REPASSES DE RECURSOS RESULTANTES DE
 
 CLASSIFICAÇÃO:
 
@@ -7443,7 +7248,7 @@ Setor Privado
 
 FUNÇÃO:
 Destinada ao registro dos empréstimos concedidos sob expressa autorização da
-Direção Geral para honrar compromissos externos, de acordo com o Aviso MINIFAZ 030-R e
+Direção Geral para honrar compromissos externos, de acordo com o Aviso MINIFAZ 030 -R e
 sucedâneos.
 FUNCIONAMENTO:
 Debitada pelos recursos aplicados e rendas.
@@ -7462,8 +7267,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.7.10.00-7
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.8.7.10.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Outros Créditos – Valores Específicos - CEF
 SUBTÍTULOS:
 FUNÇÃO:
@@ -7510,8 +7314,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.6.6.10.00-6
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.6.6.10.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Operações de Crédito – Financiamentos de Infraestrutura e Desenvolvimento
 SUBTÍTULOS:
 FUNÇÃO:
@@ -7557,12 +7360,11 @@ SEÇÃO: Função e Funcionamento das Contas – 2
 TÍTULO:
 FINANCIAMENTOS EM ATRASO
 CÓDIGO:
-1.6.2.90.00-0
-SUBTÍTULOS:
 
 CLASSIFICAÇÃO:
-ATIVO CIRCULANTE - Operações de Crédito – Financiamentos
 
+1.6.2.90.00-0 ATIVO CIRCULANTE - Operações de Crédito – Financiamentos
+SUBTÍTULOS:
 1.6.2.90.10-3
 
 Financiamentos
@@ -7618,7 +7420,7 @@ FUNCIONAMENTO:
 Debitada pelos recursos aplicados e encargos.
 Creditada pela amortização, liquidação ou transferência de saldo.
 OBSERVAÇÕES:
-Esta conta está sujeita à segregação para efeito da estatística econômicofinanceira, na forma da Seção 19 do Capítulo 1 - Normas Básicas.
+Esta conta está sujeita à segregação para efeito da estatística econômico financeira, na forma da Seção 19 do Capítulo 1 - Normas Básicas.
 
 Carta-Circular nº 2.030, de 06.11.89
 
@@ -7632,10 +7434,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.6.4.90.00-6
-
-ATIVO CIRCULANTE - Operações de Crédito - Financiamentos
-
+1.6.4.90.00-6 ATIVO CIRCULANTE - Operações de Crédito - Financiamentos
 Imobiliários
 SUBTÍTULOS:
 1.6.4.90.10-9
@@ -7731,8 +7530,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-4.9.7.45.00-3
-PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Outras Obrigações - Operações Especiais
+4.9.7.45.00-3 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Outras Obrigações - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada ao registro da movimentação dos recursos do FISET, administrado e
@@ -7755,10 +7553,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-9.0.9.30.00-1
-
-PASSIVO DE COMPENSAÇÃO - Controle
-
+9.0.9.30.00-1 PASSIVO DE COMPENSAÇÃO - Controle
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar o valor das garantias vinculadas a assistência financeira.
@@ -7974,10 +7769,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.6.43.00-2
-
-ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
-
+1.8.6.43.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada ao registro dos pagamentos e das distribuições de cotas de despesa
@@ -8028,8 +7820,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-4.9.7.54.00-1
-PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Outras Obrigações - Operações Especiais
+4.9.7.54.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Outras Obrigações - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada ao registro do valor, em moeda nacional, da obrigação assumida pelo
@@ -8252,7 +8043,7 @@ CLASSIFICAÇÃO:
 4.9.7.72.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Outras Obrigações - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
-Destinada ao registro dos valores de principal e acessórios das composições de
+Destinada ao registro dos valores de principal e acessórios das composiçõ es de
 débitos de usinas de açúcar e álcool contraídos diretamente com o IAA, pactuadas na forma do
 Aviso Ministerial AV/GM 124/78.
 FUNCIONAMENTO:
@@ -8513,7 +8304,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-4.3.1.10.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de
+4.3.1.10.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Deb êntures - Recursos de
 Aceites Cambiais
 SUBTÍTULOS:
 FUNÇÃO:
@@ -8584,18 +8375,10 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-8.1.1.95.00-6 CONTAS
+8.1.1.95.00-6 CONTAS DE RESULTADO
 Operacionais - Despesas de Captação
 
-DE
-
-RESULTADO
-
-DEVEDORAS
-
--
-
-Despesas
+DEVEDORAS - Despesas
 
 SUBTÍTULOS:
 FUNÇÃO:
@@ -8807,8 +8590,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.5.3.10.00-8
-ATIVO CIRCULANTE - Relações Interdependências - Relações
+1.5.3.10.00-8 ATIVO CIRCULANTE - Relações Interdependências - Relações
 com a Carteira de Desenvolvimento
 4.5.3.10.00-9
 PASSIVO CIRCULANTE - Relações Interdependências Relações com a Carteira de Desenvolvimento
@@ -8874,10 +8656,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-3.0.9.30.00-9
-
-ATIVO DE COMPENSAÇÃO - Controle
-
+3.0.9.30.00-9 ATIVO DE COMPENSAÇÃO - Controle
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar o valor das garantias vinculadas a contratos de assistência financeira.
@@ -8900,10 +8679,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.6.08.00-9
-
-ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
-
+1.8.6.08.00-9 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada ao registro dos resgates de títulos públicos federais, bem como das
@@ -8973,13 +8749,10 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.6.12.00-2
-
-ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
-
+1.8.6.12.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
-Destinada ao registro da posição líquida do Tesouro Nacional, depositada no
+Destinada ao registro da posição líquida do Tesouro Nacional, depo sitada no
 Banco Central do Brasil.
 FUNCIONAMENTO:
 Debitada pela entrada dos recursos.
@@ -9111,10 +8884,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.5.51.00-8
-
-ATIVO CIRCULANTE - Outros Créditos - Créditos Específicos
-
+1.8.5.51.00-8 ATIVO CIRCULANTE - Outros Créditos - Créditos Específicos
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar os débitos do Tesouro Nacional, decorrentes dos benefícios concedidos
@@ -9197,8 +8967,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.5.3.20.00-5
-ATIVO CIRCULANTE - Relações Interdependências - Relações
+1.5.3.20.00-5 ATIVO CIRCULANTE - Relações Interdependências - Relações
 com a Carteira de Desenvolvimento
 4.5.3.20.00-6
 PASSIVO CIRCULANTE - Relações Interdependências Relações com a Carteira de Desenvolvimento
@@ -9213,7 +8982,7 @@ conta da carteira.
 OBSERVAÇÕES:
 1 - Título de uso exclusivo de bancos comerciais que mantém carteira de
 desenvolvimento.
-2 - O saldo desta conta deve evidenciar a situação líquida da movimentação de
+2 - O saldo desta conta deve evidenciar a situação líquida da mov imentação de
 recursos entre a carteira de desenvolvimento e o banco comercial do que resultará saldo final
 credor ou devedor.
 
@@ -9229,13 +8998,8 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.5.3.30.00-2 ATIVO REALIZÁVEL A LONGO PRAZO
+1.5.3.30.00-2 ATIVO REALIZÁVEL A LONGO PRAZO - Relações
 Interdependências - Relações com a Carteira de Desenvolvimento
-
--
-
-Relações
-
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar as dotações apartadas, no exercício, dos recursos próprios do banco e
@@ -9497,10 +9261,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-1.8.6.26.00-5
-
-ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
-
+1.8.6.26.00-5 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais
 SUBTÍTULOS:
 FUNÇÃO:
 Destinada ao registro das operações de estímulo às exportações brasileiras,
@@ -9617,7 +9378,7 @@ tendo ou não contabilidade própria. Dentre eles, destacam-se: PIS, FAS, FE, FG
 FISANE, PRODEC, FAL, PREVHAB, FAPE, FAMES, FINSOCIAL, FUNCEF e outros.
 FUNÇÃO:
 Registrar as disponibilidades dos fundos e programas administrados, cujos
-recursos se encontram aplicados pela entidade gestora, e pelos repasses aos fundos e programas
+recursos se encontram aplicados pela entidade gestora, e pelos repasses aos fundos e p rogramas
 efetuados de acordo com as origens específicas, pelos repasses dos fundos e programas às suas
 finalidades estatutárias, em contrapartida com a conta Aplicações no Mercado Financeiro, no
 disponível da contabilidade dos respectivos fundos e programas.
@@ -9647,7 +9408,7 @@ Os subtítulos devem atender a cada Fundo ou Programa administrado pela CEF,
 tendo ou não contabilidade própria. Dentre eles, destacam-se: FAS, PREVHAB, FINSOCIAL e
 outros.
 FUNÇÃO:
-Registrar as disponibilidades dos fundos e programas administrados, cujos
+Registrar as disponibilidades dos fundos e programas administrad os, cujos
 recursos se encontram na entidade gestora, em contrapartida com a conta Banco, no disponível
 da contabilidade dos respectivos fundos e programas.
 FUNCIONAMENTO:
@@ -9683,7 +9444,7 @@ Creditada pelos depósitos arrecadados no mês, pelo valor dos encargos e pelos
 demais depósitos a favor do fundo.
 Debitada pelo ressarcimento aos bancos depositários, dos saques efetuados pelos
 titulares nas contas vinculadas, nos casos de rescisão ou extinção do contrato de trabalho, ou pela
-utilização na aquisição de moradia própria ou redução do valor da prestação de financiamento,
+utilização na aquisição de moradia própria ou redução do valor da prestação de f inanciamento,
 na forma das instruções em vigor.
 OBSERVAÇÕES:
 
@@ -9799,7 +9560,7 @@ Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures
 Recursos de Aceites Cambiais
 SUBTÍTULOS:
 FUNÇÃO:
-Registrar os deságios concedidos na colocação de letras de câmbio, a serem
+Registrar os deságios concedidos na colocação de letras de câ mbio, a serem
 apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos
 respectivos títulos.
 FUNCIONAMENTO:
@@ -9837,14 +9598,17 @@ NACIONAL – COSIF
 CAPÍTULO: Elenco de Contas – 2
 SEÇÃO: Função e Funcionamento das Contas – 2
 TÍTULO:
-DESPESAS A APROPRIAR DE CRÉDITOS DE ARRENDAMENTO
+DESPESAS A
 MERCANTIL CEDIDOS
 CÓDIGO:
 
+APROPRIAR
+
+DE CRÉDITOS DE ARRENDAMENTO
+
 CLASSIFICAÇÃO:
 
-1.7.8.95.00-2
-ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
+1.7.8.95.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Operações de Arrendamento Mercantil – Cessão de Créditos de Arrendamento Mercantil
 SUBTÍTULOS:
 1.7.8.95.10-5
@@ -9903,8 +9667,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-4.1.6.95.00-3
-PASSIVO CIRCULANTE – Depósitos – Retificadora de
+4.1.6.95.00-3 PASSIVO CIRCULANTE – Depósitos – Retificadora de
 Obrigações por Depósitos Especiais e de Fundos e Programas
 SUBTÍTULOS:
 FUNÇÃO:
@@ -10118,10 +9881,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-4.1.2.90.00-6
-
-PASSIVO CIRCULANTE – Depósitos – Depósitos de Poupança
-
+4.1.2.90.00-6 PASSIVO CIRCULANTE – Depósitos – Depósitos de Poupança
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar os encargos a serem incorporados à adequada conta de depósitos de
@@ -10341,18 +10101,15 @@ TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO
 NACIONAL – COSIF
 CAPÍTULO: Elenco de Contas – 2
 SEÇÃO: Relação de Contas – 1
-9.0.9.99.00-4
-
-OUTRAS CONTAS DE
+9.0.9.99.00-4 OUTRAS CONTAS DE
 COMPENSAÇÃO PASSIVAS
-
 9.9.9.99.99-5
-
-TOTAL GERAL DO PASSIVO
 
 UBDIFACTSERLMNXY – 800 ---
 
+TOTAL GERAL DO PASSIVO
 OBSERVAÇÕES:
+
 1 – Os atributos constantes da relação de contas representados pelas letras
 UBDIFACTSERLMNXY, identificam os títulos que cada instituição deve utilizar, conforme
 abaixo:
@@ -10515,7 +10272,7 @@ FUNCIONAMENTO:
 Debitada pelas transferências e rendas.
 Creditada pela amortização, liquidação ou transferência de saldo.
 OBSERVAÇÕES:
-Esta conta está sujeita à segregação para efeito da estatística econômicofinanceira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
+Esta conta está sujeita à segregação para efeito da estatística econômico financeira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
 
 Carta-Circular nº 2.030, de 06.11.89
 
@@ -10532,18 +10289,12 @@ CLASSIFICAÇÃO:
 1.8.5.30.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO –
 Outros Créditos – Créditos Específicos
 SUBTÍTULOS:
-1.8.5.30.10-8
-
-Adiantamentos a Bancos
-
-1.8.5.30.20-1
-
-Adiantamentos a Empresas
-
+1.8.5.30.10-8 Adiantamentos a Bancos
+1.8.5.30.20-1 Adiantamentos a Empresas
 FUNÇÃO:
 Registrar os adiantamentos concedidos por conta do PIS/PASEP, conforme
 contratos firmados com empresas, para pagamento aos seus empregados, e, para pagamento a
-participantes cadastrados nos demais bancos, a ser ressarcido pelo fundo após a prestação de
+participantes cadastrados nos demais bancos, a ser ressarcido pelo fundo ap ós a prestação de
 contas dos adiantamentos liberados.
 FUNCIONAMENTO:
 Debitada pelos valores liberados conforme relatórios dos convênios.
@@ -10568,7 +10319,7 @@ Debêntures
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar os ágios obtidos na colocação de debêntures, a serem apropriados
-mensalmente e ―pro rata temporis‖, de acordo com a fluência do prazo dos respectivos títulos.
+mensalmente e “pro rata temporis”, de acordo com a fluência do prazo dos respectivos títulos.
 FUNCIONAMENTO:
 Creditada pelo valor dos ágios obtidos, no ato da colocação.
 Debitada pelas apropriações procedidas mensalmente, como receita efetiva.
@@ -10592,7 +10343,7 @@ Letras Hipotecárias
 SUBTÍTULOS:
 FUNÇÃO:
 Registrar os ágios obtidos na colocação de letras hipotecárias, a serem apropriados
-mensalmente e ―pro rata temporis‖, de acordo com a fluência do prazo dos respectivos títulos.
+mensalmente e “pro rata temporis”, de acordo com a fluência do prazo dos respectivos títulos.
 FUNCIONAMENTO:
 Creditada pelo valor dos ágios obtidos, no ato da colocação.
 Debitada pelas apropriações procedidas mensalmente, como receita efetiva.
@@ -10633,8 +10384,7 @@ CÓDIGO:
 
 CLASSIFICAÇÃO:
 
-4.3.1.20.00-2
-PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de
+4.3.1.20.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de
 Aceites Cambiais
 SUBTÍTULOS:
 FUNÇÃO:
@@ -10991,10 +10741,10 @@ recompras, registrados em REVENDAS A LIQUIDAR - POSIÇÃO BANCADA; (Circ. 1.273)
 d) Carteira de Terceiros Financiada compreende os títulos adquiridos com
 compromisso de revenda e repassados, isto é, vendidos com compromisso de recompra,
 registrados em REVENDAS A LIQUIDAR - POSIÇÃO FINANCIADA; (Circ. 1.273)
-e) Aplicações em Depósitos Interfinanceiros correspondem aos Depósitos
+e) Aplicações em Depósitos Interfinanceiros correspondem aos Depósito s
 Interfinanceiros efetuados em outras instituições financeiras. (Circ. 1.273)
 2 - Formação da Carteira Própria:
-a) compõem a carteira de títulos de renda fixa os seguintes títulos: (Cta.-Circ.
+a) compõem a carteira de títulos de renda fixa os seguintes títulos: (Cta. -Circ.
 2.030)
 - Letras Financeiras do Tesouro;
 - Obrigações do Tesouro Nacional;
@@ -11016,7 +10766,7 @@ SEÇÃO: Operações Interfinanceiras de Liquidez e com Títulos e Valores Mobil
 - Obrigações da Eletrobrás;
 - Títulos da Dívida Agrária;
 - Cotas de Fundos de Renda Fixa e Curto Prazo;
-- outros títulos assemelhados, sejam aqueles com renda prefixada, pós-fixada ou
+- outros títulos assemelhados, sejam aqueles com renda prefixada, pós -fixada ou
 flutuante (taxa variável), para o caso de papéis que admitam essas cláusulas;
 b) a aquisição de títulos de renda fixa para formação de carteira própria registra-se
 pelo valor efetivamente pago, inclusive comissão de colocação, na data da compra definitiva e,
@@ -11046,7 +10796,7 @@ NACIONAL – COSIF
 CAPÍTULO: Normas Básicas – 1
 SEÇÃO: Operações Interfinanceiras de Liquidez e com Títulos e Valores Mobiliários – 4
 II - Valor de Mercado - deve ser aquele correspondente ao valor que se obteria, no
-dia da avaliação, com a venda definitiva do papel. Se não houver cotação, adotam-se as taxas de
+dia da avaliação, com a venda definitiva do papel. Se não houver cotação, adotam -se as taxas de
 emissão para títulos semelhantes em vigor na mesma data ou, ainda, as cotações constantes de
 publicações especializadas, devendo ser utilizados os seguintes parâmetros:
 - cotações da ANDIMA/GEROF - títulos públicos
@@ -11054,9 +10804,9 @@ publicações especializadas, devendo ser utilizados os seguintes parâmetros:
 Depósitos Interfinanceiros, LC e Debêntures
 - taxas publicadas por entidades de classe ou imprensa especializada - CDB,
 Depósitos Interfinanceiros, LC e Debêntures;
-- taxas efetivas dos títulos quando o vencimento ocorrer, no máximo, até o final
+- taxas efetivas dos títulos quando o vencimento ocorrer, no máximo, até o f inal
 do mês subsequente;
-g) na comparação entre o valor contábil e o valor de mercado observam-se os
+g) na comparação entre o valor contábil e o valor de mercado o bservam-se os
 seguintes critérios: (Circ. 1.273)
 I - quando o valor de mercado for superior ao valor contábil, não se admite
 qualquer registro de valorização, permanecendo, portanto, o valor contábil;
@@ -11084,13 +10834,13 @@ lançando-se a débito de 8.9.4.10.00-6 IMPOSTO DE RENDA e a crédito de IMPOSTO
 RENDA A PAGAR, observado o disposto no item 1.9.7.7. (Circ. 1.273)
 2 - Incluem-se no cálculo do imposto de renda referido no item anterior as receitas
 e lucros inflacionários do período, cujo pagamento esteja diferido para períodos posteriores,
-registrando-se a parcela do imposto correspondente a débito de 8.9.4.10.00-6 IMPOSTO DE
+registrando-se a parcela do imposto correspondente a débito de 8.9.4.10.00 -6 IMPOSTO DE
 RENDA e a crédito de PROVISÃO PARA IMPOSTO DE RENDA DIFERIDO. Nos períodos
 em que as parcelas de Imposto de Renda diferidas tornarem-se exigíveis, efetua-se a
 transferência dos valores pertinentes de PROVISÃO PARA IMPOSTO DE RENDA DIFERIDO
 para IMPOSTO DE RENDA A PAGAR. (Cta.-Circ. 2.030)
 3 - A instituição pode optar por calcular e contabilizar o Imposto de Renda em
-menor período, registrando, neste caso, a débito de 8.9.4.10.00-6 IMPOSTO DE RENDA e a
+menor período, registrando, neste caso, a débito de 8.9.4.10.00 -6 IMPOSTO DE RENDA e a
 crédito de PROVISÃO PARA PAGAMENTOS A EFETUAR, subtítulo de uso interno
 adequado. Por ocasião do balanço semestral, o saldo correspondente registrado em PROVISÃO
 PARA PAGAMENTOS A EFETUAR transfere-se para IMPOSTO DE RENDA A PAGAR ou
@@ -11102,17 +10852,17 @@ específico daquele documento. (Cta.-Circ. 2.030)
 5 - No segundo semestre, as instituições com regime de tributação de Imposto de
 Renda semestral devem observar, em relação à eventual insuficiência ou excesso da provisão
 constituída no primeiro semestre, o seguinte: (Circ. 1.273)
-a) as insuficiências são apropriadas a débito de 8.9.4.10.00-6 IMPOSTO DE
+a) as insuficiências são apropriadas a débito de 8.9.4.10.00 -6 IMPOSTO DE
 RENDA;
 b) os excessos são registrados a crédito de 8.9.4.10.00-6 IMPOSTO DE RENDA,
 até o limite do saldo da mesma, e o excedente, em REVERSÃO DE PROVISÕES
 OPERACIONAIS - Imposto de Renda.
 6 - Nas instituições com regime de tributação anual, no segundo semestre deve
-haver sempre a complementação normal da provisão, a débito de 8.9.4.10.00-6 IMPOSTO DE
+haver sempre a complementação normal da provisão, a débito de 8.9.4.10.00 -6 IMPOSTO DE
 RENDA. Eventuais excessos registram-se em REVERSÃO DE PROVISÕES OPERACIONAIS
 - Imposto de renda, conta também utilizada no caso de necessidade de reversão da provisão
 constituída no primeiro semestre, quando o exercício fiscal apresentar prejuízo. (Circ. 1.273)
-7 - Independentemente do regime de tributação, semestral ou anual, os ajustes
+7 - Independentemente do regime de tributação, semestral ou anu al, os ajustes
 decorrentes de erros significativos de cálculo na constituição de provisão para Imposto de Renda
 incidente sobre exercícios anteriores contabilizam-se em LUCROS OU PREJUÍZOS
 ACUMULADOS. Entretanto, se as diferenças originarem-se de fatos subsequentes ou de
@@ -11139,7 +10889,7 @@ DIFERIDO, do Passivo Exigível a Longo Prazo, em contrapartida com OUTRAS DESPES
 OPERACIONAIS. (Cta.-Circ. 2.030)
 11 - O Imposto de Renda recolhido antecipadamente, em duodécimos,
 antecipações ou sob qualquer outra forma, registra-se em IMPOSTO DE RENDA A
-COMPENSAR, e a contrapartida da correção monetária, quando houver, contabiliza-se
+COMPENSAR, e a contrapartida da correção monetária, quando houver, contabiliza -se
 mensalmente em OUTRAS RECEITAS OPERACIONAIS. (Circ. 1.273)
 2. Obrigações Sociais e Estatutárias
 1 - As parcelas do resultado do período atribuídas a empregados e administradores
@@ -11161,7 +10911,7 @@ apuradas por uma porcentagem do lucro ou, pelo menos, subordinam-se à sua exist
 5 - Os dividendos, bonificações e participações no lucro a serem distribuídos a
 acionistas, cotistas ou sócios registram-se em DIVIDENDOS E BONIFICAÇÕES A PAGAR.
 (Circ. 1.273)
-6 - Nos pagamentos eventuais por conta de gratificações ou participações de
+6 - Nos pagamentos eventuais por conta de gratificações ou participaçõ es de
 administradores ou empregados no lucro observa-se que: (Circ. 1.273)
 Carta-Circular nº 2.030, de 06.11.89
 
@@ -11194,7 +10944,7 @@ outras participações no lucro por exercício ou ano-base. (Circ. 1.273)
 1 - Os encargos incorridos e riscos já conhecidos, de valores calculáveis, mesmo
 por estimativa, de competência do período, mas que serão pagos em períodos subsequentes,
 devem ser contabilizados mensalmente, em PROVISÃO PARA PAGAMENTOS A EFETUAR,
-em contrapartida com a adequada conta de despesa, inclusive a remuneração e respectivos
+em contrapartida com a adequada conta de despesa, inclusive a remuneração e r espectivos
 encargos sociais correspondentes a férias vencidas e proporcionais, 13º salário, licenças-prêmio
 vencidas e proporcionais e gratificações devidas a empregados. (Circ. 1.273)
 2 - Os valores registrados em provisão, que estiverem sujeitos a reajustes
@@ -11204,18 +10954,18 @@ provisão devidamente ajustada. (Circ. 1.273)
 3 - Em relação à competência semestral, quando não ocorrer a utilização total dos
 valores registrados em PROVISÃO PARA PAGAMENTOS A EFETUAR ou eles se mostrarem
 insuficientes, cabe observar: (Circ. 1.273)
-a) se a diferença entre o valor provisionado e o que será pago originar-se de fatos
+a) se a diferença entre o valor provisionado e o que será pago originar-se de f atos
 subsequentes ou de pequenos erros de estimativa, os excessos são escriturados a crédito da
 adequada conta de reversão de provisões e as insuficiências, a débito da respectiva conta de
 despesas;
-b) se a diferença for atribuída a erros ocorridos no cálculo da provisão, ela é
+b) se a diferença for atribuída a erros ocorridos no cálculo da p rovisão, ela é
 escriturada a débito ou a crédito de LUCROS OU PREJUÍZOS ACUMULADOS, conforme o
 caso.
 4 - Obrigações normalmente definidas quanto a credor, vencimento, valor e
 natureza não se registram em provisão, mas em outra conta adequada do Passivo. (Circ. 1.273)
 5 - Os valores registrados no subtítulo de uso interno Imposto de Renda da conta
 PROVISÃO PARA PAGAMENTOS A EFETUAR, correspondentes às apropriações parciais do
-Imposto de Renda, por estimativa, devem ser transferidos, por ocasião do balanço, para
+Imposto de Renda, por estimativa, devem ser transferidos, por ocasião do balanço, p ara
 IMPOSTO DE RENDA A PAGAR. (Circ. 1.273)
 4. Contribuições a Recolher ou Retidas na Fonte
 1 - Os impostos e contribuições a recolher, devidos pela instituição ou retidos na
@@ -11228,7 +10978,7 @@ CAPÍTULO: Normas Básicas – 1
 SEÇÃO: Outras Obrigações – 14
 subtítulo de uso interno específico, segundo a natureza. (Circ. 1.273)
 2 - A instituição deve manter controles internos sobre cada um dos impostos e
-contribuições a recolher, de modo que se identifiquem o ano-base de competência, valor,
+contribuições a recolher, de modo que se identifiquem o ano -base de competência, valor,
 instituição ou órgão beneficiário e data-base do recolhimento. (Circ. 1.273)
 5. Cheques Administrativos
 1 - Os cheques emitidos contra a própria caixa, para liquidações de obrigações da
@@ -11252,10 +11002,10 @@ CAPÍTULO: Normas Básicas – 1
 SEÇÃO: Estatística Econômico-Financeira – 19
 1. Desdobramento Estatístico
 1 - Os títulos e subtítulos contábeis constantes do COSIF 2.1 - Relação de Contas
-- 1, que estejam indicados na coluna "F" (Estatística Econômico-Financeira) do campo
-―AGLUTINAÇÃO‖ com os números 1, 2 e 3 sujeitam-se ao desdobramento estatístico
+- 1, que estejam indicados na coluna "F" (Estatística Econômico -Financeira) do campo
+“AGLUTINAÇÃO” com os números 1, 2 e 3 sujeitam-se ao desdobramento estatístico
 (documento n° 15), segundo a classificação econômica do tomador ou beneficiário da operação,
-de conformidade com as instruções contidas nos itens 5 a 14 desta seção, observando-se a
+de conformidade com as instruções contidas nos itens 5 a 14 desta seção, observando -se a
 aglutinação respectiva a seguir indicada: (Cta.-Circ. 2.030)
 1 - Créditos Normais
 2 - Créditos em Atraso
@@ -11277,10 +11027,10 @@ aplicações registradas nos títulos e subtítulos previstos no item 1.19.1.1, 
 econômicas da Estatística Econômico-Financeira, de forma que se mantenha perfeita
 consistência entre os saldos dos balancetes mensais e as informações incluídas no demonstrativo
 estatístico. (Circ. 1.273)
-5 - Para efeito de enquadramento na classificação econômica, entende-se por
+5 - Para efeito de enquadramento na classificação econômica, entende -se por
 Setor Público o conjunto de entidades públicas e seus organismos estabelecidos mediante
 processo político, que exerçam monopólio de poderes dentro de um território ou suas partes,
-motivados por considerações de finalidade pública nas esferas econômica, social e política,
+motivados por considerações de finalidade pública nas esferas econ ômica, social e política,
 dedicados principalmente à prestação de serviços públicos. (Circ. 1.273)
 6 - O Setor Público abrange os governos federal, estaduais e municipais, além dos
 ministérios e respectivas autarquias, repartições estaduais e municipais, órgãos vinculados à
@@ -11296,7 +11046,7 @@ NACIONAL – COSIF
 CAPÍTULO: Normas Básicas – 1
 SEÇÃO: Estatística Econômico-Financeira – 19
 estaduais e municipais, assim como com órgãos governamentais que produzem bens e serviços
-para consumo coletivo, utilizando fundos que resultem basicamente da imposição de impostos e
+para consumo coletivo, utilizando fundos que resultem basicamente da imposição d e impostos e
 taxas. (Circ. 1.273)
 9 - Em Atividades Empresariais classificam-se as operações contratadas com
 unidades econômicas de propriedade de governos, ou sob seu controle, que atuam no sentido de
@@ -11309,7 +11059,7 @@ distintamente, nos níveis federal, estadual e municipal. (Circ. 1.273)
 11 - Entende-se por Setor Privado o conjunto das entidades privadas,
 estabelecidas mediante processo de livre iniciativa, com fins lucrativos ou não, nas quais não
 haja participação preponderante ou controle societário dos governos federal, estaduais ou
-municipais. Incluem-se, também, no setor privado as operações contratadas com pessoas físicas.
+municipais. Incluem-se, também, no setor privado as operações contratadas com pessoas físicas .
 (Circ. 1.273)
 12 - Observada, basicamente, a distinção entre o Setor Público, e seus
 desdobramentos, e o Setor Privado, as operações registradas nos títulos e subtítulos sujeitos à
@@ -11331,7 +11081,7 @@ de máquinas e equipamentos industriais, oficinas de recuperação de motores, v
 similares, oficinas de galvanoplastia e operações correlatas, serviços gráficos e de encadernação,
 edição de livros e periódicos;
 III - beneficiamento e transformação de produtos agropecuários, inclusive os
-realizados em instalações rudimentares dos estabelecimentos agropecuários, quando em função
+realizados em instalações rudimentares dos estabelecimentos agropecuários, quando em f unção
 das características da operação deferida, não seja permitida sua classificação na letra "c" supra;
 IV - usinas de açúcar, serrarias, olarias, cerâmicas, etc., mesmo quando
 Carta-Circular nº 2.030, de 06.11.89
@@ -11347,7 +11097,7 @@ oleodutos, açudes, etc.;
 VI - serviços industriais de utilidade pública, oferecidas por entidades do setor
 público que exercem atividades de produção, transmissão e distribuição de energia elétrica,
 distribuição de gás encanado e água, e serviços de saneamento. Inclui, também, empresas como a
-Eletrobrás que, embora não produtora de energia, é provedora de recursos para fazer face aos
+Eletrobrás que, embora não produtora de energia, é provedora de recursos para fazer f ace aos
 investimentos do setor de energia elétrica. Em serviços de distribuição de gás estão consideradas
 empresas como a Companhia de Gás do Estado de São Paulo - COMGÁS e a Companhia
 Estadual de Gás - CEG, do Rio de Janeiro. Em serviços de tratamento de água e de saneamento
@@ -11359,10 +11109,10 @@ f) Intermediários Financeiros - refere-se a empresas do setor público ou priva
 que executam atividades de intermediação financeira;
 g) Outros Serviços - refere-se às entidades do setor público ou privado, não
 classificadas nos itens anteriores e que atuam, entre outras, nas áreas de transporte aéreo,
-ferroviário, hidroviário e rodoviário, seja de carga ou de passageiros, postais, telegráficos e de
+ferroviário, hidroviário e rodoviário, seja de carga ou de passageiros, postais, telegráf icos e de
 telecomunicações, educação e cultura, assistência médico-hospitalar, serviços de conservação,
 reparação de artigos de vestuário, conservação de edifícios, serviços de diversões, jornais, rádio e
-televisão, publicidade e propaganda, informática, segurança, mão-de-obra, assessoria e
+televisão, publicidade e propaganda, informática, segurança, mão -de-obra, assessoria e
 consultoria, filantropia, etc.;
 h) Pessoas Físicas - refere-se às operações de responsabilidade direta de pessoas
 físicas, exceto as deferidas para construção, reforma ou aquisição de habitações, tomadas com ou
@@ -11373,14 +11123,14 @@ finalidade consiste em fomentar a construção de unidades residenciais com recu
 junto às instituições oficiais integrantes do Sistema Financeiro da Habitação;
 j) Habitação - abrange as operações realizadas com pessoas físicas ou
 cooperativas habitacionais com a finalidade de construção ou aquisição de unidades residenciais.
-As operações voltadas a empreendimentos imobiliários não residenciais classificam-se em
+As operações voltadas a empreendimentos imobiliários não residenciais classificam -se em
 Indústria.
 13 - As aplicações realizadas segundo as normas do Programa de Financiamento
 de Materiais de Construção, mesmo com pessoas físicas, devem ser classificadas como
 operações deferidas ao Setor Privado - Indústria. (Circ. 1.273)
 14 - Os direitos creditórios adquiridos de operações de crédito com coobrigação
 do cedente, e os adquiridos com e sem coobrigação do cedente de operações de arrendamento
-mercantil, não estão sujeitos à segregação para fins de Estatística Econômico-Financeira. (Cta.Carta-Circular nº 2.030, de 06.11.89
+mercantil, não estão sujeitos à segregação para fins de Estatística Econômico -Financeira. (Cta. Carta-Circular nº 2.030, de 06.11.89
 
 TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO
 NACIONAL – COSIF
@@ -11394,11 +11144,11 @@ integra, para todos os efeitos, as demonstrações do mês de dezembro de cada a
 2 - No preenchimento do documento de que trata o item anterior cabe observar:
 (Circ. 1.273)
 a) Quadro 1 - Pessoal Ocupado, Salários, Retiradas e Outras Remunerações Deve-se incluir além do pessoal ocupado, as pessoas que se encontram afastadas em gozo de
-férias, licenças, seguros por acidentes, etc., desde que estes afastamentos não tenham sido
+férias, licenças, seguros por acidentes, etc., desde que estes afastamentos não tenha m sido
 superiores a trinta dias, da data considerada. Os funcionários ocupados em mais de um
 estabelecimento do mesmo conglomerado devem ser computados apenas uma vez, na empresa
 onde percebam o maior salário.
-Como remuneração são incluídos os salários fixos, retiradas, honorários, horasextras, comissões, ajudas de custos, 13° salário e conversões de férias em abono pecuniário;
+Como remuneração são incluídos os salários fixos, retiradas, honorários, horas extras, comissões, ajudas de custos, 13° salário e conversões de férias em abono pecuniário;
 b) Quadro 2 - Variação do Pessoal Ocupado - O total declarado para o mês de
 dezembro deve corresponder ao total declarado no Quadro 1, observando-se, no preenchimento,
 os demais critérios citados naquele quadro;
@@ -11414,13 +11164,13 @@ anterior e antecipações);
 e) Quadro 5 - Aquisição e Alienação de Bens e Direitos do Ativo Imobilizado - O
 total dos valores informados deve coincidir com os registrados na Demonstração das Origens e
 Aplicações de Recursos (Doc. nº 12);
-f) Quadro 6 - Informações Complementares - Os valores relativos a dividendos e
+f) Quadro 6 - Informações Complementares - Os valores relativos a dividendo s e
 bonificações pagos ou recebidos, bem como as participações pagas aos empregados, são
 lançados pelas importâncias efetivamente pagas ou recebidas no exercício considerado, ainda
 que relativas a exercícios anteriores.
 3. Disposições Gerais
 1 - A existência de eventuais discrepâncias entre as informações contábeis
-(balancetes mensais) e os dados estatísticos (Estatística Econômico-Financeira) impõe a
+(balancetes mensais) e os dados estatísticos (Estatística Econ ômico-Financeira) impõe a
 aplicação das disposições previstas no item 1.23.8. (Circ. 1.273)
 2 - As sociedades corretoras de títulos e valores mobiliários e câmbio, as
 Carta-Circular nº 2.030, de 06.11.89
@@ -11429,7 +11179,7 @@ TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO
 NACIONAL – COSIF
 CAPÍTULO: Normas Básicas – 1
 SEÇÃO: Estatística Econômico-Financeira – 19
-sociedades distribuidoras de títulos e valores mobiliários e as cooperativas de crédito estão
+sociedades distribuidoras de títulos e valores mobiliários e as coope rativas de crédito estão
 dispensadas do preenchimento do Doc nº 15, Estatística Econômico-Financeira. (Circ. 1.273)
 
 Carta-Circular nº 2.030, de 06.11.89

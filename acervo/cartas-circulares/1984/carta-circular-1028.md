@@ -12,17 +12,17 @@ atualizacoes: ["Carta Circular BCB nº 2.823/1998 - Revogação total."]
 normas_vinculadas: ["CARTA CIRCULAR 2823/1998", "CIRCULAR 859/1984", "RESOLUÇÃO 921/1984"]
 referencias: ["Circular BCB nº 859/1984.", "Resolução CMN nº 921/1984."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1028"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1028_v2_l.pdf"
-sha256_arquivo: 9adbbf3f87d2acece8f089e1f7ea04e5a16ef594fb0afbc6aae2a4a26ca261b6
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38793/C_Circ_1028_v2_L.pdf"
+sha256_arquivo: 6e77d08846c858be62113e906d5c311395bed20af8ebf18cc652fac516558770
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.028
 
 CARTA-CIRCULAR Nº 1028
-Documento normativo revogado pela Carta-Circular 2.823, de 13/11/1998.
+(Documento normativo revogado pela Carta-Circular nº 2.823, de 13/11/1998.)
 Em decorrência do disposto na Resolução nº 921 de 14.05.84, e na Circular nº 859, de
 15.05.84, as seções 4-8-6,18-7-1,18-9-4, 19-7-1, 21-5-1, 26-1-5 e 26-1-10 do Manual de Normas e
-Instruções (MNI) passam a vigorar com a redação indicada nas folhas anexas.
+Instruções (MNI) passam a vigorar com a redação indicada nas folhas anex(as.
 Brasília (DF), 23 de maio de 1984.
 DEPARTAMENTO DO MERCADO DE CAPITAIS
 Iran Siqueira Lima
@@ -124,7 +124,7 @@ I - administração de fundo mútuo de investimento;
 II - administração de fundo fiscal de investimento;
 III - administração de carteira de sociedade de investimento - capital estrangeiro;
 IV - administração de carteira de títulos e valores mobiliários;
-Carta-Circular nº 1014, de 23.04.84 – At. MNI nº 733
+Carta-Circular nº 1028, de 23.05.84 – At. MNI nº 740
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 CAPÍTULO: Normas Operacionais - 7
@@ -147,7 +147,7 @@ percentagem, obtida de acordo com a fórmula abaixo: (*)
 ie= n ________
 ( √ 1 + i /100 – 1 ) 100, sendo:
 
-Carta-Circular nº 1014, de 23.04.84 – At. MNI nº 733
+Carta-Circular nº 1028, de 23.05.84 – At. MNI nº 740
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 CAPÍTULO: Normas Operacionais - 7
@@ -255,7 +255,8 @@ c) os recebimentos oriundos da cobrança do principal, juros de mora, comissão 
 multas contratuais devem ser transferidos à sociedade de crédito financiamento e investimento, no
 prazo máximo de 5 cinco dias úteis;
 d) proibição de a sociedade prestadora de serviços realizar as seguintes operações:
-Carta-Circular nº 880, de 06.05.84 – At. MNI nº 677
+
+Carta-Circular nº 1028, de 23.05.84 – At. MNI nº 740
 
 TÍTULO: SOCIEDADE DE CRÉDITO. FINANCIAMENTO E INVESTIMENTO - 19
 CAPÍTULO: Normas Operacionais – 7
@@ -276,7 +277,7 @@ mutuários, através de procuração outorgada a sociedades prestadoras de servi
 instrumento de procuração mencionar, expressamente os valores e prazos das respectivas prestações
 e a taxa efetiva do financiamento.
 
-Carta-Circular nº 880, de 06.05.84 – At. MNI nº 677
+Carta-Circular nº 1028, de 23.05.84 – At. MNI nº 740
 
 TÍTULO: SOCIEDADE DE CRÉDITO. FINANCIAMENTO E INVESTIMENTO - 19
 CAPÍTULO: Normas Operacionais – 7
@@ -360,7 +361,7 @@ SEÇÃO: Disposições Preliminares - 1
 observar que a aplicação só pode ser efetuada na forma do disposto no Decreto-lei n. 1.376 de
 12.12.74, e legislação posterior.
 7 – É vedado à sociedade distribuidora acolher aplicações das entidades definidas no art. 2o do
-Decreto n. 84.128, de 29. „0.79, visto que essas entidades somente podem efetuar aplicações de suas
+Decreto n. 84.128, de 29. ‘0.79, visto que essas entidades somente podem efetuar aplicações de suas
 disponibilidades financeiras em títulos federais, através do Banco central.
 8 - Observado o disposto no MNI 4-7, a sociedade distribuidora pode credenciar agentes autônomos
 de investimento que, em caráter individual, exerçam, sem vínculo empregatício, por conta e ordem
@@ -420,6 +421,7 @@ depósitos de responsabilidade de instituições da um mesmo grupo financeiro. (
 5 - A adaptação aos requisitos de composição da carteira deve ocorrer progressivamente,
 destinando-se as novas aplicações, exclusivamente, a compra de títulos públicos federais ou de
 ações até atingir o enquadramento nos limites estabelecidos no item 1.
+
 Carta-Circular nº 1028, de 23.05.84 – At. MNI nº 740
 
 TÍTULO: INVESTIDORES INSTITUCIONAIS - 26

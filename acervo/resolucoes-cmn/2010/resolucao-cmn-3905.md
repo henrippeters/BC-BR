@@ -13,13 +13,15 @@ atualizacoes: ["Resolução CMN nº 5.033/2022 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 5033/2022"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Altera MCR 13-8-3."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3905"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3905_v1_o.pdf"
-sha256_arquivo: 1c382d05736961c7401c51dfe61aad013806bb1d5ac999c9b3b7378c3f29a06b
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49541/Res_3905_v2_L.pdf"
+sha256_arquivo: 4ee0aa476d5d9c9e7c951973923f039050a232048731fb18e3b690cc48102760
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.905
 
 RESOLUÇÃO Nº 3.905
+Documento normativo revogado, a partir de 1º/8/2022, pela Resolução CMN nº 5.033, de
+21/7/2022.
 Promove ajustes nas normas do financiamento
 direcionado aos orizicultores do Rio Grande
 do Sul, no âmbito do Programa de Estímulo à
@@ -37,7 +39,7 @@ f) prazo para contratação: até 20 de dezembro de 2010;
 Art. 2º Esta resolução entra em vigor na data de sua publicação.
 Brasília, 30 de setembro de 2010.
 
-Antonio Augusto Matos do Vale
+Antonio Gustavo Matos do Vale
 Presidente, substituto
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

@@ -13,13 +13,14 @@ atualizacoes: ["Resolução BCB nº 195/2022 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 195/2022", "RESOLUÇÃO 2882/2001", "CARTA CIRCULAR 3696/2015", "CARTA CIRCULAR 3673/2014", "CARTA CIRCULAR 3652/2014", "CARTA CIRCULAR 3608/2013", "CIRCULAR 3100/2002"]
 referencias: ["Lei nº 10.214/2001, art. 10.", "Resolução CMN nº 2.882/2001, art. 10, inciso I; art. 11.", "Circular BCB nº 3.100/2002, Regulamento anexo, Capítulo VII.", "Altera, a partir de 1°/7/2013, Circular BCB nº 3.100/2002, Regulamento anexo, Anexo II."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3628"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3628_v1_o.pdf"
-sha256_arquivo: 8a937b0ee83e40a4b4d112083de6fcf485fd65caa8ae8fc7d0975670200c84c8
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49018/Circ_3628_v2_L.pdf"
+sha256_arquivo: f7d082cd8c124a79ca6abb6485c2d2deda71df31b022b0670fc05bb43b0ca684
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.628
 
 CIRCULAR Nº 3.628, DE 19 DE FEVEREIRO DE 2013
+Documento normativo revogado, a partir de 1º/4/2022, pela Resolução BCB nº 195, de 3/3/2022.
 Altera tarifas do Sistema de Transferência de
 Reservas (STR), de que trata o Anexo II do
 Regulamento anexo à Circular nº 3.100, de 28 de
@@ -36,7 +37,6 @@ a partir de 1º de julho de 2013.
 
 Aldo Luiz Mendes
 Diretor de Política Monetária
-
 Este texto não substitui o publicado no DOU de 20/2/2013, Seção 1, p. 48/49, e no Sisbacen.
 
 Anexo II do Regulamento do STR – Tabelas de Tarifas
@@ -145,4 +145,4 @@ transferências de fundos efetivadas no mês, por ele emitidas diretamente ou po
 gerenciado pelo Banco Central do Brasil.
 Circular nº 3.628, de 19 de fevereiro de 2013
 
-2
+Página 2 de 2

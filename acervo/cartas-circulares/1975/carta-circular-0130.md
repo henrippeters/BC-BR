@@ -11,14 +11,14 @@ versao_texto: "PDF do portal do BCB"
 atualizacoes: ["CARTA CIRCULAR BCB 154/1975 DE 28/10/1975 - ALTERACAO.", "CIRCULAR BCB 464/1979 DOU 15/10/1979 PAG 5677 - CANCELADA."]
 normas_vinculadas: ["CARTA CIRCULAR 154/1975", "CIRCULAR 464/1979"]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=130"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1975/pdf/c_circ_0130_v2_l.pdf"
-sha256_arquivo: 3d099bb8f85628b78f7278f048121b2d60e463668dfeacc91100210d4f5eb0e4
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49811/C_Circ_0130_v2_L.pdf"
+sha256_arquivo: 8eef376b106c31be304b80e9805af996caeecc9a5d2c855ae1207aede5daaa47
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 130
 
 CARTA-CIRCULAR N° 130
-Documento normativo revogado pela Circular 464, de 21/09/1979.
+Documento normativo cancelado pela Circular nº 464, de 21/9/1979.
 Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 MCR 19 — PROAGRO — Diante do interesse demonstrado pelos produtores
 rurais e suas cooperativas em se valerem do Programa de Garantia da Atividade Agropecuária,

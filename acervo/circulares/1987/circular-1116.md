@@ -13,15 +13,17 @@ atualizacoes: ["Resolução BCB nº 157/2021 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 1010/1985", "RESOLUÇÃO 1003/1985", "RESOLUÇÃO 656/1980", "RESOLUÇÃO 520/1979", "CIRCULAR 180/1972"]
 referencias: ["Cita Resoluções CMN ns. 520/1979, 656/1980, 1.010/1985 e 1.003/1985.", "Cita Circular BCB nº 180/1972."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1116"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1987/pdf/circ_1116_v1_o.pdf"
-sha256_arquivo: da42a618be2df5fc1b6cf481501a647806ee1d1727d436374e4b3fbac62ec3cc
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/42664/Circ_1116_v2_L.pdf"
+sha256_arquivo: 83a953ea2c83973a7d9dba32d2648502d5467c3e655c9e15735ef940c8602c0e
+baixado_em: 2026-12-22
 ---
 # Circular Nº 1.116
 
 1
 
 CIRCULAR Nº 1.116
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Aos Bancos Comerciais, Bancos de Desenvolvimento e Bancos de Investimento
 Comunicamos que a Diretoria do Banco Central do Brasil, tendo em vista decisão
 do Conselho Monetário Nacional, de 23.12.86, autorizando o refinanciamento, ou prorrogação

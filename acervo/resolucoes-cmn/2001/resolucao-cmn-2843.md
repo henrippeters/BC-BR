@@ -8,16 +8,17 @@ ementa: "Dispõe sobre a negociação de Cédulas de Crédito Bancário e sobre 
 revogada: false
 responsavel: "SECRE"
 versao_texto: "PDF do portal do BCB"
-normas_vinculadas: ["CARTA CIRCULAR 3585/2013", "RESOLUÇÃO 2836/2001", "RESOLUÇÃO 2724/2000", "RESOLUÇÃO 2686/2000", "RESOLUÇÃO 1779/1990", "INSTRUÇÃO NORMATIVA BCB 30/2020", "INSTRUÇÃO NORMATIVA BCB 61/2020"]
+atualizacoes: ["Resolução Conjunta nº 22/2026 - Alteração a partir de 1º/11/2027."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 61/2020", "INSTRUÇÃO NORMATIVA BCB 30/2020", "RESOLUÇÃO CONJUNTA 22/2026", "RESOLUÇÃO 2836/2001", "RESOLUÇÃO 2724/2000", "RESOLUÇÃO 2686/2000", "RESOLUÇÃO 1779/1990", "CARTA CIRCULAR 3585/2013"]
 referencias: ["Lei nº 4.595/1964; arts. 4º, incisos VI e VIII, e 9º.", "Medida Provisória nº 2.160-23/2001, art. 19.", "Cita Resolução CMN nº 2.686/2000, art. 3º.", "Cita Resoluções CMN ns. 1.779/1990 e 2.724/2000.", "Altera Resolução CMN nº 2.836/2001 - Dá nova redação ao art. 1º, parágrafo único."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2843"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2001/pdf/res_2843_v1_o.pdf"
-sha256_arquivo: 980f48d4b3ee931185b0a510045ea3cfed38a9c71cb9d600479c2946b0885896
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47117/Res_2843_v1_O.pdf"
+sha256_arquivo: fa3adc61fd0515a0afe7feba4ee17f60b530280b07b6cdbb7fb8cea775b1c99d
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 2.843
 
-RESOLUÇÃO Nº 2843
+RESOLUÇÃO Nº 2.843
 Dispõe sobre a negociação de Cédulas de
 Crédito Bancário e sobre a emissão de
 certificado representativo dessas cédulas por
@@ -35,7 +36,7 @@ I - de diferentes valores, prazos e condições de remuneração;
 II - de propriedade da própria instituição ou de terceiros.
 Parágrafo único. A instituição emissora deve manter atualizadas as informações a
 respeito dos créditos representados pelo Certificado de Cédulas de Crédito Bancário.
-Art. 3º A instituição financeira, na hipótese de coobrigarse ou, por qualquer
+Art. 3º A instituição financeira, na hipótese de coobrigar-se ou, por qualquer
 forma, assumir risco relativo aos créditos envolvidos na negociação de Cédulas de Crédito
 Bancário e de Certificados de Cédulas de Crédito Bancário com pessoas não integrantes do
 Sistema Financeiro Nacional, deve:
@@ -51,7 +52,9 @@ objeto de comunicação ao Banco Central do Brasil.
 Art. 5º Fica alterado o art. 1º, parágrafo único, da Resolução nº 2.836, de 30 de
 maio de 2001, passando o referido artigo a vigorar com a seguinte redação:
 
-Resolução nº 2843, de 28 de junho de 2001
+Resolução nº 2.843, de 28 de junho de 2001
+
+1
 
 “Art. 1º Autorizar as instituições financeiras a ceder, a instituições da
 mesma natureza, créditos oriundos de operações de empréstimo, de
@@ -70,7 +73,8 @@ Art. 8º Esta Resolução entra em vigor na data de sua publicação.
 Brasília, 28 de junho de 2001.
 Arminio Fraga Neto
 Presidente
-OBS: retransmitida em função da mudança do número da MP citada.
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Resolução nº 2843, de 28 de junho de 2001
+Resolução nº 2.843, de 28 de junho de 2001
+
+2

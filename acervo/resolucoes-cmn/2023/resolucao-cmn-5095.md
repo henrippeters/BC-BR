@@ -8,15 +8,17 @@ ementa: "Dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional
 revogada: false
 responsavel: "MF"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "3"
+versao_normativo: "4"
 publicacao: "Publicada no DOU de 25/8/2023, Seção 1, p. 90."
-atualizacoes: ["Resolução CMN nº 5.190/2024 - Nova redação: art. 2º, incisos II, \"a\", \"b\", itens 1 e 2, e III, \"d\", \"e\" e \"f\". Inclusão: art. 2º, inciso III, \"g\". Revogação: art. 3º.", "Resolução CMN nº 5.240/2025 - Nova redação: art. 2º, incisos I e II, \"a\", \"b\", itens 1 e 2, e \"c\". Inclusão: art. 2º, § 3º."]
-normas_vinculadas: ["RESOLUÇÃO CMN 5240/2025", "RESOLUÇÃO CMN 5190/2024", "RESOLUÇÃO 4267/2013"]
+atualizacoes: ["Resolução CMN nº 5.190/2024 - Nova redação: art. 2º, incisos II, \"a\", \"b\", itens 1 e 2, e III, \"d\", \"e\" e \"f\". Inclusão: art. 2º, inciso III, \"g\". Revogação: art. 3º.", "Resolução CMN nº 5.240/2025 - Nova redação: art. 2º, incisos I e II, \"a\", \"b\", itens 1 e 2, e \"c\". Inclusão: art. 2º, § 3º.", "Resolução CMN nº 5.353/2026 - Alteração a partir da data de publicação."]
+normas_vinculadas: ["RESOLUÇÃO CMN 5353/2026", "RESOLUÇÃO CMN 5240/2025", "RESOLUÇÃO CMN 5190/2024", "RESOLUÇÃO 4267/2013"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Lei nº 12.114/2009, art. 9º.", "Decreto nº 9.578/2018, art. 16.", "Revoga, a partir de 1º/9/2023, Resolução CMN nº 4.267/2013."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5095"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-22
 ---
 # Resolução CMN N° 5.095
+
+Resolução Nº 5.095
 
 RESOLUÇÃO CMN Nº 5.095, DE 24 DE
 AGOSTO DE 2023
@@ -34,14 +36,13 @@ R E S O
 L V E U :
 
 Art. 1º
- Os financiamentos lastreados em recursos
-do Fundo Nacional sobre Mudança do Clima (FNMC), vinculado ao Ministério do
-Meio Ambiente e Mudança do Clima, têm por objetivo apoiar a implantação de
-empreendimentos, o desenvolvimento tecnológico e de capacidade produtiva e a
-aquisição de máquinas e equipamentos relacionados à mitigação de emissões de
-gases de efeito estufa e à adaptação à mudança do clima e aos seus efeitos,
-destinando-se às seguintes finalidades, observadas as prioridades definidas
-pelo Comitê Gestor do FNMC:
+ Os financiamentos lastreados em recursos do Fundo Nacional sobre Mudança do
+Clima (FNMC), vinculado ao Ministério do Meio Ambiente e Mudança do Clima, têm
+por objetivo apoiar a implantação de empreendimentos, o desenvolvimento
+tecnológico e de capacidade produtiva e a aquisição de máquinas e equipamentos
+relacionados à mitigação de emissões de gases de efeito estufa e à adaptação à
+mudança do clima e aos seus efeitos, destinando-se às seguintes finalidades,
+observadas as prioridades definidas pelo Comitê Gestor do FNMC:
 
 I -
 desenvolvimento urbano resiliente e sustentável;
@@ -62,15 +63,15 @@ VI -
 serviços e inovação verdes.
 
 Art. 2º
- Aplicam-se as seguintes condições aos
-financiamentos lastreados em recursos do FNMC:
+ Aplicam-se as seguintes condições aos financiamentos lastreados em recursos do
+FNMC:
 
 ~~I - remuneração das instituições financeiras:~~
 
 I -
 encargos financeiros aos mutuários, a título de remuneração das instituições
-financeiras: [(Redação dada pela Resolução CMN nº 5.240,
-de 22/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240)
+financeiras: [(Redação
+dada pela Resolução CMN nº 5.240, de 22/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240)
 
 a) do
 Banco Nacional de Desenvolvimento Econômico e Social (BNDES):
@@ -142,13 +143,24 @@ energia de biomassa e resíduos; armazenamento de energia, eficiência energéti
 e modernização de redes; e desenvolvimento das cadeias produtivas; ou~~ [~~(Redação dada pela
 Resolução CMN nº 5.190, de 19/12/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5190)
 
-2.
+~~2. 6,50% a.a. (seis inteiros e cinquenta centésimos por cento ao
+ano) para as seguintes finalidades específicas: novas fontes renováveis e
+sistemas isolados com renováveis; geração de energia eólica; geração de energia
+de biomassa e resíduos; armazenamento de energia, eficiência energética e
+modernização de redes; e desenvolvimento das cadeias produtivas; ou~~ [~~(Redação dada pela
+Resolução CMN nº 5.240, de 22/8/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240)
+
+2. 3%
+a.a. (três por cento ao ano) para a finalidade específica de sistemas de
+armazenamento de energia em baterias que utilizem *pack* de baterias
+produzido no país, observados os critérios de nacionalização estabelecidos pelo
+BNDES; ou [(Redação dada pela
+Resolução CMN nº 5.353, de 26/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5353)
+
+3.
 6,50% a.a. (seis inteiros e cinquenta centésimos por cento ao ano) para as
-seguintes finalidades específicas: novas fontes renováveis e sistemas isolados
-com renováveis; geração de energia eólica; geração de energia de biomassa e
-resíduos; armazenamento de energia, eficiência energética e modernização de
-redes; e desenvolvimento das cadeias produtivas; ou [(Redação dada pela
-Resolução CMN nº 5.240, de 22/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240)
+demais finalidades específicas; ou [(Incluído pela
+Resolução CMN nº 5.353, de 26/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5353)
 
 ~~c) para a finalidade de que trata o inciso V do art. 1º: 1 p.p. (um
 ponto percentual);~~
@@ -222,31 +234,30 @@ risco da operação: da instituição financeira credenciada pelo BNDES ou do
 próprio BNDES, quando operar diretamente, continuando o BNDES, em ambos os
 casos, a suportar os riscos perante o FNMC.
 
-§ 1º  Os encargos financeiros de que trata este
-artigo podem ser capitalizados durante o período de carência.
+§ 1º  Os
+encargos financeiros de que trata este artigo podem ser capitalizados durante o
+período de carência.
 
-§ 2º  Caso os recursos utilizados na concessão de
-crédito de que trata este artigo sejam captados com encargos financeiros mais
-elevados e prazos menores do que os previstos nos incisos II e III do **caput**,
-os encargos financeiros aos mutuários não podem ser inferiores ao custo de
-captação e o prazo não pode ser superior ao da captação.
+§ 2º  Caso
+os recursos utilizados na concessão de crédito de que trata este artigo sejam
+captados com encargos financeiros mais elevados e prazos menores do que os
+previstos nos incisos II e III do **caput**, os encargos financeiros aos
+mutuários não podem ser inferiores ao custo de captação e o prazo não pode ser
+superior ao da captação.
 
-§
-3º  As taxas de juros dos contratos de
-financiamento serão calculadas mediante a conversão em fatores dos encargos
-previstos nos incisos I, alíneas “a” e “b”, e II do *caput*, conforme
-aplicável, e sua posterior multiplicação. [(Incluído pela
+§ 3º
+As taxas de juros dos contratos de financiamento serão calculadas mediante a
+conversão em fatores dos encargos previstos nos incisos I, alíneas “a” e “b”, e
+II do *caput*, conforme aplicável, e sua posterior multiplicação. [(Incluído pela
 Resolução CMN nº 5.240, de 22/8/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240)
 
-~~Art. 3º  As operações
-protocoladas no BNDES ao amparo dos recursos do FNMC até a data de publicação
-desta Resolução poderão, a critério do mutuário, ser contratadas nas condições
-financeiras definidas pela Resolução nº 4.267, de 30 de setembro de 2013, até o
-limite da disponibilidade de recursos orçamentários do exercício de 2023,
-excluídos os créditos suplementares.~~
+~~Art. 3º  As operações protocoladas no BNDES ao amparo dos recursos
+do FNMC até a data de publicação desta Resolução poderão, a critério do
+mutuário, ser contratadas nas condições financeiras definidas pela Resolução nº
+4.267, de 30 de setembro de 2013, até o limite da disponibilidade de recursos
+orçamentários do exercício de 2023, excluídos os créditos suplementares.~~
 
-~~Parágrafo único.  Caso as
-operações de que trata o **caput**não
+~~Parágrafo único.  Caso as operações de que trata o **caput**não
 sejam contratadas nas condições financeiras definidas na Resolução nº 4.267, de
 2013, deverão ser observadas todas as condições financeiras estabelecidas nesta
 Resolução.~~
@@ -256,12 +267,10 @@ Art.
 Resolução CMN nº 5.190, de 19/12/2024.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5190)
 
 Art. 4º
- Fica revogada a Resolução nº 4.267, de
-2013.
+ Fica revogada a Resolução nº 4.267, de 2013.
 
 Art. 5º
- Esta Resolução entra em vigor em 1º de
-setembro de 2023.
+ Esta Resolução entra em vigor em 1º de setembro de 2023.
 
 Roberto de Oliveira Campos Neto
 Presidente do Banco Central do Brasil

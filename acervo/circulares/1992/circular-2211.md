@@ -13,13 +13,15 @@ atualizacoes: ["Circular BCB nº 2.273/1993 - Alteração art. 2º.", "Resoluç�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 2099/1994", "RESOLUÇÃO 1949/1992", "RESOLUÇÃO 1943/1992", "RESOLUÇÃO 1556/1988", "RESOLUÇÃO 1088/1986", "CARTA CIRCULAR 2315/1992", "CIRCULAR 2273/1993", "CIRCULAR 1468/1989"]
 referencias: ["Resolução CMN nº 1.556/1988, item V.", "Resolução CMN nº 1.943/1992, art. 4º.", "Resolução CMN nº 1.949/1992, art. 4º.", "Cita Resolução CMN nº 1.088/1986, arts. 20 e 21 (Regulamento).", "Revoga Circular BCB nº 1.468/1989."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2211"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1992/pdf/circ_2211_v3_l.pdf"
-sha256_arquivo: 7090ae8097fb06d8d7bedc37356e5b0d89618397cb469b53b2840c0ef7d6fef0
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/43865/Circ_2211_v4_L.pdf"
+sha256_arquivo: 919a903e46a5cdba0854c91cb8e8af9242988bfb8fa71e223e92dd07496782ee
+baixado_em: 2026-12-22
 ---
 # Circular Nº 2.211
 
 CIRCULAR Nº 2211
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Documento normativo revogado parcialmente pela Resolução 2.099, de
 17/08/1994.
 Redefine as obrigações a serem computadas
@@ -48,11 +50,12 @@ Art. 2º. Eventuais excessos aos limites operacionais verificados em decorrênci
 aplicação do disposto na resolução nº 1.949, de 29.07.92, deverão ser eliminados até 26.02.93.
 (Prazo prorrogado pela Circular 2.273, de 29/01/1993.)
 Art. 3º. Esta Circular entra em vigor na data de sua publicação.
+
+Circular n° 2211, de 5 de agosto de 1992
+
 Art. 4º. Fica revogada a Circular nº 1.468, de 06.04.89.
 Brasília (DF), 5 de agosto de 1992
 Gustavo Jorge Laboissière Loyola
-Circular n° 2211, de 5 de agosto de 1992
-
 Diretor
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

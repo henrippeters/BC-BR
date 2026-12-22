@@ -12,13 +12,14 @@ atualizacoes: ["Resolução CMN nº 4.589/2017 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 4589/2017", "RESOLUÇÃO 2827/2001"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI, VIII; art. 9º.", "Altera Resolução CMN nº 2.827/2001, art. 9º, §1º, VII."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4133"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2012/pdf/res_4133_v1_o.pdf"
-sha256_arquivo: 9f4af74707a3d59387f434267fcfd61f950abf44ef87d579ff87592af9e02e0b
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49113/Res_4133_v2_L.pdf"
+sha256_arquivo: 481f7331802c221089b46793945ce9e32bc31e64213a037da7be927907d4df10
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.133
 
 RESOLUÇÃO Nº 4.133, DE 5 DE SETEMBRO DE 2012
+Documento normativo revogado, a partir de 1º/1/2018, pela Resolução nº 4.589, de 29/6/2017.
 Altera o prazo previsto no inciso VII do § 1º do art.
 9º da Resolução nº 2.827, de 30 de março de 2001,
 para 31 de dezembro de 2012.

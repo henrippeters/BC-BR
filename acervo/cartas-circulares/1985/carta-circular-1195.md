@@ -12,22 +12,24 @@ atualizacoes: ["Instrução Normativa BCB nº 187/2021 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 187/2021", "RESOLUÇÃO 989/1984", "CIRCULAR 908/1984"]
 referencias: ["Cita Resolução CMN nº 989/1984.", "Cita Circular BCB nº 908/1984."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1195"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1985/pdf/c_circ_1195_v1_o.pdf"
-sha256_arquivo: 7cd34bc1c78abaac9fa99dee23c8bcc6f64acc44a5dfa0e0c14f1405d5697301
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38960/C_Circ_1195_v2_L.pdf"
+sha256_arquivo: 54b94f483f42960de693f3793196e273bf35322bec625380f825542e6159c140
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.195
 
 CARTA–CIRCULAR Nº 1195
+Documento normativo revogado, a partir de 1º/1/2022, pela Instrução Normativa BCB nº 187, de
+25/11/2021.
 Às
 Instituições Financeiras Públicas e Privadas
 Comunicamos que em decorrência do disposto na Resolução nº 989, de 13.12.84,
-e na Circular nº 908, de 28.12.84, foram introduzidas alterações na sistemática de cálculo de
+e na Circular nº 908, de 28.12.84, foram introduzidas alterações na sistemática de c álculo de
 sanções pecuniárias, previstas no Manual de Crédito Agroindustrial (MCA).
 2. Outrossim, com vistas ao aperfeiçoamento de procedimentos operacionais e
 maior clareza das normas dos Programas, foram processadas algumas alterações nos capítulos 11
 a 16 do MCA.
-3. Em conseqüência, encontram–se anexas as folhas necessárias à atualização do
+3. Em conseqüência, encontram–se anexas as folhas necessárias à atualizaçã o d o
 Manual.
 Brasília (DF), 08 de março de 1985.
 DEPARTAMENTO DO CRÉDITO INDUSTRIAL
@@ -199,7 +201,7 @@ que o mutuário não efetive seu pagamento.
 2 – A forma de reembolso das quantias refinanciadas deve guardar equivalência
 com o esquema de amortização ajustado entre o agente financeiro e o mutuário.
 3 – O valor de cada prestação é debitado na conta "RESERVAS BANCÁRIAS"
-do agente financeiro, na data de sua exigibilidade, à vista de carta-autorização elaborada na
+do agente financeiro, na data de sua exigibilidade, à vista de carta -autorização elaborada na
 forma do documento n. 3 ou 4 deste capítulo.
 4 – O Banco Central debitará ainda na conta "RESERVAS BANCÁRIAS" do
 agente financeiro, à vista de carta-autorização:
@@ -210,7 +212,7 @@ c) os débitos considerados vencidos por antecipação em decorrência de
 disposição legal ou de inadimplemento de dispositivos cedulares ou contratuais, acrescidos das
 penalidades devidas.
 5 – A falta de carta-autorização para os débitos de que tratam os itens 3 e 4 é
-considerada inadimplemento do agente financeiro, sujeitando-o ao pagamento dos seguintes
+considerada inadimplemento do agente financeiro, sujeitando -o ao pagamento dos seguintes
 encargos sobre os valores a debitar:
 a) juros de 24% (vinte e quatro por cento) ao ano, a partir da data da
 exigibilidade dos débitos;
@@ -218,7 +220,7 @@ b) correção monetária, com base na variação das ORTNs, a partir da data da
 exigibilidade dos débitos.
 6 – O disposto no item anterior não deve ser aplicado se os encargos resultantes
 forem inferiores aos que seriam devidos em caso de pontualidade na autorização dos débitos.
-7 – A impontualidade na autorização dos débitos pode motivar a sustação de
+7 – A impontualidade na autorização dos débitos pode motivar a sustação d e
 refinanciamentos e pesa desfavoravelmente no exame de pleitos do agente financeiro, sem
 prejuízo do disposto no item 5.
 8 – A importância glosada será deduzida proporcionalmente às prestações
@@ -233,7 +235,7 @@ SEÇÃO: Disposições Gerais – 6
 projeto ou homologou as condições e termos da operação refinanciada.
 2 – O agente financeiro e o mutuário estão obrigados a fornecer ao Banco Central,
 para fins de revisão, qualquer documento referente à operação, quando solicitado.
-3 – O Banco Central pode, após a revisão da operação, exigir modificação,
+3 – O Banco Central pode, após a revisão da operação , exigir modificação,
 acréscimo ou supressão de condicionantes operacionais.
 4 – O Banco Central pode recusar ou suspender os refinanciamentos ou
 desclassificar a operação se verificar que:
@@ -273,7 +275,7 @@ ficam expressa e plenamente assentadas pelos saldos das contas de refinanciament
 compreendendo principal, juros, reajustes e outras despesas.
 11 – O Banco Central pode considerar vencida a dívida e exigir o pronto
 pagamento dos saldos das contas de refinanciamento, acrescidos de todos os encargos previstos e
-eventuais despesas, independentemente de aviso extrajudicial ou interpelação judicial, se o
+eventuais despesas, independentemente de aviso extrajudicial ou interpe lação judicial, se o
 agente financeiro não cumprir qualquer de suas obrigações ou se ocorrer qualquer hipótese de
 antecipação legal de vencimento.
 12 – O agente financeiro responde, em caso de cobrança judicial ou
@@ -320,7 +322,9 @@ g) Controle: (
 
 ) nacional
 
-( ) estrangeiro
+(
+
+) estrangeiro
 
 h) Participação em outras empresas (discriminar, exclusive incentivos fiscais):
 i) Capacidade Gerencial: (com base no relatório de análise)
@@ -352,12 +356,10 @@ Carta-Circular nº 1195, de 08.03.85
 MCA 6 DOCUMENTO Nº 2
 
 d) Mercado: (oferta/demanda – comentários sucintos)
-e) Investimentos:
 
 (3)
 
-(4)
-
+e) Investimentos: (4)
 DISCRIMINAÇÃO
 
 PROGRAMADOS
@@ -457,7 +459,7 @@ Depois:
 
 (PR – passivo real; AR = ativo real)
 q) Data de entrada do projeto (estudo de viabilidade) no Agente Financeiro:
-r) Aprovação/Enquadramento: (2) (especificar o documento que formalizou o
+r) Aprovação/Enquadramento: (2) (especificar o documento que f ormalizou o
 enquadramento do projeto – n. e data)
 s) Prazo de carência:
 
@@ -502,10 +504,7 @@ instruções em vigor.
 (local, data e duas assinaturas)
 1) APENAS PARA OS PROJETOS DO PROALCOOL.
 2) APENAS PARA OS PROJETOS DO PROÁLCOOL E PRONAZEM.
-3)
-PROÁLCOOL/PRONAZEM/PRODAGRI/PROCAL:
-a
-opção
+3) PROÁLCOOL/PRONAZEM/PRODAGRI/PROCAL: a opção
 pela
 capitalização ou não deverá ser exercida previamente a assinatura do contrato, nos
 financiamentos contratados nos municípios atingidos por estiagem nas áreas da SUDAM,
@@ -524,7 +523,7 @@ segundo o roteiro apresentado no documento n. 3 deste capítulo.
 3 – A análise dos diversos aspectos do projeto pode ser confiada a consultores
 especializados sempre que o agente financeiro não dispuser de elementos qualificados em seu
 quadro de pessoal.
-4 – O agente financeiro deve dispensar ênfase aos seguintes itens, sem prejuízos
+4 – O agente financeiro deve dispensar ênfase aos seguintes itens, sem prej uízos
 da análise dos demais aspectos do projeto:
 a) idoneidade, capacidade gerencial e experiência dos administradores da
 empresa;
@@ -543,7 +542,7 @@ cento) do valor das inversões fixas programadas para fazer face aos custos de a
 6 – O agente financeiro não deve confiar a análise a elementos ou firmas com
 qualquer vinculação de interesses com a proponente ou com seus sócios majoritários ou
 dirigentes.
-7 – O agente financeiro deve examinar a idoneidade e capacidade técnicofinanceira do fornecedor que deva participar da execução física do projeto, com bens ou serviços
+7 – O agente financeiro deve examinar a idoneidade e capacidade técnico financeira do fornecedor que deva participar da execução física do projeto, com bens ou serviços
 de valor superior a US$ 300,000.00 (trezentos mil dólares).
 
 Carta-Circular nº 1195, de 08.03.85
@@ -579,7 +578,7 @@ ao PAGRI e as verificações locais da situação de cada mutuário.
 10 – O agente financeiro deve encaminhar ao Banco Central uma cópia
 autenticada do relatório dos auditores independentes, os quais deverão descrever os exames e
 verificações realizadas.
-11 – O agente financeiro deve permitir e facilitar ao Banco Central, sempre que
+11 – O agente financeiro deve permitir e facilitar ao Banco Central, sempr e que
 este julgar conveniente, o exame de seus registros contábeis e de quaisquer documentos
 relacionados com os empréstimos concedidos ao amparo do PAGRI, sem prejuízo do disposto
 nos itens anteriores.
@@ -636,7 +635,7 @@ a) manter com os órgãos envolvidos na execução do programa os
 entendimentos necessários à realização das operações vinculadas a linha de crédito industrial e à
 consecução de seus objetivos;
 b) articular-se com a CENAL no sentido de evitar que a distribuição dos
-projetos venha a contribuir para desnivelar a capacidade de endividamento dos bancos
+projetos venha a contribuir para desnivelar a capacidade de endividamento do s bancos
 executores da linha de crédito industrial.
 6 – São considerados prioritários os projetos que propiciem preferencialmente:
 a) menor relação investimento/capacidade de produção;
@@ -667,12 +666,12 @@ d) estejam localizados em áreas tendentes a reduzir os custos de transporte de
 álcool;
 e) sejam baseados em matérias-primas diferentes de cana-de-açúcar;
 f) envolvam o uso de tecnologia não convencional.
-9 – Os projetos situados em áreas tradicionais de cultivo de cana-de-açúcar não
+9 – Os projetos situados em áreas tradicionais de cultivo de cana -de-açúcar não
 são elegíveis ao apoio do BIRD, exceto nos casos:
 a) de projetos de interesse de cooperativas ou associações de pequenos
 produtores rurais e empresários de pequeno porte;
 b) de projetos localizados na região prioritária de abrangência do programa
-PROCANA do Estado de São Paulo, cujos municípios estão relacionados no documento n. 1
+PROCANA do Estado de São Paulo, cujos municípios estão relacio nados no documento n. 1
 deste capítulo.
 10 – Compete ao agente financeiro:
 a) decidir quanto à concessão de créditos complementares, destinados à
@@ -700,7 +699,7 @@ eventualmente financiados.
 a) relacionada com veículos e laboratórios:
 b) que implique alteração na concepção global do projeto, notadamente no
 que se refere à capacidade de produção estabelecida pela CENAL:
-c) que implique elevação no valor do financiamento, no caso de operação
+c) que implique elevação no valor do financiamento, no caso de operaçã o
 contratada com participação de recursos do BIRD.
 14 – O PROÁLCOOL está sujeito às normas de caráter geral aplicáveis ao crédito
 agroindustrial, no que não colidir com as disposições específicas deste capítulo.
@@ -713,7 +712,7 @@ SEÇÃO: Dotações – 4
 1 – O pedido de dotação deve ser específico para cada projeto.
 2 – O agente financeiro deve considerar como base para cálculo da dotação o
 valor dos investimentos constantes do projeto, excluídos os itens não financiáveis.
-3 – A equivalência em ORTNs dos valores financiáveis é estabelecida levando-se
+3 – A equivalência em ORTNs dos valores financiáveis é estabelecida levando -se
 em conta o valor desse título no mês de entrada do projeto no agente financeiro, desprezadas as
 frações.
 4 – O percentual vigente para cálculo do limite de financiamento deve ser
@@ -789,7 +788,7 @@ SEÇÃO: Análise dos Projetos – 6
 13 – A apuração dos índices de nacionalização de que tratam os incisos VII, VIII,
 IX, X e XI da Portaria Interministerial n. 118 é processada com base no documento n. 8 deste
 capítulo.
-14 – O resultado da comparação das propostas deve ser submetido à verificação
+14 – O resultado da comparação das propostas deve ser submetido à verif icação
 da Carteira de Comércio Exterior do Banco do Brasil S.A. (CACEX) e da CENAL, na forma de
 planilhas padronizadas, divulgadas por meio do documento n. 8 deste capítulo.
 15 – A CENAL deve encaminhar ao agente financeiro cópia dos documentos
@@ -899,12 +898,12 @@ para a oferta de matéria-prima, devendo a análise ser conclusiva quanto à exi
 último fator.
 5 – O BIRD ou o Banco Central podem solicitar a avaliação econômica dos
 projetos situados nas suas respectivas alçadas de deferimento.
-6 – O agente financeiro pode cobrar do proponente o máximo de 1% (um por
+6 – O agente financeiro pode cobrar do proponente o máximo d e 1% (um por
 cento) do valor das inversões fixas programadas para fazer face aos custos de análise.
 7 – O agente financeiro não deve confiar a análise a elementos ou firmas com
-qualquer vinculação de interesses com o proponente ou com seus sócios majoritários ou
+qualquer vinculação de interesses com o proponente ou com seus sócios majoritár ios ou
 dirigentes.
-8 – Cumpre ao agente financeiro examinar a idoneidade e capacidade técnicofinanceira do fornecedor que deva participar da execução física do projeto, com bens ou serviços
+8 – Cumpre ao agente financeiro examinar a idoneidade e capacidade técnico financeira do fornecedor que deva participar da execução física do projeto, com bens ou serviços
 de valor superior a US$ 300,000.00 (trezentos mil dólares).
 9 – O relatório de análise e demais peças necessárias ao exame do projeto, quando
 a operação não for da alçada do agente financeiro, devem ser encaminhados ao Banco Central

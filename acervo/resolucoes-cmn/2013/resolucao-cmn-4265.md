@@ -13,13 +13,15 @@ atualizacoes: ["Resolução CMN nº 4.930/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4930/2021", "RESOLUÇÃO 4171/2012"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 12.712/2012, arts. 14 e 18.", "Decreto nº 8.067/2013, Anexo, art. 13.", "Altera Resolução CMN nº 4.171/2012 - Dá nova redação: ementa; art. 1º, caput e incisos I e II; art. 1º, § 4º, caput; art. 1º, § 5º; art. 2º; art. 3º, caput; Anexo I."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4265"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4265_v1_o.pdf"
-sha256_arquivo: abd016581a19502d0bea1cc24d965173e6b724c1210c488f79e6ce0c12905c33
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48867/Res_4265_v2_L.pdf"
+sha256_arquivo: 160aed079e02a7fe3c5fab7ad7b45bbbdf967b55a7e4922b8b1216b5bb2ac892
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.265
 
 RESOLUÇÃO Nº 4.265, DE 30 DE SETEMBRO DE 2013
+Documento normativo revogado, a partir de 1º/9/2021, pela Resolução CMN nº 4.930, de
+29/7/2021.
 Altera a Resolução nº 4.171, de 20 de dezembro de
 2012, para estabelecer critérios, condições e prazos
 para a concessão de financiamentos ao amparo de

@@ -13,13 +13,15 @@ atualizacoes: ["Resolução BCB nº 157/2021 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 4277/2013", "RESOLUÇÃO 4193/2013", "RESOLUÇÃO 4192/2013", "RESOLUÇÃO 3533/2008", "CIRCULAR 3678/2013"]
 referencias: ["Lei nº 4.595/1964, art. 9º; art. 10, IX,; art. 11, VII.", "Resolução CMN nº 4.192/2013, art. 31, II.", "Resolução CMN nº 4.193/2013, art. 12, § 2º; art. 15, III.", "Cita Resoluções CMN ns. 3.533/2008 e 4.277/2013.", "Altera Circular BCB nº 3.678/2013 - Dá nova redação a: art. 3º, caput; art. 10, § 2º; art. 17, § 1º; art. 19, caput e § 3º; Anexo 1. Inclui: art. 17, § 2º. Revoga: art. 1º, II; art. 18, § 2º; art. 19, § 5º."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3716"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2014/pdf/circ_3716_v1_o.pdf"
-sha256_arquivo: 94fe6c21548e56fefd3afd3f65ab335175ab680fba3691ce5f6f2dc221b861df
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48674/Circ_3716_v2_L.pdf"
+sha256_arquivo: da9680dcaa2e5a29de715bcc29fe3e3e43a82d9a4868afcbf9229c6bfeda6925
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.716
 
 CIRCULAR Nº 3.716, DE 21 DE AGOSTO DE 2014
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Altera dispositivos e o Anexo 1 da Circular nº 3.678,
 de 31 de outubro de 2013.
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 20 de
@@ -50,9 +52,9 @@ partir da referida data-base.” (NR)
 “Art. 19. A instituição deve disponibilizar as informações de que trata esta
 Circular referentes, no mínimo, aos cinco últimos anos, acompanhadas de
 avaliação comparativa entre as informações relativas à data-base atual e à
+
 data-base imediatamente anterior e de correspondente explicação para as
 variações relevantes.
-
 ..........................................................................................................................
 § 3º Fica dispensada, para as datas-base anteriores a 30 de junho de 2014, a
 divulgação das informações de que tratam os seguintes dispositivos:
@@ -90,9 +92,9 @@ Composição do Patrimônio de Referência (PR) e informações sobre a adequaç
 Valor sujeito a tratamento
 Referência do
 Valor
-1
 Número
 Capital Principal:
+1
 transitório
 (R$
 mil)
@@ -127,9 +129,9 @@ ajustes prudenciais
 Valor sujeito a tratamento
 Referência do
 Valor
-1
 Número
 Capital Principal: ajustes
+1
 transitório
 (R$
 mil)
@@ -827,12 +829,12 @@ devido ao limite
 1
 Coluna em que deve constar o valor dos ajustes regulatórios sujeitos ao tratamento temporário.
 O ajuste regulatório corresponde ao valor:
- dos instrumentos autorizados a compor o PR da instituição antes da entrada em vigor da
+• dos instrumentos autorizados a compor o PR da instituição antes da entrada em vigor da
 Resolução nº 4.192, de 2013, que, entre 1º de outubro de 2013 e 31 de dezembro de 2021,
 ainda compõem o PR da instituição, conforme art. 28 da Resolução nº 4.192, de 2013 (as
 linhas 33, 35, 47, 48 e 49 poderão ter valores preenchidos nesta coluna até 31 de
 dezembro de 2021);
- dos ajustes prudenciais que, entre 1º de outubro de 2013 e 31 de dezembro de 2017, ainda
+• dos ajustes prudenciais que, entre 1º de outubro de 2013 e 31 de dezembro de 2017, ainda
 não forem integralmente deduzidos do PR, conforme art. 11 da Resolução nº 4.192, de
 2013 (as linhas 5, 8, 9, 12, 15, 18, 19, 21, 22, 23, 24, 25, 34, 48, 83 e 85 poderão ter
 valores preenchidos nesta coluna até 31 de dezembro de 2017).

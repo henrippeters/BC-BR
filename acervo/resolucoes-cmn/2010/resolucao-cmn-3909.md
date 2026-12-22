@@ -12,13 +12,15 @@ atualizacoes: ["Resolução CMN nº 4.881/2020 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4881/2020", "RESOLUÇÃO 3517/2007", "CARTA CIRCULAR 3504/2011"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI; e 9º.", "Lei nº 6.099/1974.", "Altera, produzindo efeitos a partir de 2/5/2011, Resolução CMN nº 3.517/2007 - Dá nova redação: art. 1º, caput; art. 1º, § 5º; art. 3º, caput; art. 4º."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3909"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3909_v1_o.pdf"
-sha256_arquivo: 19d98f4015ab8f351e1179e25e0efeebffc76ee4816b36168fbd3f5f4dd5352b
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49536/Res_3909_v2_L.pdf"
+sha256_arquivo: f621f9ee29935a0949fbd8bd3cde02ba9650fb2468b8a33e52e59d537842cc02
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.909
 
 RESOLUÇÃO Nº 3909
+Documento normativo revogado, a partir de 1º/2/2021, pela Resolução CMN nº 4.881, de
+23/12/2020.
 Altera a Resolução nº 3.517, de 6 de dezembro
 de 2007, estendendo a obrigatoriedade de
 informação do Custo Efetivo Total (CET) a
@@ -50,10 +52,10 @@ destinadas à aquisição de bens e de serviços por pessoas naturais e por
 microempresas e empresas de pequeno porte, deve ser informado o CET
 correspondente às condições ofertadas.
 .............................................................................................................. " (NR)
-"Art. 4º O disposto nesta resolução não se aplica a operações de crédito
-rural e de repasses de recursos externos." (NR)
 Resolução nº 3909, de 30 de setembro de 2010.
 
+"Art. 4º O disposto nesta resolução não se aplica a operações de crédito
+rural e de repasses de recursos externos." (NR)
 Art. 2º Esta resolução entra em vigor na data de sua publicação, produzindo
 efeitos a partir de 2 de maio de 2011.
 Brasília, 30 de setembro de 2010.

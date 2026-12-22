@@ -12,9 +12,9 @@ atualizacoes: ["Resolução CMN nº 2.535/1998 - Revogação total."]
 normas_vinculadas: ["RESOLUÇÃO 2535/1998"]
 referencias: ["MCR 9 - Documento nº 3."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1002"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1002_v2_l.pdf"
-sha256_arquivo: b0ba31d9b75473e099449f66d2b1e2346a92d29c33887c08755e3be38f21e4bd
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38768/C_Circ_1002_v2_L.pdf"
+sha256_arquivo: 9d001d4765c2e44f6d76635733ad4cd3434b186505c25f04181486bf523fa26e
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.002
 
@@ -40,4 +40,4 @@ Carta-Circular nº 1002, de 12 de março de 1984
 
 Carta-Circular nº 1002, de 12 de março de 1984
 
-Carta-Circular nº 909, de 22.07.83
+Carta-Circular nº 1.002, de 12 de março de 1984

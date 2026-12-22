@@ -12,13 +12,15 @@ atualizacoes: ["Carta Circular BCB nº 3.837/2017 - Revogação total, a partir 
 normas_vinculadas: ["CARTA CIRCULAR 3837/2017", "CARTA CIRCULAR 3570/2012", "CIRCULAR 3587/2012"]
 referencias: ["Portaria BCB nº 29.971/2005, Anexo (Regimento Interno do BCB), art. 22, I, \"a\".", "Circular BCB nº 3.587/2012, Regulamento anexo, arts. 117 e 118.", "Revoga, a partir de 1º/4/2014, Carta Circular BCB nº 3.570/2012."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3643"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2014/pdf/c_circ_3643_v1_o.pdf"
-sha256_arquivo: 576d2205f282adcf1a7df83a8cc067903e03dfc512857cc87e5471f8c166c4b4
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48751/C_Circ_3643_v2_L.pdf"
+sha256_arquivo: 530fb7d0101956cc2700fdac23a9fa9841ecbbc2627c4abdc0fb903b31dcd9aa
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.643
 
 CARTA CIRCULAR Nº 3.643, DE 28 DE MARÇO DE 2014
+Documento normativo revogado, a partir de 1º/9/2017, pela Carta Circular nº 3.837, de
+30/8/2017.
 Divulga metodologia de cálculo e procedimentos
 para o ressarcimento dos custos a que estão sujeitos
 os participantes do Sistema Especial de Liquidação e
@@ -68,9 +70,9 @@ R$14.000,00
 I - do participante – custódia própria e de terceiros, exceto clientes
 individualizados – que se encontrem registrados em suas contas de custódia e em contas de
 depósito, de garantia e de cessão fiduciária das câmaras; e
+
 II - de cada cliente individualizado que se encontrem registrados em suas contas
 de custódia e em contas de depósito, de garantia e de cessão fiduciária das câmaras.
-
 § 2º A base de cálculo da tabela corresponde à média aritmética dos valores dos
 títulos, observado que:
 I - a média aritmética considera apenas os dias úteis do mês;

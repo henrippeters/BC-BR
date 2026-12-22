@@ -8,12 +8,13 @@ ementa: "Dispõe sobre depósitos voluntários a prazo de instituições finance
 revogada: false
 responsavel: "SECRE"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "1"
+versao_normativo: "2"
 publicacao: "Publicada no DOU de 23/8/2021, Seção 1, p. 249/250."
-normas_vinculadas: ["RESOLUÇÃO BCB 55/2020", "CIRCULAR 3746/2015", "RESOLUÇÃO BCB 180/2022", "INSTRUÇÃO NORMATIVA BCB 232/2022", "INSTRUÇÃO NORMATIVA BCB 344/2023", "INSTRUÇÃO NORMATIVA BCB 451/2024", "INSTRUÇÃO NORMATIVA BCB 764/2026"]
+atualizacoes: ["Resolução BCB nº 606/2026 - Alteração a partir de 27/11/2026."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 764/2026", "INSTRUÇÃO NORMATIVA BCB 451/2024", "INSTRUÇÃO NORMATIVA BCB 344/2023", "INSTRUÇÃO NORMATIVA BCB 232/2022", "RESOLUÇÃO BCB 606/2026", "RESOLUÇÃO BCB 180/2022", "RESOLUÇÃO BCB 55/2020", "CIRCULAR 3746/2015", "RESOLUÇÃO BCB 614/2026"]
 referencias: ["Lei nº 14.185/2021, arts. 1º e 3º.", "Cita Circular BCB nº 3.746/2015.", "Altera Regulamento anexo à Resolução BCB nº 55/2020 - Dá nova redação: arts. 2º, caput; 29, incisos XVIII e XIX; e 52, inciso I. Inclui: arts. 2º, incisos I e II; 29, inciso XX e § 3º; e 52, inciso I, \"a\" e \"b\"."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=129"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-22
 ---
 # Resolução BCB N° 129
 
@@ -32,14 +33,30 @@ nos arts. 1º e 3º da Lei nº 14.185, de 14 de julho de 2021,
 
 R E S O L V E :
 
-Art. 1º  O Banco Central
-do Brasil poderá acolher, para fins de política monetária, depósitos
-voluntários a prazo de instituições financeiras titulares de conta Reservas
-Bancárias ou de Conta de Liquidação.
+~~Art. 1º  O
+Banco Central do Brasil poderá acolher, para fins de política monetária,
+depósitos voluntários a prazo de instituições financeiras titulares de conta
+Reservas Bancárias ou de Conta de Liquidação.~~
 
-Parágrafo único.  Os
-depósitos serão constituídos e liberados por meio de operações realizadas no âmbito
-do Sistema Especial de Liquidação e de Custódia (Selic).
+Art. 1º
+ O Banco Central do Brasil poderá acolher, para fins de política monetária,
+depósitos voluntários a prazo de instituições financeiras. [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+~~Parágrafo
+único.  Os depósitos serão constituídos e liberados por meio de operações realizadas
+no âmbito do Sistema Especial de Liquidação e de Custódia (Selic).~~
+
+§ 1º  Os depósitos serão constituídos e
+liberados por meio de operações realizadas no âmbito do Sistema Especial de
+Liquidação e de Custódia (Selic). [(Transformado em § 1º, a partir de
+27/11/2026, pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+§ 2º  As
+operações de constituição e de liberação de depósito de instituição financeira
+que figura como participante não liquidante no Selic serão liquidadas por
+intermédio de seu liquidante-padrão. [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
 
 Art. 2º  Os depósitos
 voluntários de que trata esta Resolução serão constituídos a prazo fixo até o
@@ -50,11 +67,18 @@ prazo a que se refere o **caput** corresponde ao período entre a data de
 liquidação da constituição do depósito, inclusive, e a data de sua liberação,
 exclusive.
 
-Art. 3º  O Banco Central
-do Brasil poderá restringira constituição de depósitos voluntários às
-instituições credenciadas a operar como **dealers** com o Departamento de
-Operações do Mercado Aberto (Demab), nos termos da Circular nº 3.746, de 27 de
-janeiro de 2015.
+~~Art. 3º  O
+Banco Central do Brasil poderá restringira constituição de depósitos
+voluntários às instituições credenciadas a operar como **dealers** com o
+Departamento de Operações do Mercado Aberto (Demab), nos termos da Circular nº
+3.746, de 27 de janeiro de 2015.~~
+
+Art. 3º
+ O Banco Central do Brasil poderá restringir a constituição de depósitos
+voluntários às instituições credenciadas a operar como *dealers* com o
+Departamento de Operações do Mercado Aberto – Demab, nos termos da
+regulamentação vigente. [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
 
 Art. 4º  As taxas de
 remuneração dos depósitos voluntários de que trata esta Resolução serão
@@ -65,9 +89,14 @@ estabelecidas pelo Banco Central do Brasil.
 depósito por meio de realização de leilão competitivo, o Banco Central do
 Brasil utilizará os seguintes sistemas eletrônicos do Selic:
 
-I - Oferta Pública
-(Ofpub), no caso de leilão direcionado a todas as instituições financeiras
-titulares de conta Reservas Bancárias ou de Conta de Liquidação; ou
+~~I - Oferta
+Pública (Ofpub), no caso de leilão direcionado a todas as instituições
+financeiras titulares de conta Reservas Bancárias ou de Conta de Liquidação; ou~~
+
+I -
+Oferta Pública – Ofpub, no caso de leilão direcionado a todas as instituições
+financeiras; ou [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
 
 II - Oferta a **Dealers**(**Ofdealers**), no caso de leilão restrito às instituições credenciadas
 a operar como **dealers** com o Demab.
@@ -82,11 +111,17 @@ digitalmente pelo proponente, por intermédio de certificado digital emitido por
 autoridade certificadora da Infraestrutura de Chaves Públicas do Brasil
 (ICP-Brasil).
 
-§ 3º  Na hipótese de
-constituição de depósito com taxas de remuneração previamente estabelecidas
-pelo Banco Central do Brasil, os comandos para a sua constituição deverão ser
-instruídos pela instituição depositante em tela específica para essa finalidade
-no Selic.
+~~§ 3º  Na
+hipótese de constituição de depósito com taxas de remuneração previamente
+estabelecidas pelo Banco Central do Brasil, os comandos para a sua constituição
+deverão ser instruídos pela instituição depositante em tela específica para
+essa finalidade no Selic.~~
+
+§ 3º  Na
+hipótese de constituição de depósito com taxas de remuneração previamente
+estabelecidas pelo Banco Central do Brasil, os comandos para a sua constituição
+deverão ser instruídos em tela específica para essa finalidade no Selic. [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
 
 Art. 5º  Previamente à
 contratação, o Demab divulgará as condições específicas para a constituição dos
@@ -138,10 +173,10 @@ feitas no âmbito da constituição de depósitos por meio de realização de le
 competitivo de que trata o § 1º do
 art. 4º.
 
-Art. 7º  Em caso de inadimplemento
-da constituição de depósito por meio de realização de leilão competitivo
-imputável à instituição depositante, a operação no Selic será cancelada pelo
-Banco Central do Brasil.
+Art. 7º  Em caso de
+inadimplemento da constituição de depósito por meio de realização de leilão
+competitivo imputável à instituição depositante, a operação no Selic será
+cancelada pelo Banco Central do Brasil.
 
 Parágrafo único.  Em
 caso de cancelamento da operação, a instituição depositante pagará ao Banco
@@ -161,8 +196,8 @@ manifestação fundamentada, demonstre a necessidade de obtenção dos
 correspondentes recursos líquidos em momento anterior ao previsto para a
 liberação do depósito.
 
-§ 2º  Na
-hipótese do § 1º, o depósito voluntário será remunerado consoante uma das
+§ 2º
+Na hipótese do § 1º, o depósito voluntário será remunerado consoante uma das
 alternativas a seguir, prevalecendo a mais favorável ao Banco Central do
 Brasil:
 
@@ -212,8 +247,8 @@ seguintes alterações:
 2º  O Selic é um sistema informatizado que se destina:
 
 I
-- à custódia de títulos escriturais de emissão do Tesouro Nacional e ao registro
-e à liquidação de operações com os referidos títulos; e
+- à custódia de títulos escriturais de emissão do Tesouro Nacional e ao
+registro e à liquidação de operações com os referidos títulos; e
 
 II
 - ao registro e à liquidação das operações referentes a depósitos voluntários a
@@ -267,4 +302,5 @@ Art. 14.  Esta Resolução
 entra em vigor na data de sua publicação.
 
 Bruno Serra Fernandes
+
 Diretor de Política Monetária

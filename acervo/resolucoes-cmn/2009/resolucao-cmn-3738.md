@@ -12,13 +12,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI, e 9º.", "Lei nº 4.829/1965, arts. 4º, 14 e 25.", "Cita MCR 6-2.", "Altera MCR 2-3; 3-2, itens 5, 15 e 19; 3-3, itens 5 e 14; 4-1, itens 4 e 9; 5-2, itens 21 e 22; 5-5."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3738"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2009/pdf/res_3738_v1_o.pdf"
-sha256_arquivo: ddb9193924a5b79db0e5a215a5c5827d41363bb72b71c4bc76cb03c857dfb7d5
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47586/Res_3738_v2_L.pdf"
+sha256_arquivo: 3a48162227fa20183b30187d84b33d78091e80369ee22de78cdb50fdab833c02
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.738
 
 RESOLUÇÃO Nº 3738
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Dispõe sobre ajustes nas normas de
 financiamento com recursos controlados e
 livres do crédito rural a partir da safra
@@ -49,7 +50,6 @@ Nacional de Crédito Rural (SNCR), fica sujeito aos seguintes limites e
 critérios:
 a) R$600.000,00 (seiscentos mil reais) para algodão, frutas ou milho, ou
 para lavouras irrigadas de arroz, feijão, mandioca, soja, sorgo ou trigo;
-
 Resolução nº 3738, de 22 de junho de 2009.
 
 b) R$450.000,00 (quatrocentos e cinquenta mil reais) para amendoim ou

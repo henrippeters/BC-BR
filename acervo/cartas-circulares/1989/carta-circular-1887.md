@@ -11,13 +11,15 @@ atualizacoes: ["Carta Circular BCB nº 1.952/1989 - Revogação item I.", "Instr
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 276/2022", "CARTA CIRCULAR 1952/1989", "CIRCULAR 1397/1988"]
 referencias: ["Cita Circular BCB nº 1.397/1988, inciso I, \"b\".", "Cita Decreto nº 97.222/1988.", "Cita Circular SAF nº 34/1974, item 4."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1887"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1989/pdf/c_circ_1887_v2_l.pdf"
-sha256_arquivo: 2913324c75c7d0714632e896fbb0ca8a02fa5518762bbb60b8456b17b834a844
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/39649/C_Circ_1887_v3_L.pdf"
+sha256_arquivo: 25cb3b04fdf5eb681f36f222806746a0c70b317e3b58c482a750dfe07c3b5ff2
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.887
 
-CARTA–CIRCULAR Nº. 1.887
+CARTA CIRCULAR Nº. 1.887
+Documento normativo revogado, a partir de 1º/7/2022, pela Instrução Normativa BCB nº 276, de
+4/4/2022.
 1. (Revogado pela Carta-Circular 1.952, 30/06/1989.)
 2. Ficam criados os seguintes títulos no Plano Contábil das Instituições do
 Sistema Financeiro Nacional (COSIF):
@@ -41,7 +43,8 @@ diferença positiva apurada entre o saldo devedor contábil dos financiamentos
 habitacionais adquiridos sem coobrigação nos termos do item 4 da circular
 SAF n. 34/74 do extinto Banco Nacional da Habitação – BNH que
 determinava o reconhecimento pela UPC “cheia” de todo o trimestre e o saldo
-devedor extracontábil para fins de habilitação aoFCVS.
+devedor extracontábil para fins de habilitação ao FCVS.
+
 3. Ficam criados os seguintes subtítulos em suas respectivas contas no Plano
 Contábil das instituições do Sistema Financeiro Nacional (COSIF):
 1.6.9.10.77–5 – Financiamentos sem Cobertura do FCVS – Decreto 97.222/88
@@ -49,9 +52,9 @@ Contábil das instituições do Sistema Financeiro Nacional (COSIF):
 1.6.4.90.35–0 – Sem Cobertura do FCVS – Decreto 97.222/88
 1.6.7.90.35–9 – Sem cobertura do FCVS – Decreto 97.222/88
 Brasília (DF), 17 de janeiro de 1989
+
 DEPARTAMENTO DE NORMAS DO
 MERCADO DE CAPITAIS
-Carta–Circular nº 1.887, de 17 de janeiro de 1989
 
 DEPARTAMENTO DE ORGANIZAÇÃO E
 AUTORIZAÇÕES BANCÁRIAS
@@ -60,7 +63,7 @@ Antonio Caetano Filho
 CHEFE
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Carta–Circular nº 1.887, de 17 de janeiro de 1989
+Carta Circular nº 1.887, de 17 de janeiro de 1989
 
 Luiz Carlos Alvarez
 CHEFE em exercício

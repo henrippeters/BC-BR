@@ -12,14 +12,14 @@ atualizacoes: ["Circular BCB nº 3.237/2004 - Revogação total,  a partir de 12
 normas_vinculadas: ["CIRCULAR 3237/2004", "CIRCULAR 3108/2002"]
 referencias: ["Lei nº 4.595/1964, art. 11, inciso VII.", "Cita Lei nº 10.214/2001.", "Cita Circular BCB nº 3.108/2002.", "Altera MNI 3-6-2, itens 2 e 3, e 3-6-5-4.", "Inclui MNI 3-6-2-5A."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3200"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2003/pdf/circ_3200_v2_l.pdf"
-sha256_arquivo: ff70a4d8d187e2a1bb4db0ee7b836d57244bfc6d07343828c5c4fefe7fa9c3d1
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46557/Circ_3200_v2_L.pdf"
+sha256_arquivo: e20ca06738270a7a2b4d162ca2316e1b195eb2b1ee00b67b72d97f5d62f5de02
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.200
 
-CIRCULAR Nº 3200
-Documento normativo revogado pela Circular 3237, de 07/05/2004.
+CIRCULAR Nº 3.200
+Documento normativo revogado, a partir de 12/5/2004, pela Circular nº 3.237, de 7/5/2004.
 Altera e acrescenta dispositivos ao
 Regulamento do Sistema Especial de
 Liquidação e de Custódia (Selic), aprovado
@@ -50,7 +50,9 @@ Art. 3º O Regulamento do Selic passa a vigorar acrescido, na seção 2, do item
 “5-A - As operações das câmaras têm liquidação financeira em uma das seguintes
 contas, de acordo com o tipo de custódia ou a natureza da operação”:
 a) Conta de Liquidação, no Banco Central do Brasil, de titularidade da câmara:
-Circular nº 3200, de 15 de agosto de 2003
+Circular nº 3.200, de 15 de agosto de 2003
+
+1
 
 1. pagamento de juros, amortizações e resgates de título custodiados em conta de
 depósito ou em conta de garantia; e
@@ -71,4 +73,6 @@ Luiz Augusto de Oliveira Candiota
 Diretor
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Circular nº 3200, de 15 de agosto de 2003
+Circular nº 3.200, de 15 de agosto de 2003
+
+2

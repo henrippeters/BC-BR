@@ -12,15 +12,14 @@ atualizacoes: ["Circular BCB nº 3.286/2005 - Revogação total, a partir de 1º
 normas_vinculadas: ["CIRCULAR 3286/2005", "CIRCULAR 3245/2004", "RESOLUÇÃO 2809/2000"]
 referencias: ["Resolução CMN nº 2.809/2000, arts. 1º e 10, inciso IV.", "Revoga, a partir de 1º/2/2005, a Circular BCB nº 3.245/2004."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3272"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2005/pdf/circ_3272_v2_l.pdf"
-sha256_arquivo: ce9116873736c8d74302de0de143500b37d9f3563e9aed6f64911874d87f63bf
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48492/Circ_3272_v2_L.pdf"
+sha256_arquivo: 956c3285656c5de06d742dcafdf9a0d1887d26e3210a998f25087baf944bf129
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.272
 
-CIRCULAR Nº 3272
-Documento normativo revogado pela Circular 3286, de 13/07/2005, a partir de
-01/08/2005.
+CIRCULAR Nº 3.272
+Documento normativo revogado, a partir de 1º/8/2005 pela Circular nº 3.286, de 13/07/2005.
 Divulga a amostra de que trata o art.[ 1º da
 Resolução nº 2.809, de 2000, para fins de
 cálculo da Taxa Básica Financeira (TBF) e da
@@ -103,7 +102,7 @@ BCO COOP. DO BRASIL S.A. - BANCOOB
 BCO J.P. MORGAN S.A.
 HSBC BANK BRASIL SA BCO MULTIP
 
-Circular nº 3272, de 13 de janeiro de 2005
+Circular nº 3.272, de 13 de janeiro de 2005
 
 9
 
@@ -230,7 +229,7 @@ BANKBOSTON, N.A.
 BANK OF AMERICA - BRASIL S.A.
 BCO BNP PARIBAS BRASIL S.A.
 
-Circular nº 3272, de 13 de janeiro de 2005
+Circular nº 3.272, de 13 de janeiro de 2005
 
 30
 
@@ -243,8 +242,9 @@ de 2005.
 Art. 3º Fica revogada, a partir de 1º de fevereiro de 2005, a Circular nº 3.245, de
 07 de julho de 2004.
 Brasília, 13 de janeiro de 2005.
+
 Eduardo Henrique de Mello Motta Loyola
 Diretor
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Circular nº 3272, de 13 de janeiro de 2005
+Circular nº 3.272, de 13 de janeiro de 2005

@@ -12,13 +12,15 @@ atualizacoes: ["Resolução BCB nº 157/2021 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021"]
 referencias: ["Decreto nº 99.179/1990."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2115"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1992/pdf/circ_2115_v1_o.pdf"
-sha256_arquivo: 5732c2f2d54184150dd1c1ccae43895163567b241c3d872bd71c56b3e405cd67
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/44071/Circ_2115_v2_L.pdf"
+sha256_arquivo: 22377cbb62b60e43d19cb685caf8a9342b886097a6dd3c22bda85c6f334ad5ac
+baixado_em: 2026-12-22
 ---
 # Circular Nº 2.115
 
 CIRCULAR Nº 2115
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Às instituições do Sistema Financeiro Nacional Programa Federal de Desregulamentação Decreto nº 99.179, de 15.03.90.
 Extinção do documento certificado de
 autorização, carta patente e do número-código

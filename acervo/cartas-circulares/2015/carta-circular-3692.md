@@ -13,13 +13,15 @@ atualizacoes: ["Carta Circular BCB nº 4.004/2020 - Revogação total, a partir 
 normas_vinculadas: ["CARTA CIRCULAR 4004/2020", "CIRCULAR 3746/2015"]
 referencias: ["Portaria BCB nº 29.971/2005, Anexo (Regimento Interno do BCB): art. 22, I, \"a\".", "Decisão Conjunta BCB/STN nº 19/2015.", "Cita Circular BCB nº 3.746/2015, art. 1º.", "Cita Ato Normativo Conjunto BCB/STN nº 28/2013."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3692"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2015/pdf/c_circ_3692_v1_o.pdf"
-sha256_arquivo: 31d88de91e2ff2a48cadeb798f8f1290b83de80eb6e1c2f3f431b4ab20f1a470
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48581/C_Circ_3692_v2_L.pdf"
+sha256_arquivo: 15d2900471d559d878e9df13df2bf10c1779f042ce518822c6cc8efcb4348065
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.692
 
 CARTA CIRCULAR Nº 3.692, DE 4 DE FEVEREIRO DE 2015
+Documento normativo revogado, a partir de 10/2/2020, pela Carta Circular nº 4.004, de
+7/2/2020.
 Estabelece os procedimentos para a seleção das
 instituições credenciadas a operar como dealers com
 o Departamento de Operações do Mercado Aberto
@@ -50,9 +52,9 @@ julho.
 Fatores de avaliação
 Art. 3º As instituições são selecionadas, a cada semestre, mediante avaliação de
 desempenho nos seguintes fatores:
+
 I - instituição candidata: operações definitivas e compromissadas com
 participantes do mercado e com o Demab; e
-
 II - instituição credenciada: relacionamento com o Demab, além dos fatores
 citados no inciso anterior.
 Parágrafo único. Para fins do disposto nesta Carta Circular, considera-se:
@@ -95,13 +97,13 @@ seus preços unitários contratados multiplicados pelo número de dias úteis a 
 vencimento do título e pelo número de dias úteis do compromisso, respectivamente.
 Parágrafo único. Os preços unitários referidos no caput deste artigo são
 computados em dobro nas operações com prazo superior ou igual a 60 (sessenta) dias úteis.
-Critérios de seleção
-Art. 7º Na seleção das instituições:
 
 Carta Circular nº 3.692, de 4 de fevereiro de 2015
 
 Página 2 de 4
 
+Critérios de seleção
+Art. 7º Na seleção das instituições:
 I - são descredenciadas 3 (três) instituições, sendo apenas uma delas corretora ou
 distribuidora independente, com menor pontuação; e
 II - podem ser credenciadas as candidatas mais bem classificadas em número que
@@ -132,16 +134,17 @@ mensalmente, os resultados da avaliação de desempenho das instituições deale
 Parágrafo único. Pela Internet também poderão ser divulgados rankings das 5
 (cinco) instituições dealers com melhor desempenho, em um ou mais fatores de avaliação,
 acumulado por trimestre.
+
+Carta Circular nº 3.692, de 4 de fevereiro de 2015
+
+Página 3 de 4
+
 Disposições transitórias e finais
 Art. 11. Até 9 de agosto de 2015, as instituições habilitadas a operar com o
 Demab e com a Coordenação-Geral de Operações da Dívida Pública (Codip) da Secretaria do
 Tesouro Nacional (STN) serão credenciadas e descredenciadas de acordo com os procedimentos
 estabelecidos no Ato Normativo Conjunto nº 28 do Demab/BCB e da Codip/STN, de 6 de
 fevereiro de 2013.
-Carta Circular nº 3.692, de 4 de fevereiro de 2015
-
-Página 3 de 4
-
 Art. 12. Os casos omissos serão resolvidos pelo Chefe do Demab.
 Art. 13. Esta Carta Circular entra em vigor na data de sua publicação, produzindo
 efeitos a partir de 10 de fevereiro de 2015.

@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.271/2013 - Alteração no Regulamento anex
 normas_vinculadas: ["CARTA CIRCULAR 3914/2018", "CARTA CIRCULAR 3903/2018", "CARTA CIRCULAR 3785/2016", "CARTA CIRCULAR 3753/2016", "CARTA CIRCULAR 3718/2015", "CARTA CIRCULAR 3710/2015", "CARTA CIRCULAR 3560/2012", "CARTA CIRCULAR 3492/2011", "CIRCULAR 3794/2016", "CIRCULAR 3775/2015", "CIRCULAR 3757/2015", "CIRCULAR 3614/2012", "RESOLUÇÃO 4691/2018", "RESOLUÇÃO 4676/2018", "RESOLUÇÃO 4650/2018", "RESOLUÇÃO 4573/2017", "RESOLUÇÃO 4572/2017", "RESOLUÇÃO 4555/2017", "RESOLUÇÃO 4537/2016", "RESOLUÇÃO 4526/2016", "RESOLUÇÃO 4493/2016", "RESOLUÇÃO 4464/2016", "RESOLUÇÃO 4410/2015", "RESOLUÇÃO 4271/2013", "RESOLUÇÃO 4192/2013", "RESOLUÇÃO 3841/2010", "RESOLUÇÃO 3811/2009", "RESOLUÇÃO 3706/2009", "RESOLUÇÃO 3629/2008", "RESOLUÇÃO 3549/2008", "RESOLUÇÃO 3410/2006", "RESOLUÇÃO 3347/2006", "RESOLUÇÃO 3331/2005", "RESOLUÇÃO 3153/2003", "RESOLUÇÃO 2827/2001", "RESOLUÇÃO 2743/2000", "RESOLUÇÃO 2723/2000", "RESOLUÇÃO 2623/1999", "RESOLUÇÃO 2458/1997", "RESOLUÇÃO 2283/1996", "RESOLUÇÃO 1129/1986", "CARTA CIRCULAR 3939/2019", "INSTRUÇÃO NORMATIVA BCB 4/2020", "INSTRUÇÃO NORMATIVA BCB 455/2024", "INSTRUÇÃO NORMATIVA BCB 692/2025", "INSTRUÇÃO NORMATIVA BCB 765/2026"]
 referencias: ["Lei nº 4.595/1964, art. 9º", "Lei nº 10.150/2000, art. 28.", "Decreto-lei nº 2.291/1986, art. 7º.", "Cita Lei nº 4.591/1964, art. 31-A, art. 31-F.", "Cita Lei nº 8.177/1991, art. 18-A, parágrafo único.", "Cita Leis ns. 9.514/1997, 10.931/2004, 11.434/2006, 11.922/2009.", "Cita Lei nº 10.735/2003, art. 5º, inciso I.", "Cita Lei nº 11.977/2009, art. 79.", "Cita Medida Provisória nº 514/2010.", "Cita Resoluções CMN ns. 1.129/1986, 2.458/1997, 2.743/2000, 3.153/2003, 3.331/2005.", "Cita Resolução CMN nº 2.283/1996, art. 2º.", "Cita Resolução CMN nº 2.623/1999, art. 2º.", "Cita Resolução CMN nº 2.723/2000, art. 3º.", "Cita Resolução CMN nº 2.827/2001, art. 9º-B, § 1º; art. 9º-E.", "Cita Resolução CMN nº 3.841/2010, arts. 1º e 2º, inciso II.", "Cita Resolução CMN nº 4.192/2013.", "Altera, a partir de 1º/3/2011, Resolução CMN nº 3.549/2008 - Revoga art. 6º.", "Altera, a partir de 1º/3/2011, Resolução CMN nº 3.706/2009 - Revoga arts. 3º a 8º.", "Altera, a partir de 1º/3/2011, Resolução CMN nº 3.811/2009 - Revoga art. 8º.", "Altera, a partir de 1º/3/2011, Resolução CMN nº 3.841/2010 - Revoga art. 3º.", "Revoga, a partir de 1º/3/2011, Resoluções CMN ns 3.347/2006, 3.410/2006 e 3.629/2008."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3932"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3932_v3_l.pdf"
-sha256_arquivo: 652389c00cec316065aed6b506fc47e17dcf41cc10fbc51e57e45742b6b8adc2
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49494/Res_3932_v13_L.pdf"
+sha256_arquivo: 356e9379b5302f752e5077c2ac903770f70ed998d836bfc241cdcaa9c61b3a76
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.932
 
 RESOLUÇÃO Nº 3.932
+Documento normativo revogado, a partir de 1º/1/2019, pela Resolução nº 4.676, de 31/7/2018.
 Altera e consolida as normas sobre
 direcionamento dos recursos captados em
 depósitos de poupança pelas entidades
@@ -30,32 +31,47 @@ de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada
 dezembro de 2010, com base nos arts. 7º do Decreto-Lei nº 2.291, de 21 de novembro de 1986, e
 28 da Lei nº 10.150, de 21 de dezembro de 2000,
 RESOLVEU:
-Art. 1º Os valores referentes aos créditos imobiliários cedidos a partir de 1º de
-março de 2011 pelas instituições integrantes do Sistema Brasileiro de Poupança e Empréstimo
-(SBPE) às companhias securitizadoras de créditos imobiliários, vinculados a certificados de
-recebíveis imobiliários mediante Termo de Securitização de Créditos, nos termos da Lei nº
-9.514, de 20 de novembro de 1997, podem permanecer computados para efeito do cumprimento
-da exigibilidade estabelecida no art. 1º, inciso I, do regulamento anexo a esta resolução, da
-seguinte forma:
-I - pela sua totalidade, até o primeiro mês subsequente à data de formalização dos
-contratos de cessão de créditos;
-II - pelo valor de que trata o inciso I do caput, deduzido, cumulativamente, à
-razão de 1/36 (um trinta e seis avos) a cada posição mensal a partir do segundo mês subsequente
-à data de formalização dos contratos de cessão de créditos.
-Parágrafo único. O disposto neste artigo aplica-se aos créditos cedidos até 31 de
-dezembro de 2013.
+Art. 1º Os valores referentes aos créditos imobiliários cedidos pelas instituições
+integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) às companhias
+securitizadoras de créditos imobiliários, vinculados a certificados de recebíveis imobiliários
+mediante Termo de Securitização de Créditos, nos termos da Lei nº 9.514, de 20 de novembro de
+1997, podem permanecer computados para efeito do cumprimento da exigibilidade estabelecida
+no art. 1º, inciso I, do regulamento anexo a esta Resolução, da seguinte forma: (Redação dada
+pela Resolução nº 4.464, de 11/2/2016.)
+I - nas operações de cessão realizadas entre 1º de março de 2011 e 31 de
+dezembro de 2013:
+a) pela sua totalidade, até o primeiro mês subsequente à data de formalização dos
+contratos de cessão de créditos; e
+b) pelo valor de que trata a alínea "a", deduzido, cumulativamente, à razão de 1/36
+(um trinta e seis avos) a cada posição mensal a partir do segundo mês subsequente à data de
+formalização dos contratos de cessão de créditos; e
+(Inciso I com redação dada pela Resolução nº 4.464, de 11/2/2016.)
+II - nas operações de cessão realizadas entre 1º de março de 2016 e 31 de
+dezembro de 2017:
+a) pela sua totalidade, até o primeiro mês subsequente à data de formalização dos
+contratos de cessão de créditos; e
+b) pelo valor de que trata a alínea "a", deduzido, cumulativamente, à razão de 1/12
+(um doze avos) a cada posição mensal a partir do segundo mês subsequente à data de
+formalização dos contratos de cessão de créditos.
+
+(Inciso II com redação dada pela Resolução nº 4.464, de 11/2/2016.)
+Parágrafo único. (Revogado pela Resolução nº 4.464, de 11/2/2016.)
 Art. 2º Os certificados de recebíveis imobiliários lastreados nos créditos de que
 trata o art. 1º podem ser computados como operações de financiamento imobiliário, para efeito
 do cumprimento da exigibilidade estabelecida no art. 1º, inciso I, do regulamento anexo a esta
-resolução, a partir do segundo mês subsequente à data de emissão, por montante equivalente a
-1/36 (um trinta e seis avos) do valor do título no final do primeiro mês subsequente à data de
-emissão, acrescido à mesma razão a cada posição mensal, observado o disposto nos arts. 2º,
-inciso IX, e 9º, inciso I, alínea "b", do regulamento anexo a esta resolução.
+Resolução, a partir do segundo mês subsequente à data de emissão, por montante equivalente a:
+(Redação dada pela Resolução nº 4.464, de 11/2/2016.)
+I - 1/36 (um trinta e seis avos) do valor do título no final do primeiro mês
+subsequente à data de emissão, acrescido à mesma razão a cada posição mensal, se lastreados
+nos créditos de que trata o art. 1º, inciso I, desta Resolução; e (Incluído pela Resolução nº 4.464,
+de 11/2/2016.)
+II - 1/12 (um doze avos) do valor do título no final do primeiro mês subsequente à
+data de emissão, acrescido à mesma razão a cada posição mensal, se lastreados nos créditos de
+que trata o art. 1º, inciso II, desta Resolução. (Incluído pela Resolução nº 4.464, de 11/2/2016.)
 Parágrafo único. Os Termos de Securitização de Créditos relativos aos certificados de recebíveis imobiliários de que trata o caput devem conter informações que permitam
 identificar a instituição cedente dos créditos e a utilização da faculdade prevista no art. 1º.
 Art. 3º As instituições integrantes do SBPE devem manter controles internos que
 permitam aferir o cumprimento do disposto nos arts. 1º e 2º desta resolução.
-
 Art. 4º Ficam consolidadas, no regulamento anexo a esta resolução, as normas
 que disciplinam o direcionamento dos recursos captados pelas entidades integrantes do SBPE.
 Parágrafo único. Os valores computados na forma do regulamento anexo à Resolução nº 3.347, de 8 de fevereiro de 2006, e alterações posteriores, permanecem computados
@@ -67,6 +83,11 @@ Art. 6º Ficam revogados:
 I - os arts. 6º da Resolução nº 3.549, de 27 de março de 2008, 3º a 8º da Resolução
 nº 3.706, de 27 de março de 2009, 8º da Resolução nº 3.811, de 19 de novembro de 2009, e 3º da
 Resolução nº 3.841, de 25 de fevereiro de 2010; e
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+2
+
 II - as Resoluções ns. 3.347, de 8 de fevereiro de 2006, 3.410, de 27 de setembro
 de 2006, e 3.629, de 30 de outubro de 2008.
 Brasília, 16 de dezembro de 2010.
@@ -77,7 +98,7 @@ Este texto não substitui o publicado no DOU de 17/12/2010, Seção 1, p. 79-81,
 
 Resolução nº 3.932, de 16 de dezembro de 2010
 
-2
+3
 
 Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, que disciplina o
 direcionamento dos recursos captados em depósitos de poupança.
@@ -92,13 +113,11 @@ a) 80% (oitenta por cento), no mínimo, do percentual acima em operações de
 financiamento habitacional no âmbito do Sistema Financeiro da Habitação (SFH); e
 b) o restante em operações de financiamento imobiliário contratadas a taxas de
 mercado;
-II - 24,5% (vinte e quatro e meio por cento) em encaixe obrigatório no Banco
-Central do Brasil; (Redação dada pela Resolução nº 4.410, de 28/5/2015, produzindo efeitos a
-partir do período de cálculo de 8 a 12 de junho de 2015, com ajuste em 22 de junho de 2015.)
-III - 5,5% (cinco inteiros e cinco décimos por cento) em encaixe obrigatório
-adicional no Banco Central do Brasil; e (Redação dada pela Resolução nº 4.410, de 28/5/2015,
-produzindo efeitos a partir do período de cálculo de 8 a 12 de junho de 2015, com ajuste em 22
-de junho de 2015.)
+II - 20% (vinte por cento) em encaixe obrigatório no Banco Central do Brasil; e
+(Redação dada pela Resolução nº 4.650, de 28/3/2018, produzindo efeitos a partir do período de
+cálculo de 23 a 27/4/2018, cujo ajuste se inicia em 7/5/2018.)
+III - (Revogado pela Resolução nº 4.573, de 26/5/2017, produzindo efeitos a partir
+do período de cálculo de 26 a 30/6/2017, cujo ajuste ocorrerá em 10/7/2017.)
 IV - os recursos remanescentes em disponibilidades financeiras e em outras
 operações admitidas nos termos da legislação e da regulamentação em vigor. (Incluído pela
 Resolução nº 4.410, de 28/5/2015, produzindo efeitos a partir do período de cálculo de 8 a 12 de
@@ -113,19 +132,20 @@ referência.
 não completados doze meses de captação de depósitos de poupança, a base de cálculo deve ser
 apurada dividindo-se o somatório dos saldos diários pelo número de dias úteis considerados em
 cada posição.
-
+§ 3º
+Para as instituições financeiras independentes ou integrantes de
+conglomerado financeiro, que apresentem, relativamente a 31 de dezembro de 2014, Patrimônio
+de Referência (PR), Nível I, apurado na forma estabelecida pela Resolução nº 4.192, de 1º de
 Resolução nº 3.932, de 16 de dezembro de 2010
 
-3
+4
 
-§ 3º A exigibilidade estabelecida no inciso II do caput será deduzida, até 24 de
-junho de 2016, do valor de R$200.000.000,00 (duzentos milhões de reais), para as instituições
-financeiras independentes ou integrantes de conglomerado financeiro, que apresentem,
-relativamente a 31 de dezembro de 2014, Patrimônio de Referência (PR), Nível I, apurado na
-forma estabelecida pela Resolução nº 4.192, de 1º de março de 2013, inferior a
-R$5.000.000.000,00 (cinco bilhões de reais). (Incluído pela Resolução nº 4.410, de 28/5/2015,
-produzindo efeitos a partir do período de cálculo de 8 a 12 de junho de 2015, com ajuste em 22
-de junho de 2015.)
+março de 2013, inferior a R$5.000.000.000,00 (cinco bilhões de reais), a exigibilidade
+estabelecida no inciso II do caput será deduzida do valor de:
+I - R$200.000.000,00 (duzentos milhões de reais), até 30 de dezembro de 2016; e
+II - R$100.000.000,00 (cem milhões de reais), de 2 de janeiro a 29 de dezembro
+de 2017.
+(Parágrafo 3º com redação dada pela Resolução nº 4.493, de 31/5/2016.)
 Art. 2º Para fins da verificação do atendimento da exigibilidade estabelecida no
 art. 1º, inciso I, são computados como operações de financiamento habitacional no âmbito do
 SFH:
@@ -157,7 +177,7 @@ no âmbito do SFH, observado o disposto no art. 5º; (Redação dada pela Resolu
 
 Resolução nº 3.932, de 16 de dezembro de 2010
 
-4
+5
 
 X - os direitos creditórios originados de compromissos ou contratos definitivos de
 compra e venda, celebrados com pessoas naturais, de bens imóveis residenciais novos ou em
@@ -197,7 +217,7 @@ regulamento;
 
 Resolução nº 3.932, de 16 de dezembro de 2010
 
-5
+6
 
 XXII - os financiamentos de estudos técnicos para a estruturação de modelos de
 parceria entre o setor público e o setor privado, em saneamento ambiental, de que trata o art. 9º-E
@@ -220,22 +240,28 @@ benefícios, haveres e obrigações decorrentes de atividade exercida com o intu
 realizar a construção, para alienação total ou parcial, de edificações ou conjunto de edificações
 compostas de unidades autônomas;
 XXVII - (Revogado pela Resolução nº 4.410, de 28/5/2015.)
-XXVIII - os valores a que se referem os arts. 1º e 2º desta resolução, referentes a
-operações contratadas nas condições do SFH ou lastreadas nessas operações.
+XXVIII - os valores a que se referem os arts. 1º e 2º desta Resolução, relativos a
+operações contratadas nas condições do SFH ou lastreadas nessas operações; e (Redação dada
+pela Resolução nº 4.526, de 29/9/2016.)
+XXIX - os financiamentos para a aquisição de imóveis residenciais novos, com
+valor de avaliação de até R$1.500.000,00 (um milhão e quinhentos mil reais), contratados entre
+30 de setembro de 2016 e 17 de fevereiro de 2017, desde que observadas as demais condições
+estabelecidas no art. 14 deste Regulamento. (Redação dada pela Resolução nº 4.555, de
+16/2/2017.)
 § 1º A contratação dos financiamentos de que trata o inciso VI deve ser efetuada
 mediante abertura de crédito ao consumidor final ou ao comerciante, cabendo ao agente
 financeiro verificar a efetiva destinação dos recursos correspondentes.
 § 2º As cartas de garantia de que trata o inciso XXIV devem estabelecer:
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+7
+
 I - que a aquisição dos certificados de recebíveis imobiliários só será efetivada
 caso os referidos certificados tenham sido ofertados em dois pregões ou em duas sessões de
 negociação consecutivas em bolsa de valores, em mercado de balcão organizado ou em sistemas
 de registro e de liquidação financeira autorizados pelo Banco Central do Brasil ou pela Comissão
 de Valores Mobiliários; e
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-6
-
 II - preços e datas de exercício dos certificados de recebíveis imobiliários,
 ressalvado que o primeiro exercício não poderá ocorrer em prazo inferior a 20% (vinte por cento)
 do prazo total do certificado.
@@ -266,15 +292,15 @@ operações de financiamento imobiliário pactuadas a taxas de mercado;
 VII - as letras de crédito imobiliário, as letras hipotecárias e os depósitos
 interfinanceiros imobiliários, garantidos ou lastreados por operações de financiamento
 imobiliário pactuadas a taxas de mercado;
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+8
+
 VIII - os direitos creditórios originados de compromissos ou contratos definitivos
 de compra e venda de bens imóveis, novos ou em construção, pactuados a taxas de mercado;
 IX - (Revogado pela Resolução nº 4.410, de 28/5/2015.)
 X - (Revogado pela Resolução nº 4.410, de 28/5/2015.)
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-7
-
 XI - as operações de arrendamento mercantil de bens imóveis adquiridos para fins
 de uso próprio da entidade arrendatária, observadas as normas aplicáveis às operações da
 espécie;
@@ -306,19 +332,22 @@ pertencentes à carteira própria da instituição, os quais permanecerão indis
 registro em conta específica no Sistema Especial de Liquidação e de Custódia (Selic), enquanto
 computados para fins de atendimento da exigibilidade. (Redação dada pela Resolução nº 4.410,
 de 28/5/2015.)
-Parágrafo único. Os títulos públicos federais de que trata este artigo devem ser:
-I - de emissão do Tesouro Nacional ou do Banco Central do Brasil;
-II - registrados no Selic;
 
 Resolução nº 3.932, de 16 de dezembro de 2010
 
-8
+9
 
+Parágrafo único. Os títulos públicos federais de que trata este artigo devem ser:
+I - de emissão do Tesouro Nacional ou do Banco Central do Brasil;
+II - registrados no Selic;
 III - considerados pelos respectivos preços unitários aceitos pelo Departamento de
 Operações do Mercado Aberto (Demab) do Banco Central do Brasil em operações
 compromissadas.
 Art. 7º O valor total das operações de que trata o art. 2º, incisos XXI, XXII e
 XXVI, não pode exceder 5% (cinco por cento) do limite previsto no art. 1º, inciso I, alínea "a".
+Art. 7º-A O valor total das operações de que trata o art. 2º, inciso XXIX, não
+pode exceder 12,5% (doze inteiros e cinco décimos por cento) do limite previsto no art. 1º, inciso
+I, alínea “a”, deste Regulamento. (Incluído pela Resolução nº 4.526, de 29/9/2016.)
 Art. 8º (Revogado pela Resolução nº 4.410, de 28/5/2015.)
 CAPÍTULO III
 DOS AJUSTES
@@ -341,6 +370,11 @@ a) das operações de repasses e refinanciamentos, inclusive as realizadas com
 recursos de fundos e programas sociais;
 b) dos depósitos interfinanceiros imobiliários captados e das letras hipotecárias e
 letras de crédito imobiliário emitidas com lastro em financiamentos imobiliários.
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+10
+
 Parágrafo único. Os financiamentos imobiliários, as cédulas de crédito imobiliário
 e as cédulas hipotecárias adquiridos de terceiros são computados, no mês de sua aquisição, na
 forma do inciso I, alínea "b", do caput.
@@ -348,11 +382,6 @@ Art. 10. As instituições integrantes do SBPE podem aplicar, para efeito de
 verificação do atendimento da exigibilidade estabelecida no art. 1º, inciso I, os seguintes fatores
 de multiplicação aos saldos dos financiamentos concedidos para a aquisição de imóvel
 residencial novo:
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-9
-
 I - 1,5 (um inteiro e cinco décimos) para os financiamentos concedidos entre 30
 de julho de 1999 e 30 de julho de 2002, inclusive, para aquisição de imóveis cujo valor de
 avaliação ou de negociação, o que for maior, não ultrapasse:
@@ -374,31 +403,32 @@ base na seguinte fórmula:
 
 M i  1,6
 
- R$150.000,00Vi 
+ R $150.000,00Vi 
 
 
  R $150.000,00 
 
 , em que:
 
-M i  fator de multiplicação do i-ésimo contrato de financiamento para aquisição,
+Mi 
 
+fator de multiplicação do i-ésimo contrato de financiamento para aquisição,
 construção ou produção de imóvel residencial novo ou usado; e
-Vi  valor de avaliação ou de negociação, o que for maior, do imóvel objeto do i-
+Vi 
 
-ésimo contrato de financiamento para aquisição ou construção, ou valor médio de avaliação ou
+valor de avaliação ou de negociação, o que for maior, do imóvel objeto do iésimo contrato de financiamento para aquisição ou construção, ou valor médio de avaliação ou
 de negociação, o que for maior, das unidades residenciais do empreendimento objeto do i-ésimo
 contrato de financiamento para produção.
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+11
+
 § 1º O fator de multiplicação de que trata este artigo poderá ser aplicado aos
 saldos dos seguintes financiamentos, concedidos no âmbito do SFH:
 I - a partir de 1º de janeiro de 2005, para a aquisição de imóvel residencial novo;
 II - a partir de 1º de abril de 2005, para a aquisição de imóvel residencial novo e
 usado;
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-10
-
 III - a partir de 1º de janeiro de 2006, para a aquisição de imóvel residencial novo
 e usado e para a construção e produção de imóveis residenciais, desde que adotado o instituto do
 patrimônio de afetação de que tratam os arts. 31-A a 31-F da Lei nº 4.591, de 1964, com a
@@ -412,18 +442,24 @@ conforme o disposto no art. 2º, inciso II, da Resolução nº 3.841, de 2010.
 mutuário final previsto no art. 14, inciso III, o fator de multiplicação de que trata este artigo
 poderá ser acrescido do valor calculado com base na seguinte fórmula:
 
-R$150.000,00  Vi 
+R$150 .000 ,00  Vi 
 
- R$150.000,00 
+ R$150 .000 ,00 
 
 Ai  0,9  
+Ai 
 
 , em que:
 
-Ai  adicional ao fator de multiplicação M i ;
-Vi  valor de avaliação ou de negociação, o que for maior, do imóvel objeto do i-
+adicional ao fator de multiplicação
 
-ésimo contrato de financiamento para aquisição ou construção, ou valor médio de avaliação ou
+Mi
+
+;
+
+Vi 
+
+valor de avaliação ou de negociação, o que for maior, do imóvel objeto do iésimo contrato de financiamento para aquisição ou construção, ou valor médio de avaliação ou
 de negociação, o que for maior, das unidades residenciais do empreendimento objeto do i-ésimo
 contrato de financiamento para produção.
 § 3º O adicional previsto no § 2º não pode exceder 0,6 (seis décimos) por ponto
@@ -435,20 +471,19 @@ valor resultante da soma do fator de multiplicação Mi e do adicional Ai fica r
 (três décimos).
 Art. 12 (Revogado pela Resolução nº 4.410, de 28/5/2015.)
 Art. 13 (Revogado pela Resolução nº 4.410, de 28/5/2015.)
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+12
+
 CAPÍTULO IV
 DAS CONDIÇÕES DAS OPERAÇÕES
 Art. 14. Além das demais condições estabelecidas na legislação em vigor, as
 operações no âmbito do SFH devem observar o seguinte:
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-11
-
 I - valor unitário dos financiamentos, compreendendo principal e despesas
 acessórias, não superior a 80% (oitenta por cento) do valor de avaliação do imóvel; (Redação
 dada pela Resolução nº 4.271, de 30/9/2013.)
-II - limite máximo do valor de avaliação do imóvel financiado de R$650.000,00
-(seiscentos e cinquenta mil reais); (Redação dada pela Resolução nº 4.271, de 30/9/2013.)
+II - limite máximo do valor de avaliação do imóvel financiado de R$1.500.000,00
+(um milhão e quinhentos mil reais); (Redação dada pela Resolução nº 4.691, de 29/10/2018.)
 III - custo efetivo máximo para o mutuário final, compreendendo juros, comissões
 e outros encargos financeiros, exceto os referidos no § 1º deste artigo, de 12% a.a. (doze por
 cento ao ano);
@@ -476,27 +511,36 @@ do imóvel financiado ou dado em garantia, estão incluídas no custo efetivo m�
 refere o inciso III do caput.
 § 3º No caso de imóveis residenciais novos cuja aquisição tenha sido contratada
 pelo pretendente durante a fase de produção, o enquadramento das operações de financiamento
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+13
+
 habitacional nos limites previstos nos incisos I e II do caput, deve levar em consideração a
 situação vigente no ato da contratação ou, se for o caso, por ocasião de ulterior alteração do
 projeto de construção.
 § 4º Os custos cartorários incorridos pelo mutuário em decorrência da concessão
 de financiamento para a aquisição de imóvel residencial novo ou usado, bem como aqueles
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-12
-
 relativos ao pagamento do Imposto sobre a Transmissão de Bens Imóveis "Inter Vivos" (ITBI),
 podem ser acrescidos ao valor do financiamento.
 § 5º Na hipótese de que trata o § 4º, o valor do financiamento pode superar o
 limite de que trata o inciso I do caput, desde que até o montante acrescido.
 § 6º O valor unitário dos financiamentos contratados com a utilização do Sistema
-de Amortizações Constantes (SAC), compreendendo principal e despesas acessórias, poderá ser
+de Amortizações Constantes (SAC), compreendendo principal e despesas acessórias, poderá se r
 de até 90% (noventa por cento) do valor de avaliação do imóvel. (Incluído pela Resolução nº
 4.271, de 30/9/2013.)
-§ 7º O limite máximo do valor de avaliação dos imóveis financiados nos Estados
-de Minas Gerais, Rio de Janeiro e São Paulo e no Distrito Federal é de R$750.000,00 (setecentos
-e cinquenta mil reais). (Incluído pela Resolução nº 4.271, de 30/9/2013.)
+§ 7º (Revogado pela Resolução nº 4.691, de 29/10/2018.)
+§ 8º (Revogado pela Resolução nº 4.572, de 26/5/2017.)
+§ 9º Nas operações de financiamento para a aquisição de imóveis residenciais
+novos, contratadas entre 20 de fevereiro de 2017 e 31 de dezembro de 2017, o limite máximo do
+valor de avaliação a que se referem o inciso II do caput e o § 7º é de R$1.500.000,00 (um
+milhão e quinhentos mil reais). (Incluído pela Resolução nº 4.555, de 16/2/2017.)
+§ 10. Para fins do disposto no § 9º, considera-se imóvel residencial novo a
+unidade habitacional que:
+I - esteja em fase de produção; ou
+II - tenha até 180 dias de “habite-se”, ou documento equivalente, expedido por
+órgão público competente, ou, nos casos de prazo superior, desde que não tenha sido habitada ou
+alienada.
+(Parágrafo 10 incluído pela Resolução nº 4.572, de 26/5/2017.)
 Art. 15. Os financiamentos imobiliários de que trata este regulamento, inclusive
 as operações assim consideradas para fins da verificação do atendimento da exigibilidade
 estabelecida no art. 1º, inciso I, discriminadas nos arts. 2º e 3º, devem ter por garantia:
@@ -505,6 +549,11 @@ II - a alienação fiduciária do imóvel objeto da operação, nos termos da Le
 9.514, de 20 de novembro de 1997;
 III - a hipoteca, em primeiro grau, ou a alienação fiduciária, nos termos da Lei nº
 9.514, de 1997, de outro imóvel do mutuário ou de imóvel de terceiros; ou
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+14
+
 IV - outras garantias, a critério do agente financeiro.
 Parágrafo único. Admite-se a substituição da garantia de que trata este artigo.
 Art. 16. Nas operações não enquadradas no âmbito do SFH, as entidades do
@@ -515,11 +564,6 @@ DO ENCAIXE OBRIGATÓRIO
 Art. 17. As exigibilidades de recolhimento do encaixe obrigatório sobre depósitos
 de poupança, de que trata o art. 1º, inciso II, devem observar as disposições específicas sobre o
 assunto, editadas pelo Banco Central do Brasil.
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-13
-
 CAPÍTULO VI
 DOS RECURSOS NÃO APLICADOS
 Art. 18. Os recursos não aplicados na forma do disposto no art. 1º, inciso I,
@@ -539,6 +583,11 @@ depósitos de poupança.
 § 2º Na hipótese de ser constatada insuficiência no recolhimento, a instituição
 financeira incorrerá no pagamento de custos financeiros idênticos aos determinados para as
 deficiências referentes ao encaixe obrigatório.
+
+Resolução nº 3.932, de 16 de dezembro de 2010
+
+15
+
 CAPÍTULO VII
 DOS DEMONSTRATIVOS
 Art. 19. O Banco Central do Brasil instituirá documento, de remessa obrigatória
@@ -552,11 +601,6 @@ instituições integrantes do SBPE pode ser comprovado de forma consolidada, uti
 esse fim o conceito de conglomerado financeiro adotado pelo Cosif.
 § 1º A opção pela comprovação de forma consolidada nos termos do caput deste
 artigo deve ser comunicada ao Banco Central do Brasil, após a realização de assembleia geral de
-
-Resolução nº 3.932, de 16 de dezembro de 2010
-
-14
-
 cada uma das instituições integrantes do conglomerado financeiro, na forma do disposto no art.
 2º da Resolução nº 2.283, de 5 de junho de 1996.
 § 2º O disposto no § 1º não se aplica às instituições sujeitas à elaboração de
@@ -570,4 +614,4 @@ poupança.
 
 Resolução nº 3.932, de 16 de dezembro de 2010
 
-15
+16

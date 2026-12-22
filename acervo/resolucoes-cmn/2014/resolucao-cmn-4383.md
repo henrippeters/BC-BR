@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Decreto nº 5.996/2006, art. 5º.", "Altera MCR 10-15, item 1-\"b\" e Anexo I, tabela 2.", "Inclui MCR 10-15, Anexo I, Tabela 3."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4383"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2014/pdf/res_4383_v1_o.pdf"
-sha256_arquivo: f0bc8aff9b94af8b853c40821e4fef7d996d2f186ea0421f63d4172973369b73
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48617/Res_4383_v2_L.pdf"
+sha256_arquivo: febc7056ebce1e853452217ccc3cd34c09f3c4d961dbcf659b00c12bfca4219d
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.383
 
 RESOLUÇÃO Nº 4.383, DE 27 DE NOVEMBRO DE 2014
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Dispõe sobre ajustes nas normas do Programa de
 Garantia de Preços para a Agricultura Familiar
 (PGPAF), do Programa Nacional de Fortalecimento
@@ -53,9 +54,9 @@ XIV - os produtos pertencentes à Política de Garantia de Preços Mínimos
 (PGPM), amparados pelo PGPAF, e que não têm padronização especificada
 nos incisos anteriores terão o bônus de desconto correspondente à diferença
 entre o preço de garantia e o preço médio de mercado, conforme o tipo, ou o
+
 padrão, especificado na determinação do preço mínimo desses produtos na
 PGPM, para cada UF;” (NR)
-
 Art. 2º A “Tabela 2. Preços garantidores vigentes para as operações de custeio e
 investimento com vencimento de 10/7/2014 até 9/7/2015”, constante do “Anexo I – Tabelas de
 preços de garantia para produtos amparados pelo PGPAF” da Seção 15 do Capítulo 10 do MCR,

@@ -12,9 +12,9 @@ atualizacoes: ["Circular BCB nº 3.686/2013 - Revogação: art. 2º."]
 normas_vinculadas: ["RESOLUÇÃO 4194/2013", "RESOLUÇÃO 4192/2013", "RESOLUÇÃO 3859/2010", "CARTA CIRCULAR 3663/2014", "CARTA CIRCULAR 3616/2013", "CIRCULAR 3686/2013", "CIRCULAR 3508/2010", "CIRCULAR 3429/2009", "CIRCULAR 3398/2008", "CIRCULAR 3365/2007", "CIRCULAR 3354/2007"]
 referencias: ["Lei nº 4.595/1964, arts. 9º; 10, inciso IX; 11, inciso VII.", "Resolução CMN nº 4.194/2013, art. 2º, § 2º.", "Cita Resoluções CMN ns. 3.859/2010, 4.192/2013.", "Cita Circular BCB nº 3.365/2007.", "Altera, a partir de 1°/10/2013, a Circular BCB nº 3.354/2007 - Dá nova redação ao art. 1º, parágrafo único.", "Altera, a partir de 1°/10/2013, a Circular BCB nº 3.398/2008 - Dá nova redação: art. 2º, § 4º; art. 3º, parágrafo único.", "Altera, a partir de 1°/10/2013, a Circular BCB nº 3.429/2009 - Dá nova redação: art. 1º, § 1º, incisos III e V; art. 1º, § 4º.", "Revoga, a partir de 1°/10/2013, a Circular BCB nº 3.508/2010."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3642"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3642_v2_l.pdf"
-sha256_arquivo: 56a8d7dea48434bdf704ef1e9546f064db888852da310370bb7867aadad54476
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48995/Circ_3642_v2_L.pdf"
+sha256_arquivo: fc9c787f5800e0393e076447ef4864d493ae7feca44095076c96c5f8bdc3341c
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.642
 
@@ -39,7 +39,8 @@ Parágrafo único. O disposto no caput não se aplica às cooperativas de
 crédito que efetuarem o cálculo dos requerimentos mínimos de Patrimônio
 de Referência (PR), de Nível I e de Capital Principal na forma estabelecida
 na Resolução nº 4.194, de 1º de março de 2013." (NR)
-Art. 2º (Revogado pela Circular nº 3.686, de 29/11/2013.)
+Art. 2º (Revogado pela Circular nº 3.686, de 29/11/2013, produzindo efeitos a
+partir da data-base de outubro de 2013.)
 Art. 3º O art. 1º da Circular nº 3.429, de 14 de janeiro de 2009, passa a vigorar
 com a seguinte redação:
 "Art. 1º ............................................................................................................
@@ -88,6 +89,7 @@ Art. 9º Fica revogada, a partir de 1º de outubro de 2013, a Circular nº 3.508
 Luiz Awazu Pereira da Silva
 Diretor de Regulação do Sistema Financeiro
 Este texto não substitui o publicado no DOU de 6/3/2013, Seção 1, p. 19/20, e no Sisbacen.
+
 Circular nº 3.642, de 4 de março de 2013
 
 Página 2 de 2

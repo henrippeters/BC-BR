@@ -13,13 +13,15 @@ atualizacoes: ["Resolução CMN nº 4.979/2022 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4979/2022", "RESOLUÇÃO 3759/2009"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI, e 9º.", "Lei nº 12.096/2009, art. 1º, § 6º.", "Altera Resolução CMN nº 3.759/2009 - Dá nova redação a: art. 1º, incisos II e VIII; art. 1º, inciso V, \"a\", \"b\", e \"c\". Inclui: art. 1º, inciso I, \"h\"; art. 1º, inciso V, \"h\"."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3910"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3910_v1_o.pdf"
-sha256_arquivo: a6bb5e42a2de4a5095c3b92a0d2094033d6261ac394d989611afe20da57b46a9
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49534/Res_3910_v2_L.pdf"
+sha256_arquivo: 8d54c4a8529d2c516d0fb497446b67da1b484bce2cad1691575a680b26bfe713
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.910
 
 RESOLUÇÃO Nº 3910
+Documento normativo revogado, a partir de 1º/3/2022, pela Resolução CMN nº 4.979, de
+27/1/2022.
 Estabelece as condições para a concessão de
 financiamentos passíveis de subvenção
 econômica pela União ao Banco Nacional de
@@ -51,11 +53,10 @@ a) até R$31.500.000.000,00 (trinta e um bilhões e quinhentos milhões de
 reais) para os financiamentos de que trata a alínea "a" do inciso I, com taxas
 de juros de sete por cento ao ano, para operações contratadas até 30 de
 junho de 2010, e de oito por cento ao ano, para operações contratadas a
-partir de 1º de julho de 2010, e prazo de reembolso de até noventa e seis
-meses, incluídos três ou seis meses de carência para o principal;
-
 Resolução nº 3910, de 30 de setembro de 2010.
 
+partir de 1º de julho de 2010, e prazo de reembolso de até noventa e seis
+meses, incluídos três ou seis meses de carência para o principal;
 b) até R$10.100.000.000,00 (dez bilhões e cem milhões de reais) para os
 financiamentos de que trata a alínea "b" do inciso I, com taxa de juros de
 quatro inteiros e cinco décimos por cento ao ano e prazo de reembolso de
@@ -87,13 +88,14 @@ destinados à exportação; e
 principal a critério do BNDES;
 ..........................................................................................................................
 VIII - prazo de contratação: até 31 de março de 2011." (NR)
+
+Resolução nº 3910, de 30 de setembro de 2010.
+
 Art. 2º Esta resolução entra em vigor na data de sua publicação.
 Brasília, 30 de setembro de 2010.
 
 Antonio Gustavo Matos do Vale
 Presidente, substituto
-Resolução nº 3910, de 30 de setembro de 2010.
-
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
 Resolução nº 3910, de 30 de setembro de 2010.

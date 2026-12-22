@@ -12,13 +12,15 @@ atualizacoes: ["Carta Circular BCB nº 3.397/2009 - Revogação § 7º.", "Instr
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 276/2022", "RESOLUÇÃO 3024/2002", "CARTA CIRCULAR 3397/2009", "CARTA CIRCULAR 3166/2005", "CARTA CIRCULAR 2618/1996", "CARTA CIRCULAR 2612/1996", "CARTA CIRCULAR 2611/1996", "CARTA CIRCULAR 2610/1996", "CIRCULAR 3270/2004", "CIRCULAR 3164/2002", "CIRCULAR 1540/1989"]
 referencias: ["Resolução CMN nº 3.024/2002, Anexo II, art. 2º.", "Circular BCB nº 3.164/2002, art. 1º.", "Circular BCB nº 1.540/1989, item 4.", "Revoga Cartas Circulares BCB ns. 2.610/1996, 2.611/1996, 2.612/1996 e 2.618/1996."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3071"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2002/pdf/c_circ_3071_v2_l.pdf"
-sha256_arquivo: ff1dc860511f5d12b4a4c8bcae556bd6497398552506082694c08b9a82d606ff
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46674/C_Circ_3071_v3_L.pdf"
+sha256_arquivo: fa1839c0e553590316793962f5114d30a9afe649df4a8e3cf114ca27c8fa9b0a
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.071
 
 CARTA-CIRCULAR Nº. 3071
+Documento normativo revogado, a partir de 1º/7/2022, pela Instrução No rmativa BCB nº 276, de
+4/4/2022.
 Cria desdobramento de subgrupo, títulos,
 subtítulos contábeis e altera função de títulos
 no Cosif, e altera o Conef.
@@ -56,11 +58,11 @@ HIPOTECÁRIAS, DEBÊNTURES, E SIMILARES.
 4.1.1.77.00-2 DEPÓSITOS OBRIGATÓRIOS DE LIGADAS
 4.1.1.85.20-7 Ligadas
 4.1.2.25.00-2 DEPÓSITOS DE POUPANÇA DE LIGADAS
+Carta-Circular n° 3071, de 26 de dezembro de 2002.
+
 4.1.2.25.10-5 Pessoas Físicas
 4.1.2.25.20-8 Pessoas Jurídicas
 4.1.2.35.00-9 DEPÓSITOS DE POUPANÇA DE INSTITUIÇÕES DO
-Carta-Circular n° 3071, de 26 de dezembro de 2002.
-
 SISTEMA
 FINANCEIRO
 4.1.4.10.10-9 Ligadas
@@ -86,11 +88,11 @@ SISTEMA
 FINANCEIRO
 8.1.1.85.00-9 DESPESAS DE CONTRIBUIÇÃO AO FUNDO GARANTIDOR
 DE CRÉDITOS - FGC.
-5. Ficam mantidas as nomenclaturas do subtítulo 4.1.5.10.20-5 Não Ligadas Sem Certificado e do título 4.1.1.30.00-1 DEPÓSITOS DE INSTITUIÇÕES DO SISTEMA
+5. Ficam mantidas as nomenclaturas do subtítulo 4.1.5.10.20 -5 Não Ligadas Sem Certificado e do título 4.1.1.30.00-1 DEPÓSITOS DE INSTITUIÇÕES DO SISTEMA
 FINANCEIRO.
 6. Ficam alteradas as funções dos seguintes títulos contábeis que passam a ser:
-I - DEPÓSITOS À VISTA DE LIGADAS, código 4.1.1.05.00-5, registrar os
-depósitos de livre movimentação de titularidade de pessoas físicas ou jurídicas ligadas à
+I - DEPÓSITOS À VISTA DE LIGADAS, código 4.1.1.05.00 -5, registrar os
+depósitos de livre movimentação de titularidade de pesso as físicas ou jurídicas ligadas à
 instituição, assim entendidos os seus administradores e demais membros de órgãos estatutários,
 seus controladores e sociedades por estas controladas, direta ou indiretamente, e de coligadas sob
 controle comum;
@@ -99,11 +101,11 @@ os depósitos obrigatórios, sujeitos à observância de condições legais ou r
 movimentação, de titularidade de pessoas físicas ou jurídicas ligadas à instituição, assim
 entendidos os seus administradores e demais membros de órgãos estatutários, seus controladores
 e sociedades por estes controladas, direta ou indiretamente, e de coligadas sob controle comum;
+Carta-Circular n° 3071, de 26 de dezembro de 2002.
+
 III - DEPÓSITOS VINCULADOS, código 4.1.1.85.00-1, registrar as
 importâncias recebidas para um fim predeterminado ou especial, bem como o valor do produto
 da cobrança de duplicatas ou outros títulos recebidos em garantia de operações, inclusive
-Carta-Circular n° 3071, de 26 de dezembro de 2002.
-
 garantias prestadas em dinheiro, observado que:
 a) o subtítulo Ligadas destina-se a registrar os depósitos vinculados de titularidade
 de pessoas físicas ou jurídicas ligadas à instituição, assim entendidos os seus administradores e
@@ -116,14 +118,14 @@ demais membros de órgãos estatutários, seus controladores e sociedades por es
 direta ou indiretamente, e de coligadas sob controle comum;
 c) o subtítulo TEA - Não Ligadas destina-se a registrar os depósitos decorrentes
 de TEA cuja titularidade seja de entidades não ligadas à instituição depositária;
-IV - DEPÓSITOS DE POUPANÇA DE LIGADAS, código 4.1.2.25.00-2,
+IV - DEPÓSITOS DE POUPANÇA DE LIGADAS, código 4.1.2.25.00 -2,
 registrar os depósitos de poupança de titularidade de pessoas físicas ou jurídicas ligadas à
 instituição, assim entendidos os seus administradores e demais membros de órgãos estatutários,
 seus controladores e sociedades por estes controladas, direta ou indiretamente, e de coligadas sob
 controle comum;
 V - DEPÓSITOS DE POUPANÇA DE INSTITUIÇÕES DO SISTEMA
 FINANCEIRO, código 4.1.2.35.00-9, registrar os depósitos de poupança de titularidade de
-instituições integrantes do Sistema Financeiro Nacional (SFN), considerando-se instituições
+instituições integrantes do Sistema Financeiro Nacional (SFN), considerando -se instituições
 integrantes do SFN, para os fins de registro neste título, as cooperativas de crédito, sociedades
 corretoras de títulos e valores mobiliários, sociedades distribuidoras de títulos e valores
 mobiliários, sociedades corretoras de câmbio, companhias seguradoras, sociedades de
@@ -144,11 +146,11 @@ valores mobiliários, sociedades corretoras de câmbio, companhias seguradoras, 
 capitalização, entidades abertas e fechadas de previdência complementar e bolsas de valores, de
 mercadorias e de futuros;
 VII - DEPÓSITOS A PRAZO, código 4.1.5.10.00-9, registrar os depósitos
+Carta-Circular n° 3071, de 26 de dezembro de 2002.
+
 sujeitos a condições definidas de prazo e de encargos, com ou sem emissão de certificado de
 depósito bancário, devendo a instituição manter controles dos limites de captação de depósitos a
 prazo, adotando para isso subtítulos de uso interno, observado o disposto no item 1.12.2.1 das
-Carta-Circular n° 3071, de 26 de dezembro de 2002.
-
 Normas Básicas do Cosif sobre depósitos vencidos e não resgatados (os depósitos a prazo de
 acionistas, titulares de ações nominativas, não movimentáveis por cheques, de que trata a
 Circular 1.245, de 29 de outubro de 1987, devem ser registrados nesta conta), observado, ainda,
@@ -179,7 +181,7 @@ valores ao saldo dos depósitos, observado que:
 a) o subtítulo Ligadas destina-se a registrar os depósitos a prazo de reaplicação
 automática de titularidade de pessoas físicas ou jurídicas ligadas à instituição, assim entendidos
 os seus administradores e demais membros de órgãos estatutários, seus controladores e
-sociedades por estes controladas, direta ou indiretamente, e de coligadas sob controle comum;
+sociedades por estes controladas, direta ou indiretamente, e de coligad as sob controle comum;
 b) o subtítulo Não Ligadas destina-se a registrar os depósitos a prazo de
 reaplicação automática de titularidade de pessoas físicas ou jurídicas não ligadas à instituição;
 c) o subtítulo Instituições do Sistema Financeiro destina-se a registrar os depósitos
@@ -188,18 +190,18 @@ sociedades corretoras de títulos e valores mobiliários, sociedades distribuido
 valores mobiliários, sociedades corretoras de câmbio, companhias seguradoras, sociedades de
 capitalização, entidades abertas e fechadas de previdência complementar e bolsas de valores, de
 mercadorias e de futuros;
-IX -DEPÓSITOS JUDICIAIS COM REMUNERAÇÃO,código 4.1.5.50.00-7
-registrar os depósitos sujeitos a custódia judicial ou a prévia concordância de juízes ou tribunais
-para sua movimentação, devendo a contabilização ser feita em nome do cliente com a indicação
 Carta-Circular n° 3071, de 26 de dezembro de 2002.
 
-de que o depósito se encontra à disposição de autoridade judicial competente, observado que:
+IX -DEPÓSITOS JUDICIAIS COM REMUNERAÇÃO,código 4.1.5.50.00 -7
+registrar os depósitos sujeitos a custódia judicial ou a prévia concordância de juízes ou tribunais
+para sua movimentação, devendo a contabilização ser feita em nome do cliente com a indicação
+de que o depósito se encontra à disposição de autoridade judicial competente, ob servado que:
 a) o subtítulo Ligadas destina-se a registrar os depósitos judiciais com
 remuneração de titularidade de pessoas físicas ou jurídicas ligadas à instituição, assim entendidos
 os seus administradores e demais membros de órgãos estatutários, seus controladores e
 sociedades por estes controladas, direta ou indiretamente, e de coligadas sob controle comum;
 b) o subtítulo Instituições do Sistema Financeiro destina-se a registrar os
-depósitos a prazo de titularidade de bancos múltiplos, bancos comerciais, bancos de
+depósitos a prazo de titularidade de bancos múltiplos, bancos comerc iais, bancos de
 investimento, bancos de desenvolvimento, Caixa Econômica Federal, sociedades de crédito,
 financiamento e investimento, sociedades de crédito imobiliário, sociedades de arrendamento
 mercantil, associações de poupança e empréstimo, companhias hipotecárias, cooperativas de
@@ -211,7 +213,7 @@ c) o subtítulo Na Justiça Federal destina-se a registrar os depósitos judicia
 acolhidos na esfera da justiça federal;
 d) o subtítulo Outros destina-ser a registrar outros depósitos sujeitos a custódia
 judicial ou a prévia concordância de juízes ou tribunais;
-X - APE - DEPÓSITOS DE POUPANÇA DE LIGADAS, código 6.2.1.25.00-2,
+X - APE - DEPÓSITOS DE POUPANÇA DE LIGADAS, código 6.2.1.25.00 -2,
 registrar os depósitos de poupança de titularidade de pessoas físicas ou jurídicas ligadas à
 instituição, assim entendidos os seus administradores e demais membros de órgãos estatutários,
 seus controladores e sociedades por estes controladas, direta ou indiretamente, e de coligadas sob
@@ -222,20 +224,20 @@ titularidade de instituições integrantes do SFN, considerando-se instituiçõe
 para os fins de registro neste título, as sociedades de arrendamento mercantil, associações de
 poupança e empréstimo, cooperativas de crédito, sociedades corretoras de títulos e valores
 mobiliários, sociedades distribuidoras de títulos e valores mobiliários, sociedades corretoras de
-câmbio, companhias seguradoras, sociedades de capitalização, entidades abertas e fechadas de
+câmbio, companhias seguradoras, sociedades de capitalização, entidades abertas e f echadas de
 previdência complementar e bolsas de valores, de mercadorias e de futuros.
 7. Revogado. (Parágrafo revogado pela Carta-Circular 3.397, de 4/5/2009)
 8. Os depósitos de livre movimentação do Fundo Garantidor de Créditos (FGC)
-devem ser registrados no subtítulo Outras Instituições, código 4.1.1.30.99-1, do título
+devem ser registrados no subtítulo Outras Instituições, código 4.1.1.30.99 -1, do título
 DEPÓSITOS DE INSTITUIÇÕES DO SISTEMA FINANCEIRO, código 4.1.1.30.00-1.
 9. As despesas de depósitos de poupança a incorporar devem ser registradas nas
 adequadas contas de depósitos de poupança, mediante o controle em subtítulos de uso interno.
 10. Fica incluído no Documento 2 do Cosif, Balancete/Balanço Patrimonial, o
-código de aglutinação 436 - Recursos de Letras de Crédito Imobiliário.
-11. Fica alterada no Consolidado Econômico-Financeiro - Conef, Documento 5
 Carta-Circular n° 3071, de 26 de dezembro de 2002.
 
-do Cosif, a nomenclatura do desdobramento de subgrupo Recursos de Aceites Cambiais, Letras
+código de aglutinação 436 - Recursos de Letras de Crédito Imobiliário.
+11. Fica alterada no Consolidado Econômico-Financeiro - Conef, Documento 5
+do Cosif, a nomenclatura do desdobramento de subgrupo Recursos de Aceites Cambiais , Letras
 Imobiliárias e Hipotecárias, código 40.3.1.00.00-2, para Recursos de Aceites Cambiais, Letras
 Imobiliárias e Hipotecárias, e Similares.
 12. Deve ser realizada a aglutinação do desdobramento de subgrupo 4.3.6.00.00-3

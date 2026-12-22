@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Decreto nº 5.996/2006, art. 5º.", "Altera MCR 10-15, Anexo I, tabela 1."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4359"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2014/pdf/res_4359_v1_o.pdf"
-sha256_arquivo: 775df2b12de2e7452ce08a7739548c738b00cb67c19ed3446c70f86d84845a08
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48678/Res_4359_v2_L.pdf"
+sha256_arquivo: c275cc0c65d76c0ff54c4e71c970d2858e3305c181e929f3d5f995278b9e3313
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.359
 
 RESOLUÇÃO Nº 4.359, DE 12 DE AGOSTO DE 2014
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Altera as disposições do Programa de Garantia de
 Preços para a Agricultura Familiar (PGPAF).
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
@@ -111,6 +112,10 @@ Feijão
 
 sc (60 kg)
 
+Feijão Caupi
+
+sc (60 kg)
+
 Nordeste e Sudeste
 Nordeste
 Brasil
@@ -162,10 +167,6 @@ Sul, Sudeste e Nordeste
 0,57
 
 Arroz em casca natural
-
-Feijão Caupi
-
-sc (60 kg)
 
 sc (60 kg)
 

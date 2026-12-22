@@ -13,9 +13,9 @@ atualizacoes: ["Circular BCB nº 3.677/2013 - Alteração, a partir de 1º/1/201
 normas_vinculadas: ["RESOLUÇÃO BCB 447/2024", "RESOLUÇÃO BCB 266/2022", "RESOLUÇÃO 4193/2013", "RESOLUÇÃO 3464/2007", "CARTA CIRCULAR 3626/2013", "CIRCULAR 3947/2019", "CIRCULAR 3677/2013", "CIRCULAR 3674/2013", "CIRCULAR 3646/2013", "CIRCULAR 3366/2007", "RESOLUÇÃO BCB 580/2026"]
 referencias: ["Lei nº 4.595/1964, arts. 9º; 10, inciso IX; e 11, inciso VII.", "Resolução CMN nº 4.193/2013, arts. 3º, § 2º, e 15.", "Cita Resolução CMN nº 3.464/2007.", "Revoga, a partir de 1°/10/2013, Circular BCB nº 3.366/2007."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3638"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3638_v2_l.pdf"
-sha256_arquivo: 7ef9c584c271ed3ea9a22417cafc46bdfcc27aa1185d830414943334ccc2a485
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48999/Circ_3638_v5_L.pdf"
+sha256_arquivo: 0ce732aa0eb663579e05e976ff412679277d1e345a05d624e996a32e28bef1af
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.638
 
@@ -24,31 +24,40 @@ Estabelece os procedimentos para o cálculo da
 parcela dos ativos ponderados pelo risco (RWA)
 referente às exposições sujeitas à variação do preço
 de ações cujo requerimento de capital é calculado
-mediante abordagem padronizada (RWAACS), de que
-trata a Resolução nº 4.193, de 1º de março 2013.
+mediante abordagem padronizada (RWAACS).
+(Redação dada, a partir de 1º/7/2023, pela Resolução
+BCB nº 266, de 25/11/2022.)
 A Diretoria Colegiada do Banco Central do Brasil, em sessão extraordinária
 realizada em 1º de março de 2013, com base no disposto nos arts. 9º, 10, inciso IX, e 11, inciso
-VII, da Lei nº 4.595, de 31 de dezembro de 1964, e nos arts. 3º, § 2º, e 15 da Resolução nº 4.193,
-de 1º de março 2013,
+VII, da Lei nº 4.595, de 31 de dezembro de 1964, nos arts. 9º, inciso II, e 15 da Lei nº 12.865, de
+9 de outubro de 2013, no art. 3º, §2º, da Resolução CMN nº 4.958, de 21 de outubro de 2021, e
+no art. 3º, § 2º, da Resolução BCB nº 200, de 11 de março de 2022, (Redação dada, a partir de
+1º/7/2023, pela Resolução BCB nº 266, de 25/11/2022.)
 RESOLVE:
 Art. 1º O cálculo diário da parcela dos ativos ponderados pelo risco (RWA),
 relativa às exposições sujeitas à variação do preço de ações cujo requerimento de capital é
-calculado mediante abordagem padronizada (RWA ), de que trata a Resolução nº 4.193, de 1º
-de março 2013, deve corresponder à soma algébrica das frações RWA
-relativas a cada país
-onde a instituição apresenta exposição dessa natureza.
-Parágrafo único. O cálculo referido no caput aplica-se às operações classificadas
-na carteira de negociação, na forma da Resolução nº 3.464, de 26 de junho de 2007, e deve ser
-efetuado com base na seguinte fórmula:
+calculado mediante abordagem padronizada (RWAACS), de que tratam a Resolução CMN nº
+4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022, deve
+corresponder à soma algébrica das frações RWAACS relativas a cada país onde a instituição
+apresenta exposição dessa natureza. (Redação dada, a partir de 1º/7/2023, pela Resolução BCB
+nº 266, de 25/11/2022.)
+Parágrafo único. O cálculo referido no caput aplica-se aos instrumentos
+classificados na carteira de negociação, conforme definido na regulamentação em vigor, e deve
+ser efetuado com base na seguinte fórmula:
 
 1 n
-RWAACS    RWAACS[ j ]  em que:
-F j 1
-I - F = fator estabelecido no art. 4º da Resolução 4.193, de 2013;
+RWA ACS =   RWA ACS[ j ] , em que:
+F j =1
+(Parágrafo único com redação dada, a partir de 1º/7/2023, pela Resolução BCB nº
+266, de 25/11/2022.)
+I - F = 8% (oito por cento); (Redação dada, a partir de 1º/1/2025, pela Resolução
+BCB nº 447, de 19/12/2024.)
+a) (Revogada, a partir de 1º/1/2025, pela Resolução BCB nº 447, de 19/12/2024.)
+b) (Revogada, a partir de 1º/1/2025, pela Resolução BCB nº 447, de 19/12/2024.)
 II - n = número de países em que a instituição realiza operações sujeitas à variação
 do preço de ações;
-III - RWA
-= parcela referente ao risco das operações sujeitas à variação do
+
+III - RWAACS[j] = parcela referente ao risco das operações sujeitas à variação do
 preço de ações, no país "j", calculada com base na seguinte fórmula:
 n2 j
 
@@ -56,44 +65,42 @@ n2 j
 
 n3 j
 
-RWAACS[j]  F   ELAi , j  F   ELAi , j  F   ELI k , j ,
+RWA ACS [j] = F   ELAi , j + F   ELAi , j + F   ELI k , j ,
 V
-
-em que:
 
 VI
 j
 
-i 1
+i =1
+
+em que:
 
 VII
 j
 
-i 1
+i =1
 
-k 1
+k =1
 
-a) n2 = número de emitentes aos quais está exposta a instituição no país "j";
-b) n3 = número de índices de ações aos quais está exposta a instituição no país
+a) n2j = número de emitentes aos quais está exposta a instituição no país "j";
+b) n3j = número de índices de ações aos quais está exposta a instituição no país
 "j";
-
-c) ELA = exposição líquida em ações do emitente "i" no país "j", observados os
+c) ELAi,j = exposição líquida em ações do emitente "i" no país "j", observados os
 procedimentos descritos no art. 2º;
-d) ELI = exposição líquida em contratos referenciados ao índice de ações "k" no
+d) ELIk,j = exposição líquida em contratos referenciados ao índice de ações "k" no
 país "j", observados os procedimentos descritos no art. 2º;
-e) F = fator de risco geral, aplicável ao valor absoluto do somatório das
-exposições líquidas em ações (ELA ), igual a 0,08 (oito centésimos);
-f) F = fator de risco específico no país "j", aplicável ao somatório dos valores
-absolutos das exposições líquidas em ações (ELA ), igual a 0,08 (oito centésimos); e
-VII
-
-g) F
-= fator de risco específico no país "j", aplicável ao somatório dos valores
-absolutos das exposições líquidas em contratos referenciados a índices de ações (ELI ), igual a
+e) FV = fator de risco geral, aplicável ao valor absoluto do somatório das
+exposições líquidas em ações (ELAi,j), igual a 0,08 (oito centésimos);
+f) FjVI = fator de risco específico no país "j", aplicável ao somatório dos valores
+absolutos das exposições líquidas em ações (ELAi,j), igual a 0,08 (oito centésimos); e
+g) FjVII = fator de risco específico no país "j", aplicável ao somatório dos valores
+absolutos das exposições líquidas em contratos referenciados a índices de ações (ELIk,j), igual a
 0,02 (dois centésimos).
 (Inciso III com redação dada, a partir de 1º/1/2014, pela Circular nº 3.677, de 31/10/2013.)
-Art. 2º O cálculo de que trata o art. 1º aplica-se às exposições em ações e aos
-instrumentos financeiros derivativos nelas referenciados.
+Art. 2º O cálculo do valor diário da parcela RWAACS, de que trata o art. 1º,
+aplica-se às exposições em ações e aos instrumentos financeiros derivativos nelas referenciados
+no dia a que se refira a apuração. (Redação dada, a partir de 1º/10/2019, pela Circular nº 3.947,
+de 25/6/2019.)
 § 1º As exposições relativas a recibos de depósito (Depositary Receipts) devem
 ser consideradas como exposições nas ações que esses representam, considerando-se o país de
 origem dessas ações para fins da apuração de que trata o caput.
@@ -104,21 +111,21 @@ menos o valor absoluto do somatório, em reais, dos valores de mercado de todas 
 vendidas.
 § 3º No caso de contratos de opções, o valor representativo da posição deve ser
 obtido multiplicando-se o valor de mercado do ativo subjacente pela quantidade de contratos,
+
+Circular nº 3.638, de 4 de março de 2013
+
+Página 2 de 4
+
 pelo seu tamanho e pelo delta da opção, que é definido como a variação do preço da opção em
 relação à variação do preço de seu ativo objeto.
-§ 4º Na apuração da exposição líquida em ações ELA , as posições referenciadas
+§ 4º Na apuração da exposição líquida em ações ELAi,j, as posições referenciadas
 em um mesmo índice de ações devem ser consideradas, a critério da instituição e desde que
 adotado de forma consistente, como: (Redação dada, a partir de 1º/1/2014, pela Circular nº
 3.677, de 31/10/2013.)
 I - uma posição de um emitente; ou
 II - posições nas ações do índice, de forma proporcional à sua composição.
 § 5º Na apuração da exposição líquida em contratos referenciados a índices de
-ações ELI , as posições referenciadas em um mesmo índice de ações devem ser consideradas
-
-Circular nº 3.638, de 4 de março de 2013
-
-Página 2 de 3
-
+ações ELIk,j, as posições referenciadas em um mesmo índice de ações devem ser consideradas
 como uma posição de um índice. (Incluído, a partir de 1º/1/2014, pela Circular nº 3.677, de
 31/10/2013.)
 § 6º Os valores das posições detidas em decorrência de aplicações em cotas de
@@ -133,17 +140,19 @@ Art. 3º A metodologia de apuração do valor de mercado das exposições sujeit
 variação do preço de ações deve ser estabelecida com base em critérios consistentes e passíveis
 de verificação, em conformidade com as normas em vigor.
 Parágrafo único. Cabe à instituição do conglomerado responsável pela remessa de
-informações contábeis ao Banco Central do Brasil a apuração consolidada da parcela RWA
-.
+informações contábeis ao Banco Central do Brasil a apuração consolidada da parcela RWAACS .
 Art. 4º Deve ser encaminhado ao Banco Central do Brasil, na forma a ser
-estabelecida, relatório detalhando a apuração da parcela RWA
-.
+estabelecida, relatório detalhando a apuração da parcela RWAACS .
 Parágrafo único. As instituições devem manter à disposição do Banco Central do
 Brasil, pelo prazo de cinco anos, as informações utilizadas para a apuração diária da parcela
-RWA
-, assim como a metodologia utilizada para apuração do valor de mercado das
+RWAACS , assim como a metodologia utilizada para apuração do valor de mercado das
 respectivas operações.
 Art. 5º Esta Circular entra em vigor em 1º de outubro de 2013.
+
+Circular nº 3.638, de 4 de março de 2013
+
+Página 3 de 4
+
 Art. 6º Fica revogada, a partir de 1º de outubro de 2013, a Circular nº 3.366, de
 12 de setembro de 2007.
 Parágrafo único. As citações à Circular nº 3.366, de 2007, passam a ter como
@@ -155,4 +164,4 @@ Este texto não substitui o publicado no DOU de 6/3/2013, Seção 1, p. 17, e no
 
 Circular nº 3.638, de 4 de março de 2013
 
-Página 3 de 3
+Página 4 de 4

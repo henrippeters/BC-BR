@@ -12,15 +12,14 @@ atualizacoes: ["Resolução CMN nº 3.520/2007 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 3520/2007", "RESOLUÇÃO 3462/2007"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Leis ns. 9.365/1996 e 10.183/2001.", "Revoga, a partir de 1º/10/2007, Resolução CMN nº 3.462/2007."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3498"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2007/pdf/res_3498_v2_l.pdf"
-sha256_arquivo: a72ef144603cb185645b0590c13e3c70e507b5eda44f344cec48dfb44c8a9c14
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48029/Res_3498_v2_L.pdf"
+sha256_arquivo: a75f9de16437f9782ebf6afd05d80c4b3394b8c3b53c885d2fc080a3303aac8e
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.498
 
-RESOLUÇÃO N° 3498
-Documento normativo revogado pela Resolução 3520, de 20/12/2007, a partir de
-01/01/2008.
+RESOLUÇÃO Nº 3.498
+Documento normativo revogado, a partir de 1º/1/2008, pela Resolução nº 3.520, de 20/12/2007.
 Define a Taxa de Juros de Longo Prazo
 (TJLP) para o último trimestre de 2007.
 O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei 4.595, de 31 de
@@ -37,7 +36,4 @@ de junho de 2007.
 Brasília, 27 de setembro de 2007.
 Henrique de Campos Meirelles
 Presidente
-
 Este texto não substitui o publicado no DOU e no Sisbacen.
-
-Resolução n° 3498, de 27 de setembro de 2007

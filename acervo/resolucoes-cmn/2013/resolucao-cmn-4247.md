@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI, e 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Decreto nº 5.996/2006, art. 5º.", "Altera MCR 10-15, item 1 e Anexo I."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4247"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4247_v1_o.pdf"
-sha256_arquivo: 59bc9354f2128ddee5f43c5b26cdf53e7e95b6438dfe6e05cd4b281d58e48b5d
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48901/Res_4247_v2_L.pdf"
+sha256_arquivo: 0d0a12362d3bd6dc01e15ef70c706243afa0d93a719d56212621a675a00d948f
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.247
 
 RESOLUÇÃO Nº 4.247, DE 11 DE JULHO DE 2013
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Altera as disposições do Programa de Garantia de
 Preços para a Agricultura familiar (PGPAF).
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
@@ -27,7 +28,7 @@ de 1964, torna público que o Conselho Monetário Nacional, em sessão extraordi
 em 11 de julho de 2013, tendo em vista as disposições do art. 4º, inciso VI, da Lei nº 4.595, de
 1964, dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, e do art. 5º do Decreto nº
 5.996, de 20 de dezembro de 2006,
-RESOLVEU:
+RESOLV EU:
 Art. 1º O item 1 da Seção 15 (Programa de Garantia de Preços para a Agricultura
 Familiar (PGPAF) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura
 Familiar – Pronaf), do Manual de Crédito Rural (MCR) passa a vigorar com a seguinte redação:
@@ -42,7 +43,7 @@ I - o feijão dos Estados do Nordeste (exceto Bahia) e do Estado do Pará
 corresponde à diferença entre os preços de garantia e de mercado adotados
 para o feijão macaçar em cada Unidade da Federação (UF);
 II - o café dos Estados de Rondônia (RO) e Espírito Santo (ES) corresponde
-à diferença entre os preços de garantia e de mercado adotados para o café
+à diferença entre os preços de garantia e de mercado adotados para o caf é
 conillon ou robusta;
 III - o café dos Estados não tratados no inciso II corresponde à diferença
 entre os preços de garantia e de mercado do café arábica em cada UF;
@@ -51,9 +52,9 @@ V - os caprinos e ovinos (carcaça) corresponde à diferença entre o preço de
 garantia e o preço médio de mercado, por quilograma de carcaça caprina e
 ovina, sem distinção, praticado nos Estados da Bahia (BA) e Rio Grande do
 Norte (RN) e terá validade para todos os Estados da Região Nordeste e
+
 Municípios da região norte de Minas Gerais que fazem parte da
 Superintendência de Desenvolvimento do Nordeste (Sudene);
-
 VI - a carnaúba, o pó cerífero de carnaúba e a cera de carnaúba corresponde
 à diferença entre os preços de garantia e de mercado adotados para o pó
 cerífero de carnaúba em cada UF;
@@ -87,14 +88,15 @@ superior a 10% do custo de produção como forma de estímulo à produção ao
 amparo do disposto no § 3º do art. 2º do Decreto nº 5.996, de 20 de
 dezembro 2006;
 ...............................................................................................................” (NR)
-Art. 2º Ficam aprovados os preços garantidores constantes do “Anexo I - Tabelas
-de preços de garantia para produtos amparados pelo PGPAF”, constantes da Seção 15 do
-Capítulo 10 do MCR, conforme as folhas anexas a esta Resolução, em substituição às tabelas ali
-existentes.
+
 Resolução nº 4.247, de 11 de julho de 2013
 
 Página 2 de 6
 
+Art. 2º Ficam aprovados os preços garantidores constantes do “Anexo I - Tabelas
+de preços de garantia para produtos amparados pelo PGPAF”, constantes da Seção 15 do
+Capítulo 10 do MCR, conforme as folhas anexas a esta Resolução, em substituição às tabelas ali
+existentes.
 Art. 3º Esta Resolução entra em vigor na data de sua publicação.
 
 Alexandre Antonio Tombini
@@ -108,255 +110,167 @@ Página 3 de 6
 Anexo I - Tabelas de preços de garantia para produtos amparados pelo PGPAF
 Tabela 1. Preços garantidores vigentes para as operações de custeio e de investimento com
 vencimento de 10 de janeiro de 2013 até 9 de janeiro de 2014.
-Produtos
-Abacaxi
-Algodão em caroço
-Amendoim
-Arroz em casca natural
-
-Banana
-
 Preço
+
+Produtos
 
 Unidade
 
 Regiões e Estados
 
+Abacaxi
+Algodão em caroço
+
 T
-
-Brasil
-
 15 kg
 
+Brasil
 Sul, Sudeste, Centro-oeste e BA
 
-17,70
-
 Sc (25kg)
-
-Sul, Sudeste, Centro-Oeste e Nordeste
-
-18,50
-
 Sc (50 kg)
 
+Sul, Sudeste, Centro-Oeste e Nordeste
 Sul (exceto PR)
 Nordeste, Sudeste, Centro-Oeste (exceto MT)
 e PR
-
-25,80
-
 Norte e MT
-
-28,23
-
 Brasil (exceto SC e MT)
 
-8,50
+18,50
+25,80
 
 SC e MT
+Sul, Sudeste, Nordeste e Centro-oeste
+Brasil
 
 5,49
-
-Sc (60 kg)
-
-Cx (20 kg)
-
-Garantidor (R$)
-320,00
-
-34,90
-
-Batata
-
-Sc (50 kg)
-
-Sul, Sudeste, Nordeste e Centro-oeste
-
 28,91
-
-Batata-doce
-
-Cx (22 kg)
-
-Brasil
-
 6,43
 
-kg
-
 Brasil
+Nordeste
 
 1,73
-
-Cana-de-açúcar
-
-t
-
-Nordeste
-
 58,51
-
-Carne de Caprino/Ovino
-
-kg
-
-Nordeste
-
 8,02
 
-Cará/Inhame
+Amendoim
+Arroz em casca natural
 
-kg
-
-Brasil
-
-1,00
-
-Cebola
-
-kg
-
-Brasil
-
-0,57
-
-Feijão
-
-Sc (60kg)
-
-Sul, Sudeste, Centro-oeste, Norte (exceto PA)
-e BA
-
-86,18
-
-Nordeste (exceto BA) e PA
-
-97,24
-
+Banana
+Batata
+Batata-doce
 Borracha Natural Cultivada
-
+Cana-de-açúcar
+Carne de Caprino/Ovino
+Cará/Inhame
+Cebola
+Feijão
 Juta/Malva
-
-Embonecada (kg)
-
-Brasil
-
-1,86
-
 Laranja
-
-Cx (40,8 kg)
-
-Brasil
-
-8,34
-
 Maça
-
-Cx (18 kg)
-
-Sul
-
-8,00
-
 Manga
-
-kg
-
 Maracujá
-
-kg
-
 Milho
 
+Sc (60 kg)
+Cx (20 kg)
+Sc (50 kg)
+Cx (22 kg)
+kg
+t
+kg
+kg
+kg
+Sc (60kg)
+Embonecada (kg)
+Cx (40,8 kg)
+Cx (18 kg)
+kg
+kg
 Sc (60kg)
 
 Pimenta do Reino
+
+kg
+
 Raiz de Mandioca
+
+t
+
 Soja
 
-Sorgo
-
-kg
-t
 Sc (60kg)
 
-Sc (60kg)
-
+Nordeste
+Brasil
+Brasil
+Sul, Sudeste, Centro-oeste, Norte (exceto PA)
+e BA
+Nordeste (exceto BA) e PA
+Brasil
+Brasil
+Sul
 Centro-oeste, Nordeste, Norte, Sudeste e PR
-
-0,97
-
 Brasil
-
-1,27
-
 Sul, Sudeste, Centro-Oeste (exceto MT), TO
-
-21,74
-
 MT e RO
-
-13,02
-
 Brasil
-
-2,75
-
 Centro-Oeste, Sudeste e Sul
-
-139,57
-
 Norte e Nordeste
-
-161,41
-
 Brasil (exceto MT, RO, AM, PA e AC)
-
-27,31
-
 MT, RO, AM, PA e AC
-
-22,87
-
 Centro-oeste (exceto MT e MS) e Sudeste
 
-13,98
-
-Sul e MS
-
-14,80
-
-MT e RO
-
-11,16
-
+Sorgo
 Tangerina
-
-Cx (24 kg)
-
-Brasil
-
-9,03
-
 Tomate
-
-kg
-
-Brasil
-
-0,73
-
 Uva
 
+Página 4 de 6
+
+Sc (60kg)
+Cx (24 kg)
+kg
 kg
 
+Sul e MS
+MT e RO
+Brasil
+Brasil
 Sul, Sudeste e Nordeste
 
-0,57
+Garantidor (R$)
+320,00
+17,70
 
-Página 4 de 6
+34,90
+28,23
+8,50
+
+1,00
+0,57
+86,18
+97,24
+1,86
+8,34
+8,00
+0,97
+1,27
+21,74
+13,02
+2,75
+139,57
+161,41
+27,31
+22,87
+13,98
+14,80
+11,16
+9,03
+0,73
+0,57
 
 Resolução nº 4.247, de 11 de julho de 2013
 
@@ -366,222 +280,179 @@ Produtos
 
 Regiões e Estados
 
-Unidade
-
-Preço
-PGPAF
-
 Açaí (fruto)
 Algodão em caroço
+Alho comum
+Babaçú (amêndoa)
 
 Norte, Nordeste e MT
-
-kg
-
-1,07
-
 Norte e Nordeste (exceto BA)
-
-sc (15 kg)
-
-15,60
-
 Sul
-
-Alho comum
-
-kg
-
 Sudeste, Centro-Oeste e Nordeste
-Babaçú (amêndoa)
+Norte, Nordeste e MT
+
 Barú (fruto)
 Borracha Natural Extrativa - Cernambi
 
-2,98
-
-Norte, Nordeste e MT
-
-kg
-
-2,49
-
 Brasil
-
-kg
-
-0,25
-
 Bioma Amazônia
-
-kg
-
-4,50
-
+Norte
+BA e ES
 Norte
 
 Cacau (amêndoa)
+Castanha do Brasil com casca
+
+Unidade
+kg
+sc (15 kg)
+
+Preço
+PGPAF
+1,07
+15,60
 
 kg
 
-BA e ES
-Castanha do Brasil com casca
-
 3,10
+2,98
+2,49
+
+kg
+kg
+
+0,25
+4,50
+
+kg
+
+kg
 
 5,46
 5,00
-
-Norte
-
-kg
-
 1,18
 
-Norte e Nordeste
-
 kg
 
-1,71
-
+Castanha de Caju
 Café Arábica
-
-Brasil (exceto ES e RO)
-
-sc (60kg)
-
-307,00
-
 Café Conillon
 
+Norte e Nordeste
+Brasil (exceto ES e RO)
 ES, RO
 
+kg
+sc (60kg)
 sc (60kg)
 
+1,71
+307,00
 156,57
 
+Girassol
+
 Centro-Oeste, Sudeste, Sul
+Sul e Sudeste
 
 sc (60kg)
 
 33,52
+0,67
 
-Castanha de Caju
-
-Girassol
-
-Sul e Sudeste
 Centro-Oeste (exceto MT)
+Norte e MT
+Nordeste
 
 Leite
 
-0,67
-litro
-
-Norte e MT
-
-0,60
-
-Nordeste
 Mamona em baga
 Mangaba (fruto)
 Milho
 
+Pequi (fruto)
+
+Sorgo
+
+Trigo
+
+0,65
+0,60
 1,00
 
 Brasil
-
-sc (60kg)
-
-55,80
-
 Nordeste
-
-kg
-
-1,51
-
 Norte (exceto RO), oeste da BA,
 sul do MA e sul do PI)
-
-21,60
-sc (60kg)
-
 Nordeste (exceto oeste da BA, sul
 do MA e sul do PI)
-Pequi (fruto)
-Piaçava (fibra)
-Pó Cerífero de Carnaúba - tipo B
-Sisal
-Sorgo
-
-24,99
-
 Norte e Nordeste
+
+sc (60kg)
 
 kg
 
 0,43
 
 Sudeste e Centro-Oeste
-
-kg
-
-0,48
-
 Bahia
-
-kg
-
-1,70
-
 Amazonas
 
 kg
+kg
+kg
 
+0,48
+1,70
 1,45
 
 Nordeste
+BA, PB e RN
+Norte (exceto RO), oeste da BA,
+sul do MA e sul do PI)
+Nordeste (exceto oeste da BA, sul
+do MA e sul do PI)
+Sul
 
+kg
 kg
 
 4,97
-
-BA, PB e RN
-
-kg
-
 1,41
 
-Norte (exceto RO), oeste da BA,
-sul do MA e sul do PI)
+Piaçava (fibra)
+Pó Cerífero de Carnaúba - tipo B
+Sisal
 
-19,77
-sc (60kg)
+litro
 
-Nordeste (exceto oeste da BA, sul
-do MA e sul do PI)
-Trigo
-
-Sul
-
-22,50
-sc (60kg)
-
-Centro-Oeste, Sudeste e BA
 Triticale
 Umbu (fruto)
 
 Resolução nº 4.247, de 11 de julho de 2013
 
-0,65
+kg
+
+55,80
+1,51
+21,60
+
+sc (60kg)
+24,99
+
+19,77
+sc (60kg)
+22,50
+sc (60kg)
 
 31,86
-35,05
 
+Centro-Oeste, Sudeste e BA
 Centro-oeste, Sudeste e Sul
 
 sc (60kg)
 
+35,05
 18,12
 
 Brasil
@@ -595,6 +466,10 @@ Página 5 de 6
 Tabela 3. Preços garantidores que incidirão sobre as operações de custeio e de investimento
 com vencimento de 10 de janeiro de 2014 até 9 de janeiro de 2015.
 Produtos
+Abacaxi
+Algodão em caroço
+Amendoim
+Arroz em casca natural
 
 Unidade
 
@@ -602,30 +477,19 @@ Regiões e Estados
 
 Preço
 Garantidor (R$)
-
-Abacaxi
-Algodão em caroço
-Amendoim
-Arroz em casca natural
-
-Banana
+350,00
 
 t
 
 Brasil
 
-350,00
-
 15 kg
-
-Sul, Sudeste, Centro-oeste e BA
-
-17,70
-
 sc (25kg)
 
+Sul, Sudeste, Centro-oeste e BA
 Sul, Sudeste, Centro-Oeste e Nordeste
 
+17,70
 18,50
 
 sc (50 kg)
@@ -633,115 +497,88 @@ sc (50 kg)
 Sul (exceto PR)
 Nordeste, Sudeste, Centro-Oeste (exceto MT)
 e PR
+Norte e MT
 
 25,80
 
-Norte e MT
-
-31,86
-
-Brasil (exceto SC e MT)
-
 8,50
-
-SC e MT
-
 5,49
+36,04
 
 sc (60 kg)
 
-cx (20 kg)
-
 34,90
+31,86
+
+Banana
+
+cx (20 kg)
 
 Batata
 
 sc (50 kg)
 
+Brasil (exceto SC e MT)
+SC e MT
 Sul, Sudeste, Nordeste e Centro-oeste
 
-36,04
-
 Batata-doce
-
-cx (22 kg)
-
-Brasil
-
-6,77
-
 Borracha Natural Cultivada
 
+cx (22 kg)
 kg
 
 Brasil
+Brasil
 
+6,77
 2,0
+
+Norte
+BA e ES
+Nordeste e Sudeste
+
+5,46
+5,00
+58,51
+
+Nordeste
+Brasil
+Brasil
+Sul, Sudeste, Centro-oeste, Norte (exceto PA)
+e BA
+Nordeste (exceto BA) e PA
+
+9,94
+1,12
+0,62
+
+105,00
+60,00
+105,00
+1,96
 
 Cacau (amêndoa)
 
 kg
 
-Norte
-
-5,46
-
-BA e ES
-
-5,00
-
 Cana-de-açúcar
 
 t
 
-Nordeste e Sudeste
-
-58,51
-
 Carne de Caprino/Ovino
-
-kg
-
-Nordeste
-
-9,94
-
 Cará/Inhame
-
-kg
-
-Brasil
-
-1,12
-
 Cebola
 
 kg
-
-Brasil
-
-0,62
+kg
+kg
 
 Feijão
 
 sc (60 kg)
 
-Sul, Sudeste, Centro-oeste, Norte (exceto PA)
-e BA
-
 95,38
-
-Nordeste (exceto BA) e PA
-
-105,00
-
-MT
-
-60,00
-
-Nordeste e Norte
-
-105,00
 
 Feijão Caupi
 
@@ -751,32 +588,24 @@ Juta/Malva
 
 embonecada (kg)
 
+MT
+Nordeste e Norte
 Brasil
-
-1,96
 
 Laranja
-
-cx (40,8 kg)
-
-Brasil
-
-9,13
-
 Maça
-
-cx (18 kg)
-
-Sul
-
-8,61
-
 Manga
 
+cx (40,8 kg)
+cx (18 kg)
 kg
 
+Brasil
+Sul
 Centro-oeste, Nordeste, Norte, Sudeste e PR
 
+9,13
+8,61
 0,92
 
 Maracujá
@@ -784,47 +613,34 @@ Maracujá
 kg
 
 Brasil
-
-Milho
-
-sc (60 kg)
-
 Sul, Sudeste e Centro-Oeste (exceto MT)
 
 1,29
 17,67
 
 MT e RO
-
-13,56
-
 Brasil
-
-2,75
-
 Centro-Oeste, Sudeste e Sul
 
+13,56
+2,75
 170,00
 
 Norte e Nordeste
-
-188,00
-
 Brasil
-
-27,31
-
 Sul, Sudeste e Centro-Oeste (exceto MT)
 
+188,00
+27,31
 15,33
-
-MT e RO
-
 11,16
-
-Brasil
-
 9,54
+0,84
+0,57
+
+Milho
+
+sc (60 kg)
 
 Pimenta do Reino
 
@@ -846,21 +662,17 @@ Tangerina
 
 cx (24 kg)
 
-Tomate
-
-kg
-
+MT e RO
 Brasil
 
-0,84
-
+Tomate
 Uva
 
 kg
+kg
 
+Brasil
 Sul, Sudeste e Nordeste
-
-0,57
 
 Resolução nº 4.247, de 11 de julho de 2013
 

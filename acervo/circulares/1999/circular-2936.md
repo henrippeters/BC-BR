@@ -12,13 +12,15 @@ atualizacoes: ["Circular BCB nº 3.981/2020 - Alteração, a partir de 1º/6/202
 normas_vinculadas: ["RESOLUÇÃO BCB 216/2022", "CARTA CIRCULAR 2882/1999", "CARTA CIRCULAR 2559/1995", "CIRCULAR 3981/2020", "CIRCULAR 2914/1999", "CIRCULAR 2905/1999", "CIRCULAR 2610/1995"]
 referencias: ["Lei nº 4.595/1964, art. 10, inciso V.", "Lei nº 8.660/1993, art. 9º.", "Altera Circular BCB nº 2.905/1999 - Dá nova redação ao art. 8º.", "Revoga Circulares BCB ns. 2.610/1995 e 2.914/1999.", "Revoga Carta Circular BCB nº 2.559/1995."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2936"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1999/pdf/circ_2936_v1_o.pdf"
-sha256_arquivo: 50798bd652baf471fa3bfc08f6e5a5f0303d0c66f5844d83b62e79eb922c7255
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/45018/Circ_2936_v3_L.pdf"
+sha256_arquivo: 9e92ec791ebffd8da121efdbe961a928db4f1b608f4e0ed13489fe2168874a57
+baixado_em: 2026-12-22
 ---
 # Circular Nº 2.936
 
 CIRCULAR Nº 2936
+Documento normativo revogado, a partir de 2/5/2022, pela Resolução BCB nº 216, de
+30/3/2022.
 Dispõe sobre a inclusão, nos contratos de
 concessão de crédito, de informações a
 respeito de encargos e demais despesas
@@ -47,21 +49,15 @@ de qualquer encargo ou despesa, é obrigatória a inclusão de cláusula estipul
 contratante será previamente informado da elevação respectiva, por meio do veículo de
 comunicação previsto contratualmente."
 Art. 2º A inclusão das informações de que trata o art. 8º da Circular nº 2.905, de
-1999, com a redação dada pelo art. 1º desta Circular, será obrigatória nos contratos firmados a
+1999, com a redação dada pelo art. 1º desta Circular, será obrigatória nos contratos f irmados a
 partir de:
 I - 1º de novembro de 1999, para as operações com pessoas físicas; e
-II - 31 de março de 2000, para as operações com pessoas jurídicas.
 Circular nº 2936, de 14 de outubro de 1999
 
-Art. 3º As taxas de juros efetivas mensais, mínima e máxima, praticadas nos
-contratos de abertura de crédito em conta corrente - cheque especial - devem ser
-permanentemente divulgadas:
-I - em local visível no recinto das dependências das instituições e de seus
-correspondentes;
-II - via Internet, no caso de instituições que mantêm página na própria nesse
-veículo ou por meio de outros veículos de comunicação usualmente utilizados.
+II - 31 de março de 2000, para as operações com pessoas jurídicas.
+Art. 3º (Revogado, a partir de 1º/6/2020, pela Circular nº 3.981, de 6/2/2020.)
 Art. 4º Esta Circular entra em vigor na data de sua publicação.
-Art. 5º Ficam revogadas as Circulares nºs 2.610, de 31 de agosto de 1995, e 2.914,
+Art. 5º Ficam revogadas as Circulares nºs 2.610, de 31 de agosto d e 1995, e 2.914,
 de 28 de julho de 1999, e a Carta-Circular nº 2.559, de 05 de julho de 1995.
 Brasília, 14 de outubro de 1999.
 Sérgio Darcy da Silva Alves

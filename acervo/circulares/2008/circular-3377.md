@@ -12,14 +12,14 @@ atualizacoes: ["Circular BCB nº 3.512/2010 - Revogação total, a partir de 1º
 normas_vinculadas: ["CARTA CIRCULAR 3306/2008", "CIRCULAR 3512/2010", "RESOLUÇÃO 3518/2007"]
 referencias: ["Resolução CMN nº 3.518/2007, arts. 11 e 15."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3377"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2008/pdf/circ_3377_v2_l.pdf"
-sha256_arquivo: 2b08d90fdc569eb4630b18f30440407d91555bec7cd41b83b78f580d6a27b86d
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47968/Circ_3377_v2_L.pdf"
+sha256_arquivo: bc399f422d0bf388ba7e130067897afd2397ded18dea3bbab1c0619818da45e8
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.377
 
 CIRCULAR 3.377
-Documento normativo revogado pela Circular 3.512, de 25/11/2010.
+Documento normativo revogado, a partir de 1º/3/2011, pela Circular 3.512, de 25/11/2010.
 Dispõe sobre a remessa de informações
 relativas aos serviços tarifados e respectivos
 valores, por parte das instituições financeiras e

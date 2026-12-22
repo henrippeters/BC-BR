@@ -12,13 +12,15 @@ atualizacoes: ["Circular BCB nº 2.681/1996 - Revogação art. 4º.", "Circular 
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 2253/1996", "RESOLUÇÃO 2208/1995", "CIRCULAR 2933/1999", "CIRCULAR 2870/1999", "CIRCULAR 2713/1996", "CIRCULAR 2697/1996", "CIRCULAR 2681/1996", "CIRCULAR 2633/1995", "CIRCULAR 2425/1994"]
 referencias: ["Resolução CMN nº 2.208/1995, arts. 3º, \"e\", e 4º.", "Ciat Resolução CMN nº 2.253/1996.", "Cita Circular BCB nº 2.633/1995.", "Cita Circular BCB nº 2.425/1994,  art. 1º, § 2º."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2672"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1996/pdf/circ_2672_v5_l.pdf"
-sha256_arquivo: 7edf954691c1947174cc080e293343ddace0d85339261dd3618403771a2b8ffd
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/45931/Circ_2672_v7_L.pdf"
+sha256_arquivo: 932dfc47beb04c7e032a1788ae2deebb3d417e5304c96e6f55b578242b7039c1
+baixado_em: 2026-12-22
 ---
 # Circular Nº 2.672
 
-CIRCULAR N° 2672
+CIRCULAR N° 2.672
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Regulamenta Linha Especial de Assistência
 Financeira do Programa de Estímulo à
 Reestruturação e ao Fortalecimento do
@@ -27,7 +29,7 @@ que trata a Resolução nº 2.208, de 03.11.95.
 A Diretoria do BANCO CENTRAL DO BRASIL, com base no disposto no art. 4º
 da Resolução nº 2.208, de 03.11.95, e tendo em conta a alínea "e" do art. 3º daquela Resolução,
 com a redação dada pela Resolução nº 2.253, de 06.03.96,
-D E C I D I U:
+DECIDIU:
 Art. 1º A obtenção de empréstimo da Linha Especial de Assistência Financeira do
 Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional
 (PROER), instituído pela Resolução nº 2.208, de 03.11.95, com a redação dada pela Resolução
@@ -51,27 +53,29 @@ do pedido da instituição, sem valorizações;
 IV - prazo: até 5 (cinco) anos, fixado pelo Banco Central em função das reais
 necessidades da instituição;
 V - encargos financeiros: capitalizados diariamente e exigíveis trimestralmente,
-equivalentes à Taxa SELIC, de que trata o parágrafo 1º do art. 2º da Circular nº 2.868, de
-04.03.99, vigente durante o período compreendido entre a data da liberação dos recursos e a da
-amortização/liquidação do empréstimo, acrescida dos seguintes percentuais:
-a) nos primeiros 12 (doze) meses da operação : 2% (dois por cento) ao ano;
-Resolução n° 2672 de 6 de março de 1996.
+equivalentes à Taxa SELIC, vigente durante o período compreendido entre a data da liberação
 
+Circular n° 2.672 de 6 de março de 1996.
+
+dos recursos e a da amortização/liquidação do empréstimo, acrescida dos seguintes percentuais:
+(Redação dada pela Circular nº 2.933, de 30/9/1999.)
+a) nos primeiros 12 (doze) meses da operação: 2% (dois por cento) ao ano;
+(Redação dada pela Circular nº 2.870, de 5/03/1999.)
 b) do 13º (décimo terceiro) ao 24º (vigésimo quarto) mês, 2,5% (dois inteiros e
-cinco décimos por cento) ao ano;
+cinco décimos por cento) ao ano; (Redação dada pela Circular nº 2.870, de 5/03/1999.)
 c) do 25º (vigésimo quinto) ao 36º (trigésimo sexto) mês, 3% (três por cento) ao
-ano;
+ano; (Redação dada pela Circular nº 2.870, de 5/03/1999.)
 d) do 37º (trigésimo sétimo) ao 48º (quadragésimo oitavo) mês, 4% (quatro por
-cento) ao ano;
+cento) ao ano; (Redação dada pela Circular nº 2.870, de 5/03/1999.)
 e) a partir do 49º (quadragésimo nono) mês, 5%(cinco por cento) ao ano.
-(Redação dada pela Circular 2.870, de 04/03/1999.)
+(Redação dada pela Circular nº 2.870, de 5/03/1999.)
 VI - garantias: a critério do Banco Central e constituídas no ato da assinatura do
 contrato.
 Art. 3º Toda a movimentação de recursos relativa à linha especial de que se trata
 será efetuada por intermédio da conta Reservas Bancárias titulada pela instituição junto ao Banco
 Central, devendo as instituições não detentoras dessa conta firmar convênio específico para tal,
 na forma estabelecida no parágrafo 2º do art. 1º da Circular nº 2.425, de 15.06.94.
-Art. 4º (Revogado pela Circular 2.681, de 19/04/1996.)
+Art. 4º (Revogado pela Circular nº 2.681, de 19/04/1996.)
 Art. 5º Esta Circular entra em vigor na data de sua publicação.
 Brasília, 6 de março de 1996.
 Alkimar Ribeiro Moura
@@ -82,4 +86,4 @@ Diretor de Fiscalização, em exercício
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Resolução n° 2672 de 6 de março de 1996.
+Circular n° 2.672 de 6 de março de 1996.

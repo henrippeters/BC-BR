@@ -11,20 +11,22 @@ atualizacoes: ["Instrução Normativa BCB nº 187/2021 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 187/2021", "CARTA CIRCULAR 1365/1986"]
 referencias: ["Cita Carta Circular BCB nº 1.365/1986.", "Altera MNI 16-9-12-3."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1726"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1987/pdf/c_circ_1726_v1_o.pdf"
-sha256_arquivo: 1cf1571d68ae24391c1514afc3793eed93a37980c4270520200e716444f49ec5
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/39490/C_Circ_1726_v2_L.pdf"
+sha256_arquivo: d3fa3a7810e1c4ec04a2fba6f66c59f4025db3023f67c831f0cab2427ed45f86
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.726
 
 CARTA–CIRCULAR Nº 1.726
+Documento normativo revogado, a partir de 1º/1/2022, pela Instrução Normativa BCB nº 187, de
+25/11/2021.
 Comunicamos que o item 3 da seção 16–9–12 do Manual de Normas e Instruções
 (MNI) , passa a vigorar com a seguinte redação:
 “As contas de depósitos à vista são livremente movimentáveis por meio de ordens
 ou de cheques, sendo vedado ao banco fornecer a seus depositantes formulários de cheques com
 prévio cruzamento ou forçar, sob qualquer forma, a que seus depositantes façam cruzamento
 especial, objetivando depósito dos cheques no próprio banco sacado.”.
-2. Em decorrência do disposto no item anterior e na Carta–Circular nº 1.365, de
+2. Em decorrência do disposto no item anterior e na Carta–Circular n º 1.365, de
 28.02.86, fica alterada a seção 16–9–12 daquele Manual, encontrando-se anexas as folhas
 necessárias à sua atualização.
 Brasília (DF), 25 de setembro de 1987
@@ -45,7 +47,7 @@ dos objetivos do banco comercial. (Res. 469)
 de depósitos à vista. (Res. 15–II; Res. 389–III)
 3 – As contas de depósitos à vista são livremente movimentáveis por meio de
 ordens ou de cheques, sendo vedado ao banco fornecer a seus depositantes formulários de
-cheques com prévio cruzamento ou forçar, sob qualquer forma, a que seus depositantes façam
+cheques com prévio cruzamento ou forçar, sob qualquer forma, a que seus depositantes f açam
 cruzamento especial objetivando depósito dos cheques no próprio banco sacado. (Cta.–Circ.
 1.726)
 (*)
@@ -55,20 +57,20 @@ conta de depósitos, pessoal ou conjunta, em nome de uma mesma pessoa física. (
 6 – Os saldos dos depósitos sem limite não movimentados ou reclamados pelos
 depositantes, no prazo de 25 (vinte e cinco) anos, devem ser recolhidos ao Tesouro Nacional,
 observadas as normas legais pertinentes. (Lei 2.313/54; Decreto 395/56)
-7 – Os depósitos populares são imprescritíveis. (Lei 370/37; Decreto 40.395/56–
+7 – Os depósitos populares são imprescritíveis. (Lei 370/37; Decreto 40.395/56 –
 art. 9o. § único)
 8 – As contas conjuntas podem ser “simples” ou “solidárias” (Res. 469)
 9 – As contas conjuntas solidárias somente podem ser abertas mediante a
-formalização, pelos depositantes, de “declaração de solidariedade”. (Decreto–lei 4.657/42–art.
+formalização, pelos depositantes, de “declaração de solidariedade”. (Decreto–lei 4.657/42 –art.
 896)
 10 – Os depósitos são efetuados em dinheiro, cheques ou Letras do Tesouro
 Nacional (estas a partir do dia útil anterior ao seu vencimento), mediante o preenchimento de
 formulário próprio, pelo depositante. (Cta.–Circ. 75)
 11 – O banco comercial deve reservar, nos seus formulários para depósitos em
 cheques, espaço para indicação do nome do estabelecimento sacado e respectiva agência (ou do
-respectivo número de código junto ao Serviço de Compensação de Cheques e Outros Papéis) e
+respectivo número de código junto ao Serviço de Compensação de Cheques e Outros Pap éis) e
 do número e valor de cada cheque. (Cta.–Circ. 75)
-12 – É indisponível a provisão de fundos decorrente de depósitos efetuados com
+12 – É indisponível a provisão de fundos decorrente de depósitos efetuados c o m
 cheques de emissão do próprio correntista, antes de os referidos cheques serem liquidados pelo
 Serviço de Compensação de Cheques e Outros Papéis, ou cobrados diretamente dos sacados.
 (Res. 469)
@@ -83,14 +85,14 @@ SEÇÃO: Depósitos à Vista – 12
 14 – O banco comercial deve instituir mecanismos adequados de controle,
 relativamente aos depósitos em cheques, que evitem a liberação de recursos sobre provisão ainda
 indisponível. (Res. 469)
-15 – A contabilização de depósito efetuado com cheques, como tendo sido feito
+15 – A contabilização de depósito efetuado com cheques, como tendo sido f eito
 em dinheiro, caracteriza-se como fraude de escrita, sujeitando o infrator às penalidades previstas
 em lei. (Res. 469)
 16 – Sujeita o banco comercial e respectivos administradores, a processo
-administrativo instaurado pelo Banco Central, a admissão de operações “casadas” de
+administrativo instaurado pelo Banco Central, a admissão de operaç ões “casadas” de
 empréstimos/depósitos que sejam identificáveis como tendo por objetivo: (Circ. 169)
 a) a elevação artificiosa de depósitos; (Circ. 169)
-b) o abono indireto, sob qualquer modalidade, de juros às contas de depósitos à
+b) o abono indireto, sob qualquer modalidade, de juros às contas de dep ósitos à
 vista. (Circ. 169)
 17 – Na ocorrência de irregularidade mencionada no item anterior, o Banco
 Central pode determinar a republicação de balanços e balancetes com as correções que se
@@ -138,7 +140,7 @@ constantes da ficha–proposta. (Circ. 597–1)
 24 – Antes do fornecimento do primeiro talonário a conta deve ser movimentada
 por meio de recibo ou por cheques avulsos, nominativos, em favor do próprio emitente. (Circ.
 559–1–VII)
-25 – A recusa de pagamento de cheques pelo banco sacado deve fundamentar–se
+25 – A recusa de pagamento de cheques pelo banco sacado deve fundamentar –se
 em um dos seguintes motivos: (Circ. 559–1–VIII)
 a) insuficiência de fundos; (Circ. 559–1–VIII–a)
 b) divergência ou insuficiência na assinatura do emitente; (Circ. 559–1–VIII–b)
@@ -156,7 +158,7 @@ SEÇÃO: Depósitos à Vista – 12
 a) registrar no verso do cheque, em declaração datada e assinada por funcionário
 autorizado, a hora da apresentação, o motivo da devolução e a existência, ou não, de fundos
 suficientes; (Circ. 559–1–IX–a)
-b) devolvido o cheque por falta de fundos, anotar a ocorrência no verso da ficha–
+b) devolvido o cheque por falta de fundos, anotar a ocorrência no verso da ficha –
 proposta. (Circ. 559–1–IX–b)
 27 – A taxa de serviço referida no MNI 4–3–4–20, no valor de Cz$ 8,00 (oito
 cruzados), que é cobrada pelo Executante no ato da devolução do documento à Câmara de
@@ -164,10 +166,10 @@ Compensação e reverte em beneficio do Serviço de Compensação de Cheques e O
 incide nas seguintes condições: (Circ. 559–1–X; Cta.–Circ. 1.365–1–g)
 (*)
 a) a cargo do banco sacado e transferível ao emitente, quando a devolução do
-cheque resultar de falta de fundos, divergência ou insuficiência na assinatura, contra–ordem
+cheque resultar de falta de fundos, divergência ou insuficiência na assinatura, contra –ordem
 escrita do emitente ou conta encerrada; (Ci.rc. 559–1–X–a)
 b) a cargo do banco portador e não transferível a terceiros, quando devolvido o
-cheque por ausência ou irregularidade do carimbo de compensação, irregularidade formal ou erro
+cheque por ausência ou irregularidade do carimbo de compensação, irregularidade f ormal ou erro
 no preenchimento, ou, ainda, compensação indevida. (Circ. 559–1–X–b)
 28 – Quando a devolução ocorrer através do Serviço de Compensação de Cheques
 e Outros Papéis, além das providências indicadas no item 26, o banco sacado preenche, em três
@@ -188,7 +190,7 @@ do cheque impugnado passará a figurar no Cadastro de Emitentes de Cheques sem F
 sacado ao pagamento de taxa de serviço no valor de Cz$ 138,95 (cento e trinta e oito cruzados e
 noventa e cinco centavos), cuja cobrança é efetuada pelo Executante, mediante débito em sua
 conta de depósitos e somente ressarcível junto ao cliente se este não figurar no Cadastro de
-Emitentes de Cheques sem Fundos ou no caso de inclusão por contumácia. (Circ. 597–1; Cta.–
+Emitentes de Cheques sem Fundos ou no caso de inclusão por contumácia. (Circ. 597 –1; Cta.–
 Circ. 1.365–1–i)
 (*)
 Carta–Circular nº 1.726, de 25.09.87 – At. MNI nº 1.036
@@ -196,7 +198,7 @@ Carta–Circular nº 1.726, de 25.09.87 – At. MNI nº 1.036
 TÍTULO: BANCOS COMERCIAIS – 16
 CAPÍTULO: Operações Ativas e Passivas – 9
 SEÇÃO: Depósitos à Vista – 12
-32 – Compete ao Executante acompanhar, durante a sessão de devolução, o
+32 – Compete ao Executante acompanhar, durante a sessão de devoluçã o, o
 cumprimento do disposto nos itens 28 e 30. Verificada qualquer irregularidade, será o Banco
 Central comunicado imediatamente pelo Executante, com vistas à adoção dos procedimentos
 administrativos cabíveis. (Circ. 559–1–XV)
@@ -208,7 +210,7 @@ Fundos. A falta dessa providência somente pode ser admitida, em caráter excepc
 fundamentada justificativa ao Banco Central (Circ. 559–1–XVI)
 34 – O Cadastro de Emitentes de Cheques sem Fundos conterá os seguintes dados
 identificadores, para cada ocorrência: (Circ. 559–1–XVII)
-a) número–código do banco/agência que comandou a inclusão; (Circ. 559–1–
+a) número–código do banco/agência que comandou a inclusão; (Circ. 559 –1–
 XVII–a)
 b) número do cheque que deu origem ao registro; (Circ. 559–1–XVII–b)
 c) nome completo do correntista; (Circ. 559–1–XVII–c)
@@ -220,10 +222,10 @@ f) número de referência dado pelo Executante. (Circ. 559–1–XVII–f)
 quinzenalmente, às instituições financeiras bancárias inscritas no Serviço em cada Câmara de
 Compensação, as ocorrências incluídas no Cadastro de Emitentes de Cheques sem Fundos na
 quinzena imediatamente anterior. Os estabelecimentos que necessitarem de quantidades extras de
-relações do Cadastro, para serem distribuídas às suas dependências, podem obtê–las mediante
+relações do Cadastro, para serem distribuídas às suas dependências, podem obtê –las mediante
 convênios com o Executante. (Circ. 559–1–XVIII)
 36 – Também têm acesso ao Cadastro de Emitentes de Cheques sem Fundos,
-através de convênios firmados com o Executante e para uso exclusivo em fichas cadastrais, as
+através de convênios firmados com o Executante e para uso exclusivo em fichas cadastra is, as
 demais instituições financeiras e os Serviços de Proteção ao Crédito, ou similares, legalmente
 constituídos, cadastrados e registrados no Banco do Brasil. (Circ. 559–1–XIX)
 37 – As ocorrências referidas no item 35 serão consolidadas, cada mês, numa
@@ -242,7 +244,7 @@ gerencial ficando a critério de cada banco a abertura, a manutenção ou o ence
 de depósitos à vista de cujo titular nele figure, ressalvado o direito de o Banco Central
 determinar o encerramento de conta, se comprovado que o seu titular venha adotando práticas
 irregulares no uso do cheque. (Circ. 597–1)
-39 – Para efetivação do encerramento de contas de depósito à vista, se assim for
+39 – Para efetivação do encerramento de contas de depósito à vista, se assim f or
 decidido, o banco deve: (Circ. 559–1–XXII)
 a) transferir o saldo, dentro do mesmo título contábil, para o subtítulo impessoal
 “Contas em Encerramento”, que pode acolher saques desde que o saldo seja suficiente; (Circ.
@@ -259,7 +261,7 @@ Fundos os nomes dos respectivos responsáveis pela emissão do cheque sem fundos
 (procuradores, diretores, coletores, prefeitos). (Circ. 559–1–XXIV)
 42 – A conta aberta para crédito de vencimento, proventos ou pensão, na hipótese
 de o seu titular figurar no Cadastro de Emitentes de Cheques sem Fundos, poderá, a critério do
-banco, ser movimentada exclusivamente por meio de cheque avulso, nominativo, em favor do
+banco, ser movimentada exclusivamente por meio de cheque avulso, nominativo, em f avor do
 próprio titular, ou contra–recibo. (Circ. 597–1)
 43 – As ocorrências são excluídas do Cadastro de Emitentes de Cheques sem
 Fundos: (Circ. 559–1–XXVI)

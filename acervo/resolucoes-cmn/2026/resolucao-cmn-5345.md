@@ -8,35 +8,63 @@ ementa: "Altera a Resolução CMN nº 4.911, de 27 de maio de 2021, que dispõe 
 revogada: false
 responsavel: "SECRE"
 versao_texto: "texto do portal do BCB"
+versao_normativo: "1"
+publicacao: "Publicada no DOU extra de 24/11/2026, Seção 1, p. 22."
+normas_vinculadas: ["RESOLUÇÃO CMN 4911/2021"]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5345"
-baixado_em: 2026-11-20
+baixado_em: 2026-12-22
 ---
 # Resolução CMN N° 5.345
 
-O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 19 de novembro de 2026,
-com base no art. 4º, *caput*, incisos VIII e XII, da referida Lei, e tendo em vista o disposto no art. 61 da Lei nº 11.941, de 27 de maio de 2009,
+Cosif - Consolidação Decreto 10139 - Documentos de Remessa - Resolução
+CMN
+
+RESOLUÇÃO CMN Nº 5.345, DE
+19 DE NOVEMBRO DE 2026
+
+Altera a Resolução CMN nº 4.911, de 27 de maio de 2021, que dispõe
+sobre os critérios gerais para elaboração e remessa de documentos contábeis ao
+Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas
+a funcionar pelo Banco Central do Brasil.
+
+O Banco Central do Brasil,
+na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público
+que o Conselho Monetário Nacional, em sessão realizada em 19 de novembro de 2026,
+com base no art. 4º, *caput*, incisos VIII e XII, da referida Lei, e tendo
+em vista o disposto no art. 61 da Lei nº 11.941, de 27 de maio de 2009,
 
 R E S O L V E U :
 
-Art. 1º  A Resolução CMN nº 4.911, de 27 de maio de 2021, publicada no Diário Oficial da União de 31 de maio de 2021, passa a vigorar com as seguintes alterações:
+Art. 1º  A Resolução CMN
+nº 4.911, de 27 de maio de 2021, publicada no Diário Oficial da União de 31 de
+maio de 2021, passa a vigorar com as seguintes alterações:
 
-“Art. 2º  ..................................................
+“Art.
+2º  ...................................................................................................................................
 
-I - ........................................................
+I
+- .............................................................................................................................................
 
-a) Balancete Patrimonial Analítico, com periodicidade mensal;
+a)
+Balancete Patrimonial Analítico, com periodicidade mensal;
 
-...........................................................
+................................................................................................................................................
 
-c) Estatística Fiscal - Rubricas Contábeis Selecionadas, com periodicidade mensal; e
+c)
+Estatística Fiscal - Rubricas Contábeis Selecionadas, com periodicidade mensal;
+e
 
-.....................................................” (NR)
+.......................................................................................................................................”
+(NR)
 
-“Art. 2º-D  As instituições mencionadas no art. 1º devem remeter ao Banco Central do Brasil os documentos de que trata o art. 2º,
-*caput*, inciso I, alínea “c”.” (NR)
+“Art.
+2º-D  As instituições mencionadas no art. 1º devem remeter ao Banco Central do
+Brasil os documentos de que trata o art. 2º, *caput*, inciso I, alínea
+“c”.” (NR)
 
-Art. 2º  Esta Resolução entra em vigor em 1º de janeiro de 2028.
+Art. 2º  Esta Resolução
+entra em vigor em 1º de janeiro de 2028.
 
 GABRIEL MURICCA GALÍPOLO
-
-Presidente do Banco Central do Brasil
+Presidente
+do Banco Central do Brasil

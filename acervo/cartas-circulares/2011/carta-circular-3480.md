@@ -12,13 +12,14 @@ atualizacoes: ["Instrução Normativa BCB nº 15/2020 - Revogação total."]
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 15/2020", "CARTA CIRCULAR 3235/2006"]
 referencias: ["Lei nº 4.595/1964, art. 10, I.", "Carta Circular BCB nº 3.235/2006."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3480"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2011/pdf/c_circ_3480_v1_o.pdf"
-sha256_arquivo: 84c8d92b2a9e3ce5ca2687ef3f729401b3d68aa776f1ea87dca50585cb7fef43
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49477/C_Circ_3480_v2_L.pdf"
+sha256_arquivo: 43a64ab0d609f047faf5a9df6e80c0fa44bf20a4c16292026838e52026beaed5
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.480
 
 CARTA-CIRCULAR Nº 3.480
+Documento normativo revogado pela Instrução Normativa BCB nº 15, de 11/9/2020.
 Divulga as características das embalagens e das
 etiquetas das cédulas da segunda família do padrão
 monetário REAL.
@@ -50,9 +51,9 @@ II - Quanto às cores das tarjas (superior e inferior) da etiqueta:
 a) R$ 2,00 - escala pantone 3015 U;
 b) R$ 5,00 - escala pantone Purple U;
 c) R$ 10,00 - escala pantone Red 032 U;
-d) R$ 20,00 - escala pantone Yellow 012 U;
 Carta-Circular nº 3.480, de 12 de janeiro de 2011.
 
+d) R$ 20,00 - escala pantone Yellow 012 U;
 e) R$ 50,00 - escala pantone 131 U; e
 f) R$ 100,00 - escala pantone 306 U.
 III - Caracteres impressos (algarismos, letras, símbolos e grades das janelas): cor preta.

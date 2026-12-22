@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Decreto nº 5.996/2006, art. 5º.", "Altera MCR 10-15, Anexo I, tabelas 1 e 2."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4428"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2015/pdf/res_4428_v1_o.pdf"
-sha256_arquivo: c2276c1613b2392b409000ba8e99b105f3703db74e0dfa76204ed5383f4153a0
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48518/Res_4428_v2_L.pdf"
+sha256_arquivo: 05e39517b0659d69474450eca4e41615ce3ca2407909cc5d0677ad2f6b363091
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.428
 
 RESOLUÇÃO Nº 4.428, DE 25 DE JUNHO DE 2015
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Ajusta as normas do Programa de Garantia de
 Preços para a Agricultura Familiar (PGPAF), do
 Programa Nacional de Fortalecimento da
@@ -52,8 +53,6 @@ Unidade
 Brasil
 
 t
-
-352,74
 
 Sul, Sudeste, Centro-Oeste e BA
 
@@ -91,6 +90,7 @@ sc (60 kg)
 cx (20 kg)
 
 Preço Garantidor (R$)
+352,74
 
 33,00
 32,70
@@ -224,6 +224,8 @@ MT e RO
 
 Tangerina
 
+Brasil
+
 sc (60 kg)
 kg
 t
@@ -239,8 +241,6 @@ sc (60 kg)
 27,31
 15,33
 11,16
-
-Brasil
 
 cx (24 kg)
 

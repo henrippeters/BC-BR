@@ -13,13 +13,14 @@ atualizacoes: ["Circular BCB nº 3.702/2014 - Nova redação: art. 179, caput; a
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 330/2022", "INSTRUÇÃO NORMATIVA BCB 256/2022", "INSTRUÇÃO NORMATIVA BCB 184/2021", "INSTRUÇÃO NORMATIVA BCB 159/2021", "INSTRUÇÃO NORMATIVA BCB 125/2021", "INSTRUÇÃO NORMATIVA BCB 13/2020", "RESOLUÇÃO BCB 277/2022", "RESOLUÇÃO BCB 268/2022", "RESOLUÇÃO BCB 231/2022", "RESOLUÇÃO BCB 183/2022", "RESOLUÇÃO BCB 164/2021", "RESOLUÇÃO BCB 159/2021", "RESOLUÇÃO BCB 148/2021", "RESOLUÇÃO BCB 137/2021", "RESOLUÇÃO BCB 16/2020", "RESOLUÇÃO BCB 4/2020", "RESOLUÇÃO 4198/2013", "RESOLUÇÃO 4033/2011", "RESOLUÇÃO 3954/2011", "RESOLUÇÃO 3844/2010", "RESOLUÇÃO 3568/2008", "RESOLUÇÃO 3312/2005", "RESOLUÇÃO 3222/2004", "RESOLUÇÃO 3213/2004", "RESOLUÇÃO 3203/2004", "RESOLUÇÃO 2644/1999", "CARTA CIRCULAR 3979/2019", "CARTA CIRCULAR 3912/2018", "CARTA CIRCULAR 3839/2017", "CARTA CIRCULAR 3789/2016", "CARTA CIRCULAR 3779/2016", "CARTA CIRCULAR 3714/2015", "CARTA CIRCULAR 3481/2011", "CARTA CIRCULAR 3039/2002", "CARTA CIRCULAR 2397/1993", "CIRCULAR 4025/2020", "CIRCULAR 4019/2020", "CIRCULAR 4018/2020", "CIRCULAR 4002/2020", "CIRCULAR 3982/2020", "CIRCULAR 3978/2020", "CIRCULAR 3918/2018", "CIRCULAR 3914/2018", "CIRCULAR 3845/2017", "CIRCULAR 3829/2017", "CIRCULAR 3825/2017", "CIRCULAR 3814/2016", "CIRCULAR 3813/2016", "CIRCULAR 3811/2016", "CIRCULAR 3805/2016", "CIRCULAR 3766/2015", "CIRCULAR 3752/2015", "CIRCULAR 3750/2015", "CIRCULAR 3702/2014", "CIRCULAR 3690/2013", "CIRCULAR 3689/2013", "CIRCULAR 3672/2013", "CIRCULAR 3667/2013", "CIRCULAR 3661/2013", "CIRCULAR 3653/2013", "CIRCULAR 3650/2013", "CIRCULAR 3627/2013", "CIRCULAR 3626/2013", "CIRCULAR 3617/2012", "CIRCULAR 3607/2012", "CIRCULAR 3605/2012", "CIRCULAR 3604/2012", "CIRCULAR 3591/2012", "CIRCULAR 3589/2012", "CIRCULAR 3584/2012", "CIRCULAR 3580/2012", "CIRCULAR 3575/2012", "CIRCULAR 3565/2011", "CIRCULAR 3556/2011", "CIRCULAR 3554/2011", "CIRCULAR 3551/2011", "CIRCULAR 3545/2011", "CIRCULAR 3533/2011", "CIRCULAR 3531/2011", "CIRCULAR 3527/2011", "CIRCULAR 3525/2011", "CIRCULAR 3519/2010", "CIRCULAR 3507/2010", "CIRCULAR 3505/2010", "CIRCULAR 3493/2010", "CIRCULAR 3491/2010", "CIRCULAR 3462/2009", "CIRCULAR 3454/2009", "CIRCULAR 3448/2009", "CIRCULAR 3436/2009", "CIRCULAR 3430/2009", "CIRCULAR 3428/2008", "CIRCULAR 3420/2008", "CIRCULAR 3390/2008", "CIRCULAR 3385/2008", "CIRCULAR 3379/2008", "CIRCULAR 3376/2008", "CIRCULAR 3348/2007", "CIRCULAR 3344/2007", "CIRCULAR 3331/2006", "CIRCULAR 3330/2006", "CIRCULAR 3328/2006", "CIRCULAR 3325/2006", "CIRCULAR 3321/2006", "CIRCULAR 3319/2006", "CIRCULAR 3315/2006", "CIRCULAR 3308/2006", "CIRCULAR 3307/2005", "CIRCULAR 3305/2005", "CIRCULAR 3302/2005", "CIRCULAR 3299/2005", "CIRCULAR 3295/2005", "CIRCULAR 3291/2005", "CIRCULAR 3283/2005", "CIRCULAR 3280/2005", "CIRCULAR 3179/2003", "CIRCULAR 1357/1988"]
 referencias: ["Lei nº 4.131/1962, art. 23.", "Lei nº 4.595/1964, art. 10, VII; art. 11, III.", "Lei nº 7.738/1989, art. 12.", "Resolução CMN nº 3.222/2004, art. 1º.", "Resolução CMN nº 3.312/2005, art. 6º.", "Resolução CMN nº 3.568/2008, art. 38.", "Resolução CMN nº 3.954/2011, art. 21.", "Resolução CMN nº 4.033/2011, art. 4º.", "Resolução CMN nº 4.198/2013, art. 2º.", "Cita Leis ns. 4.728/1965, 8.935/1994, 9.069/1995, 9.613/1998, 9.826/1999, 10.406/2002, 10.522/2002.", "Cita Lei nº 11.343/2006, art. 60-A, § 1º.", "Cita Decreto ns. 42.820/1957.", "Cita Resoluções CMN ns. 2.644/1999, 3.203/2004, 3.213/2004, 3.844/2010.", "Cita Circulares BCB ns. 3.179/2003, 3.689/2013, 3.690/2013.", "Altera, a partir de 3/2/2014, Circular BCB nº 3.305/2005 - Revoga arts. 3º e 4º.", "Revoga, a partir de 3/2/2014, Circulares BCB ns. 1.357/1988, 3.280/2005, 3.283/2005, 3.291/2005, 3.295/2005, 3.299/2005, 3.302/2005, 3.307/2005, 3.308/2006, 3.315/2006, 3.319/2006, 3.321/2006, 3.325/2006, 3.328/2006, 3.330/2006, 3.331/2006, 3.344/2007, 3.348/2007, 3.376/2008, 3.379/2008, 3.385/2008, 3.390/2008, 3.420/2008, 3.428/2008, 3.430/2009, 3.436/2009, 3.448/2009, 3.454/2009, 3.462/2009, 3.491/2010, 3.493/2010, 3.505/2010, 3.507/2010, 3.519/2010, 3.525/2011, 3.527/2011, 3.531/2011, 3.533/2011, 3.545/2011, 3.551/2011, 3.554/2011, 3.556/2011, 3.565/2011, 3.575/2012, 3.580/2012, 3.584/2012, 3.589/2012, 3.591/2012, 3.604/2012, 3.605/2012, 3.607/2012, 3.617/2012, 3.626/2013, 3.627/2013, 3.650/2013, 3.653/2013, 3.661/2013, 3.667/2013, 3.672/2013.", "Revoga, a partir de 3/2/2014, Cartas Circulares BCB ns. 2.397/1993, 3.039/2002, 3.481/2011.", "Revoga, a partir de 3/2/2014, Comunicado Decam nº 2.223/1990."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3691"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3691_v3_l.pdf"
-sha256_arquivo: ace843b00f6367dac6511e4349be7d9995f14cecb6bbe83b524fd995197f08c8
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48815/Circ_3691_v27_L.pdf"
+sha256_arquivo: 119d9bf24db71cbcfc0f3d198da96b775e2a343e73e775a8ca67161147b7bef6
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.691
 
 CIRCULAR Nº 3.691, DE 16 DE DEZEMBRO DE 2013
+Documento normativo revogado pela Resolução BCB nº 277, de 31/12/2022.
 Regulamenta a Resolução nº 3.568, de 29 de maio
 de 2008, que dispõe sobre o mercado de câmbio e dá
 outras providências.
@@ -37,14 +38,17 @@ DISPOSIÇÕES GERAIS
 CAPÍTULO ÚNICO
 Art. 1º Esta Circular trata das disposições normativas e dos procedimentos
 relativos ao mercado de câmbio tratado pela Resolução nº 3.568, de 29 de maio de 2008, que
-engloba as operações:
-I - de compra e de venda de moeda estrangeira e as operações com ouroinstrumento cambial, realizadas com instituições autorizadas pelo Banco Central do Brasil a
-operar no mercado de câmbio, bem como as operações em moeda nacional entre residentes,
-domiciliados ou com sede no País e residentes, domiciliados ou com sede no exterior;
-II - relativas aos recebimentos, pagamentos e transferências do e para o exterior
-mediante a utilização de cartões de uso internacional, bem como as operações referentes às
-transferências financeiras postais internacionais, inclusive vales postais e reembolsos postais
-internacionais.
+engloba: (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+I - as operações de compra e venda de moeda estrangeira e as operações com
+ouro-instrumento cambial, realizadas com instituições autorizadas pelo Banco Central do Brasil
+a operar no mercado de câmbio, bem como as operações em moeda nacional entre residentes,
+domiciliados ou com sede no País e residentes, domiciliados ou com sede no exterior; (Redação
+dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+II - os serviços de pagamento ou transferência internacional prestados nos termos
+do Capítulo VII do Título IV desta Circular; e (Redação dada, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+III - as transferências postais internacionais. (Incluído, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
 Art. 2º As pessoas físicas e as pessoas jurídicas podem comprar e vender moeda
 estrangeira ou realizar transferências internacionais em reais, de qualquer natureza, sem
 limitação de valor, sendo contraparte na operação agente autorizado a operar no mercado de
@@ -52,13 +56,14 @@ câmbio, observada a legalidade da transação, tendo como base a fundamentaçã
 responsabilidades definidas na respectiva documentação.
 Parágrafo único. O disposto no caput aplica-se, também, às compras e às vendas
 de moeda estrangeira por pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede no
+
 País, para fins de constituição de disponibilidade no exterior e do seu retorno, bem como às
 operações de back to back.
 Art. 3º
-seguinte:
 
 Aplica-se às operações no mercado de câmbio, adicionalmente, o
 
+seguinte:
 I - as transferências financeiras relativas às aplicações no exterior por instituições
 financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil devem
 observar a regulamentação específica;
@@ -79,51 +84,52 @@ equivalente, de compromissos em moeda nacional, de qualquer natureza, firmados e
 físicas ou jurídicas residentes, domiciliadas ou com sede no País e pessoas físicas ou jurídicas
 residentes, domiciliadas ou com sede no exterior, mediante apresentação da documentação
 pertinente.
-Art. 7º A realização de operações destinadas à proteção contra o risco de
-variações de taxas de juros, de paridades entre moedas estrangeiras e de preços de mercadorias
-no mercado internacional deve observar o estabelecido na Resolução nº 3.312, de 31 de agosto
-de 2005, e na Circular nº 3.689, de 16 de dezembro de 2013.
+Art. 7º
+
+(Revogado, a partir de 3/1/2022, pela Resolução BCB nº 164, de
+
+23/11/2021.)
 Art. 8º É permitido às pessoas físicas e jurídicas residentes, domiciliadas ou com
-sede no País pagar suas obrigações com o exterior:
-I - em moeda estrangeira, mediante operação de câmbio;
-II - em moeda nacional, mediante crédito à conta de depósito titulada pela pessoa
-física ou jurídica residente, domiciliada ou com sede no exterior, aberta e movimentada no País
-nos termos da legislação e regulamentação em vigor;
-III - com utilização de disponibilidade própria, no exterior, observadas, quando
-for o caso, disposições específicas contidas na legislação e regulamentação em vigor, em
-especial as contidas na Circular nº 3.689, de 2013.
-Art. 9º As operações do mercado de câmbio de que trata a presente Circular
-devem ser realizadas exclusivamente por meio de instituições autorizadas pelo Banco Central do
-Brasil para tal finalidade, conforme disposto no Título II desta Circular.
+sede no País pagar suas obrigações com o exterior por meio de operação regularmente cursada
+no mercado de câmbio ou com utilização de disponibilidade própria, no exterior, observadas,
+quando for o caso, disposições específicas contidas na legislação e regulamentação em vigor, em
+especial as contidas na Circular nº 3.689, de 2013. (Redação dada, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+I - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+II - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+III - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 2 de 59
+Página 2 de 65
 
+Art. 9º As operações do mercado de câmbio de que trata a presente Circular
+devem ser realizadas exclusivamente por meio de instituições autorizadas pelo Banco Central do
+Brasil para tal finalidade, conforme disposto no Título II desta Circular.
 Art. 10. Para efeitos desta Circular, as referências à compra ou à venda de moeda
 estrangeira significam que a instituição autorizada a operar no mercado de câmbio é a
 compradora ou a vendedora, respectivamente.
-Art. 11. Os pagamentos ao e os recebimentos do exterior devem ser efetuados por
-meio de transferência bancária ou, excepcionalmente, por outra forma prevista na legislação e
-nesta Circular.
+Art. 11. Os pagamentos ao exterior e os recebimentos do exterior devem ser
+efetuados por meio de instituição autorizada a operar no mercado de câmbio ou,
+excepcionalmente, por outra forma prevista na legislação e nesta Circular. (Redação dada, a
+partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 § 1º Nas remessas de recursos ao exterior, a respectiva mensagem eletrônica deve
 conter, obrigatoriamente, o nome, número do documento de identificação, endereço e número da
 conta bancária ou do número de inscrição no Cadastro de Pessoas Físicas (CPF) ou no Cadastro
 Nacional da Pessoa Jurídica (CNPJ) do remetente da ordem, quando a forma de entrega da
 moeda pelo remetente não for débito em conta.
-§ 2º Os ingressos de recursos por meio de mensagens eletrônicas que não
-contenham o nome, o endereço, o documento de identificação e a conta bancária do remetente no
-exterior devem ser objeto de maior cuidado por parte das instituições financeiras.
+§ 2º (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
 Art. 12. A instituição autorizada a operar no mercado de câmbio deve comunicar
 imediatamente ao beneficiário o recebimento de ordem de pagamento em moeda estrangeira
 oriunda do exterior a seu favor, informando-o de que pode ser negociada de forma integral ou
 parcelada.
 Parágrafo único. A ordem de pagamento não cumprida no exterior deve ser
 objeto de contratação de câmbio com o tomador original da ordem, utilizando-se a mesma
-classificação cambial da transferência ao exterior e código de grupo específico, cabendo ao
-banco comunicar o fato ao referido tomador no prazo de até três dias úteis, contados a partir da
-data em que o banco recebeu a informação do não cumprimento da ordem por parte de seu
-correspondente no exterior.
+classificação cambial da transferência ao exterior e código de grupo específico, cabendo à
+instituição comunicar o fato ao referido tomador no prazo de até três dias úteis, contados a partir
+da data em que a instituição recebeu a informação do não cumprimento da ordem por parte de
+seu correspondente no exterior. (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº
+137, de 9/9/2021.)
 Art. 13. A taxa de câmbio é livremente pactuada entre os agentes autorizados a
 operar no mercado de câmbio ou entre estes e seus clientes, podendo as operações de câmbio ser
 contratadas para liquidação pronta ou futura e, no caso de operações interbancárias, a termo,
@@ -136,13 +142,13 @@ entre as partes e deve espelhar o preço negociado da moeda estrangeira para a d
 da operação de câmbio.
 Art. 14. Sujeita-se às penalidades e demais sanções previstas na legislação e
 regulamentação em vigor, a compra ou a venda de moeda estrangeira a taxas que se situem em
-patamares destoantes daqueles praticados pelo mercado ou que possam configurar evasão
-cambial e formação artificial ou manipulação de preços.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 3 de 59
+Página 3 de 65
 
+patamares destoantes daqueles praticados pelo mercado ou que possam configurar evasão
+cambial e formação artificial ou manipulação de preços.
 Art. 15. Para determinação da equivalência em dólares dos Estados Unidos das
 operações de câmbio cursadas em outras moedas estrangeiras deve ser utilizada a correlação
 paritária mais recentemente disponível, na data do evento, no Sistema de Informações Banco
@@ -153,45 +159,50 @@ os agentes autorizados a operar no mercado de câmbio devem encaminhar ao Banco 
 Brasil o Valor Efetivo Total (VET), expresso em reais por unidade de moeda estrangeira e
 calculado considerando a taxa de câmbio, os tributos incidentes e as tarifas eventualmente
 cobradas.
-Art. 17. Os agentes autorizados a operar no mercado de câmbio, bem como as
-empresas responsáveis pelas transferências financeiras decorrentes da utilização de cartões de
-uso internacional e as empresas que realizam transferências financeiras postais internacionais,
-devem zelar pelo cumprimento da legislação e regulamentação cambial.
-Art. 18. Devem os agentes autorizados a operar no mercado de câmbio observar
-as regras para a perfeita identificação dos seus clientes, bem como verificar as responsabilidades
-das partes envolvidas e a legalidade das operações efetuadas.
-Art. 19. Nas operações de até US$3.000,00 (três mil dólares dos Estados Unidos)
-ou seu equivalente em outras moedas, o recebimento e a entrega da moeda nacional e da moeda
-estrangeira podem ser realizados, também, com o uso de máquinas dispensadoras de cédulas.
-Parágrafo único. Nas operações de compra e de venda de moeda estrangeira
-realizadas por meio de máquinas dispensadoras de cédulas, a identificação do cliente deve ser
-efetuada por meio de cartão de uso internacional, com validação eletrônica da titularidade, ou
-por meio de passaporte, com leitura de dados e validação eletrônica de autenticidade.
-Art. 20. Na operação de venda de moeda estrangeira, o contravalor em moeda
-nacional deve ser recebido pelo vendedor por meio de:
-I - débito de conta de depósito titulada pelo comprador;
-II - acolhimento de cheque de emissão do comprador, cruzado, nominativo ao
-vendedor e não endossável; ou
-III - Transferência Eletrônica Disponível (TED) ou qualquer outra ordem de
-transferência bancária de fundos, desde que emitida em nome do comprador e que os recursos
-sejam debitados de conta de depósito de sua titularidade.
-Art. 21. Na operação de compra de moeda estrangeira, o contravalor em moeda
-nacional deve ser entregue ao vendedor por meio de:
-I - crédito à conta de depósito titulada pelo vendedor;
-II - TED ou qualquer outra ordem de transferência bancária de fundos emitida
-pelo comprador para crédito em conta de depósito titulada pelo vendedor;
+Art. 17. Os agentes autorizados a operar no mercado de câmbio, bem como os
+prestadores de serviço de pagamento ou transferência internacional e as empresas que realizam
+transferências postais internacionais, devem zelar pelo cumprimento da legislação e da
+regulamentação cambial. (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 18. Os agentes autorizados a operar no mercado de câmbio devem verificar a
+legalidade das operações, as responsabilidades das partes envolvidas, bem como identificar seus
+clientes previamente à realização das operações no mercado de câmbio na forma prevista pela
+regulamentação sobre a política, os procedimentos e os controles internos na prevenção à prática
+dos crimes de ‘lavagem’ ou ocultação de bens, direitos e valores, previstos na Lei nº 9.613, de 3
+de março de 1998, e de financiamento do terrorismo, de que trata a Lei nº 13.260, de 16 de
+março de 2016. (Redação dada, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
+Art. 19. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Parágrafo único. (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de
+23/1/2020.)
+Art. 19-A. Na operação de compra ou de venda de moeda estrangeira, o
+recebimento ou entrega do seu contravalor em reais deve ser realizado a partir de crédito ou de
+débito à conta de depósito ou de pagamento do cliente mantida em instituições financeiras e
+demais instituições autorizadas a funcionar pelo Banco Central do Brasil ou em instituições de
+pagamento que integrem o Sistema de Pagamentos Brasileiro (SPB) exclusivamente em virtude
+de sua adesão ao Pix. (Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 1º O recebimento ou a entrega do contravalor em reais de que trata o caput
+pode ser realizado por meio de cheque, na forma de sua regulamentação. (Incluído, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 4 de 59
+Página 4 de 65
 
-III - cheque emitido pelo comprador, nominativo ao vendedor, cruzado e não
-endossável.
-Art. 22. Excetuam-se do disposto nos arts. 20 e 21 as compras e as vendas de
-moeda estrangeira cujo contravalor em moeda nacional não ultrapasse R$10.000,00 (dez mil
-reais), por cliente, podendo nessa situação ser aceito o pagamento ou o recebimento dos reais por
-meio de qualquer instrumento de pagamento em uso no mercado financeiro, inclusive em
-espécie.
+§ 2º A utilização de conta de pagamento pós-paga é limitada às operações de
+venda de moeda estrangeira. (Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 3º Quando não ultrapassar R$10.000,00 (dez mil reais), o recebimento ou a
+entrega do contravalor em reais de que trata o caput pode ser realizado por qualquer meio de
+pagamento em uso no mercado financeiro, inclusive espécie, observado o § 2º. (Incluído, a partir
+de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+Art. 20. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 21. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 22. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
 Art. 23. A Empresa Brasileira de Correios e Telégrafos (ECT) está autorizada à
 prática das modalidades de vale postal internacional e de reembolso postal internacional,
 podendo conduzir sob o mecanismo de vale postal internacional operações com clientes, para
@@ -217,23 +228,30 @@ Art. 25. Não são admitidos fracionamentos de operações de câmbio para fins 
 utilização de prerrogativa especialmente concedida nos termos desta Circular.
 Art. 26. As instituições financeiras e demais instituições autorizadas a funcionar
 pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, podem converter
-câmbio manual em sacado e câmbio sacado em manual entre si ou com instituições financeiras
-do exterior.
-Parágrafo único. Por solicitação das instituições financeiras e demais instituições
-autorizadas a funcionar pelo Banco Central do Brasil, autorizadas a operar no mercado de
-câmbio, o Banco Central do Brasil pode, a seu critério, transformar câmbio manual em sacado ou
-vice-versa, bem como realizar operações de arbitragem.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 5 de 59
+Página 5 de 65
 
+câmbio manual em sacado e câmbio sacado em manual entre si ou com instituições financeiras
+do exterior.
+§ 1º Por solicitação das instituições financeiras e demais instituições autorizadas
+a funcionar pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, o Banco
+Central do Brasil pode, a seu critério, transformar câmbio manual em sacado ou vice-versa, bem
+como realizar operações de arbitragem. (Incluído, a partir de 1º/11/2018, pela Circular nº 3.914,
+de 20/9/2018.)
+§ 2º As operações de que trata este artigo devem ser informadas ao Banco Central
+do Brasil por meio do Sistema Câmbio, conforme instruções disponíveis no site do Banco
+Central, www.bcb.gov.br/menu Câmbio e Capitais Internacionais/Sistemas. (Incluído, a partir de
+1º/11/2018, pela Circular nº 3.914, de 20/9/2018.)
+Parágrafo único. (Revogado, a partir de 1º/11/2018, pela Circular nº 3.914, de
+20/9/2018.)
 Art. 27. É facultativa a interveniência de sociedade corretora quando da
 contratação de operação de câmbio de qualquer natureza, independentemente do valor da
 operação, sendo livremente pactuado entre as partes o valor da corretagem.
-Art. 28. A contratação de câmbio e a transferência internacional em reais relativas
-aos pagamentos ao exterior e aos recebimentos do exterior devem ser realizadas separadamente
-pelo total de valores de mesma natureza.
+Art. 28. A contratação de câmbio e a transferência internacional em reais
+relativas aos pagamentos ao exterior e aos recebimentos do exterior devem ser realizadas
+separadamente pelo total de valores de mesma natureza.
 Art. 29. Nos contratos de câmbio ou nas transferências internacionais em reais
 que tiverem, respectivamente, liquidação ou lançamento no sistema, na mesma data, a
 contratação e o registro da transferência internacional em reais devem ser efetuados pelos valores
@@ -244,10 +262,26 @@ em reais são consideradas, para todos os efeitos, operações efetivas, devendo
 procedimentos operacionais previstos na regulamentação e comprovado o recolhimento dos
 tributos incidentes nas operações.
 § 1º (Revogado pela Circular nº 3.752, de 27/3/2015.)
-§ 2º A liquidação das operações simultâneas de câmbio em que a forma de
-entrega da moeda estrangeira seja classificada como “simbólica” deve ser pronta e ter o mesmo
-valor e moeda.
+§ 2º Consideram-se operações simultâneas:
+I - as operações de câmbio constituídas por uma operação de venda e uma
+operação de compra de mesmo valor, moeda, data de contratação e data de liquidação, sendo que
+ambas possuem liquidação pronta e forma de entrega da moeda estrangeira classificada como
+“simbólica”;
+II - as operações de transferências internacionais em reais constituídas por um
+débito e um crédito de mesmo valor e mesma data em conta de depósito titulada por residente ou
+domiciliado no exterior.
+(Parágrafo 2º com redação dada pela Circular nº 3.845, de 13/9/2017.)
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 6 de 65
+
 § 3º (Revogado pela Circular nº 3.752, de 27/3/2015.)
+§ 4º Nas operações simultâneas de câmbio exigidas pela regulamentação são
+dispensadas as movimentações de moeda nacional. (Incluído pela Circular nº 3.845, de
+13/9/2017.)
+§ 5º Nas operações de que trata o § 4º, a entrega e o recebimento de moeda
+nacional são considerados efetivos para todos os efeitos, inclusive para liquidação de operações
+de câmbio e para fins tributários. (Incluído pela Circular nº 3.845, de 13/9/2017.)
 Art. 31. As operações de câmbio relativas a transferências financeiras do e para o
 exterior, a título de devolução de valores não aplicados na finalidade originalmente indicada ou
 transferidos de forma indevida, devem ser classificadas sob o mesmo código de natureza da
@@ -255,19 +289,54 @@ operação de câmbio a que se vincula a devolução, com utilização do códig
 Parágrafo único. Na hipótese de devolução de valores relativos a operações
 objeto de registro no Banco Central do Brasil, deve ser indicado, no campo próprio do contrato
 de câmbio de devolução, o número do respectivo registro.
-Art. 32. As instituições autorizadas a operar no mercado de câmbio, quando do
-curso de operações com pessoas físicas e jurídicas, inclusive sociedades e instituições
-financeiras, situadas em países que não aplicam ou aplicam insuficientemente as recomendações
-do Grupo de Ação contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI),
-devem registrar em relatório o exame de tais operações e, no caso de não estarem claramente
-caracterizadas em sua legalidade e fundamentação econômica, comunicar ao Conselho de
-Controle de Atividades Financeiras (COAF), na forma determinada pelo Banco Central do
-Brasil.
-
+Art. 32. (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
+Art. 32-A. É permitido às instituições autorizadas a operar no mercado de câmbio
+receber ordem de pagamento em moeda estrangeira para ingresso de recursos do exterior
+relacionados a transferências unilaterais correntes, realizar a conversão para reais de tais valores
+e direcionar os recursos resultantes a pessoas naturais, observado o seguinte:
+I - a sensibilização da posição de câmbio da instituição autorizada a operar no
+mercado de câmbio se dá pelo registro no Sistema Câmbio de operação de compra para
+liquidação pronta com uso de código de fato-natureza específico;
+II - a instituição autorizada a operar no mercado de câmbio, no tocante à entrega
+dos reais à pessoa natural destinatária final dos recursos, deve observar que: (Redação dada, a
+partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+a) as condições da ordem de pagamento são pactuadas pelo remetente no exterior,
+incluindo o preestabelecimento do valor em reais a ser integralmente recebido pela pessoa
+natural destinatária final no Brasil; (Redação dada, a partir de 1º/10/2021, pela Resolução BCB
+nº 137, de 9/9/2021.)
+b) após o recebimento da ordem de pagamento em moeda estrangeira, a
+instituição autorizada a operar no mercado de câmbio deve entregar em até três dias úteis o valor
+em reais preestabelecido no exterior para a pessoa natural destinatária final, em espécie ou
+mediante crédito a conta de depósito ou de pagamento pré-paga da pessoa natural mantida em
+instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do
+Brasil ou em instituições de pagamento que integrem o SPB exclusivamente em virtude de sua
+adesão ao Pix; (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+c) o valor da entrega é limitado a R$10.000,00 (dez mil reais), por operação; e
+(Incluída, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 6 de 59
+Página 7 de 65
 
+d) no caso de entrega dos reais em espécie, a instituição autorizada a operar no
+mercado de câmbio deve adotar em relação à pessoa natural destinatária final dos recursos os
+procedimentos destinados a clientes previstos no art. 18 desta Circular, bem como manter em seu
+poder cópia da documentação de identificação da pessoa natural; (Incluída, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+III - as informações relativas às transferências tratadas neste artigo devem ser
+transmitidas ao Banco Central do Brasil até o dia dez do mês subsequente ao de sua realização,
+conforme instruções contidas no endereço eletrônico www.bcb.gov.br/menu Câmbio e Capitais
+Internacionais/Sistemas; e
+IV - (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
+(Artigo 32-A incluído, a partir de 1º/11/2018, pela Circular nº 3.914, de
+20/9/2018.)
+Art. 32-B. Na formalização da operação de câmbio para a alienação de moeda
+estrangeira em espécie apreendida de que trata o § 1º do art. 60-A da Lei nº 11.343, de 23 de
+agosto de 2006, considera-se, para fins da regulamentação cambial, o vendedor da moeda
+estrangeira a União, o Estado ou o Distrito Federal, conforme o caso, representado pelo órgão
+judicial que tenha determinado a conversão da moeda apreendida em moeda nacional.
+Parágrafo único. O limite de valor previsto na alínea “a” do inciso III do art. 34
+desta Circular não se aplica à operação de câmbio de que trata o caput deste artigo.
+(Artigo 32-B incluído, a partir de 1º/6/2020, pela Circular nº 4.018, de 13/5/2020.)
 TÍTULO II
 AGENTES DO MERCADO DE CÂMBIO
 CAPÍTULO ÚNICO
@@ -287,36 +356,56 @@ operações previstas nesta Circular;
 II - bancos de desenvolvimento, sociedades de crédito, financiamento e
 investimento e agências de fomento: operações específicas autorizadas pelo Banco Central do
 Brasil;
-III - sociedades corretoras de títulos e valores mobiliários, sociedades
-distribuidoras de títulos e valores mobiliários e sociedades corretoras de câmbio:
-a) operações de câmbio com clientes para liquidação pronta de até US$100.000,00
-(cem mil dólares dos Estados Unidos) ou o seu equivalente em outras moedas; e
-b) operações para liquidação pronta no mercado interbancário, arbitragens no País
-e, por meio de banco autorizado a operar no mercado de câmbio, arbitragem com o exterior;
-IV - agências de turismo, observado o prazo de validade da autorização de que
-trata o art. 36: compra e venda de moeda estrangeira em espécie, cheques e cheques de viagem
-relativos a viagens internacionais.
-Parágrafo único. Observado, em cada parcela, o limite de que trata a alínea “a” do
-inciso III, é facultada a realização de operação de câmbio relativa a parcelas de pagamento ou de
-recebimento previstas em programação de desembolso referente a negócio cujo valor total
-exceda o citado limite.
-Art. 35. Para ser autorizada a operar no mercado de câmbio, a instituição
-financeira deve indicar diretor responsável pelas operações relacionadas ao mercado de câmbio e
-apresentar projeto, nos termos fixados pelo Banco Central do Brasil, indicando, no mínimo, os
-objetivos operacionais básicos e as ações desenvolvidas para assegurar a observância da
-regulamentação cambial e prevenir e coibir os crimes tipificados na Lei nº 9.613, de 3 de março
-de 1998.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 7 de 59
+Página 8 de 65
 
+III - sociedades corretoras de títulos e valores mobiliários, sociedades
+distribuidoras de títulos e valores mobiliários e sociedades corretoras de câmbio:
+a) operações de câmbio com clientes para liquidação pronta de até US$300.000,00
+(trezentos mil dólares dos Estados Unidos) ou o seu equivalente em outras moedas; e (Redação
+dada pela Circular nº 4.019, de 13/5/2020.)
+b) operações para liquidação pronta no mercado interbancário, arbitragens no País
+e arbitragens com o exterior; (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137,
+de 9/9/2021.)
+IV - agências de turismo, observado o prazo de validade da autorização de que
+trata o art. 36: compra e venda de moeda estrangeira em espécie, cheques e cheques de viagem
+relativos a viagens internacionais.
+Parágrafo único. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137,
+de 9/9/2021.)
+§ 1º Observados, em cada parcela, os limites de valor estabelecidos neste artigo, é
+facultada a realização de operação de câmbio relativa a parcelas de pagamento ou de
+recebimento previstas em programação de desembolso referente a negócio cujo valor total
+exceda os citados limites. (Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 2º Os limites de valor estabelecidos neste artigo não se aplicam para as
+operações de câmbio de que tratam os arts. 32-A e 143-A em que a instituição autorizada a
+operar em câmbio seja a compradora e a vendedora da moeda estrangeira e esteja atuando para o
+cumprimento de obrigações decorrentes das operações de seus clientes. (Incluído, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+Art. 34-A. As instituições autorizadas a operar no mercado de câmbio podem
+realizar o ingresso no País e a saída do País de moeda nacional e de moeda estrangeira,
+ressalvadas restrições existentes em regulamentação específica envolvendo moeda em espécie,
+nacional ou estrangeira. (Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 35. Para ser autorizada a operar no mercado de câmbio, a instituição deve
+indicar diretor responsável pelas operações relacionadas ao mercado de câmbio e apresentar
+projeto, nos termos fixados pelo Banco Central do Brasil, indicando, no mínimo, os objetivos
+operacionais básicos e as ações desenvolvidas para assegurar a observância da regulamentação
+cambial e prevenir e coibir os crimes tipificados na Lei nº 9.613, de 3 de março de 1998.
+(Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 Art. 36. O prazo de validade da autorização detida para operar no mercado de
 câmbio por agência de turismo cujos controladores finais tenham apresentado pedido de
 autorização ao Banco Central do Brasil até 30 de novembro de 2009, devidamente instruído com
 os documentos de números 1 a 7 e 10 a 18 do Anexo VII à Circular nº 3.179, de 26 de fevereiro
 de 2003, visando à constituição e ao funcionamento de instituição do Sistema Financeiro
 Nacional passível de operar no mercado de câmbio, observa as disposições a seguir, sem
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 9 de 65
+
 prejuízo do posterior atendimento de outras exigências de instrução de processos, efetuadas com
 base na regulamentação em vigor:
 I - caso o pedido seja deferido, a autorização concedida à agência de turismo
@@ -349,21 +438,26 @@ de fevereiro de 2011, as sociedades, os empresários individuais, as associaçõ
 individuais definidos na Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), os prestadores
 de serviços notariais e de registro de que trata a Lei nº 8.935, de 18 de novembro de 1994, e as
 empresas públicas.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 8 de 59
-
 § 1º A instituição contratante de que trata o caput deve seguir as disposições da
-Resolução nº 3.954, de 2011, no que couber, bem como ter acesso irrestrito à documentação de
-identificação dos clientes e das operações conduzidas pela empresa contratada.
+Resolução nº 3.954, de 2011, no que couber, bem como manter em seu poder a cópia da
+documentação de identificação dos clientes das operações conduzidas pela empresa contratada,
+nas condições previstas no Título IV, Capítulo VI. (Redação dada, a partir de 1º/7/2020, pela
+Circular nº 4.019, de 13/5/2020.)
 § 2º Os dados cadastrais das empresas contratadas devem ser registrados no
 Unicad previamente à realização dos negócios previstos no caput.
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 10 de 65
+
 § 3º As agências de turismo ainda autorizadas a operar no mercado de câmbio
 pelo Banco Central do Brasil que optarem por realizar suas operações de câmbio mediante o
 convênio de que trata o caput devem, previamente, vender o saldo em moeda estrangeira
 registrado no Sisbacen a instituição financeira autorizada a operar no mercado de câmbio e
 solicitar ao Banco Central do Brasil a revogação de sua autorização.
+§ 4º A instituição contratante de que trata o caput deve divulgar, em formato de
+dados abertos, na forma e nas condições estabelecidas pelo Banco Central do Brasil, as
+informações relativas a suas empresas contratadas. (Incluído, a partir de 1º/7/2020, pela Circular
+nº 4.019, de 13/5/2020.)
 TÍTULO III
 OPERAÇÕES DE CÂMBIO
 CAPÍTULO I
@@ -375,33 +469,57 @@ Art. 41. As operações de câmbio são formalizadas por meio de contrato de
 câmbio, conforme o modelo do Anexo I a esta Circular, e seus dados devem ser registrados no
 Sistema Câmbio, consoante o disposto no capítulo II deste título, devendo a data de registro do
 contrato de câmbio no Sistema Câmbio corresponder ao dia da celebração de referido contrato.
-Parágrafo único. As características de impressão do contrato de câmbio podem
-ser adaptadas pela instituição autorizada, sem necessidade de prévia anuência do Banco Central
-do Brasil, observada a integridade das informações requeridas.
+Parágrafo único. As características do contrato de câmbio podem ser adaptadas
+pela instituição autorizada, sem necessidade de prévia anuência do Banco Central do Brasil,
+observada a integridade das informações requeridas. (Redação dada, a partir de 1º/10/2020, pela
+Resolução BCB nº 16, de 17/9/2020.)
 Art. 42. Relativamente à assinatura dos contratos de câmbio:
-I - o Banco Central do Brasil somente reconhece como válida a assinatura digital
-dos contratos de câmbio por meio de utilização de certificados digitais emitidos no âmbito da
-Infraestrutura de Chaves Públicas (ICP-Brasil), sendo responsabilidade da instituição
-interveniente a verificação da utilização adequada da certificação digital por parte do cliente na
-operação, incluindo-se a alçada dos demais signatários e a validade dos certificados digitais
-envolvidos;
+I - é permitido o uso de assinatura eletrônica; (Redação dada pela Circular nº
+3.829, de 9/3/2017.)
 II - no caso de assinatura manual, esta é aposta após a impressão do contrato de
 câmbio, em pelo menos duas vias originais, destinadas ao comprador e ao vendedor da moeda
 estrangeira.
-Art. 43. No caso de certificação digital no âmbito da ICP-Brasil, a instituição
-autorizada a operar no mercado de câmbio, negociadora da moeda estrangeira, deve:
-I - utilizar aplicativo para a assinatura digital de acordo com padrão divulgado
-pelo Departamento de Tecnologia da Informação (Deinf) do Banco Central do Brasil;
+§ 1º
+
+(Revogado, a partir de 1º/10/2020, pela Resolução BCB nº 16, de
+
+17/9/2020.)
+§ 2º No caso de assinatura eletrônica, podem ser livremente estabelecidos pela
+instituição autorizada a operar no mercado de câmbio, com a devida concordância de seu cliente,
+os meios de: (Redação dada, a partir de 1º/10/2020, pela Resolução BCB nº 16, de 17/9/2020.)
+I - coleta da manifestação de consentimento das partes; e (Incluído, a partir de
+1º/10/2020, pela Resolução BCB nº 16, de 17/9/2020.)
+
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 9 de 59
+Página 11 de 65
 
-II - estar apto a tornar disponível, de forma imediata, ao Banco Central do Brasil,
+II - comprovação de autoria e integridade do documento eletrônico adotado para a
+celebração do contrato de câmbio, sendo de exclusiva responsabilidade da instituição autorizada
+a operar no mercado de câmbio assegurar que referido meio de comprovação:
+a) estabeleça vínculo inequívoco entre as partes e as informações constantes do
+documento eletrônico; e
+b) confira segurança jurídica ao contrato de câmbio, inclusive em consonância
+com a regulamentação a ser observada pela instituição autorizada a operar no mercado de
+câmbio em relação à prevenção de riscos na contratação de operações e na prestação de serviços,
+bem como em relação à sua estrutura de gerenciamento de riscos.
+(Inciso II incluído, a partir de 1º/10/2020, pela Resolução BCB nº 16, de
+17/9/2020.)
+Art. 43. No caso de uso de assinatura eletrônica no contrato de câmbio, a
+instituição autorizada a operar no mercado de câmbio, negociadora da moeda estrangeira, deve:
+(Redação dada pela Circular nº 3.829, de 9/3/2017.)
+I - (Revogado pela Circular nº 3.829, de 9/3/2017.)
+II - estar apta a tornar disponível, de forma imediata, ao Banco Central do Brasil,
 pelo prazo de cinco anos, contados do término do exercício em que ocorra a contratação ou, se
 houver, a liquidação, o cancelamento ou a baixa, a impressão do contrato de câmbio e dele fazer
-constar a expressão “contrato de câmbio assinado digitalmente”;
-III - manter pelo mesmo prazo, em meio eletrônico, o arquivo original do contrato
-de câmbio, das assinaturas digitais e dos respectivos certificados digitais.
+constar a expressão “contrato de câmbio assinado eletronicamente”; (Redação dada pela Circular
+nº 3.829, de 9/3/2017.)
+III - manter pelo prazo de cinco anos o documento eletrônico com as informações
+do contrato de câmbio e as respectivas assinaturas eletrônicas, bem como o meio de
+comprovação de autoria e integridade do referido documento, previsto no § 2º do art. 42.
+(Redação dada, a partir de 1º/10/2020, pela Resolução BCB nº 16, de 17/9/2020.)
+Parágrafo único. (Revogado, a partir de 1º/10/2020, pela Resolução BCB nº 16,
+de 17/9/2020.)
 Art. 44. No caso de assinatura manual de contrato de câmbio, a instituição
 autorizada a operar no mercado de câmbio deve manter via original de referido contrato, pelo
 prazo de cinco anos, contados do término do exercício em que ocorra a contratação ou, se
@@ -413,6 +531,11 @@ Banco Central do Brasil.
 Art. 46. São os seguintes os tipos de contratos de câmbio e suas aplicações:
 I - compra: destinado às operações de compra de moeda estrangeira realizadas
 pelas instituições autorizadas a operar no mercado de câmbio;
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 12 de 65
+
 II - venda: destinado às operações de venda de moeda estrangeira realizadas pelas
 instituições autorizadas a operar no mercado de câmbio.
 Art. 47. Cláusulas ajustadas entre as partes devem ser inseridas nos contratos de
@@ -423,20 +546,18 @@ Art. 48. As instituições financeiras e demais instituições autorizadas a fun
 pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, devem observar a
 seguinte grade horária de utilização do Sistema Câmbio, horário de Brasília:
 I - grade padrão:
-a) registro dos eventos de câmbio no mercado primário com abertura às 9h e
-fechamento às 19h;
-b) consultas com abertura às 8h e fechamento às 21h;
-c) serviços disponíveis no Sistema Câmbio com abertura às 8h e fechamento às
-21h;
+a) registro dos eventos de câmbio no mercado primário com abertura às 7h e
+fechamento às 19h; (Redação dada pela Circular nº 3.766, de 1º/10/2015.)
+b) consultas com abertura às 7h e fechamento às 21h; (Redação dada pela Circular
+nº 3.766, de 1º/10/2015.)
+c) serviços disponíveis no Sistema Câmbio com abertura às 7h e fechamento às
+21h; (Redação dada pela Circular nº 3.766, de 1º/10/2015.)
 d) registro dos eventos de câmbio no mercado interbancário, exceto os de
-arbitragens, com abertura às 9h e fechamento às 17h;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 10 de 59
-
+arbitragens, com abertura às 7h e fechamento às 17h; (Redação dada pela Circular nº 3.766, de
+1º/10/2015.)
 e) registro dos demais eventos de câmbio no mercado interbancário, inclusive os
-de contratação de arbitragens, com abertura às 9h e fechamento às 19h;
+de contratação de arbitragens, com abertura às 7h e fechamento às 19h; (Redação dada pela
+Circular nº 3.766, de 1º/10/2015.)
 II - grade de exceção: em situação de excepcionalidade e mediante comunicação
 ao mercado, o Departamento de Monitoramento do Sistema Financeiro (Desig) do Banco Central
 do Brasil pode estabelecer grade de exceção para utilização do Sistema Câmbio;
@@ -452,6 +573,10 @@ Câmbio as operações de compra e de venda de moeda estrangeira com clientes co
 liquidação pronta, de qualquer natureza, não sujeitas ou vinculadas a registro no Banco Central
 do Brasil e com apenas um pagador/recebedor no exterior, vedada a alteração, cancelamento ou
 baixa.
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 13 de 65
+
 Art. 51. É facultado às corretoras de câmbio, na condição de intermediadoras nas
 operações de câmbio, editar a contratação, a alteração e o cancelamento do contrato de câmbio
 para posterior confirmação da instituição autorizada.
@@ -471,11 +596,6 @@ Art. 54. As citações ou informações complementares que derivem de normas
 específicas devem ser incluídas no campo “Outras Especificações” do contrato de câmbio.
 Art. 55. São registradas no Sistema Câmbio e dispensadas da formalização do
 contrato de câmbio:
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 11 de 59
-
 I - as operações de câmbio relativas a arbitragens celebradas com instituições
 bancárias no exterior ou com o Banco Central do Brasil;
 II - as operações de câmbio em que o próprio banco seja o comprador e o
@@ -485,8 +605,19 @@ inferior a US$5.000,00 (cinco mil dólares dos Estados Unidos) ou seu equivalent
 moedas;
 IV - as operações cursadas no mercado interbancário e com instituições
 financeiras do exterior;
-V - operações de compra e de venda de moeda estrangeira de até US$3.000,00
-(três mil dólares dos Estados Unidos) ou do seu equivalente em outras moedas.
+V - operações de compra e de venda de moeda estrangeira de até US$10.000,00
+(dez mil dólares dos Estados Unidos) ou do seu equivalente em outras moedas. (Redação dada
+pela Circular nº 3.825, de 26/1/2017.)
+Parágrafo único. Nas operações de compra e de venda de moeda estrangeira com
+clientes nas quais não houver formalização do contrato de câmbio, é obrigatória a entrega ou a
+disponibilização ao cliente, de forma imediata e sem ônus, de comprovante para cada operação
+realizada, contendo pelo menos a identificação das partes e a indicação da moeda estrangeira, do
+fato-natureza da operação, da taxa de câmbio, dos valores em moeda estrangeira e em moeda
+nacional, bem como do VET. (Incluído pela Circular nº 3.825, de 26/1/2017.)
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 14 de 65
+
 Art. 56. Os dados das operações de câmbio registradas no Sistema Câmbio
 devem ser compatíveis com os saldos das contas que compõem a posição de câmbio das
 instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do
@@ -499,37 +630,26 @@ Art. 58. As instituições autorizadas a operar em câmbio devem manter a base d
 dados de suas operações de câmbio atualizada e disponível ao Banco Central do Brasil,
 observado que a referida base de dados substitui, para todos os fins e efeitos, o documento
 Registro Geral de Operações de Câmbio (RGO).
-Art. 59. As agências de turismo que ainda detenham autorização para operar no
-mercado de câmbio pelo Banco Central do Brasil devem registrar, a cada dia útil, no Sisbacen transação PMTF, até às 12h, horário de Brasília, as informações referentes às suas operações
-realizadas no dia útil anterior ou, caso não as tenham realizado, a indicação expressa de tal
-inocorrência, pela mesma via, entendido que os movimentos de sábados, domingos, feriados e
-dias não úteis serão incorporados ao do primeiro dia útil subsequente, observado que:
-I - quando interligadas ao Sisbacen: promovem os registros diretamente naquele
-Sistema, inclusive a indicação de não ter realizado operações no dia;
-II - quando não interligadas ao Sisbacen: promovem os registros através de sua
-instituição centralizadora, à qual devem transmitir diariamente as informações necessárias,
-inclusive, se for o caso, a indicação de não ter realizado operações no dia, observado que só é
-permitida a eleição de uma instituição centralizadora para cada cidade em que opere a instituição
-autorizada, ainda que nela existam várias dependências/postos de câmbio autorizados para a
-instituição.
+Art. 59. As agências de turismo que ainda detenham autorização do Banco
+Central do Brasil para operar no mercado de câmbio devem enviar as informações referentes às
+suas operações na forma e no prazo por ele definidos. (Redação dada, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+I - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+II - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+§ 1º
 
-Circular nº 3.691, de 16 de dezembro de 2013
+(Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
 
-Página 12 de 59
+§ 2º
 
-§ 1º A instituição centralizadora a que se refere o inciso II é livremente escolhida
-pela instituição autorizada, exigindo-se que, além de estar interligada ao Sisbacen, esteja
-autorizada a operar no mercado de câmbio.
-§ 2º A eventual alteração de instituição centralizadora deve ser objeto de prévia
-comunicação ao Desig.
-Art. 60. As mensagens do Banco Central do Brasil destinadas aos agentes
-autorizados a operar no mercado de câmbio são transmitidas por meio do Sisbacen diretamente
-ou à instituição por eles indicada como autorizada para registrar no Sistema suas operações, caso
-o agente não esteja interligado ao Sisbacen.
-Art. 61. O agente autorizado a operar no mercado de câmbio não interligado ao
-Sisbacen e sua instituição centralizadora são responsáveis pelas informações que fizerem constar
-do Sistema, cabendo à instituição centralizadora a responsabilidade pelo fiel registro da
-informação que lhe for transmitida.
+(Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+
+9/9/2021.)
+9/9/2021.)
+Art. 60. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 61. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
 Art. 62. Além das informações específicas requeridas nesta Circular, devem ser
 identificados no Sistema Câmbio o nome do remetente ou do beneficiário dos recursos no
 exterior, seu país e sua relação de vínculo com o cliente da operação de câmbio.
@@ -541,29 +661,27 @@ disponíveis no site do Banco Central, www.bcb.gov.br / menu Câmbio e Capitais 
 § 1º É facultado à instituição autorizada a operar no mercado de câmbio adotar
 essa mesma sistemática de envio mensal de informações com relação às operações conduzidas
 diretamente com seus clientes, relativas a transferências unilaterais e viagens internacionais.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 15 de 65
+
 § 2º Para as operações efetuadas sob a referida sistemática, independentemente de
 serem realizadas diretamente pela instituição contratante ou pela instituição contratada:
 I - as operações estão limitadas a US$3.000,00 (três mil dólares dos Estados
 Unidos), ou seu equivalente em outras moedas;
-II - é obrigatória a entrega ao cliente de comprovante para cada operação de
-câmbio realizada, contendo a identificação das partes e a indicação da moeda estrangeira, da taxa
-de câmbio, dos valores em moeda estrangeira e em moeda nacional, bem como do VET;
+II - (Revogado pela Circular nº 3.825, de 26/1/2017.)
 III - a sensibilização da posição de câmbio da instituição contratante se dá pelo
 registro no Sistema Câmbio, diariamente, de operação de compra e de venda pelo montante
 consolidado (operações realizadas diretamente pela contratante e pelo conjunto de suas
 contratadas) de cada moeda estrangeira, figurando a instituição contratante ao mesmo tempo
 como compradora e vendedora, com uso de código de natureza específico, observado que a
 liquidação de referidas operações de câmbio ocorre de forma pronta e automática.
+§ 3º
 
-Circular nº 3.691, de 16 de dezembro de 2013
+(Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
 
-Página 13 de 59
-
-§ 3º No caso de uso da sistemática de envio mensal de informações referentes a
-operações com utilização de máquina dispensadora de cédulas, a transmissão dos dados das
-operações ao Banco Central do Brasil é realizada até o dia dez de cada mês, via internet,
-conforme instruções contidas no endereço eletrônico www.bcb.gov.br / menu Câmbio e Capitais
-Internacionais / Sistemas.
+9/9/2021.)
 Art. 64. A ECT deve transmitir via internet ao Banco Central do Brasil até o dia
 dez de cada mês, de forma consolidada, a relação de vales postais emitidos e recebidos no mês
 imediatamente anterior, conforme instruções contidas no endereço eletrônico www.bcb.gov.br /
@@ -573,8 +691,8 @@ ADIANTAMENTO SOBRE O CONTRATO DE CÂMBIO
 Art. 65. O adiantamento sobre contrato de câmbio constitui antecipação parcial
 ou total por conta do preço em moeda nacional da moeda estrangeira comprada para entrega
 futura, podendo ser concedido a qualquer tempo, a critério das partes.
-Art. 66. No cancelamento ou baixa de contrato de câmbio com adiantamento deve
-ser observado o disposto no capítulo V deste título.
+Art. 66. No cancelamento ou baixa de contrato de câmbio com adiantamento
+deve ser observado o disposto no capítulo V deste título.
 Art. 67. No caso de exportação, o valor do adiantamento deve ser consignado no
 próprio contrato de câmbio, mediante averbação do seguinte teor: “Para os fins e efeitos do art.
 75 (e seus parágrafos) da Lei nº 4.728, de 14.7.1965, averba-se por conta deste contrato de
@@ -589,6 +707,10 @@ decorrentes da utilização de créditos obtidos no exterior para financiamento 
 I - os pagamentos devem ser realizados com base nos recursos recebidos e
 oriundos dos contratos de câmbio de exportação, objeto dos adiantamentos concedidos,
 observada a proporcionalidade em relação ao total dos créditos tomados;
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 16 de 65
+
 II - na hipótese de o contrato de câmbio conter averbação na forma do art. 67, os
 recursos recebidos do exportador devem ser utilizados no pagamento do respectivo crédito
 tomado no exterior, observado que se houver caracterização de inadimplência do exportador, o
@@ -598,16 +720,14 @@ LIQUIDAÇÃO, ALTERAÇÃO, CANCELAMENTO OU BAIXA DE CONTRATO DE
 CÂMBIO
 Art. 69. A liquidação de contrato de câmbio ocorre quando da entrega de ambas
 as moedas, nacional e estrangeira, objeto da contratação ou de títulos que as representem.
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 14 de 59
-
 Art. 70. As operações de câmbio contratadas para liquidação pronta devem ser
 liquidadas em até dois dias úteis da data da contratação, excluídos os dias não úteis nas praças
 das moedas envolvidas (dias não úteis na praça de uma moeda e/ou na praça da outra moeda).
 Parágrafo único. A liquidação no mesmo dia da contratação de câmbio é
-obrigatória para a compra ou venda de moeda estrangeira em espécie, em cheques de viagem ou
-para carregamento ou descarregamento de cartões pré-pagos.
+obrigatória para a compra ou venda de moeda estrangeira em espécie, em cheques de viagem e
+para o aporte e a retirada de recursos em moeda estrangeira em cartão ou outro meio de
+pagamento eletrônico de uso internacional. (Redação dada, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
 Art. 71. As operações de câmbio abaixo indicadas podem ser contratadas para
 liquidação futura, devendo a liquidação ocorrer em até:
 I - mil e quinhentos dias, no caso de operações interbancárias e de arbitragem,
@@ -629,6 +749,10 @@ liquidação a termo em até 1.500 (mil e quinhentos) dias.
 Art. 75. No contrato de câmbio não são suscetíveis de alteração o comprador, o
 vendedor, o valor em moeda estrangeira, o valor em moeda nacional, o código da moeda
 estrangeira e a taxa de câmbio.
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 17 de 65
+
 Art. 76. Devem ser registradas no Sistema Câmbio e formalizadas nos termos do
 capítulo II deste título as alterações relativas a prazo para liquidação do contrato de câmbio,
 forma de entrega da moeda estrangeira, natureza da operação, percentual de adiantamento e
@@ -637,11 +761,6 @@ Parágrafo único. Para as demais cláusulas pactuadas nos contratos de câmbio,
 passíveis de alteração, admite-se o acolhimento, pelos bancos, de comunicação formal dos
 clientes confirmando as modificações ajustadas, a qual deve constituir parte integrante do
 contrato de câmbio respectivo.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 15 de 59
-
 Art. 77. O cancelamento de contrato de câmbio ocorre mediante consenso das
 partes e é formalizado por meio de novo contrato, no qual as partes declaram o desfazimento da
 relação jurídica anterior, com a observância aos princípios de ordem legal e regulamentar
@@ -658,7 +777,7 @@ calculado com base na mesma taxa de câmbio aplicada ao contrato que se baixa.
 § 2º Não é admitido o registro do evento de baixa de contratos de operações
 simultâneas de câmbio com os códigos de grupo da natureza da operação 46 ou 47.
 CAPÍTULO V
-ENRCAGO FINANCEIRO
+ENCARGO FINANCEIRO
 Art. 79. Tendo em vista o disposto no art. 12 da Lei nº 7.738, de 9 de março de
 1989, o cancelamento ou a baixa de contrato de câmbio relativo a transferências financeiras do
 exterior ou de contrato de câmbio de exportação previamente ao embarque das mercadorias para
@@ -672,6 +791,11 @@ durante o período compreendido entre a data da contratação e a do cancelament
 deduzidos a variação cambial ocorrida no mesmo período e o montante em moeda nacional
 equivalente a juros calculados pela taxa de captação interbancária de Londres (Libor) sobre o
 valor em moeda estrangeira objeto do cancelamento ou da baixa.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 18 de 65
+
 § 2º O banco é notificado do valor do encargo financeiro por intermédio do
 Sistema de Lançamentos do Banco Central (SLB), ou por outro meio que assegure o
 recebimento.
@@ -679,11 +803,6 @@ Art. 80. O valor em moeda nacional do encargo financeiro deve ser recolhido
 pelo banco comprador da moeda estrangeira, observados os seguintes procedimentos:
 I - é assegurado o prazo de cinco dias úteis, que se inicia na data do recebimento
 da notificação, para o recolhimento do encargo financeiro;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 16 de 59
-
 II - o valor recolhido após o prazo fixado no inciso I é acrescido de juros de mora
 e multa de mora, nos termos do art. 37 da Lei nº 10.522, de 19 de julho de 2002;
 III - o não pagamento do encargo acarreta a inscrição do débito na Dívida Ativa
@@ -715,6 +834,10 @@ pelo destinatário;
 c) quando do recebimento do valor do encargo, informar ao Banco Central do
 Brasil, até o dia útil seguinte, para fins do recolhimento do encargo financeiro na forma
 constante deste capítulo, ou para repasse direto ao Banco Central do Brasil do valor recebido.
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 19 de 65
+
 Parágrafo único. Nos casos de que trata o caput, o Banco Central do Brasil, após
 receber comunicação do banco comprador da moeda estrangeira sobre o recebimento do valor do
 encargo financeiro, poderá:
@@ -722,10 +845,6 @@ I - reapresentar a notificação por intermédio do SLB, ou por outro meio que
 assegure o recebimento, sendo, nesse caso, assegurado o prazo de um dia útil, que se inicia na
 data do recebimento da notificação, para o recolhimento do encargo financeiro; ou
 II - dispensar a reapresentação da notificação, nos casos de repasse direto.
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 17 de 59
-
 Art. 82. Na situação de intervenção ou liquidação extrajudicial do banco
 comprador da moeda estrangeira, em que não tenha ocorrido a decretação de falência do
 vendedor da moeda estrangeira, há o acréscimo de juros de mora e multa de mora, nos termos do
@@ -747,11 +866,16 @@ III - VTC = variação da taxa de câmbio de compra para a moeda da operação,
 entre a data da contratação da operação de câmbio e a data do seu cancelamento ou baixa;
 IV - VME = valor em moeda estrangeira do cancelamento ou da baixa;
 V - TX1 = taxa de câmbio da operação que se cancela ou se baixa;
-VI - J = taxa Libor para um mês, divulgada pelo Banco Central do Brasil para a
-moeda da operação, com data de cotação do dia da contratação de câmbio, deduzida de 1/4 (um
-quarto) de 1% (um por cento);
+VI - J = taxa Libor para um mês e para a moeda da operação, com data de cotação
+do dia da contratação de câmbio, deduzida de 1/4 (um quarto) de 1% (um por cento); (Redação
+dada, a partir de 1º/7/2020, pela Circular nº 4.025, de 10/6/2020.)
 VII - t = número de dias transcorridos entre a data da contratação e a data do
 cancelamento ou da baixa;
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 20 de 65
+
 VIII - TX2 = taxa de compra, para a moeda, disponível no Sisbacen, transação
 PTAX800, opção 5 - cotações para contabilidade, referente ao dia do cancelamento ou da baixa.
 § 1º O fator de remuneração da LFT (RLFT) no período de referência será
@@ -759,11 +883,6 @@ apurado mediante utilização das informações constantes da transação PTAX88
 opção 1, da seguinte forma:
 I - data-início: data da contratação;
 II - data-fim: dia útil anterior ao do cancelamento ou da baixa;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 18 de 59
-
 III - RLFT: índice acumulado (última coluna da linha relativa à data-início),
 multiplicado por cem.
 § 2º A variação da taxa de câmbio (VTC) no período será obtida efetuando-se a
@@ -789,6 +908,11 @@ liquidação.
 § 2º A equivalência em dólares dos Estados Unidos é apurada com aplicação das
 paridades disponíveis no Sisbacen, transação PTAX800, opção 5 - cotações para contabilidade,
 do dia útil anterior, observando-se:
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 21 de 65
+
 I - para moedas do tipo “A”, deve ser utilizada a paridade de venda na forma:
 valor na moeda estrangeira/paridade;
 II - para moedas do tipo “B” (marcadas com asterisco na tela do sistema), deve ser
@@ -796,11 +920,6 @@ utilizada a paridade de compra na forma: valor na moeda estrangeira x paridade.
 Art. 87. Relativamente a limites para posição de câmbio:
 I - não há limite para as posições de câmbio comprada ou vendida dos bancos e
 caixas econômicas autorizados a operar no mercado de câmbio;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 19 de 59
-
 II - não há limite para a posição de câmbio comprada das demais instituições
 autorizadas a funcionar pelo Banco Central do Brasil, sendo a posição de câmbio vendida
 limitada a zero.
@@ -810,13 +929,13 @@ não têm posição de câmbio, mas devem observar o limite operacional diário 
 mantido pela agência de turismo em caixa e na conta mantida em banco autorizado a operar no
 mercado de câmbio, de livre movimentação, de que trata o Título VII.
 Parágrafo único. É permitida às agências de turismo ainda autorizadas a operar no
-mercado de câmbio a aquisição de moeda estrangeira em instituições integrantes do Sistema
-Financeiro Nacional autorizadas a operar no mercado de câmbio para suprimentos de recursos,
-observado que:
-I - a agência de turismo registra sua compra no Sisbacen por intermédio de
-transação de prefixo PMTF, sendo dispensável o preenchimento do contrato de câmbio;
-II - a instituição integrante do Sistema Financeiro Nacional autorizada a operar no
-mercado de câmbio emite o contrato de câmbio e registra a operação no Sistema Câmbio.
+mercado de câmbio a aquisição, para suprimento de recursos, de moeda estrangeira em
+instituições integrantes do Sistema Financeiro Nacional autorizadas a operar no mercado de
+câmbio, caso em que a instituição vendedora deverá emitir o contrato de câmbio e registrar a
+operação no Sistema Câmbio. (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº
+137, de 9/9/2021.)
+I - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+II - (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 Art. 89. O valor de eventual excesso sobre os limites atribuídos às agências de
 turismo ainda autorizadas a operar no mercado de câmbio deve ser obrigatoriamente vendido a
 instituição integrante do Sistema Financeiro Nacional autorizada a operar no mercado de câmbio,
@@ -829,6 +948,11 @@ câmbio, desde que verificada dentro do prazo de noventa dias contados da primei
 Parágrafo único. Nova ocorrência havida após o prazo de noventa dias da
 ocorrência anterior será objeto de nova advertência, podendo ser revogada a autorização se
 configurada contumácia.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 22 de 65
+
 TÍTULO IV
 OPERAÇÕES COM CLIENTES
 CAPÍTULO I
@@ -836,34 +960,44 @@ OPERAÇÕES NO MERCADO DE CÂMBIO RELATIVAS ÀS EXPORTAÇÕES DE
 MERCADORIAS E DE SERVIÇOS
 Art. 90. O exportador de mercadorias ou de serviços pode manter, no exterior, a
 integralidade dos recursos relativos ao recebimento de suas exportações.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 20 de 59
-
 Art. 91. O ingresso, no País, dos valores de exportação pode se dar em moeda
 nacional ou estrangeira, independentemente da moeda constante da documentação que ampara a
 exportação, prévia ou posteriormente ao embarque da mercadoria ou à prestação dos serviços, e
 os contratos de câmbio podem ser celebrados para liquidação pronta ou futura, observada a
 regulamentação em vigor.
 Art. 92. Os contratos de câmbio de exportação são liquidados mediante a entrega
-da moeda estrangeira ou do documento que a represente ao banco com o qual tenham sido
-celebrados.
+da moeda estrangeira ou do documento que a represente à instituição autorizada a operar no
+mercado de câmbio com a qual tenham sido celebrados. (Redação dada, a partir de 1º/10/2021,
+pela Resolução BCB nº 137, de 9/9/2021.)
 Art. 93. O recebimento do valor decorrente de exportação deve ocorrer:
-I - mediante crédito do correspondente valor em conta no exterior mantida em
-banco pelo próprio exportador;
-II - a critério das partes, mediante crédito em conta mantida no exterior por banco
-autorizado a operar no mercado de câmbio no País, na forma da regulamentação em vigor; ou
+I - mediante crédito em conta de depósito ou de pagamento no exterior mantida
+em instituição financeira pelo próprio exportador; (Redação dada, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+II - mediante crédito em conta mantida no exterior por instituição autorizada a
+operar no mercado de câmbio no País, na forma da regulamentação em vigor; (Redação dada, a
+partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 III - por meio de transferência internacional em reais, aí incluídas as ordens de
-pagamento oriundas do exterior em moeda nacional, na forma da regulamentação em vigor.
-§ 1º É admitido o recebimento em forma distinta das indicadas no caput nos
-casos de cartão de uso internacional emitido no exterior, de vale postal internacional ou de outro
-instrumento, nas situações previstas nesta Circular.
+pagamento oriundas do exterior em moeda nacional, na forma da regulamentação em vigor;
+(Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+IV - mediante serviço de pagamento ou transferência internacional prestado nos
+termos do Capítulo VII do Título IV desta Circular; ou (Incluído, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+V - mediante transferência postal internacional. (Incluído, a partir de 1º/10/2021,
+pela Resolução BCB nº 137, de 9/9/2021.)
+§ 1º
+
+(Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+
+9/9/2021.)
 § 2º No caso de entrega da moeda estrangeira em espécie ou cheques de viagem à
 instituição autorizada a operar no mercado de câmbio, quando o valor em moeda estrangeira for
 igual ou superior a R$10.000,00 (dez mil reais), deve ser apresentada à instituição declaração
 prestada à Secretaria da Receita Federal do Brasil (RFB), dispensada a referida apresentação
 somente no caso de câmbio de exportação de fornecimentos para uso e consumo de bordo, bem
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 23 de 65
+
 como de pedras preciosas e semipreciosas, metais preciosos, suas obras e artefatos de joalheria
 realizada no mercado interno a residentes, domiciliados ou com sede no exterior, desde que
 conduzida ao amparo de regulamentação específica do Ministério do Desenvolvimento, Indústria
@@ -879,11 +1013,6 @@ moedas.
 Art. 95. O recebimento da receita de exportação pode ocorrer em qualquer
 moeda, inclusive em reais, independentemente da moeda constante da documentação que
 amparou o embarque ou a prestação do serviço.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 21 de 59
-
 Art. 96. Para os fins e efeitos do disposto neste capítulo, considera-se:
 I - exportação de serviço: as operações assim definidas pelo MDIC;
 II - data de embarque: a data de emissão do conhecimento de transporte
@@ -904,8 +1033,29 @@ beneficiário dos recursos possui a prerrogativa, considerando os aspectos de le
 fundamentação econômica, de ser o recebedor das receitas de exportação.
 Art. 99. O contrato de câmbio de exportação pode ser celebrado para liquidação
 pronta ou futura, prévia ou posteriormente ao embarque da mercadoria ou da prestação do
-serviço, observado o prazo máximo de 750 (setecentos e cinquenta) dias entre a contratação e a
-liquidação, bem como o seguinte:
+serviço. (Redação dada pela Circular nº 4.002, de 16/4/2020.)
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 24 de 65
+
+I - (Revogado pela Circular nº 4.002, de 16/4/2020.)
+II - (Revogado pela Circular nº 4.002, de 16/4/2020.)
+Parágrafo único. (Revogado pela Circular nº 4.002, de 16/4/2020.)
+Art. 99-A. O prazo máximo para liquidação do contrato de câmbio de exportação
+é de 1.500 (mil e quinhentos) dias, contados da data de sua contratação.
+§ 1º No caso de liquidação do contrato de câmbio em data posterior à data do
+embarque da mercadoria ou da prestação do serviço, deve ser adicionalmente observado o prazo
+máximo de 1.500 (mil e quinhentos) dias entre a data do embarque da mercadoria ou da
+prestação do serviço e a data da liquidação do contrato de câmbio.
+§ 2º O disposto neste artigo pode ser aplicado aos contratos de câmbio de
+exportação celebrados a partir de 20 de março de 2020 e aos contratos de câmbio de exportação
+celebrados em data anterior que, em 20 de março de 2020, estavam em situação regular em
+relação ao embarque da mercadoria ou à prestação do serviço.
+(Artigo 99-A incluído pela Circular nº 4.002, de 16/4/2020.)
+Art. 99-B. Para os contratos de câmbio de exportação não enquadrados nas
+hipóteses do § 2º do art. 99-A deve ser observado o prazo máximo de 750 (setecentos e
+cinquenta) dias entre a contratação e a liquidação, bem como o seguinte:
 I - no caso de contratação prévia, o prazo máximo entre a contratação de câmbio e
 o embarque da mercadoria ou da prestação do serviço é de 360 (trezentos e sessenta) dias;
 II - o prazo máximo para liquidação do contrato de câmbio é o último dia útil do
@@ -917,28 +1067,19 @@ embarcar a mercadoria ou para prestar o serviço por fatores alheios à sua vont
 mercadoria ou a prestação do serviço pode ocorrer até 1.500 (mil e quinhentos) dias a partir da
 data de contratação da operação de câmbio, desde que o prazo entre a contratação e a liquidação
 do contrato de câmbio não ultrapasse 1.500 (mil e quinhentos) dias.
-Art. 100. As instituições financeiras e demais instituições autorizadas a funcionar
-pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, com as quais forem
-firmados contratos de câmbio de exportação devem, até o dia quinze do mês subsequente às
-correspondentes liquidações, fornecer por meio de mecanismo eletrônico regulado pelo Banco
-Central do Brasil, para acesso exclusivo da RFB, os seguintes dados:
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 22 de 59
-
-I - nome empresarial e número de inscrição no CNPJ do vendedor da moeda
-estrangeira, se pessoa jurídica, ou nome e número de inscrição no CPF, se pessoa física;
-II - montante das liquidações, consolidado mensalmente por tipo de moeda
-estrangeira e por natureza da operação;
-III - montante do contravalor em reais das liquidações referidas no inciso II,
-consolidado mensalmente; e
-IV - nome e número de inscrição no CNPJ da instituição autorizada a operar no
-mercado de câmbio, compradora da moeda estrangeira.
+(Artigo 99-B incluído pela Circular nº 4.002, de 16/4/2020.)
+Art. 100. (Revogado, a partir de 1º/12/2021, pela Resolução BCB nº 159, de
+3/11/2021.)
 Art. 101. Para obtenção do Registro de Operação Financeira (ROF) referente ao
 recebimento antecipado de exportação de longo prazo, assim entendido o recebimento de receitas
 de exportação com anterioridade superior a 360 (trezentos e sessenta) dias em relação à data do
 embarque da mercadoria ou da prestação do serviço, é necessário o efetivo ingresso no País de
 tais recursos, observados os procedimentos constantes da Circular nº 3.689, de 2013.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 25 de 65
+
 Art. 102. As antecipações de recursos a exportadores brasileiros a título de
 recebimento antecipado de exportação podem ser efetuadas pelo importador ou por qualquer
 pessoa jurídica no exterior, inclusive instituições financeiras.
@@ -963,10 +1104,6 @@ eventualmente remetidos ao exterior e relativos à parcela ingressada cujas merc
 tenham sido embarcadas ou cujo serviço não tenha sido prestado.
 Art. 105. O pagamento de comissão de agente devida sobre exportação pode ser
 efetuado nas seguintes modalidades:
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 23 de 59
-
 I - em conta gráfica, observado que o valor do contrato de câmbio da exportação
 não inclui a parcela relativa à comissão de agente e que a fatura comercial e o saque abrangem o
 valor da comissão de agente;
@@ -980,36 +1117,35 @@ transferência financeira para o exterior em favor do beneficiário da comissão
 Art. 106. Observada a incidência do encargo financeiro de que trata a Lei nº
 7.738, de 1989, e regulamentado no capítulo V do título III, o contrato de câmbio de exportação
 sem mercadoria embarcada ou sem a correspondente prestação do serviço pode ser livremente
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 26 de 65
+
 cancelado, por acordo entre as partes, ou baixado da posição cambial da instituição financeira
 autorizada a operar no mercado de câmbio.
-Parágrafo único. No caso de já ter ocorrido o embarque da mercadoria ou a
-prestação do serviço, o cancelamento ou a baixa do contrato de câmbio de exportação deve ser
-efetuado até o último dia útil do 12º mês subsequente ao do embarque da mercadoria ou da
-prestação do serviço.
+Parágrafo único. (Revogado pela Circular nº 4.002, de 16/4/2020.)
 Art. 107. Ocorrendo o recebimento da exportação, o contrato de câmbio baixado
 deve ser restabelecido e liquidado.
 CAPÍTULO II
 PAGAMENTO DE IMPORTAÇÕES A PRAZO DE ATÉ 360 (TREZENTOS E SESSENTA)
 DIAS
 Art. 108. O pagamento da importação brasileira, em reais ou em moeda
-estrangeira, deve ser amparada em documentação com previsão de pagamento.
+estrangeira, deve ser amparado em documentação com previsão de pagamento. (Redação dada, a
+partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 § 1º Considera-se como legítimo credor externo aquele que possui a prerrogativa,
 mediante comprovação documental, de ser o recebedor dos recursos, considerando os aspectos
 de legalidade e fundamentação econômica.
 § 2º O pagamento de importação brasileira em reais, no País, deve ser efetuado
-mediante transferência internacional em reais para crédito à conta corrente em moeda nacional,
-aberta e mantida no Brasil nos termos da legislação e regulamentação em vigor, de titularidade
-do legítimo credor.
+mediante transferência internacional em reais para crédito à conta de depósito ou de pagamento
+pré-paga em moeda nacional mantida em instituições financeiras e demais instituições
+autorizadas a funcionar pelo Banco Central do Brasil, de titularidade do legítimo credor.
+(Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 Art. 109. A celebração de contrato de câmbio e o registro de transferência
 internacional em reais referentes a importação podem ser realizados por pessoa diversa do
 importador nos casos de:
 I - fusão, cisão ou incorporação de empresas e em outros casos de sucessão
 previstos em lei;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 24 de 59
-
 II - decisão judicial;
 III - outras situações em que fique documentalmente comprovado que o pagador
 da importação possui a prerrogativa, considerando os aspectos de legalidade e fundamentação
@@ -1018,21 +1154,36 @@ Art. 110. É facultada a antecipação do pagamento de importação registrada p
 pagamento a prazo de até 360 (trezentos e sessenta) dias, observada a regulamentação de
 competência de outros órgãos.
 Art. 111. O pagamento antecipado de importação pode ser efetuado com
-antecipação de até 180 (cento e oitenta) dias à data prevista para:
+antecipação de até 360 (trezentos e sessenta) dias à data prevista para: (Redação dada pela
+Circular nº 4.002, de 16/4/2020.)
 I - o embarque, nos casos de mercadorias importadas diretamente do exterior em
 caráter definitivo, inclusive sob o regime de drawback, ou quando destinadas a admissão na
 Zona Franca de Manaus, em Área de Livre Comércio ou em Entreposto Industrial;
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 27 de 65
+
 II - a nacionalização de mercadorias que tenham sido admitidas sob outros
 regimes aduaneiros especiais ou atípicos.
-Parágrafo único. Exclusivamente para máquinas e equipamentos com longo ciclo
-de produção ou de fabricação sob encomenda, o prazo de antecipação deve ser compatível com o
-ciclo de produção ou de comercialização do bem, prevalecidas as condições pactuadas
-contratualmente, tais como sinal e parcelas intermediárias, observado que o prazo máximo de
-antecipação diretamente na rede bancária para importações da espécie é de 1.080 (mil e oitenta)
-dias com relação às datas indicadas nos incisos I e II.
+Parágrafo único. (Revogado pela Circular nº 4.002, de 16/4/2020.)
+§ 1º Exclusivamente para máquinas e equipamentos com longo ciclo de produção
+ou de fabricação sob encomenda, o prazo de antecipação deve ser compatível com o ciclo de
+produção ou de comercialização do bem, prevalecidas as condições pactuadas contratualmente,
+tais como sinal e parcelas intermediárias, observado que o prazo máximo de antecipação
+diretamente na rede bancária para importações da espécie é de 1.800 (mil e oitocentos) dias com
+relação às datas indicadas nos incisos I e II. (Incluído pela Circular nº 4.002, de 16/4/2020.)
+§ 2º O prazo de que trata o caput pode ser aplicado aos pagamentos antecipados
+realizados antes de 16 de abril de 2020, se ainda não ocorridos os eventos dos incisos I e II do
+caput. (Incluído pela Circular nº 4.002, de 16/4/2020.)
+§ 3º No caso de situação em que fique documentalmente comprovada a
+impossibilidade, por fatores alheios à vontade do importador, de o embarque ou a nacionalização
+da mercadoria ocorrerem na data de que trata o caput, admite-se a prática de tais atos até 720
+(setecentos e vinte) dias a partir da data de contratação da operação de câmbio. (Incluído, a partir
+de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
 Art. 112. Não ocorrendo o embarque ou a nacionalização da mercadoria até a
-data informada na ocasião da liquidação do contrato de câmbio, deve o importador providenciar,
-no prazo de até trinta dias, a repatriação dos valores correspondentes aos pagamentos efetuados.
+data-limite identificada na forma estabelecida pelo art. 111, deve o importador providenciar, no
+prazo de até trinta dias, a repatriação dos valores correspondentes aos pagamentos efetuados.
+(Redação dada, a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
 Art. 113. Considerando as condições estabelecidas no Acordo-Marco firmado
 pela República Federativa do Brasil e pela República de Cuba em 26 de setembro de 2003,
 publicado no Diário Oficial da União de 20 de novembro de 2003, referente ao Memorando de
@@ -1050,16 +1201,15 @@ demais normas a elas aplicáveis:
 I - o valor da mercadoria (não incorporado o valor referente ao frete e ao seguro)
 deve ser transferido ao exterior a favor do Banco do Brasil S.A., na forma especificada por
 aquela instituição;
-
+II - deve ser emitido aviso, com antecedência de dois dias úteis em relação à data
+de liquidação da operação de câmbio, ao Banco do Brasil S.A., na forma especificada por aquela
+instituição.
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 25 de 59
+Página 28 de 65
 
-II - deve ser emitido aviso, com antecedência de dois dias úteis em relação à data
-de liquidação da operação de câmbio, ao Banco do Brasil S.A. , na forma especificada por aquela
-instituição.
 Art. 114. As importações pagáveis em prazos superiores a 360 (trezentos e
-sessenta ) dias estão sujeitas a registro no Banco Central do Brasil, na forma de regulamentação
+sessenta) dias estão sujeitas a registro no Banco Central do Brasil, na forma de regulamentação
 específica.
 CAPÍTULO III
 DISPOSIÇÕES COMPLEMENTARES ÀS TRANSFERÊNCIAS FINANCEIRAS
@@ -1068,20 +1218,15 @@ Art. 115. O pagamento no exterior de despesa relativa a exportação brasileira
 pode ser efetuado por terceiro que não o exportador, desde que legalmente qualificado como
 devedor da obrigação no exterior.
 Art. 116. Nas operações ligadas a despesas comerciais, de mesma natureza e para
-o mesmo beneficiário/pagador, a entrega de documentos ao banco pode, mediante consenso entre
-as partes, ser substituída pela entrega de demonstrativo, indicando finalidade, documentos e
-valores, assinado pelo cliente negociador da moeda estrangeira, ao qual cabe manter em seu
-poder os documentos originais pelo prazo de cinco anos, contados a partir do ano subsequente à
-realização da operação de câmbio ou da transferência internacional em reais, para apresentação
-ao banco interveniente, quando solicitada.
-Art. 117. Nos casos de encomendas remetidas do exterior, na hipótese de as
-operações de câmbio serem conduzidas por intermediário ou representante, deve ser observado,
-adicionalmente, que:
-I - o intermediário ou o representante deve estar de posse de procuração de seus
-clientes para realização de referidas operações de câmbio;
-II - pode ser realizada operação de câmbio única, desde que seja anexada ao
-dossiê da operação relação contendo o nome de cada cliente, com indicação dos respectivos
-CPFs e o valor das remessas individuais.
+o mesmo beneficiário/pagador, a entrega de documentos à instituição autorizada a operar no
+mercado de câmbio pode, mediante consenso entre as partes, ser substituída pela entrega de
+demonstrativo, indicando finalidade, documentos e valores, assinado pelo cliente negociador da
+moeda estrangeira, ao qual cabe manter em seu poder os documentos originais pelo prazo de
+cinco anos, contados a partir do ano subsequente à realização da operação de câmbio ou da
+transferência internacional em reais, para apresentação à referida instituição, quando solicitada.
+(Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+Art. 117. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
 Art. 118. O prêmio e a indenização relativos a contrato de seguro ou resseguro
 celebrado em moeda estrangeira, inclusive de crédito a exportação, são pagos por transferência
 bancária, em moeda estrangeira, observando-se o seguinte:
@@ -1091,11 +1236,6 @@ estrangeira para crédito na conta da empresa seguradora, do ressegurador ou da 
 resseguro, conforme o caso;
 II - a indenização é paga com recursos das contas tratadas no capítulo VIII do
 título VII, diretamente, mediante ordem de pagamento interna ou externa ao beneficiário.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 26 de 59
-
 Art. 119. Além das informações previstas na regulamentação cambial, as
 seguintes pessoas físicas e jurídicas devem fornecer ao Banco Central do Brasil, na forma e nas
 condições por ele estabelecidas, informações relacionadas aos pagamentos e recebimentos
@@ -1107,15 +1247,19 @@ corretoras de resseguro.
 Art. 120. A finalidade da transferência quando do uso dos códigos de natureza
 relativos a outras receitas ou despesas de transporte deve ser incluída no campo “Outras
 Especificações” do contrato de câmbio.
-Art. 121. No caso de compra de moeda estrangeira por banco autorizado a operar
-no mercado de câmbio ou de transferência internacional em reais em decorrência de pagamento
-efetuado por residente, domiciliado ou com sede no exterior a residente, domiciliado ou com
-sede no País por venda de produtos com entrega em território brasileiro nas situações não
-abrangidas pelo art. 6º da Lei nº 9.826, de 23 de agosto de 1999, as operações da espécie devem
-ser classificadas sob a natureza “72904 - Capitais Estrangeiros - Outros - Aquisição de
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 29 de 65
+
+Art. 121. No caso de compra de moeda estrangeira por instituição autorizada a
+operar no mercado de câmbio ou de transferência internacional em reais em decorrência de
+pagamento efetuado por residente, domiciliado ou com sede no exterior a residente, domiciliado
+ou com sede no País por venda de produtos com entrega em território brasileiro nas situações
+não abrangidas pelo art. 6º da Lei nº 9.826, de 23 de agosto de 1999, as operações da espécie
+devem ser classificadas sob a natureza “72904 - Capitais Estrangeiros - Outros - Aquisição de
 mercadorias entregues no país”, observado que, na hipótese de não ocorrer a entrega dos
 produtos no prazo de 360 (trezentos e sessenta) dias contados da data do pagamento, o titular do
-crédito deve:
+crédito deve: (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 I - converter, mediante anuência prévia do pagador no exterior, em investimento
 direto de capital ou em empréstimo em moeda registrado no Banco Central do Brasil; ou
 II - devolver ao exterior os valores ingressados no País a título de capitais
@@ -1131,11 +1275,6 @@ demais prestadores de serviços turísticos classificados pelo Instituto Brasile
 funcionar pelo Banco Central do Brasil, autorizada a operar no mercado de câmbio, no prazo
 máximo de cinco dias úteis após o seu recebimento, mantendo o vendedor, em seus arquivos,
 cópia do comprovante relativo à venda efetuada em seu próprio nome.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 27 de 59
-
 CAPÍTULO IV
 OPERAÇÕES DESTINADAS A ATENDER GASTOS PESSOAIS EM VIAGENS
 INTERNACIONAIS
@@ -1151,90 +1290,24 @@ II - do comprovante de venda anterior de moeda estrangeira, feita pelo cliente, 
 instituição autorizada a operar no mercado de câmbio.
 Art. 126. Aos residentes e domiciliados no exterior, transitoriamente no País, e
 aos brasileiros residentes ou domiciliados no exterior é permitido o recebimento de moeda
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 30 de 65
+
 estrangeira, em espécie ou em cheques de viagem, referente a ordens de pagamento a seu favor
 ou decorrente de utilização de cartão de uso internacional, devendo tais operações ser realizadas
 sem a formalização de contrato de câmbio.
 CAPÍTULO V
 CARTÕES DE USO INTERNACIONAL
-Art. 127. É permitida a utilização de cartão de uso internacional, no Brasil ou no
-exterior, para saque e para aquisição de bens e serviços, bem como para pagamento/recebimento
-ao/do exterior para aquisição de bens e serviços por meio de empresa facilitadora de pagamentos
-internacionais.
-Art. 128. Relativamente à utilização de cartão de uso internacional emitido no
-Brasil, o emissor deve transmitir ao Banco Central do Brasil, até o dia dez de cada mês, via
-internet (conforme instruções contidas no endereço eletrônico www.bcb.gov.br, opção
-download, aplicativo PSTAW10) ou via sistema Connect, os dados relativos às seguintes
-operações efetuadas no mês anterior por titular de cartão: saques e aquisições de bens e serviços,
-indicando o CNPJ ou o CPF do titular do cartão, identificado o proprietário do esquema de
-pagamento (bandeira), e o valor por beneficiário.
-Parágrafo único. No caso de cartão de crédito, a fatura dos gastos deve ser
-emitida em reais, discriminando o subtotal relativo aos saques e o subtotal referente às aquisições
-de bens e serviços, informando ao cliente:
-I - no caso de gastos em moeda estrangeira, a moeda em que foi realizado cada
-gasto, devendo a fatura ser paga pelo valor equivalente em reais do dia do pagamento;
-II - no caso de gastos em reais, a discriminação de cada gasto, sendo vedada
-indexação a qualquer moeda estrangeira.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 28 de 59
-
-Art. 129. Quanto à utilização de cartão de uso internacional emitido no exterior:
-I - pode ser aceito por estabelecimento credenciado a aceitar referido instrumento
-por empresa credenciadora ou proprietária do esquema de pagamento domiciliada no Brasil;
-II - também pode ser aceito por banco múltiplo com carteira comercial ou de
-crédito imobiliário, banco comercial e a Caixa Econômica Federal, nas seguintes situações:
-a) crédito a conta de depósitos à vista ou a conta de depósitos de poupança de que
-trata a Resolução nº 3.203, de 17 de junho de 2004, por meio de cartão de crédito;
-b) nos termos da Resolução nº 3.213, de 30 de junho de 2004, crédito por meio de
-cartão de crédito titulado por pessoa física para crédito a conta de depósitos à vista ou a conta de
-depósitos de poupança titulada por pessoa física domiciliada no País, bem como dar
-cumprimento a ordem de pagamento em reais, transmitida por meio de cartão de pagamento e de
-outro instrumento titulado por pessoa física, em favor de pessoa física domiciliada no País;
-III - o credenciador, o proprietário do esquema de pagamentos ou as instituições
-referidas na alínea “b” do inciso II devem transmitir ao Banco Central do Brasil, até o dia dez de
-cada mês, via internet (conforme instruções contidas no endereço eletrônico www.bcb.gov.br,
-opção download, aplicativo PSTAW10) ou via sistema Connect, a relação dos valores relativos
-aos saques e às aquisições de bens e serviços realizadas no mês anterior, discriminando o CNPJ
-ou o CPF do beneficiário, o proprietário do esquema de pagamento (bandeira), o tipo do
-instrumento e seu número identificador e país de emissão.
-Art. 130. É admitido o recebimento resultante da venda de bens e serviços ao
-exterior com uso de empresa facilitadora de pagamentos internacionais domiciliada no País,
-observado que referida empresa deve:
-I - transmitir ao Banco Central do Brasil, até o dia dez de cada mês, via internet
-(conforme instruções contidas no endereço eletrônico www.bcb.gov.br, opção download,
-aplicativo PSTAW10) ou via sistema Connect, a relação dos valores relativos às aquisições de
-bens e serviços realizadas no mês anterior, discriminando o CNPJ ou o CPF do beneficiário e,
-relativamente ao pagador no exterior, seu nome, país e o número de inscrição na empresa;
-II - efetuar o pagamento ao beneficiário dos recursos exclusivamente em reais,
-mediante crédito à sua conta de depósito ou em cartão de crédito de sua titularidade.
-Art. 131. O banco mantenedor da conta em reais titulada por empresa facilitadora
-de pagamentos internacionais é responsável por identificar negócios caracterizados como
-passíveis de especial atenção pela regulamentação sobre prevenção e combate às atividades
-relacionadas com os crimes previstos na Lei nº 9.613, de 1998.
-Art. 132. A aquisição no exterior de bens e serviços por meio de empresas
-facilitadoras de pagamentos internacionais é permitida somente mediante o uso de cartão de
-crédito de uso internacional, devendo o emissor observar o disposto no art. 128.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 29 de 59
-
-Art. 133. Os emissores, credenciadores, proprietários do esquema de pagamentos,
-empresas facilitadoras de pagamentos internacionais e as instituições referidas no art. 129, inciso
-II, devem manter em seu poder os documentos que comprovem as informações encaminhadas ao
-Banco Central do Brasil, bem como prestar esclarecimentos e adotar providências para
-regularizar situações em desacordo com os dispositivos deste Título.
-Art. 134. O Banco Central do Brasil comunicará aos órgãos públicos
-competentes, na forma da lei, eventuais indícios de irregularidades ou de crime de ação pública
-que venham a ser detectados nas operações tratadas neste capítulo.
+(Capítulo V revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 CAPÍTULO VI
 DOCUMENTAÇÃO, CADASTRAMENTO DE CLIENTES E ACOMPANHAMENTO DAS
 OPERAÇÕES
 Art. 135. As instituições autorizadas a operar no mercado de câmbio devem
-desenvolver mecanismos que permitam evitar a prática de operações que configure artifício que
-objetive burlar os instrumentos de identificação, de limitação de valores e de cadastramento de
-clientes, previstos na regulamentação.
+desenvolver mecanismos que permitam evitar a prática de operações que visem a burlar os
+limites e outros requerimentos estabelecidos nesta Circular. (Redação dada, a partir de
+1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
 Art. 136. Cumpre às instituições autorizadas a operar no mercado de câmbio
 adotar, com relação aos documentos que respaldam suas operações, os procedimentos
 necessários a evitar sua reutilização e consequente duplicidade de efeitos.
@@ -1242,40 +1315,32 @@ Art. 137. A realização de operações no mercado de câmbio está sujeita à
 comprovação documental.
 Parágrafo único. Sem prejuízo do dever de identificação dos clientes, nas
 operações de compra e de venda de moeda estrangeira até US$3.000,00 (três mil dólares dos
-Estados Unidos), ou do seu equivalente em outras moedas, são dispensadas a apresentação de
-documentação referente aos negócios jurídicos subjacentes e a guarda de cópia do documento de
-identificação do cliente.
+Estados Unidos), ou do seu equivalente em outras moedas, é dispensada a apresentação de
+documentação referente aos negócios jurídicos subjacentes, observado que, no caso de operações
+sem a participação de empresas contratadas como correspondentes, é dispensada também a
+guarda de cópia dos documentos de identificação do cliente. (Redação dada, a partir de
+1º/7/2020, pela Circular nº 4.019, de 13/5/2020.)
 Art. 138. Ressalvadas as disposições específicas previstas na legislação em vigor,
 os documentos vinculados a operações no mercado de câmbio devem ser mantidos em arquivo
 da instituição autorizada a operar no mercado de câmbio, em meio físico ou eletrônico, pelo
 prazo de cinco anos contados do término do exercício em que ocorra a contratação ou, se houver,
-a liquidação, o cancelamento ou a baixa, de forma que, no caso de arquivo eletrônico, o Banco
-Central do Brasil possa verificar de imediato e sem ônus:
-I - o arquivo original do documento e os arquivos das assinaturas digitais das
-partes do documento e dos respectivos certificados digitais no âmbito da ICP-Brasil, se a
-regulamentação exigir a guarda do documento original; ou
-II - o arquivo do documento, se a regulamentação não exigir a guarda do
-documento original.
-
+a liquidação, o cancelamento ou a baixa, observado que, quando solicitado, devem ser
+disponibilizados de forma imediata e sem ônus para o Banco Central do Brasil. (Redação dada
+pela Circular nº 3.829, de 9/3/2017.)
+I - (Revogado pela Circular nº 3.829, de 9/3/2017.)
+II - (Revogado pela Circular nº 3.829, de 9/3/2017.)
+Art. 139. As instituições autorizadas a operar no mercado de câmbio devem
+certificar-se da qualificação de seus clientes, mediante documentação em meio físico ou
+eletrônico e mediante a realização, entre outras providências pertinentes, de avaliação de
+desempenho, de procedimentos comerciais e de capacidade financeira. (Redação dada, a partir de
+1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 30 de 59
+Página 31 de 65
 
-Art. 139. As instituições autorizadas a operar no mercado de câmbio devem
-certificar-se da qualificação de seus clientes, mediante a realização, entre outras providências
-julgadas pertinentes, da sua identificação, das avaliações de desempenho, de procedimentos
-comerciais e de capacidade financeira, devendo organizar e manter atualizados:
-I - ficha cadastral, na forma e pelo prazo estabelecidos pela regulamentação sobre
-os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os
-crimes previstos na Lei nº 9.613, de 1998, também exigível para a atividade de corretagem de
-operação de câmbio; e
-II - documentos comprobatórios em meio físico ou eletrônico, observado que
-neste caso seja permitida ao Banco Central do Brasil a verificação do arquivo de forma imediata
-e sem ônus.
-Parágrafo único. No caso de assinatura digital do contrato de câmbio no âmbito
-da ICP-Brasil, as instituições participantes do negócio são responsáveis pela verificação da
-utilização adequada da certificação digital dos demais participantes, incluindo-se a alçada dos
-demais signatários e a validade dos certificados digitais envolvidos.
+I - (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
+II - (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
+Parágrafo único. (Revogado pela Circular nº 3.829, de 9/3/2017.)
 Art. 140. A instituição autorizada a operar no mercado de câmbio deve tornar
 disponível, quando solicitada pelo Banco Central do Brasil, até às 10h do dia indicado na
 solicitação, hora de Brasília, a documentação relativa a operações no mercado de câmbio,
@@ -1297,11 +1362,170 @@ Art. 143. A aplicação da multa ou repatriação de valores determinada pelo Ba
 Central do Brasil não elide responsabilidades que possam ser imputadas às partes e a corretor
 porventura interveniente na operação, nos termos da legislação e regulamentação em vigor, em
 função de apurações que venham, a qualquer tempo, a ser efetuadas.
+CAPÍTULO VII
+SERVIÇO DE PAGAMENTO OU TRANSFERÊNCIA INTERNACIONAL (eFX)
+(Capítulo VII incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+Seção I
+Disposições gerais
+Art. 143-A. Para efeitos desta Circular, é considerado eFX o serviço de
+pagamento ou transferência internacional que, por meio de operação de câmbio ou mediante
+transferência internacional em reais realizada na forma prevista nesta Circular, viabiliza:
+I - aquisição de bens e serviços, no País ou no exterior, que ocorra:
+a) de forma presencial; ou
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 32 de 65
+
+b) mediante solução de pagamento digital oferecida pelo prestador de eFX e
+integrada a plataforma de comércio eletrônico;
+II - transferência unilateral corrente, limitada a US$10.000,00 (dez mil dólares dos
+Estados Unidos) ou o seu equivalente em outras moedas;
+III - transferência de recursos entre conta no País e conta no exterior de mesma
+titularidade, limitada a US$10.000,00 (dez mil dólares dos Estados Unidos) ou o seu equivalente
+em outras moedas, com as seguintes características:
+a) conta de depósito ou conta de pagamento pré-paga mantida no País em
+instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do
+Brasil ou em instituições de pagamento que integrem o SPB exclusivamente em virtude de sua
+adesão ao Pix; e
+b) conta de depósito ou conta de pagamento mantida em instituição no exterior
+sujeita a efetiva supervisão prudencial e de conduta ou integrante de grupo financeiro sujeito a
+efetiva supervisão consolidada;
+IV - saque no País ou no exterior.
+§ 1º Não são admitidos fracionamentos de operações realizadas mediante
+prestação de eFX para fins de utilização de prerrogativa prevista neste Capítulo.
+§ 2º O eFX somente pode ser prestado:
+I - por bancos múltiplos, bancos comerciais, caixas econômicas, bancos de
+investimento, bancos de desenvolvimento, bancos de câmbio, agências de fomento, sociedades
+de crédito, financiamento e investimento, sociedades corretoras de títulos e valores mobiliários,
+sociedades distribuidoras de títulos e valores mobiliários, sociedades corretoras de câmbio e
+instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil que prestem
+serviço como emissor de moeda eletrônica, emissor de instrumento de pagamento pós-pago ou
+credenciador, independentemente de autorização para operar no mercado de câmbio; (Redação
+dada, a partir de 1º/10/2021, pela Resolução BCB nº 148, de 29/9/2021.)
+II - por instituições de pagamento não previstas no inciso I deste parágrafo, para
+viabilizar: (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 148, de 29/9/2021.)
+a) as atividades previstas nos incisos I e IV do caput, sem limitação de valor,
+quando estiverem atuando na qualidade de emissor de moeda eletrônica, de emissor de
+instrumento de pagamento pós-pago ou de credenciador no âmbito de arranjo de pagamento
+autorizado pelo Banco Central do Brasil; (Incluída, a partir de 1º/10/2021, pela Resolução BCB
+nº 148, de 29/9/2021.)
+b) aquisição de bens e serviços constante na alínea “b” do inciso I do caput,
+limitado a US$10.000,00 (dez mil dólares dos Estados Unidos) ou o seu equivalente em outras
+moedas, desde que não haja impedimento legal, regulamentar ou próprio para que tais pessoas
+jurídicas prestem esse serviço; (Incluída, a partir de 1º/10/2021, pela Resolução BCB nº 148, de
+29/9/2021.)
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 31 de 59
+Página 33 de 65
 
+III - por demais pessoas jurídicas exclusivamente para viabilizar a aquisição de
+bens e serviços constante na alínea “b” do inciso I do caput, limitado a US$10.000,00 (dez mil
+dólares dos Estados Unidos) ou o seu equivalente em outras moedas, desde que não haja
+impedimento legal, regulamentar ou próprio para que tais pessoas jurídicas prestem esse serviço.
+(Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 148, de 29/9/2021.)
+Art. 143-B. As operações de câmbio e as transferências internacionais em reais
+para viabilizar pagamentos e recebimentos de clientes de prestadores de eFX são realizadas de
+forma individualizada ou consolidada, na forma prevista nesta Circular, e devem ser
+classificadas com o uso dos códigos de fato-natureza do Anexo XX à Circular nº 3.690, de 16 de
+dezembro de 2013.
+§ 1º É vedado qualquer tipo de compensação envolvendo os pagamentos e os
+recebimentos referidos no caput.
+§ 2º A instituição autorizada a operar no mercado de câmbio, no seu
+relacionamento com prestador de eFX não autorizado a funcionar pelo Banco Central do Brasil,
+deve:
+I - manter os dados cadastrais da instituição não autorizada;
+II - ser capaz de comprovar perante o Banco Central do Brasil que se certificou de
+que o prestador de eFX não autorizado adota política, procedimentos e controles internos para
+cumprir os deveres e as obrigações previstos nesta Circular e na regulamentação cambial.
+§ 3º As informações e os documentos necessários ao cumprimento do disposto no
+§ 2º devem ser mantidos, pela instituição autorizada a operar em câmbio, à disposição do Banco
+Central do Brasil pelo prazo de cinco anos contados a partir da última operação de compra ou
+venda de moeda estrangeira ou de transferência internacional em reais realizada por meio da
+referida instituição.
+Art. 143-C. As informações relativas aos pagamentos e transferências de que trata
+este Capítulo devem ser prestadas ao Banco Central do Brasil, na forma e nas condições por ele
+estabelecidas, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo
+Banco Central do Brasil.
+Art. 143-D. O prestador de eFX deve assegurar-se de que seu cliente no País foi
+informado de forma clara e tempestiva sobre:
+I - as responsabilidades do prestador de eFX quanto ao serviço;
+II - a natureza e as condições do serviço prestado; e
+III - as condições específicas relacionadas aos direitos do cliente de acordo com o
+instrumento de pagamento utilizado para a entrega dos reais ao prestador de eFX.
+Parágrafo único. O prestador de eFX deve ser capaz de comprovar a ciência e a
+concordância prévia do cliente em relação às responsabilidades e condições de que trata o caput.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 34 de 65
+
+Art. 143-E. O prestador de eFX deve assegurar-se que seu cliente tenha acesso a
+demonstrativo ou fatura das operações, contendo, no mínimo, a discriminação da operação,
+incluindo sua data, as partes envolvidas, o valor em moeda nacional, eventual tarifa cobrada pela
+operação, além dos subtotais relativos aos saques, aos pagamentos e às transferências realizadas.
+§ 1º No caso de operações denominadas em moeda estrangeira, o demonstrativo
+ou fatura deve conter ainda a identificação da moeda estrangeira e o valor na referida moeda da
+operação.
+§ 2º No caso de saque no exterior ou de aquisição de bens e serviços do exterior
+por meio de cartão de uso internacional, o prestador de eFX deve, ainda:
+I - discriminar no demonstrativo ou fatura das operações de que trata o caput:
+a) o valor equivalente em dólar dos Estados Unidos na data de cada operação;
+b) a taxa de conversão do dólar dos Estados Unidos para reais na data de cada
+operação; e
+c) o valor equivalente em reais, resultante da conversão do valor da alínea “a”
+deste inciso, utilizando a taxa de conversão de que trata a alínea “b” deste inciso;
+II - até as 10h, horário de Brasília:
+a) tornar disponível em todos os seus canais de atendimento ao cliente a taxa de
+conversão do dólar dos Estados Unidos para reais utilizada no dia anterior aplicada na conversão
+dos valores das operações em moeda estrangeira de seus clientes; e
+b) publicar, na forma e condições estabelecidas pelo Banco Central do Brasil,
+inclusive no formato de dados abertos, informações sobre o histórico das taxas de conversão de
+que trata a alínea “a” deste inciso.
+Art. 143-F. Aplicam-se as seguintes regras ao cartão e a outros meios de
+pagamento eletrônico de uso internacional, com valores em moeda estrangeira previamente
+aportados no País:
+I - a utilização deve ser exclusiva para saques no exterior e para aquisição de bens
+e serviços do exterior;
+II - as operações de saque e de pagamento são condicionadas à existência de
+recursos previamente aportados;
+III - é permitido o aporte de valores denominados em mais de uma moeda
+estrangeira; e
+IV - é dispensada a prestação de informação ao Banco Central do Brasil sobre a
+conversão, entre moedas estrangeiras, de saldo previamente aportado.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 35 de 65
+
+Seção II
+Entrega e recebimento de reais no País em operações realizadas por meio de prestador de
+eFX
+Art. 143-G. O pagamento ou o recebimento no País decorrente de operação
+realizada por meio de prestador de eFX deve ser realizado exclusivamente em reais.
+§ 1º O valor em reais de que trata o caput é final, sendo vedada qualquer
+indexação a moeda estrangeira ou conversão subsequente.
+§ 2º A taxa de conversão para reais da operação ou de eventual devolução de
+recursos deve referir-se à data do respectivo evento, observado que se o pagamento de reais pelo
+cliente ao prestador de eFX ocorrer posteriormente à data da operação, o prestador de eFX pode
+ofertar ao seu cliente a possibilidade de conversão das obrigações pelo valor equivalente em
+reais no dia do respectivo pagamento, condicionada à expressa aceitação do cliente.
+Art. 143-H. Nos pagamentos ou transferências internacionais a partir do País, a
+entrega de reais pelo cliente ao prestador de eFX deve ser realizada a partir de:
+I - conta de depósito ou de pagamento de titularidade do cliente mantida em
+instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do
+Brasil ou em instituições de pagamento que integrem o SPB exclusivamente em virtude de sua
+adesão ao Pix; ou
+II - boleto de pagamento tendo como pagador o cliente no País e como
+beneficiário o prestador de eFX.
+Art. 143-I. Nos pagamentos ou transferências internacionais a partir do exterior, a
+entrega de reais pelo prestador de eFX ao seu cliente deve ser realizada mediante crédito à conta
+de depósito ou de pagamento pré-paga de titularidade do cliente mantida em instituições
+financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil ou em
+instituições de pagamento que integrem o SPB exclusivamente em virtude de sua adesão ao Pix.
+Parágrafo único. Excetuam-se do disposto no caput as operações de saque de
+recursos realizadas no País utilizando-se cartão ou outro meio de pagamento eletrônico de uso
+internacional emitido no exterior.
 TÍTULO V
 OPERAÇÕES ENTRE INSTITUIÇÕES AUTORIZADAS E COM INSTITUIÇÕES
 FINANCEIRAS NO EXTERIOR
@@ -1311,6 +1535,11 @@ CÂMBIO
 Art. 144. Observada a regulamentação prudencial e a relativa à posição de
 câmbio, as operações de que trata este capítulo podem ser realizadas independentemente das
 operações com clientes ou do valor da posição de câmbio na abertura dos movimentos diários.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 36 de 65
+
 Art. 145. Consideram-se operações realizadas no mercado interbancário aquelas
 realizadas entre instituições autorizadas a operar no mercado de câmbio, previstas nesta Circular.
 § 1º As operações no mercado interbancário podem ser celebradas para
@@ -1340,11 +1569,6 @@ Operações Interbancárias”.
 Art. 148. Representa compromisso firme e irrevogável entre as partes,
 substituindo, para todos os efeitos legais, o formulário a que se refere o § 2º do art. 23 da Lei nº
 4.131, de 3 de setembro de 1962:
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 32 de 59
-
 I - no caso de operação realizada no País sem intermediação de câmara ou
 prestador de serviços de compensação e de liquidação, a confirmação, pela instituição vendedora
 da moeda estrangeira, dos dados da operação registrados no Sistema Câmbio pela instituição
@@ -1355,6 +1579,11 @@ a) a confirmação no Sistema Câmbio, pela câmara ou prestador de serviços de
 compensação e de liquidação, dos dados da operação registrados pela instituição compradora da
 moeda estrangeira e confirmados pela instituição vendedora da moeda estrangeira, quando não
 houver uso de sistemas de negociação sem identificação da contraparte (tela cega);
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 37 de 65
+
 b) a verificação da identidade, no Sistema Câmbio, das chaves contidas nas
 mensagens enviadas pela instituição compradora e pela instituição vendedora com a chave
 enviada pela câmara ou prestador de serviços de compensação e de liquidação, quando houver
@@ -1383,11 +1612,6 @@ e de liquidação.
 Art. 151. Os contratos de câmbio de que trata este capítulo são registrados no
 Sistema Câmbio para liquidação em dia certo, não sendo admitidos cancelamentos, baixas,
 prorrogações ou antecipações do prazo pactuado.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 33 de 59
-
 Art. 152. No caso de operação de câmbio realizada sem intermediação de câmara
 ou prestador de serviços de compensação e de liquidação:
 I - a instituição compradora da moeda estrangeira registra os dados da operação,
@@ -1398,6 +1622,10 @@ dados e elementos da operação no decorrer dos primeiros trinta minutos que se 
 registro feito pela instituição compradora da moeda estrangeira;
 III - dois contratos de câmbio são registrados conforme o art. 149, os quais não
 são liquidados de forma automática pelo Sistema Câmbio;
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 38 de 65
+
 IV - as instituições compradora e vendedora da moeda estrangeira devem registrar
 a liquidação das operações no Sistema Câmbio;
 V - a operação registrada pela instituição compradora da moeda estrangeira e não
@@ -1409,9 +1637,9 @@ instituição contraparte sobre o registro é prestada pelo Sistema Câmbio.
 Art. 153. No caso de operação de câmbio realizada por intermédio de câmara ou
 prestador de serviços de compensação e de liquidação em que não houver uso de sistemas de
 negociação sem identificação da contraparte (tela cega):
-I - a instituição compradora da moeda estrangeira registra os dados da operação no
-Sistema Câmbio, devendo efetuar tal registro em até trinta minutos após o ajuste das condições
-com o banco vendedor da moeda estrangeira;
+I - a instituição compradora da moeda estrangeira registra os dados da operação
+no Sistema Câmbio, devendo efetuar tal registro em até trinta minutos após o ajuste das
+condições com o banco vendedor da moeda estrangeira;
 II - a instituição vendedora da moeda estrangeira confirma os dados e elementos
 da operação no decorrer dos primeiros trinta minutos que se iniciam com o registro feito pela
 instituição compradora da moeda estrangeira, devendo ser observado, nos casos em que a
@@ -1427,10 +1655,6 @@ providência, respeitado o prazo máximo de trinta minutos;
 IV - quatro contratos de câmbio são registrados no Sistema Câmbio na forma do
 art. 150, e o evento de liquidação de cada contrato de câmbio é efetuado automaticamente pelo
 Sistema Câmbio;
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 34 de 59
-
 V - a operação registrada pela instituição compradora da moeda estrangeira e não
 confirmada pela instituição vendedora da moeda estrangeira no prazo indicado no inciso II é
 bloqueada pelo sistema, ficando a reativação do registro no Sistema Câmbio a cargo da
@@ -1440,6 +1664,11 @@ confirmada pela câmara ou prestador de serviços de compensação e de liquida�
 indicado no inciso III é bloqueada pelo sistema, ficando a reativação do registro no Sistema
 Câmbio a cargo da instituição compradora da moeda estrangeira e respectivas confirmações pela
 instituição vendedora e pela câmara ou prestador de serviços de compensação e de liquidação.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 39 de 65
+
 Art. 154. No caso de operação de câmbio realizada por intermédio de câmara ou
 prestador de serviços de compensação e de liquidação com uso de sistemas de negociação sem
 identificação da contraparte (tela cega):
@@ -1468,11 +1697,6 @@ I - operações que tenham por finalidade o giro financeiro: aquelas contratadas
 bancos que atuam em posição intermediária e final em uma cadeia de operações negociada cujo
 resultado corresponde a uma operação entre dois bancos que não seria comportada por seus
 próprios limites operacionais recíprocos ou por outros fatores impeditivos;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 35 de 59
-
 II - operações que tenham por finalidade a passagem de linha: aquelas em que um
 banco entrega moeda estrangeira a outro por intermédio de uma operação de venda de moeda
 estrangeira para liquidação em determinada data e, simultaneamente, contrata o recebimento
@@ -1481,6 +1705,11 @@ a mais em relação à data de liquidação da operação de venda.
 Art. 157. A entrega da moeda nacional relativa aos contratos de câmbio de que
 trata este capítulo é efetuada por meio de comando próprio no Sistema de Transferências de
 Reservas (STR).
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 40 de 65
+
 Art. 158. A instituição que concorrer para a ineficiência ou dificultar o
 funcionamento regular do mercado interbancário está sujeita às sanções legais e regulamentares
 cabíveis, inclusive o impedimento para atuar no referido mercado.
@@ -1508,14 +1737,8 @@ CAPÍTULO II
 OPERAÇÕES COM INSTITUIÇÕES FINANCEIRAS NO EXTERIOR
 Art. 161. As instituições financeiras e as demais instituições autorizadas a
 funcionar pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, podem
-realizar operações com instituições financeiras no exterior, observado que o relacionamento
-financeiro com a instituição externa deve se verificar, exclusivamente, por meio de banco
-autorizado a operar no mercado de câmbio.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 36 de 59
-
+realizar operações com instituições financeiras no exterior. (Redação dada, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 Art. 162. A compra e a venda de moeda estrangeira por arbitragem devem ser
 registradas no Sistema Câmbio atribuindo-se às moedas compradas e vendidas o mesmo
 contravalor em moeda nacional.
@@ -1525,6 +1748,10 @@ Art. 164. As disposições sobre a utilização das contas de residentes, domici
 ou com sede no exterior tituladas por instituições financeiras do exterior para a realização de
 transferência internacional em reais de interesse de terceiros estão contidas no Título VI desta
 Circular.
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 41 de 65
+
 Art. 165. Os bancos autorizados a operar no mercado de câmbio, exceto os de
 desenvolvimento, bem como a Caixa Econômica Federal, podem realizar operações de compra e
 de venda de moeda estrangeira com instituição bancária do exterior, em contrapartida a reais em
@@ -1544,20 +1771,7 @@ instituição bancária responsável pela remessa de cédulas ao exterior també
 manutenção de registro e controle da numeração das cédulas enviadas, enquanto não editada
 norma específica por parte do Departamento do Meio Circulante (Mecir) do Banco Central
 Brasil.
-Art. 166. Para o curso das operações de que trata este capítulo, as instituições
-financeiras e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil,
-autorizadas a operar no mercado de câmbio, devem adotar medidas para conhecer os
-procedimentos de prevenção à lavagem de dinheiro adotados pelo banco do exterior, contraparte
-na operação, de forma a cumprir com as recomendações do GAFI e certificar-se de que não se
-trata de instituição que:
-I - não tenha presença física no país onde está constituída e licenciada; e
-II - não seja afiliada a nenhum grupo de serviços financeiros que seja objeto de
-efetiva supervisão.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 37 de 59
-
+Art. 166. (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
 CAPÍTULO III
 OPERAÇÕES COM OURO
 Art. 167. As disposições deste capítulo restringem-se ao ouro classificado como
@@ -1574,6 +1788,11 @@ IV - de arbitragem com outra instituição integrante do Sistema Financeiro
 Nacional ou com instituição do exterior, na forma da regulamentação cambial.
 § 2º Uma vez incorporado à posição de câmbio da instituição, o ouro somente
 pode ser negociado com outra instituição integrante do sistema financeiro autorizada a operar no
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 42 de 65
+
 mercado de câmbio, com instituição externa ou com o Banco Central do Brasil, observadas as
 mesmas condições estabelecidas para a negociação de moeda estrangeira.
 § 3º As operações de que trata este capítulo devem ser registradas no Sistema
@@ -1589,207 +1808,231 @@ TRANSFERÊNCIAS INTERNACIONAIS EM REAIS
 CAPÍTULO I
 DISPOSIÇÕES GERAIS
 Art. 168. As pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede no
-exterior, podem ser titulares de contas de depósito em moeda nacional no País, exclusivamente
-em agências que operem em câmbio de instituições bancárias autorizadas a operar no mercado
-de câmbio, observadas as disposições deste Título.
-§ 1º As contas de residentes, domiciliados ou com sede no exterior devem conter
-características que as diferenciem das demais contas de depósito, de modo a permitir sua pronta
-identificação.
+exterior, observadas as disposições deste Título, podem ser titulares de: (Redação dada, a partir
+de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+I - contas de depósito em moeda nacional no País, exclusivamente em bancos
+autorizados a operar no mercado de câmbio; (Incluído, a partir de 1º/10/2021, pela Resolução
+BCB nº 137, de 9/9/2021.)
+II - contas de pagamento pré-pagas em moeda nacional, no País, mantidas em
+instituição autorizada a operar no mercado de câmbio. (Incluído, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+§ 1º As contas em moeda nacional de residentes, domiciliados ou com sede no
+exterior devem conter características que as diferenciem das demais contas, de modo a permitir
+sua pronta identificação. (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 2º É obrigatório o cadastramento no Sisbacen das: (Redação dada, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+I - contas de depósito em moeda nacional, no País, tituladas por pessoas físicas ou
+jurídicas, residentes, domiciliadas ou com sede no exterior, pelo banco depositário dos recursos;
+(Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+II - contas de pagamento pré-pagas em moeda nacional, no País, pela instituição
+autorizada a operar no mercado de câmbio mantenedora da conta, se houver movimentação:
+(Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+a) em contrapartida a operação de compra ou de venda de moeda estrangeira de
+valor igual ou superior a R$100.000,00 (cem mil reais); ou (Incluída, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 38 de 59
+Página 43 de 65
 
-§ 2º É obrigatório o cadastramento no Sisbacen de contas de depósito em moeda
-nacional, no País, tituladas por pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede
-no exterior, na transação PCAM 260, opção 1, pelo banco depositário dos recursos.
-§ 3º O cadastramento a que se refere o § 2º deve ser efetuado concomitantemente
-à abertura da conta.
+b) decorrente de operação sujeita a registro de capitais estrangeiros,
+independentemente do valor. (Incluída, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 3º O cadastramento a que se refere o § 2º deve ser efetuado até o segundo dia
+útil posterior à: (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+I - abertura da conta, na situação de que trata o inciso I do § 2º; ou (Incluído, a
+partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+II - movimentação de que trata o inciso II do § 2º. (Incluído, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 § 4º Nas transferências amparadas em registros do Banco Central do Brasil, o
-número do respectivo registro deve ser consignado no campo “Outras Especificações” da tela do
-Sisbacen.
-Art. 169. Relativamente ao Plano Contábil das Instituições do Sistema Financeiro
-Nacional (Cosif):
-I - no subtítulo “4.1.1.60.10-5 - Provenientes de Vendas de Câmbio”, qualquer
-movimentação a crédito somente pode resultar do efetivo ingresso de moeda estrangeira no País,
-pela liquidação de operações de câmbio, devendo constar do histórico da partida contábil o
-número da operação de câmbio correspondente;
-II - eventuais redepósitos de recursos em reais, originalmente decorrentes de
-saques ou de transferências efetuados a débito do referido subtítulo, devem ser registrados a
-crédito do subtítulo “4.1.1.60.20-8 - De Outras Origens”;
-III - o subtítulo “4.1.1.60.30-1 - De Instituições Financeiras” restringe-se aos
-registros contábeis de contas tituladas por bancos do exterior que mantenham relação de
-correspondência com o banco brasileiro depositário dos recursos, exercida de forma habitual,
-expressiva e recíproca, ou possuam com este relação inequívoca de vínculo decorrente de
-controle de capital, compreendidas as instituições controladas ou controladoras.
-Parágrafo único. As disposições do inciso III abrangem também as agências no
-exterior de bancos brasileiros e de bancos estrangeiros autorizados a funcionar no País.
-Art. 170. As instituições financeiras, no que se refere às relações transfronteiriças
-entre bancos correspondentes e a outras relações semelhantes, devem:
-I - obter informação suficiente sobre a instituição correspondente de forma a
-compreender plenamente a natureza de sua atividade e conhecer, a partir de informações
-publicamente disponíveis, a reputação da instituição e a qualidade da sua supervisão, incluindo
-se a instituição foi objeto de uma investigação ou de uma ação de autoridade de supervisão,
-relacionada com a lavagem de dinheiro ou com o financiamento do terrorismo, e certificar-se de
-que não se trata de instituição que:
-a) não tenha presença física no país onde está constituída e licenciada; e
-b) não seja afiliada a nenhum grupo de serviços financeiros que seja objeto de
-efetiva supervisão;
-II - avaliar os controles adotados pela instituição correspondente destinados ao
-combate à lavagem de dinheiro e ao financiamento do terrorismo;
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 39 de 59
-
-III - obter aprovação do diretor responsável pelas operações relacionadas ao
-mercado de câmbio antes de estabelecer novas relações de correspondência;
-IV - documentar as responsabilidades respectivas de cada instituição quanto ao
-combate à lavagem de dinheiro e ao financiamento do terrorismo.
-Art. 171. As instituições financeiras que não se enquadrem no disposto no
-parágrafo único do art. 169 e no art. 170 só podem ser titulares de contas com subtítulos
-“Provenientes de Vendas de Câmbio” ou “De Outras Origens”.
+número do respectivo registro deve ser consignado no campo apropriado da mensagem.
+(Redação dada, a partir de 3/11/2015, pela Circular nº 3.750, de 11/3/2015.)
+Art. 169. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 170. (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
+Art. 171. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
 Art. 172. Devem ser observadas nas transferências internacionais em reais, no
 que couber, os mesmos critérios, disposições e exigências estabelecidos para as operações de
 câmbio em geral e as orientações específicas previstas neste capítulo.
-Art. 173. As transferências internacionais do e para o exterior em moeda
-nacional, de valor igual ou superior a R$10.000,00 (dez mil reais), sujeitam-se à comprovação
-documental a ser prestada ao banco no qual é movimentada a conta de domiciliados no exterior.
+Art. 173. As transferências internacionais em reais de valor igual ou superior a
+R$100.000,00 (cem mil reais) sujeitam-se à comprovação documental a ser prestada ao banco no
+qual é movimentada a conta de residente, domiciliado ou com sede no exterior. (Redação dada, a
+partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
 Art. 174. Cumpre aos bancos depositários adotar, com relação aos documentos
 que respaldam as transferências internacionais em reais, todos os procedimentos prudenciais
 necessários a evitar a sua reutilização e consequente duplicidade de efeitos, tanto para novas
 transferências em moeda nacional como para acesso ao mercado de câmbio, bem como exigir a
 apresentação dos comprovantes de quitação dos tributos incidentes sobre a operação.
 Art. 175. Podem ser livremente convertidos em moeda estrangeira, para remessa
-ao exterior, os saldos dos recursos próprios existentes nas contas de pessoas físicas ou jurídicas,
-residentes, domiciliados ou com sede no exterior, independentemente do subtítulo, vedada a sua
-utilização para conversão em moeda estrangeira de recursos de terceiros.
+ao exterior, os saldos dos recursos próprios existentes nas contas de depósito ou de pagamento
+pré-paga em moeda nacional de pessoas físicas ou jurídicas, residentes, domiciliados ou com
+sede no exterior, vedada a sua utilização para conversão em moeda estrangeira de recursos de
+terceiros. (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 Art. 176. As operações de câmbio relativas ao ingresso e ao retorno ao exterior de
 recursos registrados nas contas de que trata este Título devem ser classificadas da seguinte
 forma:
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 44 de 65
+
 I - caso o remetente ou o beneficiário no exterior não seja o próprio titular da
 conta: sob o fato-natureza específico correspondente ao tipo de operação negociada;
 II - caso o remetente ou o beneficiário no exterior seja o próprio titular da conta:
 sob o fato-natureza “72502 - Capitais Estrangeiros - Depósitos e disponibilidades Disponibilidades no País”.
-Art. 177. É vedada a utilização das contas de residentes, domiciliados ou com
-sede no exterior para a realização de transferência internacional em reais de interesse de
-terceiros.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 40 de 59
-
-§ 1º Excetua-se o disposto no caput no caso de utilização de conta titulada por
-instituição financeira do exterior tratada no parágrafo único do art. 169 e no art. 170 para a
-realização de transferência internacional em reais de interesse de terceiros, utilizando-se código
-de grupo específico, quando destinado ao cumprimento de ordem de pagamento em reais oriunda
-do exterior por instituição autorizada a operar no mercado de câmbio com código de grupo “60 Ordens de pagamento em reais – Terceiros”, observado que em tais situações o banco
-mantenedor de referida conta:
-I - deve informar, por meio da transmissão de arquivo mensal, ao Banco Central
-do Brasil as ordens de pagamento de valor inferior a R$10.000,00 (dez mil reais);
-II - pode informar, por meio da transmissão de arquivo mensal, ao Banco Central
-do Brasil as ordens de pagamento de valor igual ou superior a R$10.000,00 (dez mil reais) e
-inferior a R$100.000,00 (cem mil reais).
-§ 2º A transmissão do arquivo tratado nos incisos I e II do § 1º é efetuada até o
-dia cinco de cada mês, contendo dados das transferências efetuadas no mês imediatamente
-anterior, conforme instruções para sua confecção disponíveis no endereço eletrônico
-www.bcb.gov.br / menu Câmbio e Capitais Internacionais / Sistemas / Transferências de
-arquivos.
+Art. 177. É vedada a utilização das contas em moeda nacional de residentes,
+domiciliados ou com sede no exterior para a realização de transferência internacional em reais de
+interesse de terceiros. (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 1º Excetua-se o disposto no caput no caso de utilização de conta de depósito
+em moeda nacional titulada por instituição bancária do exterior para a realização de transferência
+internacional em reais de interesse de terceiros, utilizando-se código de grupo específico, quando
+destinado ao cumprimento de ordem de pagamento em reais oriunda do exterior por instituição
+autorizada a operar no mercado de câmbio com código de grupo “60 - Ordens de pagamento em
+reais – Terceiros”, observado que em tais situações o banco mantenedor de referida conta deve
+informar ao Banco Central do Brasil: (Redação dada, a partir de 1º/10/2021, pela Resolução
+BCB nº 137, de 9/9/2021.)
+I - por meio de mensagem, até o segundo dia útil após a realização da operação,
+ou por meio de arquivo mensal, as ordens de pagamento de valor inferior a R$1.000.000,00 (um
+milhão de reais); e (Redação dada, a partir de 1º/9/2020, pela Resolução BCB nº 4, de
+12/8/2020.)
+II - por meio de mensagem, até o segundo dia útil após a realização da operação,
+as ordens de pagamento de valor igual ou superior a R$1.000.000,00 (um milhão de reais).
+(Redação dada, a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
+§ 2º (Revogado, a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
 CAPÍTULO II
 MOVIMENTAÇÕES
 Art. 178. Para fins e efeitos deste Título, caracterizam:
-I - ingressos de recursos no País: os débitos efetuados pelo banco depositário em
-contas tituladas por pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede no
-exterior, exceto quando se tratar de movimentação direta entre duas contas da espécie;
-II - saídas de recursos do País: os créditos efetuados pelo banco depositário em
-contas tituladas por pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede no
-exterior, exceto quando os recursos provierem de venda de moeda estrangeira ou diretamente de
-outra conta da espécie.
-Art. 179. O banco depositário dos recursos deve registrar no Sisbacen, transação
-PCAM260, opção 2, até o segundo dia útil após a realização da operação, todas as transferências
-internacionais em reais de valor igual ou superior a R$10.000,00 (dez mil reais) e aquelas que,
-independentemente do valor, sejam sujeitas a registro de capitais estrangeiros. (Redação dada
-pela Circular nº 3.702, de 28/3/2014.)
-§ 1º Os registros de que trata o caput abrangem também:
-I - os débitos e créditos realizados em contrapartida à liquidação de operações de
-câmbio, de valor igual ou superior a R$10.000,00 (dez mil reais), classificadas sob a naturezafato “72502”;
-II - as movimentações diretas de recursos entre contas de residentes, domiciliados
-ou com sede no exterior (natureza-fato “72605”), de valor igual ou superior a R$10.000,00 (dez
-mil reais), ainda que estas não caracterizem transferências internacionais em moeda nacional;
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 41 de 59
-
-III - as movimentações realizadas em contrapartidas a operações de câmbio não
-classificadas como disponibilidades no País.
-§ 2º As informações referentes às transferências internacionais em reais de valor
-igual ou superior a R$10.000,00 (dez mil reais) e inferior a R$100.000,00 (cem mil reais), desde
-que não sujeitas a registro de capitais estrangeiros, poderão ser enviadas ao Banco Central do
-Brasil, até o dia cinco de cada mês, por meio de arquivo que contenha os dados das
-transferências efetuadas no mês imediatamente anterior, conforme instruções para sua confecção
-disponíveis no endereço eletrônico www.bcb.gov.br / menu Câmbio e Capitais Internacionais /
-Sistemas / Transferências de arquivos.
-Art. 180. As movimentações para crédito nas contas de que trata este Título
-devem ser efetuadas por meio de:
-I - débito de conta mantida pelo pagador no próprio banco depositário;
-II - acolhimento de cheque de emissão do pagador, cruzado, nominativo ao banco
-depositário ou ao titular da conta, contendo no verso a destinação dos recursos e a natureza da
-transferência; ou
-III - TED, emitida por outra instituição financeira em nome próprio,
-exclusivamente quando a operação for de seu interesse, ou em nome do pagador, devendo a
-natureza da transferência, em qualquer caso, ser informada no campo “histórico”.
-Art. 181. Os débitos nas contas de que trata este Título devem ser feitos,
-exclusivamente para crédito em conta titulada pelo beneficiário no País, por meio de:
-I - TED, documento de crédito (DOC) ou qualquer outra ordem de transferência
-de fundos, emitidos pelo banco depositário em nome do titular da conta, devendo, no caso de
-TED, a natureza da transferência ser informada no campo “histórico”; ou
-II - cheque administrativo ou de emissão do titular da conta, quando se tratar de
-depósito à vista, nominativo ao beneficiário, cruzado, contendo no verso a destinação dos
-recursos e a natureza da transferência.
-Art. 182. Pode ser realizada com utilização de qualquer instrumento de
-pagamento em uso no mercado financeiro, inclusive em espécie, a movimentação de valor
-inferior a R$10.000,00 (dez mil reais).
-Art. 183.
-Nas contas tituladas por embaixada, repartição consular ou
-representação de organismo internacional acreditado pelo Governo brasileiro, a movimentação
-de qualquer valor pode ser feita em espécie ou com a utilização de qualquer instrumento de
-pagamento em uso no mercado financeiro.
-§ 1º Os débitos e os créditos às contas tituladas por embaixadas e repartições
-consulares estão dispensados de comprovação documental e da declaração do motivo da
-transferência, devendo essas operações ser classificadas com os códigos apropriados de
-“Serviços Diversos - Receitas e despesas governamentais”. (Redação dada pela Circular nº
-3.702, de 28/3/2014.)
+I - ingressos de recursos no País: os débitos efetuados em contas de depósito ou de
+pagamento pré-paga em moeda nacional tituladas por pessoas físicas ou jurídicas, residentes,
+domiciliadas ou com sede no exterior, exceto quando se tratar de movimentação direta entre duas
+contas de que trata este Título; (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº
+137, de 9/9/2021.)
+II - saídas de recursos do País: os créditos efetuados em contas de depósito ou de
+pagamento pré-paga em moeda nacional tituladas por pessoas físicas ou jurídicas, residentes,
+domiciliadas ou com sede no exterior, exceto quando os recursos provierem de venda de moeda
+estrangeira ou diretamente de outra conta de que trata este Título. (Redação dada, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 42 de 59
+Página 45 de 65
 
-§ 2º Os débitos e os créditos às contas tituladas por organismos internacionais
-acreditados pelo Governo brasileiro estão dispensados de comprovação documental, devendo
-essas operações ser classificadas com os códigos apropriados com base nas informações
-prestadas. (Incluído pela Circular nº 3.702, de 28/3/2014.)
+Art. 179. A instituição autorizada a operar no mercado de câmbio mantenedora da
+conta de residente, domiciliado ou com sede no exterior deve informar ao Banco Central do
+Brasil o crédito ou o débito: (Redação dada, a partir de 1º/10/2021, pela Resolução BCB nº 137,
+de 9/9/2021.)
+I - de valor igual ou superior a R$100.000,00 (cem mil reais) e inferior a
+R$1.000.000,00 (um milhão de reais), por meio de mensagem, até o segundo dia útil após
+referido crédito ou débito, ou por meio de arquivo mensal; e (Incluído, a partir de 1º/9/2020, pela
+Resolução BCB nº 4, de 12/8/2020.)
+II - de valor igual ou superior a R$1.000.000,00 (um milhão de reais) e aquele
+que, independentemente do valor, seja decorrente de operação sujeita a registro de capitais
+estrangeiros, por meio de mensagem, até o segundo dia útil após o crédito ou o débito. (Incluído,
+a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
+§ 1º (Revogado, a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
+§ 2º (Revogado, a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
+Art. 179-A. As informações, inclusive cadastrais, referentes às transferências
+internacionais em reais devem ser transmitidas por mensagem, conforme modelos padronizados
+divulgados no Catálogo de Serviços do Sistema Financeiro Nacional, que contém as instruções
+para elaboração e formatação da mensagem, os valores válidos e admitidos nos campos, os
+fluxos seguidos pelo processamento de recepção e crítica das mensagens. (Incluído, a partir de
+3/11/2015, pela Circular nº 3.750, de 11/3/2015.)
+Art. 179-B. A transmissão de arquivo mensal nos casos previstos neste Título
+deve ser efetuada até o dia cinco de cada mês, contendo os dados das transferências efetuadas no
+mês imediatamente anterior, na forma e nas condições estabelecidas pelo Banco Central do
+Brasil. (Incluído, a partir de 1º/9/2020, pela Resolução BCB nº 4, de 12/8/2020.)
+Art. 180. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 181. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 181-A. A movimentação em conta em moeda nacional de que trata este
+Título superior a R$10.000,00 (dez mil reais) deve ter como contrapartida crédito ou débito à
+conta de depósito ou de pagamento mantida em instituições financeiras e demais instituições
+autorizadas a funcionar pelo Banco Central do Brasil ou em instituições de pagamento que
+integrem o SPB exclusivamente em virtude de sua adesão ao Pix. (Incluído, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+§ 1º A movimentação de que trata o caput pode ser realizada por meio de cheque
+de emissão do pagador, na forma de sua regulamentação. (Incluído, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 46 de 65
+
+§ 2º É vedada a movimentação de que trata o caput em contrapartida a crédito à
+conta de pagamento pós-paga. (Incluído, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+§ 3º Observado o § 2º, a movimentação em conta de que trata este Título de valor
+que não ultrapasse R$10.000,00 (dez mil reais) pode ser realizada com qualquer meio de
+pagamento em uso no mercado financeiro, inclusive espécie. (Incluído, a partir de 1º/10/2021,
+pela Resolução BCB nº 137, de 9/9/2021.)
+Art. 181-B. A movimentação em conta de pagamento pré-paga de que trata este
+Título é limitada a R$10.000,00 (dez mil reais), excetuada a movimentação em contrapartida a
+operação de compra ou de venda de moeda estrangeira. (Incluído, a partir de 1º/10/2021, pela
+Resolução BCB nº 137, de 9/9/2021.)
+Art. 182. (Revogado, a partir de 1º/10/2021, pela Resolução BCB nº 137, de
+9/9/2021.)
+Art. 183. Nas contas em moeda nacional tituladas por embaixada, repartição
+consular ou representação de organismo internacional reconhecido pelo Governo brasileiro, a
+movimentação de qualquer valor pode ser feita em espécie ou com a utilização de qualquer
+instrumento de pagamento em uso no mercado financeiro. (Redação dada, a partir de 1º/10/2021,
+pela Resolução BCB nº 137, de 9/9/2021.)
+§ 1º Os débitos e os créditos às contas em moeda nacional tituladas por
+embaixadas e repartições consulares estão dispensados de comprovação documental e da
+declaração do motivo da transferência, devendo essas operações ser classificadas com os códigos
+apropriados de “Serviços Diversos – Receitas e despesas governamentais”. (Redação dada, a
+partir de 1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+§ 2º Os débitos e os créditos às contas em moeda nacional tituladas por
+organismos internacionais reconhecidos pelo Governo brasileiro estão dispensados de
+comprovação documental, observado que: (Redação dada, a partir de 1º/10/2021, pela Resolução
+BCB nº 137, de 9/9/2021.)
+I - quando não sujeitos a registro de capitais estrangeiros no Banco Central do
+Brasil, ficam dispensados da declaração do motivo da transferência e devem ser classificados
+com os códigos apropriados de “Serviços Diversos - Receitas e despesas governamentais”;
+(Incluído pela Circular nº 3.811, de 14/9/2016.)
+II - quando sujeitos a registro de capitais estrangeiros no Banco Central do Brasil,
+devem ser classificados com os códigos apropriados com base nas informações prestadas pelos
+titulares das operações. (Incluído pela Circular nº 3.811, de 14/9/2016.)
 § 3º O disposto neste artigo não se aplica às movimentações de recursos em
-contas particulares de funcionários das referidas entidades. (Renumerado de § 2º para § 3º pela
-Circular nº 3.702, de 28/3/2014.)
-Art. 184. Nas movimentações de valor igual ou superior a R$10.000,00 (dez mil
-reais) é obrigatória a identificação da proveniência e destinação dos recursos, da natureza dos
-pagamentos e da identidade dos depositantes de valores nestas contas bem como dos
-beneficiários das transferências efetuadas, devendo tais informações constar do dossiê da
-operação.
-Parágrafo único. Devem os cheques utilizados para a movimentação das contas
-de que trata este capítulo conter, no verso, as informações que permitam efetuar a identificação a
-que se refere o caput.
-Art. 185. O banco depositário, recebendo instruções para movimentação em conta
-de pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede no exterior sem o
-atendimento ao contido neste capítulo, não efetivará a operação, devendo adotar os
+contas particulares de funcionários das referidas entidades. (Incluído pela Circular nº 3.702, de
+28/3/2014.)
+§ 4º Adicionalmente à prestação de informações prevista no art. 179, as
+movimentações das contas de que trata o caput de valor igual ou superior a R$10.000,00 (dez
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 47 de 65
+
+mil reais) e inferior a R$100.000,00 (cem mil reais) devem ser informadas ao Banco Central do
+Brasil por meio de mensagem, até o segundo dia útil após a realização da operação, ou por meio
+de arquivo mensal, podendo tais informações serem agregadas por titular da conta mediante
+discriminação dos valores totais dos créditos e dos débitos realizados no período, na forma e nas
+condições estabelecidas pelo Banco Central do Brasil. (Incluído, a partir de 1º/9/2020, pela
+Resolução BCB nº 4, de 12/8/2020.)
+Art. 184. Nas movimentações de valor igual ou superior a R$100.000,00 (cem
+mil reais) é obrigatória a identificação da proveniência e destinação dos recursos, da natureza dos
+pagamentos, ressalvada a situação prevista no art. 183, e da identidade dos depositantes de
+valores nestas contas bem como dos beneficiários das transferências efetuadas, devendo tais
+informações constar do dossiê da operação. (Redação dada, a partir de 1º/9/2020, pela Resolução
+BCB nº 4, de 12/8/2020.)
+Parágrafo único. (Revogado, a partir de 1º/9/2020, pela Resolução BCB nº 4, de
+12/8/2020.)
+Art. 185. A instituição autorizada a operar no mercado de câmbio, recebendo
+instruções para movimentação em conta de depósito ou de pagamento pré-paga em moeda
+nacional de pessoas físicas ou jurídicas, residentes, domiciliadas ou com sede no exterior, sem o
+atendimento ao contido neste Capítulo, não efetivará a operação, devendo adotar os
 procedimentos regulamentares para a rejeição ou a devolução do instrumento de pagamento,
-caracterizando tratar-se de transferência internacional em reais.
-Art. 186. Nas movimentações em contas de que trata este capítulo, relativamente
-às aplicações de investidores não residentes em depósito de poupança ou em depósitos a prazo
-no próprio banco depositário da conta a operação deve ser classificada sob o código de natureza
-“72605”, observado que em qualquer caso a destinação ou a proveniência dos recursos deve ser
-declarada no campo “Outras Especificações” da tela de registro de movimentação do Sisbacen
-ou do leiaute do arquivo de que trata o § 2º do art. 179. (Redação dada pela Circular nº 3.752, de
-27/3/2015.)
+caracterizando tratar-se de transferência internacional em reais. (Redação dada, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
+Art. 186. Nas movimentações em contas de depósito em moeda nacional de que
+trata este Capítulo, relativamente às aplicações de investidores não residentes em depósito de
+poupança ou em depósitos a prazo no próprio banco depositário da conta, a operação deve ser
+classificada sob o código de natureza “72605”, observado que em qualquer caso a destinação ou
+a proveniência dos recursos deve ser declarada no campo “Outras Especificações” da respectiva
+mensagem ou do leiaute do arquivo de que trata o art. 179. (Redação dada, a partir de
+1º/10/2021, pela Resolução BCB nº 137, de 9/9/2021.)
 TÍTULO VII
 CONTAS EM MOEDA ESTRANGEIRA NO PAÍS
 CAPÍTULO I
@@ -1800,17 +2043,23 @@ I - agências de turismo e prestadores de serviços turísticos;
 II - embaixadas, legações estrangeiras e organismos internacionais;
 III - Empresa Brasileira de Correios e Telégrafos;
 IV - empresas administradoras de cartões de crédito de uso internacional;
+
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 43 de 59
+Página 48 de 65
 
 V - empresas encarregadas da implementação e desenvolvimento de projetos do
 setor energético;
 VI - estrangeiros transitoriamente no País e brasileiros residentes ou domiciliados
 no exterior;
 VII - sociedades seguradoras, resseguradoras e corretoras de resseguro;
-VIII - transportadores residentes, domiciliados ou com sede no exterior; e
-IX - agentes autorizados a operar no mercado de câmbio.
+VIII - transportadores residentes, domiciliados ou com sede no exterior; (Redação
+dada, a partir de 2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+IX - agentes autorizados a operar no mercado de câmbio; e (Redação dada, a
+partir de 2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+X - empresas do setor de petróleo e gás natural para garantia a despesas com o
+descomissionamento de instalações. (Incluído, a partir de 2/3/2022, pela Resolução BCB nº 183,
+de 9/2/2022.)
 § 1º As contas em moedas estrangeiras devem ser mantidas exclusivamente em
 bancos autorizados a operar no mercado de câmbio.
 § 2º Observado o contido no capítulo VIII deste título, os recursos mantidos nas
@@ -1835,15 +2084,15 @@ turismo receptivo.
 turismo receptivo, pode ser efetuado o retorno ao exterior de recursos mantidos na conta,
 mediante apresentação, ao banco depositário, de aviso de crédito ou documento de efeito
 equivalente, emitido pelo contratante de serviço no exterior à época do seu pagamento.
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 49 de 65
+
 § 4º É vedado o recebimento, no País, de moeda estrangeira oriunda da referida
 conta ou a sua conversão para moeda nacional, a não ser na situação prevista no § 2º ou quando
 do cancelamento total ou parcial de serviço turístico, caso em que o banco depositário deve
 exigir a documentação comprobatória de tal situação.
-
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 44 de 59
-
 § 5º A débito das contas em moedas estrangeiras previstas neste artigo os bancos
 podem acolher transferências para aplicações em depósitos a prazo ou de aviso prévio,
 remunerados na forma que ficar ajustada entre as partes.
@@ -1876,12 +2125,11 @@ III - deve ser mantida em um único banco autorizado a operar no mercado de
 câmbio;
 IV - seu saldo deve se restringir ao nível necessário à cobertura dos pagamentos
 sob a sistemática;
-V - é vedado o recebimento no País de moeda estrangeira.
-
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 45 de 59
+Página 50 de 65
 
+V - é vedado o recebimento no País de moeda estrangeira.
 CAPÍTULO V
 CONTAS DAS EMPRESAS ADMINISTRADORAS DE CARTÃO DE CRÉDITO
 INTERNACIONAL
@@ -1919,12 +2167,12 @@ saldo a partir de novas aquisições de moeda estrangeira com recursos de receit
 reais que não sejam decorrentes das atividades do projeto;
 b) na hipótese de ganhos nas aplicações efetuadas, o rendimento correspondente
 compõe o saldo de principal, dispensado o respectivo ingresso no País mediante contratação de
-câmbio, desde que o rendimento seja destinado a honrar compromissos referentes ao projeto no
-exterior.
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 46 de 59
+Página 51 de 65
 
+câmbio, desde que o rendimento seja destinado a honrar compromissos referentes ao projeto no
+exterior.
 Parágrafo único. Os extratos de movimentação das contas e os demonstrativos
 dos valores remissíveis ao exterior devem ser arquivados pelo prazo de cinco anos, contados do
 término do exercício em que tenha ocorrido a movimentação, para apresentação ao Banco
@@ -1962,13 +2210,13 @@ exclusivamente em moeda estrangeira, mediante transferência bancária, sendo di
 contratação do câmbio no caso de a transferência ocorrer entre contas tratadas neste capítulo.
 Art. 197. O interessado na abertura e movimentação da conta em moeda
 estrangeira deve apresentar ao Desig, previamente à abertura da conta, correspondência
-indicando o banco autorizado onde a conta será mantida, e documento comprovando a delegação
-de que trata o caput do art. 193.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 47 de 59
+Página 52 de 65
 
+indicando o banco autorizado onde a conta será mantida, e documento comprovando a delegação
+de que trata o caput do art. 193.
 Parágrafo único. Na hipótese de delegação anterior a 10 de setembro de 1999,
 para que possa ser verificado o disposto no art. 195, o interessado deve adicionalmente
 apresentar ao Desig declaração da ANEEL ou da ANP ou, ainda, de órgão estadual responsável
@@ -2003,23 +2251,23 @@ mercado de câmbio.
 I - saque ou emissão de ordens de pagamento em moeda estrangeira para o
 exterior;
 II - efetuar pagamentos de compromissos no País em moeda nacional;
-III - conversão a moeda nacional.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 48 de 59
+Página 53 de 65
 
+III - conversão a moeda nacional.
 § 3º Nas hipóteses dos incisos II e III do § 2º, as pertinentes operações devem ser
 sempre precedidas da correspondente compra da moeda estrangeira por banco autorizado a
 operar no mercado de câmbio.
 CAPÍTULO VIII
 CONTAS DAS SOCIEDADES SEGURADORAS, RESSEGURADORAS E CORRETORAS
 DE RESSEGURO
-Art. 200. São permitidas a abertura e a manutenção, em banco autorizado a operar
-no mercado de câmbio, de contas em moeda estrangeira tituladas por sociedade seguradora,
-inclusive seguradora de crédito à exportação, ressegurador local, ressegurador admitido ou
-corretora de resseguro, observada a regulamentação editada pelo Conselho Nacional de Seguros
-Privados (CNSP).
+Art. 200. São permitidas a abertura e a manutenção, em banco autorizado a
+operar no mercado de câmbio, de contas em moeda estrangeira tituladas por sociedade
+seguradora, inclusive seguradora de crédito à exportação, ressegurador local, ressegurador
+admitido ou corretora de resseguro, observada a regulamentação editada pelo Conselho Nacional
+de Seguros Privados (CNSP).
 Art. 201. A movimentação de conta em moeda estrangeira titulada por sociedade
 seguradora, ressegurador local ou ressegurador admitido é restrita a:
 I - recebimentos e pagamentos de prêmios, indenizações, recuperações de crédito
@@ -2045,13 +2293,13 @@ I - os valores nelas mantidos podem ser livremente convertidos para reais,
 mediante contratação e liquidação de operação de câmbio, na forma da regulamentação em
 vigor, com exceção dos valores relativos às aplicações dos recursos garantidores das provisões
 técnicas que tenham vedada a sua conversão para reais;
-II - é dispensada a contratação de câmbio para transferência de recursos entre tais
-contas;
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 49 de 59
+Página 54 de 65
 
+II - é dispensada a contratação de câmbio para transferência de recursos entre tais
+contas;
 III - é vedado o financiamento ou a manutenção de saldos devedores em tais
 contas;
 IV - a perda do credenciamento pela Susep implica a perda da faculdade de
@@ -2088,13 +2336,13 @@ referente à permanência do veículo transportador em território nacional.
 § 3º Caso o valor estimado para o custeio de que trata o caput tenha sido superior
 ao efetivamente despendido no Brasil, deve ser enviada nova ordem de pagamento ao exterior
 com o valor não utilizado no País, observado o prazo de noventa dias referido no § 1º.
-Art. 208. É vedada a existência de saldos negativos na conta de que trata o art.
-206 e para os valores retidos de que trata o art. 207.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 50 de 59
+Página 55 de 65
 
+Art. 208. É vedada a existência de saldos negativos na conta de que trata o art.
+206 e para os valores retidos de que trata o art. 207.
 CAPÍTULO X
 CONTAS DOS AGENTES AUTORIZADOS A OPERAR NO MERCADO DE CÂMBIO
 Art. 209. Os bancos autorizados a operar no mercado de câmbio podem abrir e
@@ -2122,20 +2370,54 @@ c) conversão a moeda nacional.
 Parágrafo único. As operações de que tratam as alíneas “b” e “c” do inciso II
 devem ser precedidas da correspondente compra da moeda estrangeira por banco autorizado a
 operar no mercado de câmbio.
-Art. 213. Os bancos autorizados a operar no mercado de câmbio mantenedores de
-contas em moedas estrangeiras permitidas neste capítulo devem tomar medidas para conhecer os
-procedimentos de prevenção à lavagem de dinheiro adotados pelos titulares dessas contas, de
-forma a cumprir com as recomendações do GAFI, bem como devem aplicar procedimentos
-internos de Prevenção à Lavagem de Dinheiro e Combate ao Financiamento ao Terrorismo
-(PLD/CFT) no acompanhamento da movimentação das referidas contas.
+Art. 213. (Revogado, a partir de 1º/10/2020, pela Circular nº 3.978, de 23/1/2020.)
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 51 de 59
+Página 56 de 65
 
+CAPÍTULO XI
+CONTAS DAS EMPRESAS DO SETOR DE PETRÓLEO E GÁS NATURAL PARA
+GARANTIA A DESPESAS COM O DESCOMISSIONAMENTO DE INSTALAÇÕES
+(Capítulo XI incluído, a partir de 2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+Art. 213-A. São permitidas a abertura e a manutenção, em banco autorizado a
+operar no mercado de câmbio, de contas de depósito em moeda estrangeira no País, de
+movimentação restrita, tituladas por empresas detentoras de direitos de exploração e produção de
+petróleo e gás natural, destinadas exclusivamente ao depósito de fundos de provisionamento em
+garantia a despesas com o descomissionamento de instalações de produção em campos de
+petróleo e gás natural, conforme regulamentação sobre fundos de provisionamento editada pela
+Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). (Incluído, a partir de
+2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+Art. 213-B. As contas de que trata este Capítulo são de movimentação restrita,
+conforme indicado a seguir: (Incluído, a partir de 2/3/2022, pela Resolução BCB nº 183, de
+9/2/2022.)
+I - as movimentações estão limitadas ao depósito dos fundos de provisionamento
+de que trata o art. 213-A e aos créditos e débitos decorrentes da sua aplicação, conforme previsto
+em regulamentação editada pela ANP; e (Incluído, a partir de 2/3/2022, pela Resolução BCB nº
+183, de 9/2/2022.)
+II - outras movimentações dependem de anuência prévia da ANP. (Incluído, a
+partir de 2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+Art. 213-C. Relativamente às contas de que trata este Capítulo: (Incluído, a partir
+de 2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+I - é permitida a conversão para reais dos valores nelas mantidos, mediante
+contratação de operação de câmbio, na forma da regulamentação em vigor; (Incluído, a partir de
+2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+II - é dispensada a contratação de operação de câmbio para a transferência de
+recursos em moeda estrangeira; (Incluído, a partir de 2/3/2022, pela Resolução BCB nº 183, de
+9/2/2022.)
+III - são vedados o financiamento e a manutenção de saldos devedores; e
+(Incluído, a partir de 2/3/2022, pela Resolução BCB nº 183, de 9/2/2022.)
+IV - deve ser providenciado o seu encerramento e promovida a conversão para
+reais ou a transferência do saldo porventura existente em até cinco dias úteis após o banco
+mantenedor receber notificação da ANP. (Incluído, a partir de 2/3/2022, pela Resolução BCB nº
+183, de 9/2/2022.)
 TÍTULO VIII
 DISPOSIÇÕES FINAIS
 Art. 214. Esta Circular entra em vigor em 3 de fevereiro de 2014.
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 57 de 65
+
 Art. 215. A partir de 3 de fevereiro de 2014, todas as referências ao Regulamento
 do Mercado de Câmbio e Capitais Internacionais (RMCCI), divulgado pela Circular nº 3.280, de
 9 de março de 2005, passam a se referir a esta Circular, à Circular nº 3.690, de 16 de dezembro
@@ -2161,12 +2443,13 @@ XVII - a Circular nº 3.331, de 16 de novembro de 2006;
 XVIII - a Circular nº 3.344, de 7 de março de 2007;
 XIX - a Circular nº 3.348, de 3 de maio de 2007;
 XX - a Circular nº 3.376, de 12 de fevereiro de 2008;
-Circular nº 3.691, de 16 de dezembro de 2013
-
-Página 52 de 59
-
 XXI - a Circular nº 3.379, de 13 de março de 2008;
 XXII - a Circular nº 3.385, de 30 de maio de 2008;
+
+Circular nº 3.691, de 16 de dezembro de 2013
+
+Página 58 de 65
+
 XXIII - a Circular nº 3.390, de 27 de junho de 2008;
 XXIV - a Circular nº 3.420, de 13 de novembro de 2008;
 XXV - a Circular nº 3.428, de 24 de dezembro de 2008;
@@ -2191,13 +2474,13 @@ XLIII - a Circular nº 3.556, de 17 de agosto de 2011;
 XLIV - a Circular nº 3.565, de 8 de dezembro de 2011;
 XLV - a Circular nº 3.575, de 2 de fevereiro de 2012;
 XLVI - a Circular nº 3.580, de 1º. de março de 2012;
+XLVII - a Circular nº 3.584, de 12 de março de 2012;
+XLVIII - a Circular nº 3.589, de 5 de abril de 2012;
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 53 de 59
+Página 59 de 65
 
-XLVII - a Circular nº 3.584, de 12 de março de 2012;
-XLVIII - a Circular nº 3.589, de 5 de abril de 2012;
 XLIX - a Circular nº 3.591, de 2 de maio de 2012;
 L - a Circular nº 3.604, de 28 de junho de 2012;
 LI - a Circular nº 3.605, de 29 de junho de 2012;
@@ -2224,30 +2507,26 @@ Este texto não substitui o publicado no DOU de 17/12/2013, Seção 1, p. 27-36,
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 54 de 59
+Página 60 de 65
 
 ANEXO I À CIRCULAR Nº 3.691, DE 16 DE DEZEMBRO DE 2013
+(Anexo I com redação dada, a partir de 1º/11/2018, pela Circular nº 3.914, de 20/9/2018.)
 Modelo de contrato de câmbio celebrado com clientes
 Contrato de câmbio
-Tipo do contrato de câmbio
-
 Número do contrato de câmbio
 
+Tipo do contrato de câmbio
 [ __ ] compra [ __ ] venda
 Evento
-
 Data
-
 [ __ ] contratação [ __ ] cancelamento [ __ ] alteração
 As partes a seguir denominadas, instituição autorizada a operar no mercado de
 câmbio e cliente, contratam a presente operação de câmbio nas condições aqui
-estipuladas e declaram que a mesma subordina-se às normas, condições e exigências
+estipuladas e declaram que a operação subordina-se às normas, condições e exigências
 legais e regulamentares aplicáveis à matéria.
 Instituição autorizada a operar no mercado de câmbio
 Nome
-
 CNPJ
-
 Endereço
 Cidade
 
@@ -2256,7 +2535,8 @@ UF
 Cliente
 Nome
 
-CPF/CNPJ/Ident. do estrangeiro
+CPF/CNPJ/Ident. do
+estrangeiro
 
 Endereço
 Cidade
@@ -2270,63 +2550,55 @@ CNPJ
 
 Dados da operação
 Cód. da moeda estrangeira
-
-Valor em moeda estrangeira
-
 Taxa cambial
-
-Valor em moeda nacional
-
-(
-R$
-
-)
-
-(
-
-)
-
 Valor Efetivo Total (VET)*
-
-Descrição da forma de entrega da
-moeda estrangeira
 
 Código da natureza
 
+Valor em moeda estrangeira
+(
+)
+Valor em moeda nacional
+R$
+(
+)
+Descrição da forma de entrega Liquidação até
+da moeda estrangeira
 Descrição da natureza do fato
 
-Liquidação até
-
 Pagador ou recebedor no exterior*
-País do pagador ou do recebedor no exterior*
+País do pagador ou do recebedor no
+exterior*
 
-Código da relação de vínculo entre o cliente e o
-pagador/recebedor no exterior*
-
-Percentual de adiantamento sobre o contrato de câmbio* RDE*
+Código da relação de vínculo entre o cliente e
+o pagador/recebedor no exterior*
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 55 de 59
+Página 61 de 65
+
+Percentual de adiantamento sobre o
+contrato de câmbio*
+
+RDE*
 
 Outras especificações
 Cláusulas contratuais
 Instruções de recebimento/pagamento
 
-O cliente declara ter pleno conhecimento do texto constante do respectivo contrato de câmbio,
-do art. 23 da Lei nº 4.131, de 3 de setembro de 1962, e em especial dos seus §§ 2º e 3º,
-transcritos neste documento, bem como da Circular nº 3.691, de 16 de dezembro de 2013, que
-regem a presente operação.
-Art. 23, §§ 2º e 3º, da Lei nº 4.131, de 1962, com a redação dada pelo art. 72 da Lei nº 9.069, de
-29 de junho de 1995:
-“§ 2º Constitui infração imputável ao estabelecimento bancário, ao corretor e ao cliente, punível
-com multa de 50 (cinquenta) a 300% (trezentos por cento) do valor da operação para cada um
-dos infratores, a declaração de falsa identidade no formulário que, em número de vias e segundo
-o modelo determinado pelo Banco Central do Brasil, será exigido em cada operação, assinado
-pelo cliente e visado pelo estabelecimento bancário e pelo corretor que nela intervierem.
-§ 3º Constitui infração, de responsabilidade exclusiva do cliente, punível com multa de 5
-(cinco) a 100% (cem por cento) do valor da operação, a declaração de informações falsas no
-formulário a que se refere o § 2º.”
+O cliente declara ter pleno conhecimento do texto constante do respectivo contrato de câmbio, do
+art. 23 da Lei nº 4.131, de 3 de setembro de 1962, e em especial dos seus §§ 2º e 3º, transcritos
+neste documento, bem como da Circular nº 3.691, de 16 de dezembro de 2013, que regem a
+presente operação.
+Art. 23, §§ 2º e 3º, da Lei nº 4.131, de 1962, com a redação dada pelo art. 44 da Lei nº 13.506, de
+13 de novembro de 2017:
+“§ 2º Constitui infração imputável individualmente ao estabelecimento bancário, ao corretor e ao
+cliente a declaração de falsa identidade no formulário que, segundo o modelo determinado pelo
+Banco Central do Brasil, será exigido em cada operação, assinado pelo cliente e visado pelo
+estabelecimento bancário e pelo corretor que nela intervierem.
+§ 3º Constitui infração, de responsabilidade exclusiva do cliente, a declaração de informações
+falsas no formulário a que se refere o § 2º deste artigo.”
+
 Assinaturas
 
 Instituição autorizada a
@@ -2341,7 +2613,7 @@ Instituição intermediadora*
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 56 de 59
+Página 62 de 65
 
 ANEXO II À CIRCULAR Nº 3.691, DE 16 DE DEZEMBRO DE 2013
 Encargo financeiro - modelo de comunicação ao síndico da massa falida
@@ -2363,12 +2635,10 @@ Em consonância com o § 1º do art. 12 da Lei nº 7.738, de 1989, o pagamento d
 referido encargo deve ser efetuado a este banco.
 
 Atenciosamente,
-.
-.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 57 de 59
+Página 63 de 65
 
 ANEXO III À CIRCULAR Nº 3.691, DE 16 DE DEZEMBRO DE 2013
 Encargo financeiro - modelo de cobrança do banco sob intervenção ou em liquidação
@@ -2398,12 +2668,10 @@ regulamentação vigente, podendo implicar, ainda, a inscrição do(s) débito(s
 União.
 
 Atenciosamente,
-.
-.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 58 de 59
+Página 64 de 65
 
 ANEXO IV À CIRCULAR Nº 3.691, DE 16 DE DEZEMBRO DE 2013
 Modelo de comunicação do banco sob intervenção ou em liquidação extrajudicial
@@ -2428,9 +2696,7 @@ impossibilidade do pagamento ser efetuado a este banco, o encargo deve ser recol
 diretamente ao Banco Central do Brasil.
 
 Atenciosamente,
-.
-.
 
 Circular nº 3.691, de 16 de dezembro de 2013
 
-Página 59 de 59
+Página 65 de 65

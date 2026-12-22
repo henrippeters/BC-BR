@@ -13,15 +13,17 @@ atualizacoes: ["Resolução BCB nº 157/2021 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 4187/2013", "CIRCULAR 915/1985"]
 referencias: ["Lei nº 4.595/1964, art. 11, inciso VII.", "Cita Circular BCB nº 915/1985.", "Inclui MNI 4-15."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=962"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1985/pdf/circ_0962_v1_o.pdf"
-sha256_arquivo: 5e08bc006b288b965f97476b818136a18b6a9f344a99d3f01e23643fa7c68b6c
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/43019/Circ_0962_v2_L.pdf"
+sha256_arquivo: 1648a0389d1ce59cb038aea6cbc7775f92579b21408980c92511fc6821c1293f
+baixado_em: 2026-12-22
 ---
 # Circular Nº 962
 
 1
 
 CIRCULAR Nº 962
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Comunicamos que a Diretoria do Banco Central do Brasil, em reunião realizada
 nesta data, tendo em vista a decisão do Conselho Monetário Nacional, de 01.08.84, e o disposto
 no art. 11, inciso VII, da Lei nº 4.595, de 31.12.64, decidiu aprovar o anexo Regulamento do

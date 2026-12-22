@@ -12,15 +12,14 @@ atualizacoes: ["Circular BCB nº 3.324/2006 - Revogação total, a partir de 1º
 normas_vinculadas: ["CIRCULAR 3324/2006", "CIRCULAR 3286/2005", "RESOLUÇÃO 3354/2006", "RESOLUÇÃO 2809/2000"]
 referencias: ["Resolução CMN nº 2.809/2000, arts. 1º e 10, inciso IV.", "Revoga, a partir de 1º/2/2006, a Circular BCB nº 3.286/2005."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3309"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2006/pdf/circ_3309_v2_l.pdf"
-sha256_arquivo: 8e9984d51c28a5ce7636bdf8770a546ad6f55051285b17d5beca2503eb4c8ff3
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48311/Circ_3309_v2_L.pdf"
+sha256_arquivo: e621bdf50722d91b70afef1a0ab70b1f4aa99cb90d245364a7003653c04a8938
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.309
 
-CIRCULAR Nº 3309
-Documento normativo revogado pela Circular 3324, de 20/07/2006, a partir de
-01/08/2006.
+CIRCULAR Nº 3.309
+Documento normativo revogado, a partir de 1º/8/2006, pela Circular nº 3.324, de 20/7/2006.
 Divulga a amostra de que trata o art. 1º da
 Resolução 2.809, de 2000, para fins de cálculo
 da Taxa Básica Financeira (TBF) e da Taxa
@@ -106,7 +105,9 @@ UNIBANCO-UNIAO BCOS BRAS S.A.
 HIPERCARD BANCO MÚLTIPLO S.A.
 CREDICARD BANCO S.A.
 
-Circular nº 3309, de 11 de janeiro de 2006
+Circular nº 3.309, de 11 de janeiro de 2006
+
+1
 
 10
 11
@@ -226,7 +227,9 @@ BCO PECUNIA S.A.
 Art. 2º O disposto nesta Circular vigerá de 1º de fevereiro de 2006 a 31 de julho
 de 2006.
 
-Circular nº 3309, de 11 de janeiro de 2006
+Circular nº 3.309, de 11 de janeiro de 2006
+
+2
 
 Art. 3º Fica revogada, a partir de 1º de fevereiro de 2006, a Circular 3.286, de
 13.7.2005.
@@ -235,4 +238,6 @@ Alexandre Schwartsman
 Diretor
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Circular nº 3309, de 11 de janeiro de 2006
+Circular nº 3.309, de 11 de janeiro de 2006
+
+3

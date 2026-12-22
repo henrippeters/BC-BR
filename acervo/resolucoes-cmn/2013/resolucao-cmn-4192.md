@@ -13,13 +13,15 @@ atualizacoes: ["Resolução CMN nº 4.278/2013 - Alteração: art. 3º, I e II; 
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 165/2021", "INSTRUÇÃO NORMATIVA BCB 137/2021", "INSTRUÇÃO NORMATIVA BCB 119/2021", "INSTRUÇÃO NORMATIVA BCB 102/2021", "INSTRUÇÃO NORMATIVA BCB 101/2021", "INSTRUÇÃO NORMATIVA BCB 86/2021", "INSTRUÇÃO NORMATIVA BCB 81/2021", "INSTRUÇÃO NORMATIVA BCB 72/2021", "INSTRUÇÃO NORMATIVA BCB 22/2020", "INSTRUÇÃO NORMATIVA BCB 10/2020", "RESOLUÇÃO BCB 144/2021", "RESOLUÇÃO BCB 122/2021", "RESOLUÇÃO BCB 84/2021", "RESOLUÇÃO BCB 82/2021", "RESOLUÇÃO BCB 69/2021", "RESOLUÇÃO BCB 54/2020", "RESOLUÇÃO CMN 4955/2021", "RESOLUÇÃO CMN 4851/2020", "RESOLUÇÃO 4820/2020", "RESOLUÇÃO 4784/2020", "RESOLUÇÃO 4770/2019", "RESOLUÇÃO 4745/2019", "RESOLUÇÃO 4733/2019", "RESOLUÇÃO 4721/2019", "RESOLUÇÃO 4703/2018", "RESOLUÇÃO 4680/2018", "RESOLUÇÃO 4679/2018", "RESOLUÇÃO 4678/2018", "RESOLUÇÃO 4677/2018", "RESOLUÇÃO 4606/2017", "RESOLUÇÃO 4557/2017", "RESOLUÇÃO 4493/2016", "RESOLUÇÃO 4442/2015", "RESOLUÇÃO 4430/2015", "RESOLUÇÃO 4425/2015", "RESOLUÇÃO 4410/2015", "RESOLUÇÃO 4400/2015", "RESOLUÇÃO 4311/2014", "RESOLUÇÃO 4279/2013", "RESOLUÇÃO 4278/2013", "RESOLUÇÃO 4194/2013", "RESOLUÇÃO 4193/2013", "RESOLUÇÃO 4123/2012", "RESOLUÇÃO 4019/2011", "RESOLUÇÃO 3932/2010", "RESOLUÇÃO 3655/2008", "RESOLUÇÃO 3532/2008", "RESOLUÇÃO 3444/2007", "RESOLUÇÃO 3059/2002", "RESOLUÇÃO 2921/2002", "RESOLUÇÃO 2723/2000", "RESOLUÇÃO 2099/1994", "CARTA CIRCULAR 4063/2020", "CARTA CIRCULAR 4058/2020", "CARTA CIRCULAR 4045/2020", "CARTA CIRCULAR 4038/2020", "CARTA CIRCULAR 4036/2020", "CARTA CIRCULAR 4030/2020", "CARTA CIRCULAR 4017/2020", "CARTA CIRCULAR 4016/2020", "CARTA CIRCULAR 4013/2020", "CARTA CIRCULAR 3995/2019", "CARTA CIRCULAR 3987/2019", "CARTA CIRCULAR 3973/2019", "CARTA CIRCULAR 3956/2019", "CARTA CIRCULAR 3954/2019", "CARTA CIRCULAR 3946/2019", "CARTA CIRCULAR 3926/2019", "CARTA CIRCULAR 3916/2018", "CARTA CIRCULAR 3913/2018", "CARTA CIRCULAR 3899/2018", "CARTA CIRCULAR 3890/2018", "CARTA CIRCULAR 3879/2018", "CARTA CIRCULAR 3866/2018", "CARTA CIRCULAR 3858/2017", "CARTA CIRCULAR 3840/2017", "CARTA CIRCULAR 3831/2017", "CARTA CIRCULAR 3823/2017", "CARTA CIRCULAR 3801/2017", "CARTA CIRCULAR 3790/2016", "CARTA CIRCULAR 3787/2016", "CARTA CIRCULAR 3772/2016", "CARTA CIRCULAR 3757/2016", "CARTA CIRCULAR 3744/2015", "CARTA CIRCULAR 3737/2015", "CARTA CIRCULAR 3736/2015", "CARTA CIRCULAR 3726/2015", "CARTA CIRCULAR 3711/2015", "CARTA CIRCULAR 3704/2015", "CARTA CIRCULAR 3700/2015", "CARTA CIRCULAR 3691/2015", "CARTA CIRCULAR 3687/2014", "CARTA CIRCULAR 3685/2014", "CARTA CIRCULAR 3666/2014", "CARTA CIRCULAR 3663/2014", "CARTA CIRCULAR 3634/2014", "CARTA CIRCULAR 3628/2013", "CARTA CIRCULAR 3627/2013", "CARTA CIRCULAR 3624/2013", "CARTA CIRCULAR 3616/2013", "CARTA CIRCULAR 3595/2013", "CIRCULAR 4007/2020", "CIRCULAR 4004/2020", "CIRCULAR 3996/2020", "CIRCULAR 3984/2020", "CIRCULAR 3976/2020", "CIRCULAR 3963/2019", "CIRCULAR 3930/2019", "CIRCULAR 3876/2018", "CIRCULAR 3869/2017", "CIRCULAR 3849/2017", "CIRCULAR 3810/2016", "CIRCULAR 3794/2016", "CIRCULAR 3784/2016", "CIRCULAR 3757/2015", "CIRCULAR 3756/2015", "CIRCULAR 3755/2015", "CIRCULAR 3748/2015", "CIRCULAR 3745/2015", "CIRCULAR 3742/2015", "CIRCULAR 3716/2014", "CIRCULAR 3712/2014", "CIRCULAR 3696/2014", "CIRCULAR 3692/2013", "CIRCULAR 3687/2013", "CIRCULAR 3686/2013", "CIRCULAR 3679/2013", "CIRCULAR 3678/2013", "CIRCULAR 3673/2013", "CIRCULAR 3644/2013", "CIRCULAR 3643/2013", "CIRCULAR 3642/2013", "CIRCULAR 3641/2013", "CIRCULAR 3622/2012", "CIRCULAR 3429/2009", "CIRCULAR 3093/2002"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VIII e XI; art. 9º.", "Lei nº 4.864/1965, art. 20, §1º.", "Lei nº 6.099/1974.", "Lei Complementar nº 130/2009, arts. 1º e 12.", "Cita Lei Complementar nº 101/2000.", "Cita Leis ns. 6.024/1974, 6.404/1976, 7.827/1989, 7.998/1990, 8.036/1990.", "Cita Medida Provisória nº 2.158-35/2001.", "Cita Resoluções CMN ns. 2.099/1994, 2.921/2002, 3.444/2007, 4.019/2011, 4.193/2013.", "Altera Resolução CMN nº 3.059/2002: Revoga arts. 2º, 3º e 4º (a partir de 1º/10/2013).", "Altera Resolução CMN nº 2.723/2000: Revoga art. 6º (a partir de 1º/10/2013).", "Revoga, a partir de 1º/10/2013, Resoluções CMN ns. 3.444/2007, 3.532/2008, 3.655/2008."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4192"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4192_v4_l.pdf"
-sha256_arquivo: 4dd7f9e8ac9029e4b56f6669d3dcec2b4bb4d589d47b85134be22051d35956cc
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49007/Res_4192_v12_L.pdf"
+sha256_arquivo: 408e44bb11d5ce96f09f1445c1e1d1f6ac5029e147d6d8765f4c1cf2d4e2ac58
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.192
 
 RESOLUÇÃO Nº 4.192, DE 1º DE MARÇO DE 2013
+Documento normativo revogado, a partir de 3/1/2022, pela Resolução CMN nº 4.955, de
+21/10/2021.
 Dispõe sobre a metodologia para apuração do
 Patrimônio de Referência (PR).
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro
@@ -33,9 +35,16 @@ DISPOSIÇÕES PRELIMINARES
 CAPÍTULO I
 DO OBJETO E DO ESCOPO DE APLICAÇÃO
 Art. 1º Esta Resolução estabelece metodologia de cálculo do Patrimônio de
-Referência (PR), que deve ser apurado pelas instituições financeiras e demais instituições
-autorizadas a funcionar pelo Banco Central do Brasil, exceto pelas sociedades de crédito ao
-microempreendedor e à empresa de pequeno porte.
+Referência (PR) apurado pelas instituições financeiras e demais instituições autorizadas a
+funcionar pelo Banco Central do Brasil. (Redação dada, a partir de 18/2/2018, pela Resolução nº
+4.606, de 19/10/2017.)
+Parágrafo único. Excetuam-se do disposto no caput: (Incluído, a partir de
+18/2/2018, pela Resolução nº 4.606, de 19/10/2017.)
+I - as instituições optantes pela metodologia facultativa simplificada para
+apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PR S5), conforme a
+Resolução nº 4.606, de 19 de outubro de 2017; e (Incluído, a partir de 18/2/2018, pela Resolução
+nº 4.606, de 19/10/2017.)
+II - (Revogado pela Resolução nº 4.721, de 30/5/2019.)
 CAPÍTULO II
 DAS DEFINIÇÕES
 Art. 2º O PR consiste no somatório do Nível I e do Nível II.
@@ -47,12 +56,16 @@ O Nível I consiste no somatório do Capital Principal e do Capital
 § 2º Para fins da apuração do valor do PR, aplicam-se as seguintes definições:
 I - subsidiária é a entidade integrante de conglomerado, à exceção da instituição
 líder; e
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 1 de 31
+
 II - participação de não controladores é a parcela do capital da subsidiária não
 detida, direta ou indiretamente:
 a) pela instituição líder do conglomerado; ou
 b) pelo controlador, no caso de subsidiária que também seja instituição autorizada
 a funcionar pelo Banco Central do Brasil.
-
 TÍTULO II
 DA APURAÇÃO DO PATRIMÔNIO DE REFERÊNCIA
 CAPÍTULO I
@@ -81,16 +94,16 @@ d) às sobras ou lucros acumulados;
 e) às contas de resultado credoras;
 f) ao depósito em conta vinculada para suprir deficiência de capital, constituído
 nos termos do art. 6º da Resolução nº 4.019, de 29 de setembro de 2011; e
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 2 de 31
+
 g) ao saldo do ajuste positivo ao valor de mercado dos instrumentos financeiros
 derivativos utilizados para hedge de fluxo de caixa; e
 II - a dedução dos valores correspondentes:
 a) às perdas não realizadas decorrentes dos ajustes de avaliação patrimonial, com
 exceção dos previstos na alínea “e”; (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 2 de 25
-
 b) às ações ou quaisquer outros instrumentos de emissão própria, autorizados a
 compor o Capital Principal, adquiridos diretamente, indiretamente ou de forma sintética,
 inclusive por meio de:
@@ -119,19 +132,34 @@ itens protegidos que não tenham seus ajustes de marcação a mercado registrado
 nº 4.278, de 31/10/2013.)
 I - recursos captados mas ainda não integralizados; (Incluído pela Resolução nº
 4.278, de 31/10/2013.)
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 3 de 31
+
 II - ações para as quais a instituição tenha criado, na emissão, expectativa de
 resgate, reembolso, amortização, recompra ou cancelamento; (Redação dada pela Resolução nº
 4.400, de 27/2/2015.)
 III - ações que tiveram sua compra financiada, direta ou indiretamente, pela
 instituição emissora ou por qualquer entidade do conglomerado; e (Redação dada pela Resolução
 nº 4.400, de 27/2/2015.)
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 3 de 25
-
 IV - os depósitos de poupança em associações de poupança e empréstimo.
 (Incluído pela Resolução nº 4.400, de 27/2/2015.)
+§ 4º Para fins de apuração dos valores correspondentes à alínea “b” do inciso II
+do caput, os respectivos valores podem ser calculados considerando a posição líquida entre
+posições compradas e vendidas, desde que não haja risco de crédito de contraparte nas posições
+vendidas. (Incluído, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
+§ 5º Para aquisições indiretas realizadas por meio de operações com índices,
+inclusive derivativos, a apuração líquida de que trata o § 4º deve considerar apenas a
+compensação entre posições compradas e vendidas de operações cujo ativo subjacente seja o
+respectivo índice, existindo ou não risco de crédito de contraparte. (Incluído, a partir de
+1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
+§ 6º Para o cálculo da posição líquida mencionada nos §§ 4º e 5º, o prazo efetivo
+de vencimento residual da posição vendida deve ser:
+I - igual ou maior que o da posição comprada; ou
+II - superior a um ano.
+(Parágrafo 6º incluído, a partir de 1º/4/2020, pela Resolução nº 4.770, de
+19/12/2019.)
 Art. 5º Os ajustes prudenciais mencionados no art. 4º, inciso II, alínea “f”,
 correspondem aos seguintes elementos patrimoniais:
 I - ágios pagos na aquisição de investimentos com fundamento em expectativa de
@@ -142,17 +170,21 @@ Resolução;
 III - ativos atuariais relacionados a fundos de pensão de benefício definido,
 líquidos de passivos fiscais diferidos a ele associados aos quais a instituição financeira não tenha
 acesso irrestrito;
-IV - valor agregado dos investimentos, diretos ou indiretos, inferiores a 10% (dez
-por cento) do capital social de entidades assemelhadas a instituições financeiras, não
-consolidadas, e de sociedades seguradoras, resseguradoras, sociedades de capitalização e
-entidades abertas de previdência complementar, que exceda 10% (dez por cento) do valor
-apurado segundo o disposto no art. 4º, desconsiderando as deduções referentes aos elementos
-patrimoniais mencionados neste inciso e nos incisos V e VII deste artigo; (Redação dada pela
-Resolução nº 4.278, de 31/10/2013.)
-V - investimentos, diretos ou indiretos, superiores a 10% (dez por cento) do
-capital social de entidades assemelhadas a instituições financeiras, não consolidadas, e de
-sociedades seguradoras, resseguradoras, sociedades de capitalização e entidades abertas de
-previdência complementar; (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
+IV - nos termos do art. 8º-A, os investimentos em:
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 4 de 31
+
+a) entidade assemelhada a instituição financeira não consolidada, sociedade
+seguradora, resseguradora, sociedade de capitalização e entidade aberta de previdência
+complementar;
+b) instituição autorizada a funcionar pelo Banco Central do Brasil ou em
+instituição situada no exterior que exerça atividade equivalente à de instituição financeira no
+Brasil, que não componha o conglomerado;
+(Inciso IV com redação dada, a partir de 1º/4/2020, pela Resolução nº 4.770, de
+19/12/2019.)
+V - (Revogado, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
 VI - participação de não controladores, nos termos do art. 9º, § 1º, no capital de:
 a) subsidiária que seja instituição autorizada a funcionar pelo Banco Central do
 Brasil; e
@@ -160,20 +192,14 @@ b) subsidiária no exterior que exerça atividade equivalente à de instituiçã
 financeira no Brasil;
 (Inciso VI com redação dada pela Resolução nº 4.311, de 20/2/2014.)
 VII - créditos tributários decorrentes de diferenças temporárias que dependam de
-geração de lucros ou receitas tributáveis futuras para sua realização;
+geração de lucros ou receitas tributáveis futuras para sua realização, nos termos do art. 8º-A;
+(Redação dada, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
 VIII - créditos tributários decorrentes de prejuízos fiscais e de base negativa de
 Contribuição Social sobre o Lucro Líquido e os originados dessa contribuição relativos a
 períodos de apuração encerrados até 31 de dezembro de 1998, apurados nos termos do art. 8º da
 Medida Provisória nº 2.158-35, de 24 de agosto de 2001;
 IX - ativos permanentes diferidos;
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 4 de 25
-
-X - instrumentos de captação emitidos por instituição autorizada a funcionar pelo
-Banco Central do Brasil ou por instituição situada no exterior que exerça atividade equivalente à
-de instituição financeira no Brasil, que não componha o conglomerado, nos termos do art. 8º;
+X - (Revogado, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
 XI - valor correspondente ao investimento em dependência, instituição financeira
 controlada no exterior ou entidade não financeira que componha o conglomerado, em relação às
 quais o Banco Central do Brasil não tenha acesso a informações, dados e documentos suficientes
@@ -183,6 +209,11 @@ exposições abrangidas por sistemas internos de classificação de risco de cr�
 IRB); e
 XIII -.(Revogado pela Resolução nº 4.278, de 31/10/2013.)
 XIV - participação de não controladores no capital de:
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 5 de 31
+
 a) subsidiária no país que não seja instituição autorizada a funcionar pelo Banco
 Central do Brasil; e
 b) subsidiária no exterior que não exerça atividade equivalente à de instituição
@@ -192,26 +223,13 @@ XV - valor da diferença a menor entre o valor provisionado e o montante dos
 ajustes resultantes da avaliação prevista na Resolução nº 4.277, de 31 de outubro de 2013.
 (Incluído pela Resolução nº 4.278, de 31/10/2013.)
 § 1º Os ativos intangíveis constituídos antes da data de entrada em vigor desta
-Resolução, mencionados no inciso II do caput, não amortizados integralmente até 31 de
-dezembro de 2017, devem ser deduzidos na apuração do Capital Principal a partir de 1º de
-janeiro de 2018. (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
-§ 2º Não devem ser deduzidos na apuração do Capital Principal os valores
-referentes aos elementos patrimoniais mencionados nos incisos V e VII do caput, que
-representem:
-I - individualmente, até 10% (dez por cento) do valor apurado no art. 4º,
-desconsiderando a dedução dos valores referentes aos elementos patrimoniais mencionados nos
-incisos V e VII do caput e a dedução dos valores decorrentes do tratamento especificado neste
-parágrafo; e
-II - de forma agregada, até 15% (quinze por cento) do Capital Principal,
-considerada a dedução dos valores referentes a todos os elementos patrimoniais mencionados no
-caput.
+Resolução, não amortizados integralmente até 31 de dezembro de 2017, devem ser deduzidos na
+apuração do Capital Principal a partir de 1º de janeiro de 2018. (Redação dada pela Resolução nº
+4.442, de 29/10/2015.)
+§ 2º (Revogado, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
 § 3º Para fins de apuração do valor referente ao elemento patrimonial
 mencionado no inciso VII do caput, é facultado deduzir do valor dos créditos tributários
 decorrentes de diferenças temporárias o valor das obrigações fiscais diferidas da mesma entidade
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 5 de 25
-
 ou das entidades pertencentes ao mesmo conglomerado, com exceção das obrigações fiscais
 associadas a:
 I - ágios pagos na aquisição de investimentos com fundamento em expectativa de
@@ -230,9 +248,14 @@ patrimonial mencionado no inciso XI do caput poderá ser substituído por valor 
 limitado ao total do ativo acrescido das exposições não reconhecidas no balanço da dependência
 ou da subsidiária que não seja instituição autorizada a funcionar pelo Banco Central do Brasil.
 (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
-§ 7º Para fins de apuração do valor referente aos elementos patrimoniais
-mencionados nos incisos IV e V do caput, são consideradas entidades assemelhadas a
-instituições financeiras:
+§ 7º Para fins de apuração do valor referente ao elemento patrimonial
+mencionado no inciso IV do caput, são consideradas entidades assemelhadas a instituições
+financeiras: (Redação dada, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 6 de 31
+
 I - administradoras de consórcio;
 II - instituições de pagamento; (Redação dada pela Resolução nº 4.278, de
 31/10/2013.)
@@ -247,24 +270,51 @@ exclusivo a participação societária nas entidades mencionadas nos incisos de 
 créditos tributários e as obrigações fiscais diferidas existentes, por autoridade fiscal relevante,
 em cada país no qual a instituição financeira ou a entidade integrante do conglomerado tenha
 dependência ou subsidiária. (Incluído pela Resolução nº 4.278, de 31/10/2013.)
+§ 9º Os investimentos mencionados no inciso IV, alínea “a”, do caput referem-se
+a participações no capital social e a investimentos em qualquer instrumento elegível a capital.
+(Redação dada, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
+§ 10. Não devem ser considerados na dedução dos ajustes prudenciais
+mencionados no caput os valores referentes às perdas em arrendamento mercantil financeiro a
+amortizar deduzidos no cálculo da insuficiência ou superveniência de depreciação. (Incluído pela
+Resolução nº 4.442, de 29/10/2015.)
+§ 11. A dedução do ajuste prudencial de que trata o inciso IV do caput pode ser
+calculada considerando a posição líquida na instituição entre posições compradas e vendidas por
+instrumento e por instituição investida. (Redação dada, a partir de 1º/4/2020, pela Resolução nº
+4.770, de 19/12/2019.)
+§ 12. Para o cálculo da posição líquida mencionada no § 11, o prazo efetivo de
+vencimento residual da posição vendida deve ser:
+I - igual ou maior que o da posição comprada; ou
+II - superior a um ano.
+(Parágrafo 12 incluído pela Resolução nº 4.442, de 29/10/2015.)
+§ 13. Até 31 de dezembro de 2021, não devem ser incluídos no inciso VIII do
+caput os créditos tributários de prejuízos fiscais e de base negativa de Contribuição Social sobre
+o Lucro Líquido decorrentes de posição vendida em moeda estrangeira realizada com o objetivo
+de proporcionar hedge da variação cambial de seus investimentos em sociedade controlada,
+coligada, filial, sucursal ou agência domiciliada no exterior reconhecidos no período de 1º de
 
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 6 de 25
+Página 7 de 31
 
-§ 9º O capital mencionado nos incisos IV e V do caput refere-se a participações
-no capital social e a investimentos em qualquer instrumento elegível a capital. (Incluído pela
-Resolução nº 4.278, de 31/10/2013.)
+janeiro de 2018 a 31 de dezembro de 2020. (Incluído, a partir de 1º/10/2020, pela Resolução
+CMN nº 4.851, de 27/8/2020.)
+§ 14. Após 1º de janeiro de 2022, os créditos tributários de que trata o § 13
+devem ser incluídos no inciso VIII do caput de acordo com o seguinte cronograma:
+I - no mínimo 50% (cinquenta por cento), até 30 de junho de 2022; e
+II - 100% (cem por cento), até 31 de dezembro de 2022.
+(Parágrafo 14 incluído, a partir de 1º/10/2020, pela Resolução CMN nº 4.851, de
+27/8/2020.)
 Seção II
 Da apuração do Capital Complementar
 Art. 6º O Capital Complementar é apurado mediante:
 I - a soma dos valores correspondentes aos instrumentos que atendam aos
 requisitos estabelecidos no art. 17; e
 II - a dedução dos valores correspondentes:
-a) aos instrumentos de captação emitidos por instituição autorizada a funcionar
-pelo Banco Central do Brasil ou por instituição situada no exterior que exerça atividade
-equivalente à de instituição financeira no Brasil, que não componha o conglomerado, nos termos
-do art. 8º; e
+a) a investimentos em instrumentos elegíveis a PR emitidos por instituição
+autorizada a funcionar pelo Banco Central do Brasil ou por instituição situada no exterior que
+exerça atividade equivalente à de instituição financeira no Brasil, que não componha o
+conglomerado, nos termos do art. 8º-A; e (Redação dada, a partir de 1º/4/2020, pela Resolução nº
+4.770, de 19/12/2019.)
 b) às ações de emissão própria, autorizadas a compor o Capital Complementar,
 adquiridas diretamente, indiretamente ou de forma sintética, inclusive por meio de:
 1. quotas de fundo de investimento, proporcionalmente à participação destes
@@ -273,6 +323,20 @@ instrumentos na carteira do fundo;
 controladas; ou
 3. operações com derivativos, inclusive derivativos de índices.
 (Alínea “b” com redação dada pela Resolução nº 4.278, de 31/10/2013.)
+§ 1º Na dedução de que trata o inciso II do caput, os respectivos valores podem
+ser calculados considerando a posição líquida na instituição entre posições compradas e vendidas
+por instrumento e por instituição investida. (Redação dada, a partir de 1º/4/2020, pela Resolução
+nº 4.770, de 19/12/2019.)
+§ 2º Para o cálculo da posição líquida mencionada no § 1º, o prazo efetivo de
+vencimento residual da posição vendida deve ser:
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 8 de 31
+
+I - igual ou maior que o da posição comprada; ou
+II - superior a um ano.
+(Parágrafo 2º incluído pela Resolução nº 4.442, de 29/10/2015.)
 CAPÍTULO III
 DA APURAÇÃO DO NÍVEL II
 Art. 7º O Nível II é apurado mediante:
@@ -282,15 +346,11 @@ b) à diferença a maior entre o valor provisionado e a perda esperada nas
 exposições abrangidas por sistemas internos de classificação de risco de crédito (abordagens
 IRB); e
 II - a dedução dos valores correspondentes:
-a) aos instrumentos de captação emitidos por instituição autorizada a funcionar
-pelo Banco Central do Brasil ou por instituição situada no exterior que exerça atividade
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 7 de 25
-
-equivalente à de instituição financeira no Brasil, que não componha o conglomerado, nos termos
-do art. 8º; e
+a) a investimentos em instrumentos elegíveis a PR emitidos por instituição
+autorizada a funcionar pelo Banco Central do Brasil ou por instituição situada no exterior que
+exerça atividade equivalente à de instituição financeira no Brasil, que não componha o
+conglomerado, nos termos do art. 8º-A; e (Redação dada, a partir de 1º/4/2020, pela Resolução nº
+4.770, de 19/12/2019.)
 b) às ações de emissão própria, autorizadas a compor o Nível II, adquiridas
 diretamente, indiretamente ou de forma sintética, inclusive por meio de:
 1. quotas de fundo de investimento, proporcionalmente à participação destes
@@ -299,47 +359,149 @@ instrumentos na carteira do fundo;
 controlada; ou
 3. operações com derivativos, inclusive derivativos de índices.
 (Alínea “b” com redação dada pela Resolução nº 4.278, de 31/10/2013.)
+§ 1º Na dedução de que trata o inciso II do caput, os respectivos valores podem
+ser calculados considerando a posição líquida na instituição entre posições compradas e vendidas
+por instrumento e por instituição investida. (Redação dada, a partir de 1º/4/2020, pela Resolução
+nº 4.770, de 19/12/2019.)
+§ 2º Para o cálculo da posição líquida mencionada no § 1º, o prazo efetivo de
+vencimento residual da posição vendida deve ser:
+I - igual ou maior que o da posição comprada; ou
+II - superior a um ano.
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 9 de 31
+
+(Parágrafo 2º incluído pela Resolução nº 4.442, de 29/10/2015.)
 CAPÍTULO IV
-DA DEDUÇÃO DOS INVESTIMENTOS EM OUTRAS ENTIDADES
-Art. 8º Devem ser deduzidos do Capital Principal, do Capital Complementar ou
-do Nível II os saldos dos ativos representados pelos seguintes instrumentos de captação emitidos
-por instituições autorizadas a funcionar pelo Banco Central do Brasil ou por instituição situada
-no exterior que exerça atividade equivalente à de instituição financeira no Brasil:
-I - ações;
-II - quotas;
-III - quotas-partes; e
-IV - demais instrumentos financeiros autorizados a compor o Nível I ou o Nível
-II.
-§ 1º A dedução mencionada no caput deve ser efetuada da respectiva parcela do
-PR ao qual o instrumento de captação é elegível.
-§ 2º Na hipótese de o valor a ser deduzido na forma estabelecida no § 1º exceder
-a respectiva parcela do PR, o excesso deve ser deduzido:
-I - do Capital Complementar e do Capital Principal, nessa ordem, no caso de
-instrumentos elegíveis ao Nível II; e
-II - do Capital Principal, no caso de instrumentos elegíveis ao Capital
-Complementar.
-§ 3º A dedução prevista no caput deve ser efetuada também para os valores
+DA DEDUÇÃO DOS INVESTIMENTOS EM OUTRAS ENTIDADES E DOS CRÉDITOS
+TRIBUTÁRIOS DECORRENTES DE DIFERENÇAS TEMPORÁRIAS
+(Denominação alterada, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
+Art. 8º
+
+(Revogado, a partir de 1º/4/2020, pela Resolução nº 4.770, de
+
+19/12/2019.)
+Art. 8º-A Devem ser deduzidos do Capital Principal, do Capital Complementar
+ou do Nível II:
+I - os investimentos no capital social das entidades mencionadas no art. 5º, inciso
+IV;
+II - os elementos patrimoniais mencionados no art. 5º, inciso VII;
+III - os investimentos nos instrumentos elegíveis a PR mencionados nos arts. 6º,
+inciso II, alínea “a”, e 7º, inciso II, alínea “a”; e
+IV - os investimentos em outros instrumentos que atendam as seguintes
+condições:
+a) sejam elegíveis para cumprir requerimento mínimo regulatório de instituição
+listada como sistemicamente importante em âmbito global pelo Conselho de Estabilidade
+Financeira (FSB) ou em âmbito doméstico pela autoridade competente; e
+b) possam ser extintos ou convertidos em ações, em decorrência da atuação das
+autoridades competentes no decurso de regime de resolução.
+§ 1º Para os efeitos do caput, o investimento em capital social de entidade
+assemelhada a instituição financeira não consolidada, sociedade seguradora, resseguradora,
+sociedade de capitalização e entidade aberta de previdência complementar deve ser considerado
+como investimento em Capital Principal.
+§ 2º A dedução prevista no caput deve ser efetuada também para os valores
 referentes às seguintes situações:
 I - aquisição direta, indireta ou de forma sintética dos ativos mencionados no
 caput por meio de:
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 8 de 25
-
 a) entidade assemelhada a instituição financeira ou entidade não financeira,
 controlada;
 b) operações com derivativos, inclusive derivativos de índices;
-(Inciso I com redação dada pela Resolução nº 4.278, de 31/10/2013.)
 II - participação indireta de cooperativa de crédito em banco cooperativo;
-III - concessão de crédito a terceiros com conhecimento de que os recursos
-destinam-se especificamente a aumentar o capital de instituição autorizada a funcionar pelo
-Banco Central do Brasil, com exceção de cooperativas de crédito; e
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 10 de 31
+
+III - concessão de crédito a terceiros com conhecimento, ainda que posterior à
+concessão, de que os recursos destinam-se especificamente a aumentar o capital de instituição
+autorizada a funcionar pelo Banco Central do Brasil, com exceção de cooperativas de crédito;
 IV - aquisição dos instrumentos mencionados no caput por meio de quotas de
-fundo de investimento, proporcionalmente à participação destes na carteira do fundo.
-§ 4º Não está sujeito a dedução o valor das quotas-partes correspondentes a
-participações de cooperativas de crédito no capital de cooperativas centrais de crédito ou de
-confederações de crédito.
+fundo de investimento, proporcionalmente à participação destes na carteira do fundo; e
+V - aquisição de instrumentos que, no decurso de regime de resolução, absorvam
+perdas prévia ou concomitantemente aos instrumentos de que trata o inciso III do caput.
+§ 3º Não está sujeito à dedução prevista no caput o valor das quotas-partes
+correspondentes a participações de cooperativas de crédito no capital de cooperativas centrais de
+crédito ou de confederações de crédito.
+§ 4º Para os fins do disposto na alínea “a” do inciso IV do caput, entende-se
+como requerimento mínimo aquele que é destinado a assegurar a disponibilidade de recursos
+para a absorção de perdas no decurso de regime de resolução e pode ser cumprido por
+instrumentos elegíveis a compor o PR.
+§ 5º Para os fins do disposto neste artigo, regime de resolução é aquele definido
+como o processo de reestruturação conduzido por autoridades públicas em face de ameaças à
+continuidade operacional da instituição que possam ter reflexos na estabilidade financeira.
+§ 6º Para os fins do disposto nos §§ 7º a 9º deste artigo, deve ser considerada
+significativa a participação em entidade a seguir mencionada quando a instituição detiver mais
+de 10% (dez por cento) do capital social:
+I - entidade assemelhada a instituição financeira não consolidada, sociedade
+seguradora, resseguradora, sociedade de capitalização e entidade aberta de previdência
+complementar; ou
+II - instituição autorizada a funcionar pelo Banco Central do Brasil ou de
+instituição situada no exterior que exerça atividade equivalente à de instituição financeira no
+Brasil, que não componha o conglomerado.
+§ 7º Os investimentos a seguir elencados não devem ser deduzidos se seu valor
+agregado for inferior a 10% (dez por cento) do valor apurado segundo o disposto no art. 4º,
+desconsiderando as deduções referentes aos elementos patrimoniais mencionados nos incisos IV
+e VII do art. 5º:
+I - investimentos no capital social, quando não for significativa a participação em
+entidade mencionada no § 6º, inciso I; e
+II - investimentos nos instrumentos de que trata os incisos I, III e IV do caput,
+quando não for significativa a participação em instituição mencionada no § 6º, inciso II.
+§ 8º Os seguintes itens devem ser deduzidos do Capital Principal, observado o
+disposto no § 9º:
+I - o elemento patrimonial mencionado no art. 5º, inciso VII;
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 11 de 31
+
+II - investimentos no capital social, quando for significativa a participação em
+entidade mencionada no § 6º, inciso I;
+III - investimentos no Capital Principal, quando for significativa a participação em
+entidade mencionada no § 6º, inciso II.
+§ 9º Estão dispensados de dedução do Capital Principal os itens listados no § 8º
+que representem:
+I - até 10% (dez por cento) do valor apurado no art. 4º, desconsiderando a dedução
+prevista no § 8º e a dedução dos valores decorrentes do tratamento especificado neste parágrafo,
+observado que:
+a) para o valor referente ao inciso I do § 8º, o limite indicado é individualizado, e
+b) para os valores referentes aos incisos II e III do § 8º, o limite indicado é
+aplicado ao agregado dos dois incisos;
+II - de forma agregada, até 15% (quinze por cento) do Capital Principal,
+considerando a dedução dos valores referentes a todos os elementos patrimoniais mencionados
+no art. 5º e nos §§ 7º e 8º deste artigo, bem como o tratamento especificado neste parágrafo.
+§ 10. Após os ajustes de que tratam os §§ 7º a 9º, a dedução prevista no caput
+deve ser realizada:
+I - no caso do valor que exceder o limite aplicado ao valor agregado estabelecido
+no § 7º, em cada parcela do PR, na proporção dos investimentos realizados;
+II - no caso dos instrumentos de que trata o inciso IV do caput, no Nível II; e
+III - nos demais casos, na respectiva parcela do PR ao qual o elemento patrimonial
+é elegível.
+§ 11. Na hipótese de o valor a ser deduzido na forma estabelecida no § 10
+exceder a respectiva parcela do PR, o excesso deve ser deduzido:
+I - do Capital Complementar e do Capital Principal, nessa ordem, no caso de
+instrumentos elegíveis ao Nível II ou dos instrumentos de que trata o inciso IV do caput; e
+II - do Capital Principal, no caso de instrumentos elegíveis ao Capital
+Complementar.
+(Artigo 8º-A incluído, a partir de 1º/4/2020, pela Resolução nº 4.770, de
+19/12/2019.)
+Art. 8º-B Devem ser deduzidas integralmente as aquisições recíprocas, entre
+instituições autorizadas a funcionar pelo Banco Central do Brasil ou por instituição situada no
+exterior que exerça atividade equivalente à de instituição financeira no Brasil, dos instrumentos
+elegíveis ao PR por elas emitidos, quando essas aquisições aumentam, de forma artificial, o
+Capital Principal, Nível I ou PR das instituições envolvidas.
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 12 de 31
+
+§ 1º Constitui aquisição recíproca o investimento em instrumento elegível a
+compor o PR de instituição mencionada no caput em contrapartida, imediata ou futura, à
+captação de recursos por meio de instrumento elegível a compor o PR da instituição investidora.
+§ 2º Aplica-se ao disposto no caput o previsto no § 2º do art. 8º-A.
+§ 3º A dedução de que trata o caput deve observar o disposto no § 10, inciso III,
+e no § 11 do art. 8º-A.
+§ 4º As aquisições mencionadas no caput não devem ser consideradas na
+apuração de que trata o art. 8º-A.
+(Artigo 8º-B incluído, a partir de 1º/4/2020, pela Resolução nº 4.770, de
+19/12/2019.)
 CAPÍTULO V
 DA DEDUÇÃO DA PARTICIPAÇÃO DE NÃO CONTROLADORES NO PATRIMÔNIO DE
 REFERÊNCIA DO CONGLOMERADO
@@ -357,23 +519,24 @@ mínimo da subsidiária;
 II - KSUB-CP = Capital Principal da subsidiária;
 III - RWASUB = valor dos ativos ponderados pelo risco (RWA) do conglomerado
 atribuível à subsidiária; e
-IV - PNCSUB-CP = percentual de participação de não controladores no Capital
-Principal da subsidiária.
+IV - PNCSUB-CP = percentual de participação de não controladores nos
+instrumentos que compõem o Capital Principal da subsidiária. (Redação dada pela Resolução nº
+4.442, de 29/10/2015.)
 § 2º Para o Nível I, o excedente mencionado no caput será apurado mediante a
 seguinte fórmula:
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 9 de 25
-
 KEXC-NI = Max {0; [(KSUB-NI – RWASUB x 0,085) x PNCSUB-NI]}, em que:
 I - KEXC-NI = valor do Nível I excedente ao respectivo requerimento mínimo da
 subsidiária;
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 13 de 31
+
 II - KSUB-NI = Nível I da subsidiária;
 III - RWASUB = valor dos ativos ponderados pelo risco (RWA) do conglomerado
 atribuível à subsidiária; e
-IV - PNCSUB-NI = percentual de participação de não controladores no Nível I da
-subsidiária.
+IV - PNCSUB-NI = percentual de participação de não controladores nos
+instrumentos que compõem o Nível I da subsidiária. (Redação dada pela Resolução nº 4.442, de
+29/10/2015.)
 § 3º Para o PR, o excedente mencionado no caput será apurado mediante a
 seguinte fórmula:
 KEXC-PR = Max {0; [(KSUB-PR – RWASUB x 0,105) x PNCSUB-PR]}, em que:
@@ -382,8 +545,9 @@ subsidiária;
 II - KSUB-PR = PR da Subsidiária;
 III - RWASUB = valor dos ativos ponderados pelo risco (RWA) do conglomerado
 atribuível à subsidiária; e
-IV - PNCSUB-PR = percentual de participação de não controladores no PR da
-subsidiária.
+IV - PNCSUB-PR = percentual de participação de não controladores nos
+instrumentos que compõem o PR da subsidiária. (Redação dada pela Resolução nº 4.442, de
+29/10/2015.)
 § 4º Para fins do disposto no caput, é facultada a exclusão do valor integral da
 participação de não controladores no Capital Principal, no Nível I e no PR da subsidiária.
 § 5º Os instrumentos de dívida emitidos até 31 de dezembro de 2012 não devem
@@ -399,13 +563,13 @@ Art. 11. Para fins da apuração do Capital Principal, do Nível I e do PR, deve
 aplicados ao valor das deduções apuradas conforme o disposto no art. 5º, incisos I a VII e XIV, e
 no art. 9º os seguintes fatores em cada data de apuração: (Redação dada pela Resolução nº 4.278,
 de 31/10/2013.)
+I - a partir de 1º de outubro de 2013, 0% (zero por cento);
+II - a partir de 1º de janeiro de 2014, 20% (vinte por cento);
 
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 10 de 25
+Página 14 de 31
 
-I - a partir de 1º de outubro de 2013, 0% (zero por cento);
-II - a partir de 1º de janeiro de 2014, 20% (vinte por cento);
 III - a partir de 1º de janeiro de 2015, 40% (quarenta por cento);
 IV - a partir de 1º de janeiro de 2016, 60% (sessenta por cento);
 V - a partir de 1º de janeiro de 2017, 80% (oitenta por cento); e
@@ -424,10 +588,10 @@ para o valor que exceder a 10% (dez por cento) do valor do Nível I, desconsider
 prudenciais.
 Parágrafo único. A partir de 1º de janeiro de 2018, a dedução relativa ao ajuste
 prudencial mencionado no caput deverá ser realizada na sua totalidade.
-Art.13. Para fins da apuração do Capital Principal, do Nível I e do PR, as
+Art. 13. Para fins da apuração do Capital Principal, do Nível I e do PR, as
 deduções relativas aos ajustes prudenciais mencionados no art. 5º, incisos IX a XII e XV, e as
-previstas no art. 8º devem ser realizadas na sua totalidade, a partir da entrada em vigor desta
-Resolução. (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
+previstas no art. 8º-A devem ser realizadas na sua totalidade, a partir da entrada em vigor desta
+Resolução. (Redação dada, a partir de 1º/4/2020, pela Resolução nº 4.770, de 19/12/2019.)
 TÍTULO III
 DOS INSTRUMENTOS QUE PODEM COMPOR O PATRIMÔNIO DE REFERÊNCIA
 CAPÍTULO I
@@ -437,13 +601,13 @@ instrumentos elegíveis a compor o PR, com exceção dos itens integrantes do ca
 conter capítulo específico denominado Núcleo de Subordinação, composto por:
 I - cláusulas que permitam evidenciar o atendimento dos requisitos para o Capital
 Principal, Complementar e o Nível II, previstos, respectivamente, nos arts. 16, 17 e 20;
+II - cláusula estabelecendo ser nula qualquer outra, no contrato ou em outro
+documento, que prejudique o atendimento dos requisitos previstos nos arts. 16, 17 e 20;
 
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 11 de 25
+Página 15 de 31
 
-II - cláusula estabelecendo ser nula qualquer outra, no contrato ou em outro
-documento, que prejudique o atendimento dos requisitos previstos nos arts. 16, 17 e 20;
 III - cláusula estabelecendo que o aditamento, alteração ou revogação dos termos
 do Núcleo de Subordinação dependem de prévia autorização do Banco Central do Brasil; e
 IV - resumo da operação, contendo as seguintes informações:
@@ -475,13 +639,13 @@ V - prever remuneração integralmente variável, sendo que seu pagamento soment
 deve ocorrer com recursos provenientes de lucros e reservas de lucros passíveis de distribuição
 no último período de apuração; (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
 VI - não prever a obrigatoriedade de remuneração;
+VII - não prever remunerações preferenciais relativamente aos demais elementos
+patrimoniais autorizados a compor o Patrimônio de Referência (PR);
 
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 12 de 25
+Página 16 de 31
 
-VII - não prever remunerações preferenciais relativamente aos demais elementos
-patrimoniais autorizados a compor o Patrimônio de Referência (PR);
 VIII - estabelecer sua imediata utilização na compensação de prejuízos apurados
 pela instituição emissora quando esgotados os lucros acumulados, as reservas de lucros e as
 reservas de capital;
@@ -512,15 +676,15 @@ III - ser adquiridos pela União.
 como passivos da instituição emissora e reclassificados como patrimônio líquido para fins de
 divulgação de suas demonstrações financeiras.
 § 3º (Revogado pela Resolução nº 4.278, de 31/10/2013.)
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 13 de 25
-
 CAPÍTULO III
 DOS INSTRUMENTOS ELEGÍVEIS AO CAPITAL COMPLEMENTAR
 Art. 17. Para compor o Capital Complementar, os instrumentos devem atender
 aos seguintes requisitos:
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 17 de 31
+
 I - ser nominativos, quando emitidos no Brasil e, quando emitidos no exterior,
 sempre que a legislação local assim o permitir;
 II - ser integralizados em espécie;
@@ -554,13 +718,14 @@ originalmente captado, inclusive por meio de acordos que obriguem a instituiçã
 compensar o investidor se um novo instrumento for emitido com melhores condições de
 remuneração, com exceção dos casos de recompra e resgate previstos no art. 18; (Redação dada
 pela Resolução nº 4.278, de 31/10/2013.)
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 14 de 25
-
 XIII - não conter cláusulas que tenham previsão de variação das condições de
 remuneração após a emissão do instrumento, inclusive em função de oscilação da qualidade
 creditícia da instituição emitente; (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 18 de 31
+
 XIV - não ter sua compra financiada, direta ou indiretamente, pela instituição
 emissora;
 XV - prever a extinção, permanente e em valor no mínimo correspondente ao
@@ -602,13 +767,13 @@ A conversão mencionada no inciso XV deve
 atender aos seguintes
 
 requisitos:
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 15 de 25
-
 I - a instituição emissora deve possuir todas as autorizações internas necessárias
 para a emissão do instrumento elegível ao Capital Complementar e das ações a serem utilizadas
 na conversão, inclusive o capital autorizado de que trata o art. 168 da Lei no 6.404, de 15 de
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 19 de 31
+
 dezembro de 1976, em valor suficiente para abranger eventual aumento de capital decorrente da
 conversão;
 II - a conversão em ações deve ocorrer anteriormente ao efetivo ingresso dos
@@ -642,14 +807,14 @@ compor o Capital Complementar, mencionada no inciso II, pode ser concedida, desd
 I - a instituição emissora cumpra os requerimentos mínimos de Capital Principal,
 de Nível I e de PR, e atenda ao Adicional de Capital Principal, de que trata a Resolução nº 4.193,
 de 2013, e aos demais limites operacionais;
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 16 de 25
-
 II - a recompra ou resgate não acarrete desenquadramento em relação aos
 requerimentos e limites ou insuficiência de Adicional de Capital Principal mencionados no
 inciso I deste parágrafo; e
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 20 de 31
+
 III - a instituição manifeste ao Banco Central do Brasil a intenção de exercer a
 opção de recompra ou resgate, observadas as condições estabelecidas nos §§ 2º e 3º deste artigo.
 § 2º A recompra ou o resgate dos instrumentos autorizados a compor o Capital
@@ -682,14 +847,13 @@ Art. 20. Para compor o Nível II, os instrumentos devem atender aos seguintes
 requisitos:
 I - ser nominativos, quando emitidos no Brasil e, quando emitidos no exterior,
 sempre que a legislação local assim o permitir;
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 17 de 25
-
 II - ser integralizados em espécie;
 III - prever intervalo mínimo de cinco anos entre a data de emissão e a data de
 vencimento, não podendo prever o pagamento de amortizações antes de decorrido esse intervalo;
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 21 de 31
+
 IV - ter o seu pagamento subordinado ao pagamento dos demais passivos da
 instituição, com exceção do pagamento dos elementos que compõem o Capital Principal e o
 Capital Complementar, na hipótese de dissolução da instituição emissora;
@@ -723,15 +887,15 @@ de 31/10/2013.)
 d) determinação, pelo Banco Central do Brasil, de extinção ou conversão, segundo
 critérios estabelecidos em regulamento específico editado pelo Conselho Monetário Nacional;
 (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 18 de 25
-
 XI - conter cláusula estabelecendo que a ocorrência das situações previstas nos
 incisos X e XII não será considerada como evento de inadimplemento ou outro fator que gere a
 antecipação do vencimento de dívidas em qualquer negócio jurídico de que participe a instituição
 emitente; e (Redação dada pela Resolução nº 4.278, de 31/10/2013.)
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 22 de 31
+
 XII - conter cláusula prevendo que a extinção ou a conversão referidas no inciso
 X não ocorrerão nas hipóteses de revisão ou de republicação de documentos que tenham sido
 utilizados pela instituição emitente como base para a divulgação da proporção entre o Capital
@@ -744,7 +908,7 @@ instrumento, para dirimir eventuais disputas judiciais.
 condições:
 I - a instituição emissora deve possuir todas as autorizações internas necessárias
 para a emissão do instrumento elegível a compor o Nível II e das ações a serem utilizadas na
-conversão, inclusive o capital autorizado de que trata o art. 168 da Lei no 6.404, de 1976, em
+conversão, inclusive o capital autorizado de que trata o art. 168 da Lei n o 6.404, de 1976, em
 valor suficiente para abranger eventual aumento de capital decorrente da conversão;
 II - a conversão em ações deve ocorrer anteriormente ao efetivo ingresso dos
 recursos referentes à situação prevista na alínea "b" do inciso X do caput; e
@@ -767,12 +931,13 @@ cláusula de opção de recompra ou resgate antecipado pelo emissor, desde que a
 seguintes requisitos:
 I - intervalo mínimo de cinco anos entre a data de emissão e a primeira data de
 exercício de opção de recompra ou resgate antecipado;
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 19 de 25
-
 II - previsão contratual para que o exercício da opção de recompra ou resgate
 antecipado seja condicionado, na data do exercício, à autorização do Banco Central do Brasil; e
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 23 de 31
+
 III - inexistência de características que acarretem a expectativa de que a recompra
 ou o resgate antecipado será exercido.
 § 1º A autorização para recompra ou resgate antecipado dos instrumentos
@@ -806,27 +971,16 @@ III - operações com derivativos, inclusive derivativos de índices.
 § 4º Os prazos e condições estabelecidos para a recompra ou resgate de
 instrumentos autorizados a compor o Nível II aplicam-se também à resilição do contrato ou
 documento que amparar a operação de captação.
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 20 de 25
-
 Art. 22. Os valores relativos à recolocação no mercado de instrumentos
 autorizados a compor o Nível II recomprados, ainda que indiretamente, por intermédio de
 entidade do conglomerado ou por entidade não financeira controlada, podem voltar a compor o
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 24 de 31
+
 Nível II mediante comunicação ao Banco Central do Brasil e desde que o intervalo entre a data
 da recolocação e a data de vencimento seja superior a cinco anos.
-Art. 23. O Banco Central do Brasil pode autorizar a inclusão de recursos captados
-dos fundos de que tratam a Lei nº 7.827, de 27 de setembro de 1989, o art. 10 da Lei nº 7.998, de
-11 de janeiro de 1990, e a Lei nº 8.036, de 11 de maio de 1990, no Nível II do PR instituições
-financeiras não sujeitas aos procedimentos estabelecidos na Lei nº 6.024, de 13 de março de
-1974.
-§ 1º Nas captações de que trata o caput, devem ser observados os requisitos
-estabelecidos no art. 20, sendo dispensado o atendimento ao disposto no inciso X do caput e no
-§ 2º e 3o do mencionado artigo.
-§ 2º Os recursos mencionados no caput autorizados a compor o PR das
-instituições a que se refere o caput do art. 1º antes da entrada em vigor desta Resolução serão
-elegíveis até sua amortização.
+Art. 23. (Revogado pela Resolução nº 4.679, de 31/7/2018.)
 CAPÍTULO V
 DA AUTORIZAÇÃO PARA O CAPITAL PRINCIPAL, COMPLEMENTAR E PARA O
 NÍVEL II
@@ -849,15 +1003,74 @@ III - ser registrados em sistema de registro e de liquidação financeira de ati
 autorizado pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários (CVM); e
 IV - abranger, no registro, os componentes do Núcleo de Subordinação previstos
 no art. 14.
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 21 de 25
-
 § 3º No caso de instrumentos emitidos no exterior, o pedido de autorização de
 que trata este artigo deve estar acompanhado de parecer jurídico, emitido por escritório de
 advocacia habilitado no país cuja legislação seja aplicável ao instrumento, no qual se ateste, sem
 ressalvas, a adequação das cláusulas do instrumento à referida legislação.
+CAPÍTULO VI
+DA EXTINÇÃO DO SALDO DEVEDOR DE INSTRUMENTOS AUTORIZADOS A
+COMPOR O CAPITAL COMPLEMENTAR E O NÍVEL II
+Art. 24-A. O Banco Central do Brasil poderá determinar a extinção do saldo
+devedor de instrumentos autorizados a compor o Capital Complementar ou o Nível II do PR ou a
+conversão desses instrumentos em ações da instituição emitente, nos termos do art. 11 da Lei nº
+12.838, de 9 de julho de 2013, quando considerar a medida necessária para viabilizar a
+continuidade dessa instituição e, ao mesmo tempo, para mitigar riscos relevantes para o regular
+funcionamento do sistema financeiro.
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 25 de 31
+
+§ 1º Para os efeitos desta Resolução, caracterizam o risco à continuidade da
+instituição o descumprimento de determinação do Banco Central do Brasil para aumentar os
+montantes de PR, de Nível I ou de Capital Principal e, simultaneamente, a apuração de ao menos
+uma das seguintes situações:
+I - deterioração material:
+a) do valor e da liquidez de seus ativos;
+b) do seu estado de solvência; ou
+c) da sua credibilidade, caracterizada por redução significativa do volume de
+captações;
+II - elevação do risco de inadimplência da qual resulte o acionamento dos
+mecanismos de garantia e das salvaguardas das câmaras e dos prestadores de serviços de
+compensação e liquidação, na forma da legislação específica do Sistema de Pagamentos
+Brasileiro (SPB).
+§ 2º Para os efeitos desta Resolução, caracteriza o risco relevante ao regular
+funcionamento do sistema financeiro a possibilidade de a descontinuidade da instituição ensejar:
+I - comprometimento das operações de outras instituições ou segmentos relevantes
+do mercado que possa gerar incerteza quanto à solidez do sistema financeiro; ou
+II - prejuízo significativo à oferta, em níveis adequados, de serviço considerado
+essencial ao sistema financeiro.
+§ 3º Os instrumentos autorizados a compor o Capital Complementar deverão ter
+seu saldo devedor extinto ou ser convertidos em ações antes dos instrumentos autorizados a
+compor o Nível II.
+§ 4º O Banco Central do Brasil somente poderá determinar:
+I - a extinção do saldo devedor de instrumento que apresente a cláusula de
+extinção referida nos arts. 17, inciso XV, ou 20, inciso X, na forma nele estabelecida; ou
+II - a conversão em ações de instrumento que apresente a cláusula de conversão
+referida nos arts. 17, inciso XV, ou 20, inciso X, na forma nele estabelecida.
+Art. 24-B. As instituições emitentes de instrumentos autorizados a compor o PR
+devem elaborar e manter permanentemente atualizado plano de ação para a eventualidade de
+ocorrência da extinção ou conversão previstas no art. 17, inciso XV, e no art. 20, inciso X.
+§ 1º Do plano de ação referido no caput devem constar:
+I - as medidas a serem tomadas para o cumprimento de eventuais obrigações e
+outros procedimentos operacionais relacionados ao processo de extinção ou conversão;
+II - as precauções e os procedimentos necessários para que a extinção ou a
+conversão possa ocorrer de forma transparente e organizada.
+§ 2º O plano de ação mencionado no caput deve fazer parte do plano de
+contingência de capital estabelecido na Resolução nº 4.557, de 23 de fevereiro de 2017.
+Art. 24-C. É de responsabilidade do conselho de administração ou, na sua
+inexistência, da diretoria da instituição emitente de instrumentos elegíveis ao PR:
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 26 de 31
+
+I - dar pleno conhecimento do plano de ação mencionado no art. 24-B aos titulares
+de direitos sobre esses instrumentos;
+II - divulgar e informar ao Banco Central do Brasil, segundo procedimentos
+estabelecidos por essa Autarquia, as situações relativas à extinção ou conversão mencionadas no
+caput do art. 24-B.
+(Capítulo VI incluído, a partir de 1º/10/2020, pela Resolução CMN nº 4.851, de
+27/8/2020.)
 TÍTULO IV
 DOS LIMITES E REDUTORES APLICADOS AO PATRIMÔNIO DE REFERÊNCIA
 CAPÍTULO I
@@ -887,13 +1100,12 @@ I - de 20% (vinte por cento), do sexagésimo mês ao quadragésimo nono mês
 anterior ao do respectivo vencimento;
 II - de 40% (quarenta por cento), do quadragésimo oitavo mês ao trigésimo sétimo
 mês anterior ao do respectivo vencimento;
-III - de 60% (sessenta por cento), do trigésimo sexto mês ao vigésimo quinto mês
-anterior ao do respectivo vencimento;
-
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 22 de 25
+Página 27 de 31
 
+III - de 60% (sessenta por cento), do trigésimo sexto mês ao vigésimo quinto mês
+anterior ao do respectivo vencimento;
 IV - de 80% (oitenta por cento), do vigésimo quarto mês ao décimo terceiro mês
 anterior ao do respectivo vencimento; e
 V - de 100% (cem por cento), nos doze meses anteriores ao respectivo
@@ -924,13 +1136,13 @@ limitados na forma definida neste artigo.
 § 4º Deixam de integrar o Capital Complementar, na data prevista para o
 exercício da opção de recompra, os instrumentos que tenham sido:
 I - autorizados a compor o Nível I antes da entrada em vigor desta Resolução; e
-II - emitidos com cláusula de opção de recompra, combinada com cláusula que
-preveja a modificação de seus encargos financeiros, caso não exercida a opção.
 
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 23 de 25
+Página 28 de 31
 
+II - emitidos com cláusula de opção de recompra, combinada com cláusula que
+preveja a modificação de seus encargos financeiros, caso não exercida a opção.
 (Parágrafo 4º incluído pela Resolução nº 4.278, de 31/10/2013.)
 Art. 29. Na apuração do Nível II, a partir de 1º de outubro de 2013, deve ser
 considerado o menor valor entre:
@@ -938,6 +1150,32 @@ I - o saldo dos instrumentos emitidos anteriormente a 31 de dezembro de 2012
 após aplicação dos percentuais estabelecidos no art. 28; e
 II - o saldo apurado mediante a soma dos instrumentos de dívida emitidos
 anteriormente a 31 de dezembro de 2012 após aplicação dos redutores estabelecidos no art. 27.
+Art. 29-A. O montante dos recursos dos fundos de que tratam a Lei nº 7.827, de
+27 de setembro de 1989, o art. 10 da Lei nº 7.998, de 11 de janeiro de 1990, e a Lei nº 8.036, de
+11 de maio de 1990, reconhecido no Nível II do PR fica limitado aos seguintes percentuais,
+aplicados ao valor desses recursos computado no mencionado nível em 30 de junho de 2018:
+I - 100% (cem por cento), até 31 de dezembro de 2019;
+II - 90% (noventa por cento), a partir de 1º de janeiro de 2020;
+III - 80% (oitenta por cento), a partir de 1º de janeiro de 2021;
+IV - 70% (setenta por cento), a partir de 1º de janeiro de 2022;
+V - 60% (sessenta por cento), a partir de 1º de janeiro de 2023;
+VI - 50% (cinquenta por cento), a partir de 1º de janeiro de 2024;
+VII - 40% (quarenta por cento), a partir de 1º de janeiro de 2025;
+VIII - 30% (trinta por cento), a partir de 1º de janeiro de 2026;
+IX - 20% (vinte por cento), a partir de 1º de janeiro de 2027;
+X - 10% (dez por cento), a partir de 1º de janeiro de 2028; e
+XI - 0% (zero por cento), a partir de 1º de janeiro de 2029.
+§ 1º O limite de que trata o caput não se aplica aos recursos dos mencionados
+fundos autorizados a compor o Nível II do PR após 2 de agosto de 2018.
+§ 2º Aos recursos sujeitos ao limite estabelecido no caput não se aplicam os arts.
+27, 28 e 29.
+(Artigo 29-A incluído, a partir de 1º/10/2020, pela Resolução CMN nº 4.851, de
+27/8/2020.)
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 29 de 31
+
 TÍTULO V
 DAS DISPOSIÇÕES FINAIS
 CAPÍTULO ÚNICO
@@ -954,8 +1192,12 @@ observados para:
 O Banco Central do Brasil disciplinará os procedimentos a serem
 
 I - obtenção das autorizações previstas nesta Resolução;
-II - divulgação de informações relativas à apuração do PR; e
-III - cumprimento do disposto no § 2º do art. 16.
+II - divulgação de informações relativas à apuração do PR; (Redação dada, a partir
+de 1º/10/2020, pela Resolução CMN nº 4.851, de 27/8/2020.)
+III - cumprimento do disposto no § 2º do art. 16; e (Redação dada, a partir de
+1º/10/2020, pela Resolução CMN nº 4.851, de 27/8/2020.)
+IV - cumprimento do disposto nos §§ 13 e 14 do art. 5º. (Incluído, a partir de
+1º/10/2020, pela Resolução CMN nº 4.851, de 27/8/2020.)
 Parágrafo único. O disposto no caput não se aplica aos limites mínimos de
 capital realizado e de patrimônio líquido previstos no Regulamento Anexo II da Resolução nº
 2.099, de 1994.
@@ -968,14 +1210,14 @@ Art. 33. Os elementos patrimoniais que atendam aos requisitos dispostos nos arts
 concedida na forma do art. 24.
 Parágrafo único. Os elementos mencionados no caput não estão sujeitos ao limite
 de que trata o § 2º do art. 12 da Resolução nº 3.444, de 28 de fevereiro de 2007.
-
-Resolução nº 4.192, de 1º de março de 2013
-
-Página 24 de 25
-
 Art. 34. Esta Resolução entra em vigor em 1º de outubro de 2013, com exceção
 do art. 33, que passa a vigorar na data de sua publicação.
 Art. 35. Ficam revogados, a partir de 1º de outubro de 2013:
+
+Resolução nº 4.192, de 1º de março de 2013
+
+Página 30 de 31
+
 I - as Resoluções ns. 3.444, de 28 de fevereiro de 2007, 3.532, de 31 de janeiro de
 2008, e 3.655, de 17 de dezembro de 2008;
 II - os arts. 2º, 3º e 4º da Resolução nº 3.059, de 20 de dezembro de 2002; e
@@ -987,4 +1229,4 @@ Este texto não substitui o publicado no DOU de 5/3/2013, Seção 1, p. 19-22, e
 
 Resolução nº 4.192, de 1º de março de 2013
 
-Página 25 de 25
+Página 31 de 31

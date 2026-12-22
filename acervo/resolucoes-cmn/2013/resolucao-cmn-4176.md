@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.444/2015 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 4444/2015", "RESOLUÇÃO 3308/2005"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Decreto-Lei nº 73/1966, art. 28.", "Decreto-Lei n° 261/1968. art. 4°.", "Lei n° 10.185/2001. art. 1°, § 5º.", "Lei Complementar n° 109, art. 9°, § 1º", "Altera Resolução CMN n° 3.308/2005: Renomeia o Regulamento anexo como Anexo I. Inclui Anexo I, art. 4°, II, \"q\"; Anexo I, Capítulo IV (arts. 15 e 16); Anexo II; Anexo III."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4176"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4176_v1_o.pdf"
-sha256_arquivo: 5e5f6ea3560f02000d140e68f1a1c2c4832d8990a226c062eccfe7ed3b9ddcec
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49040/Res_4176_v2_L.pdf"
+sha256_arquivo: c34e47f3c97241820af50ad3d3f009c4ab1c276584f4fb9727d6a477245b6fdc
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.176
 
 RESOLUÇÃO Nº 4.176, DE 2 DE JANEIRO DE 2013
+Documento normativo revogado, a partir de 22/5/2016, pela Resolução nº 4.444, de 13/11/2015.
 Altera o Regulamento anexo à Resolução nº 3.308,
 31 de agosto de 2005, que disciplina a aplicação dos
 recursos das reservas, das provisões e dos fundos das
@@ -53,10 +54,10 @@ enquadramento previstas no caput observarão o disposto no Anexo II.
 artigo, deverá ser utilizada a média aritmética dos valores diariamente
 observados, no mínimo, no período referente aos últimos 90 dias
 antecedentes ao dia de referência.
+
 § 3º O Conselho Monetário Nacional, em casos excepcionais, poderá
 reduzir o prazo de que trata o inciso II deste artigo, por período de tempo
 determinado.
-
 Art. 16. O prazo para enquadramento às regras definidas no art. 15 é 31 de
 dezembro de 2015.
 Parágrafo único. A partir de 31 de maio de 2013, ficam impedidos
@@ -92,13 +93,12 @@ compromissadas devem ser desconsiderados no cálculo de que trata o
 caput.
 § 3º O prazo médio remanescente de um título de renda fixa é dado pela
 média dos prazos de cada vencimento de principal e de juros, ponderada
-pelos respectivos valores nominais na data de apuração do prazo médio da
-carteira, sem considerar qualquer projeção de índice.
-
 Resolução nº 4.176, de 2 de janeiro de 2013
 
 2
 
+pelos respectivos valores nominais na data de apuração do prazo médio da
+carteira, sem considerar qualquer projeção de índice.
 § 4º O prazo de cada vencimento de principal e juros é dado pelo prazo
 remanescente de cada evento financeiro, entendido como sendo o número de
 dias corridos entre a data de apuração do prazo médio da carteira e a data de
@@ -132,14 +132,14 @@ I - com sinal positivo, para as exposições ativas; e
 II - com sinal negativo, para as exposições passivas.
 § 5º O valor financeiro dos contratos derivativos não deverá ser computado
 no denominador da ponderação de que trata o caput.
-Art. 4º O prazo de repactuação dos títulos de que trata o §1º do art. 3º e das
-exposições dos contratos de derivativos de que trata o §4º do art. 3º será
-definido de acordo com o tipo de remuneração do instrumento, sendo:
 
 Resolução nº 4.176, de 2 de janeiro de 2013
 
 3
 
+Art. 4º O prazo de repactuação dos títulos de que trata o §1º do art. 3º e das
+exposições dos contratos de derivativos de que trata o §4º do art. 3º será
+definido de acordo com o tipo de remuneração do instrumento, sendo:
 I - de 1 dia para Taxa Média Selic (TMS), apurada pelo Banco Central do
 Brasil;
 II - de 1 dia para Taxa DI-CETIP Over (Extra-Grupo), apurada pela CETIP
@@ -170,13 +170,12 @@ corridos:
 em que:
 q é a quantidade de eventos financeiros (juros e/ou principal) do título de
 renda fixa i;
-Qj é o prazo remanescente de cada evento financeiro j (juros e/ou principal)
-do título de renda fixa i, dado em dias corridos; e
-
 Resolução nº 4.176, de 2 de janeiro de 2013
 
 4
 
+Qj é o prazo remanescente de cada evento financeiro j (juros e/ou principal)
+do título de renda fixa i, dado em dias corridos; e
 VNqj é o valor nominal de cada evento financeiro j (juros e/ou principal) do
 título de renda fixa i.
 II - prazo médio remanescente da carteira de títulos de renda fixa (PMctrf),
@@ -203,12 +202,12 @@ em dias corridos:
 
 em que:
 m é a quantidade de títulos de renda fixa na carteira;
-PRtrfi é o prazo de repactuação do título de renda fixa i, apurado conforme o
-art. 3º do Anexo II, em dias corridos; e
 Resolução nº 4.176, de 2 de janeiro de 2013
 
 5
 
+PRtrfi é o prazo de repactuação do título de renda fixa i, apurado conforme o
+art. 3º do Anexo II, em dias corridos; e
 VFtrfi é o valor financeiro do título de renda fixa i.
 VI - prazo médio de repactuação da carteira de contratos de derivativos
 (PRcd), em dias corridos:

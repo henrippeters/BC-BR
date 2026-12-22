@@ -13,14 +13,14 @@ atualizacoes: ["Circular BCB nº 3.475/2009 - Revogação total, a partir de 1º
 normas_vinculadas: ["CIRCULAR 3475/2009", "CIRCULAR 3232/2004", "CIRCULAR 3098/2002"]
 referencias: ["Circular BCB nº 3.232/2004.", "Cita Circular BCB nº 3.098/2002."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3276"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2005/pdf/circ_3276_v2_l.pdf"
-sha256_arquivo: 4b103c0b63041b562e4733b63d040565ff76defe78428a081c4cff328f0573c2
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48479/Circ_3276_v2_L.pdf"
+sha256_arquivo: 0b49d5e03b17cb0ba5280a3fc1e6a8d85b32bbc2fbae7bbff6967968561d91d0
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.276
 
-CIRCULAR Nº 3276
-Documento normativo revogado pela Circular 3.475, de 11/12/2009.
+CIRCULAR Nº 3.276
+Documento normativo revogado, a partir de 1º/2/2010, pela Circular nº 3.475, de 11/12/2009.
 Estabelece procedimentos para a tarifação das
 consultas às informações do Sistema de
 Informações de Crédito efetuadas pelo
@@ -43,8 +43,9 @@ Parágrafo 2º Não serão cobradas as consultas a clientes por meio de arquivo 
 se limitem a 50.000 (cinqüenta mil) por mês.
 Art 3º Esta Circular entra em vigor em 1º de março de 2005.
 Brasília, 18 de fevereiro de 2005.
+
 João Antônio Fleury Teixeira
 Diretor
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Circular nº 3276, de 18 de fevereiro de 2005
+Circular nº 3.276, de 18 de fevereiro de 2005

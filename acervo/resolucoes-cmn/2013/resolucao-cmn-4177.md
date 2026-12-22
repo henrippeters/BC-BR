@@ -12,13 +12,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 4718/2019", "RESOLUÇÃO 4632/2018", "RESOLUÇÃO 4038/2011", "RESOLUÇÃO 3861/2010", "RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Lei Complementar n° 93/1998.", "Decreto nº 4.892/2003, art. 11, § 4º.", "Altera MCR 12-1.", "Revoga Resolução CMN nº 3.861/2010.", "Revoga Resolução CMN nº 4.038/2011."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4177"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4177_v1_o.pdf"
-sha256_arquivo: 097a37b62d199a1e21290826e6aa425fc102cb1df26a9d9b10416d22d5ce2324
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49039/Res_4177_v2_L.pdf"
+sha256_arquivo: 2f9b0d7e8a35d4b18bd1eb0fe9044688d57fc8cd181824be2d21da1f5fd2ddf3
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.177
 
 RESOLUÇÃO Nº 4.177, DE 7 DE JANEIRO DE 2013
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Altera as normas para contratação das operações de
 crédito fundiário ao amparo do Fundo de Terras e da
 Reforma Agrária, de que trata a Seção 1 do Capítulo
@@ -30,7 +31,7 @@ de 1964, torna público que o Conselho Monetário Nacional, em sessão extraordi
 em 4 de janeiro de 2013, tendo em vista as disposições do art. 4º, inciso VI, da Lei nº 4.595, de
 1964, e dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, da Lei Complementar nº 93,
 de 4 de fevereiro de 1998, e do § 4º do art. 11 do Decreto nº 4.892, de 25 de novembro de 2003,
-RESOLVEU:
+RESOLV EU:
 Art. 1º Ficam aprovadas as disposições constantes das folhas anexas para
 financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária (FTRA),
 divulgadas na Seção 1 do Capítulo 12 do Manual de Crédito Rural (MCR 12-1).
@@ -73,35 +74,30 @@ no MCR 10-10-1-“a”-I a IV: taxa efetiva de juros de 1% a.a. (um por cento ao
 III - para os demais beneficiários: taxa efetiva de juros de 2% a.a. (dois por cento ao ano);
 e) benefícios de adimplemento, aplicados sobre o valor da parcela de financiamento,
 conforme tabela constante desta alínea:
-I - bônus fixo de adimplência, em função da região do imóvel objeto do financiamento,
+I - bônus fixo de adimplência, em função da região do imóvel objeto do f inanciamento,
 aplicável sobre o principal e os encargos financeiros de cada parcela, quando os
 pagamentos forem efetuados até os respectivos vencimentos;
 II - bônus adicional de adimplência de 10% (dez por cento) concedidos sobre o principal
-e os encargos financeiros de cada parcela, quando a aquisição do imóvel se efetivar
+e os encargos financeiros de cada parcela, quando a aquisição do imóvel se ef etivar
 por valor inferior a, no mínimo, 10% (dez por cento) do valor de referência
 estabelecido para cada caso, comunicado ao agente financeiro pela Unidade Técnica
-Estadual ou Regional, na forma definida no regulamento operativo do Fundo de
+Estadual ou Regional, na forma definida no regulamento operativo do Fu ndo de
 Terras.
-
-Região de localização do imóvel objeto do financiamento
-Região semiárida do Nordeste e área da Sudene nos
-estados de Minas Gerais e Espírito Santo
-Região Norte e restante da região Nordeste
-Regiões Centro-Oeste, Sudeste e Sul
-
 Bônus
-Bônus fixo adicional de
+Região de localização do imóvel objeto do financiamento Bônus fixo adicional de
 adimplência
+Região semiárida do Nordeste e área da Sudene nos
 40%
-30%
-20%
-
+estados de Minas Gerais e Espírito Santo
 10%
-
+Região Norte e restante da região Nordeste
+30%
+Regiões Centro-Oeste, Sudeste e Sul
+20%
 2 - O financiamento referido no item 1 pode incluir os seguintes itens: investimentos básicos
 para estruturação inicial das unidades produtivas dos imóveis adquiridos, assim
 considerados os investimentos em infraestrutura básica, tais como construção ou reforma de
-residência, disponibilização de água para consumo humano e animal, rede de eletrificação,
+residência, disponibilização de água para consumo humano e animal, rede de eletrif icação,
 abertura ou recuperação de acessos internos e construção ou reforma de cercas, bem como a
 manutenção da família durante os primeiros 6 (seis) meses do projeto e os investimentos
 Resolução nº 4.177, de 7 de janeiro de 2013
@@ -116,7 +112,7 @@ SEÇÃO
 para a implantação inicial da atividade rural a ser explorada, conforme estabelecido no
 regulamento operativo do fundo.
 3 - O valor do financiamento destinado a investimentos básicos de que trata o item 2 não pode
-exceder, por beneficiário, a 50% (cinquenta por cento) do valor total do financiamento ou
+exceder, por beneficiário, a 50% (cinquenta por cento) do valor total do f inanciamento ou
 R$15.000,00 (quinze mil reais), o que for menor.
 4 - O limite de que trata a alínea “a” do item 1 pode ser ampliado em até R$7.500,00 (sete mil e
 quinhentos reais), divididos em até 5 (cinco) parcelas anuais de até R$1.500,00 (mil e
@@ -145,10 +141,10 @@ liquidação, a serem pagos a partir do segundo mês após a contratação;
 c) individualização: R$1.650,00 (um mil, seiscentos e cinquenta reais) por contrato
 individualizado, decorrente de contrato coletivo, a serem pagos no mês subsequente ao da
 formalização da individualização;
-d) notificação de cobrança por edital: reembolso mediante comprovação de despesa,
+d) notificação de cobrança por edital: reembolso mediante comprovação de despesa ,
 respeitando o teto de R$6.000,00 (seis mil reais) por edital, sendo que, para notificação
 com custo superior a esse valor, a publicação da notificação deverá ser precedida de
-autorização prévia da Secretaria de Reordenamento Agrário (SRA) do Ministério do
+autorização prévia da Secretaria de Reordenamento Agrário (SRA) do Ministério d o
 Desenvolvimento Agrário (MDA).
 10 - Os recursos do FTRA repassados às instituições financeiras enquanto não aplicados nas
 finalidades previstas devem ser remunerados pela respectiva instituição financeira, pro rata
@@ -175,7 +171,7 @@ recursos do FTRA, com vencimento no ano civil, respeitado o limite por Unidade d
 Federação de 5% (cinco por cento) do valor das parcelas com vencimento no respectivo ano,
 em cada instituição financeira, observadas as seguintes condições:
 a) a base de cálculo do percentual da carteira das instituições financeiras passível de
-renegociação é o somatório dos valores das parcelas de todos os financiamentos de
+renegociação é o somatório dos valores das parcelas de todos os financia mentos de
 crédito fundiário efetuado com recursos do FTRA na respectiva Unidade da Federação
 com vencimento no ano, apurado em 31 de dezembro do ano anterior;
 b) até 100% (cem por cento) do valor da(s) parcela(s) das operações com vencimento no ano
@@ -188,10 +184,10 @@ pagamento, sua intensidade e o percentual de redução de renda provocado, por m
 formulário a ser disponibilizado pelo órgão gestor do FTRA.
 12 - Desde que atendidas as demais disposições de que tratam os itens 11 a 19, as instituições
 financeiras podem prorrogar as parcelas dos contratos para até 1 (um) ano após a data
-prevista para o vencimento vigente do instrumento, devendo ser mantidas as demais
+prevista para o vencimento vigente do instrumento, devendo ser m antidas as demais
 condições pactuadas, podendo o prazo de reembolso, nesse caso, superar 20 (vinte) anos,
 conforme disposto no art. 23 da Lei nº 12.599, de 23/3/2012.
-13 - Desde que autorizado pelo órgão gestor do FTRA, o limite por Unidade da Federação de que
+13 - Desde que autorizado pelo órgão gestor do FTRA, o limite por Unidade da Federação d e que
 trata o item 11 poderá ser ultrapassado, respeitado o limite nacional de até 10% (dez por
 cento) do valor das parcelas com vencimento no ano, consideradas todas as instituições
 financeiras operadoras, mantidas as demais condições.

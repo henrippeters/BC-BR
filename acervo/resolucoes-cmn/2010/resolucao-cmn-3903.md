@@ -13,9 +13,9 @@ atualizacoes: ["Resolução CMN nº 3.995/2011 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 3995/2011", "RESOLUÇÃO 3943/2011", "RESOLUÇÃO 3856/2010", "RESOLUÇÃO 3855/2010"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VI; e 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Lei nº 10.186/2001, art. 6º.", "Altera Resolução CMN nº 3.856/2010 - Inclui art. 5º, §§ 3º a 5º.", "Revoga Resolução CMN nº 3.855/2010."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3903"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2010/pdf/res_3903_v2_l.pdf"
-sha256_arquivo: 4adc787c3217cca615b6e3cc3b16b6dcb085443d5a9d976bb063a543ec6a7380
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49539/Res_3903_v2_L.pdf"
+sha256_arquivo: cac9fbcba3a342c26c7f8b51498ae0ce8a2815188be1280900d08c085f18936f
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.903
 
@@ -75,7 +75,7 @@ Art. 3º Esta resolução entra em vigor na data de sua publicação.
 Art. 4º Fica revogada a Resolução nº 3.855, de 27 de maio de 2010.
 Brasília, 30 de setembro de 2010.
 
-Antonio Augusto Matos do Vale
+Antonio Gustavo Matos do Vale
 Presidente, substituto
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

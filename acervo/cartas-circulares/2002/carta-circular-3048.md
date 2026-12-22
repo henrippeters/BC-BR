@@ -12,13 +12,15 @@ atualizacoes: ["Instrução Normativa BCB nº 276/2022 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 276/2022", "CIRCULAR 1540/1989"]
 referencias: ["Circular BCB nº 1.540/1989, item 4."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3048"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/2002/pdf/c_circ_3048_v1_o.pdf"
-sha256_arquivo: 1bab9b3c7a58ff888896a44bdac04d4fd662b39b6e5aa4c273847652d21b960a
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46746/C_Circ_3048_v2_L.pdf"
+sha256_arquivo: 39701a03e3f1aa10e534cce273276b59d40d2b6a29e414aba2f328ed4f66a64d
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 3.048
 
 CARTA-CIRCULAR N° 3048
+Documento normativo revogado, a partir de 1º/7/2022, pela Instrução No rmativa BCB nº 276, de
+4/4/2022.
 Cria e exclui subtítulos contábeis no Cosif e
 exclui títulos no Conef.
 Com base no item 4 da Circular 1.540, de 6 de outubro de 1989, ficam criados, no
@@ -67,12 +69,14 @@ DE
 ARRENDAMENTO
 MERCANTIL EM LIQUIDAÇÃO
 OUTROS CRÉDITOS EM LIQUIDAÇÃO.
+
+Carta-Circular n° 3048, de 17 de outubro de 2002
+
 4. Esta carta-circular entra em vigor na data de sua publicação.
 Brasília, 17 de outubro de 2002.
 Departamento de Normas do Sistema Financeiro
 Carlos Eduardo Sampaio Lofrano
 Chefe
-
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
 Carta-Circular n° 3048, de 17 de outubro de 2002

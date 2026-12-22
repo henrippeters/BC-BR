@@ -11,15 +11,17 @@ atualizacoes: ["Instrução Normativa BCB nº 187/2021 - Revogação total, a pa
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 187/2021"]
 referencias: ["Altera MNI 16-7-8.", "Inclui MNI 16-9-4-8.", "Cita Lei nº 4.595/1964, art. 44, incisos III e IV."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1105"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1105_v1_o.pdf"
-sha256_arquivo: 36c3a6eba9752fd7f68fadf658711d02af04404b94af760436d60c6f4ec656e2
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38870/C_Circ_1105_v2_L.pdf"
+sha256_arquivo: 40a10262d67463cad0d35d8ee84047b360a47f19187fa9eed103e96951255174
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.105
 
 CARTA-CIRCULAR Nº 1105
+Documento normativo revogado, a partir de 1º/1/2022, pela Instrução Normativa BCB nº 187, de
+25/11/2021.
 Aos Estabelecimentos Bancários
-Comunicamos que permanece a obrigatoriedade da apresentação do Certificado
+Comunicamos que permanece a obrigatoriedade da apresentação do Certif icado
 de Regularidade de Situação – CRS, relativo ao Programa de Integração Social (PIS), Programa
 de Formação do Patrimônio do Servidor Público (PASEP) e Fundo de Garantia do Tempo de
 Serviço (FGTS), pelas entidades da administração pública federal, estadual e municipal, direta
@@ -67,7 +69,7 @@ Central.
 5 – O valor das garantias reais ou dos bens alienados fiduciariamente deve
 corresponder, no mínimo, a 125% (cento e vinte e cinco por cento) da operação de crédito
 deferida pelo banco comercial.
-6 – Nas operações asseguradas exclusivamente por garantias pessoais, exige-se
+6 – Nas operações asseguradas exclusivamente por garantias pessoais, exige -se
 dos obrigados ou coobrigados grau de notória solvência, conferido por suas situações
 econômico-financeira e patrimonial.
 7 – O banco comercial privado deve exigir o seguro dos bens dados em garantia
@@ -79,7 +81,7 @@ Carta-Circular nº 1105, de 16.10.84 – At. MNI nº 779
 TÍTULO: BANCOS COMERCIAIS – 16
 CAPÍTULO: Normas Operacionais – 7
 SEÇÃO: Garantias – 8
-9 – O banco comercial púbico não pode realizar operações ativas de crédito com
+9 – O banco comercial púbico não pode realizar operações ativas de crédito co m
 pessoas jurídicas e firmas individuais que não tenham em dia os seguros obrigatórios por lei,
 salvo mediante a aplicação de parcela do crédito que for concedido no pagamento dos prêmios
 de seguro em atraso.
@@ -122,7 +124,7 @@ instituição financeira;
 d) operação de crédito previamente aprovada pelo Conselho Monetário Nacional,
 após exame pelo Banco Central.
 3 – A concessão de empréstimos por antecipação de receita orçamentária a
-estados, municípios e entidades autárquicas – federais, estaduais e municipais – subordina–se às
+estados, municípios e entidades autárquicas – federais, estaduais e municipais – subordina– se às
 seguintes condições gerais:
 a) devem ser obtidas garantias adequadas, especialmente quando amparadas em
 acordos ou convênios para arrecadação de tributos;
@@ -199,7 +201,7 @@ municípios e respectivas entidades autárquicas.
 concessão de aval ou fiança por banco comercial em títulos ou contratos de qualquer natureza, de
 responsabilidade de estados, municípios e respectivas autarquias.
 12 – É vedado a banco comercial:
-a) conceder empréstimos de qualquer natureza a prefeituras municipais no último
+a) conceder empréstimos de qualquer natureza a prefeituras municipais no últ imo
 mês de mandato dos prefeitos, se vencíveis após o término do mandato destes, exceção feita
 unicamente aos casos comprovados de calamidade pública, observado, nesta hipótese, o disposto
 no item 2;

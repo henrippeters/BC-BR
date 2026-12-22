@@ -13,13 +13,15 @@ atualizacoes: ["Resolução CMN nº 4.930/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4930/2021", "RESOLUÇÃO 4171/2012"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Medidas Provisórias ns. 2.156-5/2001 e 2.157-5/2001.", "Lei nº 12.712/2012, art. 14.", "Decreto nº 7.838/2012, art. 2º, VI; art. 14.", "Decreto nº 7.839/2012, art. 2º, VI; art. 14.", "Decreto nº 8.067/2013, art. 2º, V; art. 13.", "Altera Resolução CMN nº 4.171/2012 - Dá nova redação a: art. 1º, VIII, \"b\"; art. 3º, II, \"b\"; Anexo I. Inclui: art. 1º, VIII, \"c\"; art. 3º, II, \"c\"."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4397"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2014/pdf/res_4397_v1_o.pdf"
-sha256_arquivo: 80919155db7364246a6d62712b3a62a3f4b2dd32080f0110a8fa7f234780ccfc
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48591/Res_4397_v2_L.pdf"
+sha256_arquivo: 6ae62bc43ae4a25fedaf254542bf2ce5fbf25747e6760237e0e60da391dc7199
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.397
 
 RESOLUÇÃO Nº 4.397, DE 30 DE DEZEMBRO DE 2014
+Documento normativo revogado, a partir de 1º/9/2021, pela Resolução CMN nº 4.930, de
+29/7/2021.
 Altera a Resolução nº 4.171, de 20 de dezembro de
 2012, que estabelece critérios, condições e prazos
 para a concessão de financiamentos ao amparo dos
@@ -53,8 +55,8 @@ e a carta consulta aprovada pelo agente operador de 1º de janeiro de 2015 a
 31 de dezembro de 2015, conforme o Anexo I.
 ..........................................................................................................................
 Art. 3º ..............................................................................................................
-..........................................................................................................................
 
+..........................................................................................................................
 II .....................................................................................................................
 ..........................................................................................................................
 b) de 5% a.a. (cinco por cento ao ano) sobre o saldo devedor de cada

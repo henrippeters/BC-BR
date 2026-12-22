@@ -11,9 +11,9 @@ atualizacoes: ["RESOLUÇÃO CMN 2535/1998 DOU 27/8/1998 PAG 31 - REVOGACAO TOTAL
 normas_vinculadas: ["RESOLUÇÃO 2535/1998"]
 referencias: ["REVOGA COMUNICADO DERUR 466/1982 476/1982 477/1982 478/1982 485/1982 489/1982 491/1982 493/1982 496/1982 501/1982 502/1982 504/1982 506/1982 514/1982 516/1982 528/1982 529/1982 534/1982 536/1982 537/1982 541/1982 543/1982 546/1982 550/1982 551/1982 559/1982"]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=835"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1982/pdf/c_circ_0835_v2_l.pdf"
-sha256_arquivo: b5faa6b9ee16a337d01663e19e712bcf07d9ac5fdee502b044d4db3a606bb73f
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38602/C_Circ_0835_v2_L.pdf"
+sha256_arquivo: 00d8f1460a3e6dc4adf8ec9b4862ad7b6e666fb4100d3bfbec19ae256f805eb2
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 835
 
@@ -780,7 +780,8 @@ CGC
 Agropecuários-Lopes,
 &
 45.437.597/0001
-Piekut Ltda. Monteiro
+Piekut
+Ltda. Monteiro
 Angatuba (SP)
 AGRO PECUÁRIA MACIEL LIDA CGC
 89.024.533/0001
@@ -908,9 +909,9 @@ T.GROPEC
 Representação
 e
 CGC
-Comércio (de José
+Comércio (de •
+José Rego
 Sobrinho) (MG)
-• Rego
 Coromandel
 AGROPECUÁRIA PONTALTI LTDA.
 CGC
@@ -1088,8 +1089,8 @@ PESSINI
 Campinas do Sul
 (RS)
 ALDENIR
-TORRES DE ARAUJO
-Floresta (PE)
+TORRES DE Floresta
+ARAUJO(PE)
 ALDENOR
 PEREIRA ROCHA
 Montes
@@ -1102,9 +1103,8 @@ Teótilo
 Otoni
 (MG)
 ALEMBERT
-ALBERNAZ MENDES
-Montes
-Claros
+ALBERNAZ Montes
+MENDES Claros
 (MG)
 ALFREDO
 OSCAR HEINGuarani
@@ -1440,10 +1440,11 @@ PF
 ANTONIO
 CARLOS
 JOAQUIM
-FELIZARDO (Sucessora
+FELIZARDO Pardo
+(Sucessora
 de Agro-Pecuária Rio
 GC
-Pardo Ltda.)
+Ltda.)
 Bebedouro (SP) Monte Azul Paulista (SP)
 ANTÔNIO CAVALCANTI NOVAES
 PF
@@ -1893,7 +1894,8 @@ PEDOTTI
 ARMAZÉM CORTES LTDA. (não alcança
 CGC
 Geraldo
-Afonso Cortes CPF
+Afonso
+Cortes CPF
 23.403.835/001
 .77
 004.695.646-87)
@@ -2224,10 +2226,11 @@ CPF
 Floresta (PE)
 CAMPO - Produtos Agropecuários,
 CGC
-RepresentaçõesLondrina
-e Comércio
+Representações e
+Comércio
 75.227.512/0001
 2.04.76
+Londrina
 (PR)Ltda.
 CAPEL - Casa do Pecuarista Ltda.
 CGC
@@ -2345,9 +2348,10 @@ Veterinários Ltda.)
 Anápolis (GO)
 CASA DAS SEMENTES (de Roberto
 CPF
-Carta-Circular Martins
-nº 835, de
+Carta-Circular nº
+835, de
 02.12.82
+Martins
 Goulart)
 111.664.106/25
 2.01.77
@@ -2389,10 +2393,8 @@ Presidente Venceslau (SP)
 •
 CASA QUARAIENSE (De Gomes e
 CGC
-Rodrigues)
 94.757.051/000
-•
-Querai (RS)
+•Rodrigues) Querai (RS)
 CASTRO & MEDEIROS LIDA. (Casa do
 CGC
 Lavrador)
@@ -2429,9 +2431,11 @@ CEAVES-Central
 Aves
 Comércio
 CGC
-Indústria e Representações
+Indústria e
+Representações
 17.154.733/001
-Juiz de Fora Ltda.
+Juiz
+de Fora Ltda.
 (MG)
 CECILIA MACEDO VIEIRA
 CPF
@@ -2439,9 +2443,9 @@ Angatuba (SP)
 CEIPAQ-Comércio, Exportação
 e
 CGC
-Importação de Químicos
-Produtos Agrícolas
+Importação de Produtos
 46.944.955/0001
+QuímicosAgrícolas
 (Tutayocie8oyama)
 Ribeirão Preto (SP)
 CELSO ABRAO
@@ -2814,9 +2818,9 @@ PassoLESTE
 Fundo (RS)
 COPAL - Comercial de Produtos
 CGC
-Agropecuários Cianorte
-Ltda. - Filial - Jussara (PR)
+Agropecuários Ltda.
 75.783.514/0001-60
+Cianorte - Filial - Jussara (PR)
 CORAL - Comércio de Rações Ltda.
 CGC
 17.733.452/0001-57
@@ -2964,7 +2968,8 @@ dimento
 4.77
 dimento
 
-DALMO PIRES
+DALMO
+PIRES
 25.04.77
 Leopoldina
 (MG)BASTOS CPF 003.100.856
@@ -3045,9 +3050,9 @@ ILapresentaÇÕes
 Tiaraju
 DANTE GAZOLI CONSELVAN
 Cl'?
-CGC 86.400.981/0001-OS
+CGC Ibirvbá
+86.400.981/0001-OS
 12.01.77
-Ibirvbá
 (RS)
 107.501.509/04
 6.77
@@ -3101,8 +3106,11 @@ DARCI RONALDO
 RUNZLER
 CPF
 88.793.989/0001-fi9
-14.10.80 da Hisaõea (RS1
-'LajeadoPalmeira
+'Lajeado14.10.80
+Palmeira
+da
+Hisaõea
+(RS1
 029.316.800/87
 3.81
 (RS)
@@ -3146,9 +3154,9 @@ Pecuários (de Joaquim
 Passo Fundo (RS)
 Itapejara
 D'Oesta
-,.DELATIN
-Maizonette
+,.Maizonette
 Camargo)
+DELATIN
 &
 CIA.(PR)
 LTDA.
@@ -3170,14 +3178,15 @@ CGC
 DELATIN
 LIDA.
 CGC
-•'Santo
+•CGC
 ~ & DELATIM
 Passo
 (de Joaquim
-CGC 87.612.875/0007-22
+87.612.875/0007-22
 12.08.80
 22.07.80
 57.388.654/0001
+'Santo
 anaetficio
 (SP)flindo (RS)
 57.388.654/001
@@ -3190,9 +3199,8 @@ DELATIM
 LIDA.
 CGC
 57.388.654/001
-i
+iDEMETRIO
 t
-DEMETRIO
 VARGAS DE SOUZA
 Cl'?
 22.07.80
@@ -3453,9 +3461,8 @@ EDLEUSA
 MARIA
 BRANDÃO
 CGC
-CIPRIANO Floresta
+CIPRIANO -Floresta (PE)
 11.570.850/0001-41
-(PE)
 EDLEUSA
 MARIA
 BRANDÃO
@@ -3762,10 +3769,11 @@ Representações
 e
 CGC
 Comércio (sucedida
-por Tessaro
+Tessaro
 &
 44.511.582/0001
-Iólio Ltda.)
+Iólio por
+Ltda.)
 Atibaia (SP)
 FERNANDO MACHADO DF AGUIAR
 CPF
@@ -3785,13 +3793,13 @@ CGC
 Vieira Ltda.)
 22.267.249/0001
 Manhuaçu
-- Filial Matipó (MG)
+Filial Matipó (MG)
 FERTIAGRO Comércio
 e
 CGC
-RepresentaçõesLtda.
-de Produtos Agropecuários
+Representações de
 75.393.967/0001
+Ltda.Produtos Agropecuários
 Uraí (PR)
 FERTIL - Representações e Comércio de
 CGC
@@ -4272,9 +4280,10 @@ São Luiz Gonzaga (RS)
 100.068.180/72
 GILBERTO SILVA NUNES (Agro-Pampa
 CGC
-Comércio e Representações)
+Comércio e São
+Representações)
 88.799.754/0001-02
-São Luiz Gonzaga (RS)
+Luiz Gonzaga (RS)
 -
 
 03
@@ -4434,9 +4443,9 @@ Anicuns (GO)
 ELU Comércio
 e
 Representações
-Adubos,Herbicidas
+Adubos,Herbicidas e
 Inseticidas,
-e Máquinas Agrícolas Ltda.
+Máquinas Agrícolas Ltda.
 Santa Helena de GolEs (GO)
 HENRIQUE ANGELO SALOMONI
 Crechim (RS)
@@ -4628,7 +4637,8 @@ ISAAC
 VALESI
 (Agropecuária TucanoCGC
 Carta-Circular
-nº 835, de 02.12.82
+nº
+835, de 02.12.82
 Comércio
 de
 Produtos
@@ -5131,8 +5141,7 @@ JOÃO MARIA ANTUNES DE MELLO
 CPF 080.869.230/53
 _
 :82
-Cirlaco
-(RS)
+Cirlaco (RS)
 JOÃO MARTINS BESSA
 CPF 090.924.471/53
 82
@@ -5533,9 +5542,10 @@ JOSÉ
 GONÇALVES
 GOMES
 CPF
-(Escritório de Representações
+(Escritório de São
+Representações
 José Gomes) 060.680.570/20
-São Gabriel (RS)
+Gabriel (RS)
 JOSÉ
 HENRIQUE
 CLEMÉNCIO
@@ -6501,10 +6511,11 @@ DO
 SOCORRO
 DIAS
 CPF
-CARNEIRO FREIRE
+CARNEIRO São
+FREIRE
 095.620.793/68
 1.11.82
-São Luís (MA)
+Luís (MA)
 
 Carta-Circular nº 835, de 02.12.82
 
@@ -7053,11 +7064,12 @@ Dom Pedrito,(RS)
 GONÇALVES
 DE
 CGC
-OLIVEIRA (Agro-Pecuária
+OLIVEIRA Itumbiara
+(Agro-Pecuária
 Oliveira)
 02.193.696/0001
 0.76
-Itumbiara (GO)
+(GO)
 NICOLAU DINO DE CASTRO E COSTA
 CPF
 FILHO
@@ -7670,9 +7682,9 @@ LTDA.
 Carazinho (RS)
 PRÓ-TERRA - COM. E REPR. DE PROD.
 CGC
-AGRICOLAS Cándido
-LIDA. Mota (SP)
+AGRICOLAS LIDA.
 47.607.262/0001-82
+Cándido Mota (SP)
 PROFERTIL - Produtos para Lavoura Ltda.
 CGC
 02.506.608/0001-18
@@ -7982,10 +7994,8 @@ São José do Rio Preto (Si')
 SANDAO UEZI
 CPF
 Cianorte, Cidade Gaúcha, Cruzeiro120.237.289/90
-d'Oeste e Rondon
-(PR)
-SANDOVAL
-MACEDO
+d'Oeste e Rondon (PR)
+SANDOVAL MACEDO
 CPF
 152.248.056/00
 Uberlândia (MG)
@@ -8188,8 +8198,8 @@ CP[,
 n,.remea.aaru
 COC/
 D
-w de
-ata
+w
+ata de
 
 Carta-Circular nº 835, de 02.12.82
 
@@ -8241,9 +8251,10 @@ Pereira
 E15i Mendes (MG)
 TARTARI,
 CGC
-PIOVEZAN &Sananduva
-CIA. LIDA.
+PIOVEZAN & CIA.
+LIDA.
 87.696.446/0002-72 2.01.77
+Sananduva
 (RS)
 TEREZINHA
 CPF
@@ -8282,10 +8293,10 @@ CPF
 Palma Sola (SC)
 TRATORSUL
 CGC
-MAQUINAS Alienas
-E EQUIPAMENTOS
+MAQUINAS E
+EQUIPAMENTOS
 17.678.620/0001-20 3.08.82
-(MG)
+Alienas (MG)
 LTDA.
 TRIANGUI,O RURAL
 CGC
@@ -8319,8 +8330,7 @@ Importação
 46.944.955/0001
 4.10.76
 Agrícolas e Químicos) Ribeirão
-Preto
-(5P)
+Preto (5P)
 Exportação
 de
 
@@ -8579,9 +8589,9 @@ Londrina (PR)
 VIEIRA, COSTA & CIA. LTDA. (Sucessora de
 CGC
 VIEIRA & COSTA
+LTDA.)
 87.294.940/0001-85
-TapesLTDA.)
-(RS)
+Tapes (RS)
 VIRGILIO ARCANJO TERRA BRUM
 CPF
 081.037.120/00

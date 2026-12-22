@@ -13,15 +13,16 @@ atualizacoes: ["Circular BCB nº 2.049/1991 - Prorrogação, para 1º/11/1991, d
 normas_vinculadas: ["RESOLUÇÃO BCB 314/2023", "RESOLUÇÃO 885/1983", "CIRCULAR 2049/1991"]
 referencias: ["Resolução CMN nº 885/1983, item III.", "Altera MNI 16-8-1."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1976"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1991/pdf/circ_1976_v2_l.pdf"
-sha256_arquivo: 4cc108d41d747e1ed997373549381b6d4bd94b1e33a77fdfc4f24457f1af498e
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/44324/Circ_1976_v3_L.pdf"
+sha256_arquivo: a72608d6a6c7e8ecc2a95ba2ff5d2512290e100e4bf813375594a24c7eee357a
+baixado_em: 2026-12-22
 ---
 # Circular Nº 1.976
 
 CIRCULAR N° 1976
-Documento normativo com prazo de vigência prorrogado pela Circular 2.049, de
-03/10/1991.
+Documento normativo revogado, a partir de 2/10/2023, pela Resolução BCB nº 314, de
+26/4/2023.
+Documento normativo com prazo de vigência prorrogado pela Circular 2.049, de 03/10/1991.
 Aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas
 Define o modelo-padrão para cheque
 administrativo e de ordem de pagamento.
@@ -46,11 +47,11 @@ relativamente à terceira faixa (documento nº 1 do MNI 16-8), o seguinte proced
 I - À esquerda, devem ser impressos: em primeiro plano, o nome do banco
 sacado, facultando-se que seja o mesmo precedido do logotipo da instituição; em segundo plano,
 deve ser identificada a agência sacada e o seu endereço completo (logradouro, número,
+Circular n° 1976, de 20 de junho de 1991
+
 localidade e unidade da federação); em terceiro plano, a expressão "pagável em", utilizável para
 a identificação da praça e agência de pagamento; em quarto plano, opcionalmente, a expressão
 "por ordem de", para ser complementada com o nome do ordenador;
-Circular n° 1976, de 20 de junho de 1991
-
 (*) II - À direita, entre a linha de assinatura e o campo reservado à magnetização,
 será impresso: em primeiro plano, a identificação do banco e da agência ou unidade emitente; em
 segundo plano, o respectivo CGC; em terceiro plano, a expressão "cheque ordem de pagamento"

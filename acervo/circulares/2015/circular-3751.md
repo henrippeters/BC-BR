@@ -13,13 +13,15 @@ atualizacoes: ["Circular BCB nº 3.923/2018 - Nova redação, a partir de 1º/1/
 normas_vinculadas: ["RESOLUÇÃO BCB 171/2021", "RESOLUÇÃO BCB 54/2020", "RESOLUÇÃO 4280/2013", "RESOLUÇÃO 4277/2013", "RESOLUÇÃO 4193/2013", "RESOLUÇÃO 4122/2012", "RESOLUÇÃO 3533/2008", "RESOLUÇÃO 3263/2005", "CARTA CIRCULAR 3752/2016", "CARTA CIRCULAR 3316/2008", "CIRCULAR 4003/2020", "CIRCULAR 3938/2019", "CIRCULAR 3930/2019", "CIRCULAR 3923/2018", "CIRCULAR 3749/2015", "CIRCULAR 3748/2015", "CIRCULAR 3678/2013", "CIRCULAR 3644/2013", "CIRCULAR 3068/2001", "CIRCULAR 3047/2001", "RESOLUÇÃO BCB 355/2023"]
 referencias: ["Lei nº 4.595/1964, arts. 10, inciso X; 11, inciso VII; e 37.", "Cita Resoluções CMN ns. 3.263/2005, 3.533/2008, 4.122/2012, 4.277/2013, 4280/2013.", "Cita Resolução CMN nº 4.193/2013, art. 14.", "Cita Circular BCB nº 3.644/2013, arts. 13, 15 e 24, §§ 1º e 2º.", "Cita Circular BCB nº 3.678/2013, art. 18.", "Cita Circulares BCB ns. 3.047/2001, 3.068/2001, 3.748/2015, 3.749/2015.", "Cita Carta Circular BCB nº 3.316/2008."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3751"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2015/pdf/circ_3751_v1_o.pdf"
-sha256_arquivo: 574824c4652d50f989162d66c14284326f60b9f24f55547babf1f2fac28dbdaf
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48566/Circ_3751_v4_L.pdf"
+sha256_arquivo: 2fb68f788eb5c4aa15b15d216ad354fb151922121e8453fa372d7b52ce777a26
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.751
 
 CIRCULAR Nº 3.751, DE 19 DE MARÇO DE 2015
+Documento normativo revogado, a partir de 1º/1/2022, pela Resolução BCB nº 171, de
+9/12/2021.
 Dispõe sobre a apuração das informações para
 avaliação da importância sistêmica global (IAISG)
 de instituições financeiras e sobre a remessa ao
@@ -39,17 +41,24 @@ Banco Central do Brasil e divulgação das referidas informações.
 Art. 2º As IAISG compreendem:
 I - o índice de importância sistêmica global (ISG); e
 II - o conjunto de indicadores auxiliares.
-Art. 3º O disposto nesta Circular aplica-se aos bancos múltiplos, bancos
-comerciais, bancos de investimento e caixas econômicas que:
-I - possuam Exposição Total, conforme disposto na Circular nº 3.748, de 27 de
-fevereiro de 2015, superior a R$500.000.000.000,00 (quinhentos bilhões de reais); ou
-II - sejam integrantes de conglomerado prudencial, nos termos da Resolução nº
-4.280, de 31 de outubro de 2013, que possua Exposição Total superior a R$500.000.000.000,00
-(quinhentos bilhões de reais).
-Parágrafo único. Excetuam-se do disposto no caput as instituições sob controle
-societário de pessoas naturais ou jurídicas residentes ou domiciliadas no exterior, nos termos da
-Resolução nº 4.122, de 2 de agosto de 2012.
+Art. 3º O disposto nesta Circular aplica-se às instituições enquadradas no
+Segmento 1 (S1), nos termos da Resolução nº 4.553, de 30 de janeiro de 2017, que possuam
+Exposição Total, conforme definida na Circular nº 3.748, de 27 de fevereiro de 2015, superior a
+€200.000.000.000,00 (duzentos bilhões de euros). (Redação dada, a partir de 1º/1/2019, pela
+Circular nº 3.923, de 19/12/2018.)
+I - (Revogado, a partir de 1º/1/2019, pela Circular nº 3.923, de 19/12/2018.)
+II - (Revogado, a partir de 1º/1/2019, pela Circular nº 3.923, de 19/12/2018.)
+Parágrafo único. (Revogado, a partir de 1º/1/2019, pela Circular nº 3.923, de
+19/12/2018.)
+§ 1º A informação de que trata o caput deve ser apurada mediante a conversão
+dos valores em reais, com base em cotação específica divulgada no sítio eletrônico mencionado
 
+no art. 15 desta Circular e relativa à data-base mencionada no art. 4º desta Circular. (Incluído, a
+partir de 1º/1/2019, pela Circular nº 3.923, de 19/12/2018.)
+§ 2º Excetuam-se do disposto no caput as instituições sob controle societário de
+pessoas naturais ou jurídicas residentes ou domiciliadas no exterior, nos termos da Resolução nº
+4.122, de 2 de agosto de 2012. (Incluído, a partir de 1º/1/2019, pela Circular nº 3.923, de
+19/12/2018.)
 Seção II
 Dos Procedimentos de Apuração das Informações Financeiras para Avaliação da
 Importância Sistêmica Global
@@ -72,7 +81,7 @@ Seção I
 Das Disposições Gerais
 Art. 6º O ISG, de que trata o art. 2º, inciso I, deve ser apurado com base na
 seguinte fórmula:
-ISG 
+ISG =
 
 1
  (Porte + Interconexão + Substituição + Complexidade + Atividade no
@@ -84,15 +93,14 @@ bancária global;
 II - “Interconexão” = indicador referente ao grau de conexão relativo da
 instituição com as instituições de que trata o parágrafo único do art. 8º e com o mercado global
 de capitais;
+Circular nº 3.751, de 19 de março de 2015
+
+Página 2 de 15
+
 III - “Substituição” = indicador referente à participação relativa da instituição na
 oferta global de serviços financeiros;
 IV - “Complexidade” = indicador referente à complexidade relativa das operações
 da instituição; e
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 2 de 16
-
 V - “Atividade no exterior” = indicador referente às atividades internacionais
 relativas da instituição.
 Parágrafo único. O valor do ISG deve corresponder ao número inteiro mais
@@ -100,7 +108,7 @@ próximo do resultado obtido segundo a fórmula de que trata o caput.
 Seção II
 Da Apuração do Indicador “Porte”
 Art. 7º O indicador “Porte” é apurado com base na seguinte fórmula:
-Porte 
+Porte =
 
 Exposição total bruta
 ETB
@@ -113,13 +121,13 @@ II - ETB = valor definido conforme o inciso I do art. 15.
 Seção III
 Da Apuração do Indicador “Interconexão”
 Art. 8º O indicador “Interconexão” é apurado com base na seguinte fórmula:
-Interconexão 
+Interconexão =
 
-10.000  Ativo int erfinanceiro Passivo int erfinanceiro Títulose valores mobiliários 
-, em que:
+10.000  Ativo int erfinanceiro Passivo int erfinanceiro Títulos e valores mobiliários 
 
-
-
++
++
+, em que:
 
 
 3
@@ -140,15 +148,15 @@ IV - AIF, PIF e TVM = valores definidos conforme os incisos II, III e IV do art.
 Parágrafo único. Para fins da apuração dos montantes mencionados nos incisos I
 e II do caput, devem ser consideradas apenas as operações com as seguintes contrapartes ou
 entidades emissoras, sediadas no País ou no exterior:
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 3 de 15
+
 I - entidades mencionadas no art. 1º da Resolução nº 4.280, de 2013, com exceção
 do Banco Nacional de Desenvolvimento Econômico e Social (BNDES);
 II - fundos de investimento e fundos de investimento em cotas de fundo de
 investimento, nos termos da regulamentação em vigor;
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 3 de 16
-
 III - fundos de pensão e entidades abertas de previdência complementar;
 IV - companhias seguradoras, resseguradoras e de capitalização; e
 V - câmaras e prestadores de serviços de compensação e de liquidação.
@@ -178,15 +186,15 @@ dos riscos e benefícios”, de que trata a Resolução nº 3.533, de 31 de jane
 § 2º O valor da exposição decorrente de operação compromissada e de
 empréstimo de títulos e valores mobiliários, de que trata o inciso IX do caput, observado o
 disposto no § 3º deste artigo, deve corresponder ao resultado, se positivo:
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 4 de 15
+
 I - do valor contábil da revenda deduzido do valor contábil do ativo objeto da
 operação, no caso de operação de compra com compromisso de revenda;
 II - do valor contábil do ativo objeto da operação deduzido dos recursos
 financeiros recebidos, no caso de operação de venda com compromisso de recompra e no caso de
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 4 de 16
-
 operação de empréstimo de títulos e valores mobiliários em que a instituição atue como
 contraparte cedente; e
 III - dos recursos financeiros entregues deduzidos do valor contábil do ativo
@@ -222,15 +230,15 @@ microempreendedor, sociedades de arrendamento mercantil, sociedades de crédito 
 associações de poupança e empréstimo, administradores de consórcio; e
 b) demais entidades referidas no parágrafo único do art. 8º;
 II - empréstimos e financiamentos tomados;
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 5 de 15
+
 III - valor não utilizado de limite de crédito tomado, devendo ser considerados
 tanto o limite de crédito não cancelável incondicional e unilateralmente quanto o limite de
 crédito cancelável incondicional e unilateralmente, conforme definidos respectivamente no
 parágrafo único do art. 19 e no parágrafo único do art. 20 da Circular nº 3.748, de 2015;
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 5 de 16
-
 IV - obrigações decorrentes de operações compromissadas e operações de
 empréstimos de títulos e valores mobiliários, observado o disposto nos §§ 2º e 3º deste artigo; e
 V - obrigações decorrentes de operações com instrumentos financeiros derivativos
@@ -265,16 +273,16 @@ segundo critérios definidos nos arts. 13 e 15 da Circular nº 3.644, de 2013.
 acordos para a compensação e liquidação de obrigações no âmbito do SFN, disciplinados pela
 Resolução nº 3.263, de 2005, o valor da exposição de que trata o inciso V do caput deve
 corresponder ao valor absoluto do resultado, se negativo, do somatório dos valores de reposição
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 6 de 15
+
 de cada operação acrescido do GPFLíq, de que trata o art. 14 da Circular nº 3.748, de 2015,
 apurados para a mesma contraparte referida no acordo.
 Art. 11. Os “Títulos e valores mobiliários”, de que trata o art. 8º, inciso III,
 consistem no somatório dos valores correspondentes aos títulos e valores mobiliários emitidos
 pela instituição e em circulação a seguir discriminados:
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 6 de 16
-
 I - títulos de dívida garantidos e sem cláusula de subordinação;
 II - títulos de dívida não garantidos e sem cláusula de subordinação;
 III - títulos de dívida com cláusula de subordinação;
@@ -295,7 +303,7 @@ Art. 12. O indicador “Substituição” é apurado com base na seguinte fórmu
 
 
 
-Substituição  Min  500; 10.000   Pagamentos Custódia  Originação  , em que:
+Substituição = Min  500; 10.000   Pagamentos + Custódia + Originação   , em que:
 3
 
 CUST
@@ -312,14 +320,15 @@ banco correspondente, denominados em:
 1. dólar australiano;
 2. dólar canadense;
 3. franco suíço;
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 7 de 15
+
 4. renmimbi iuane;
 5. euro;
 6. libra esterlina;
 7. dólar de Hong Kong;
-Circular nº 3.751, de 19 de março de 2015
-
-Página 7 de 16
-
 8. rupia indiana;
 9. iene;
 10. coroa sueca; e
@@ -348,17 +357,17 @@ I - todos os valores subscritos, na proporção da participação da instituiç�
 processo de originação; e
 II - os valores dos instrumentos financeiros derivativos embutidos aos títulos e
 valores mobiliários.
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 8 de 15
+
 § 4º Nas operações contratadas sob o regime de melhores esforços, a apuração do
 valor da originação de que trata o inciso III do caput deve considerar apenas os títulos e valores
 mobiliários efetivamente subscritos.
 § 5º As participações societárias de que trata o inciso III, alínea “a”, do caput
 incluem instrumentos que apresentem a mesma estrutura daqueles elegíveis à composição do
 patrimônio líquido nos termos do Cosif.
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 8 de 16
-
 Seção V
 Da Apuração do Indicador “Complexidade”
 Art. 13. O indicador “Complexidade” é apurado com base na seguinte fórmula:
@@ -366,10 +375,10 @@ Complexidade
 
 
 10.000  Derivativos de balcão Instrumentos não elegíveis ao LCR Ativos nível 3 
-
+=
 
-
-
++
++
  , em que:
 3
 DB
@@ -399,21 +408,21 @@ disponíveis para venda” discriminados a seguir:
 1. HQLA de Nível 1, conforme definido no art. 6º da Circular nº 3.749, de 2015; e
 2. HQLA de Nível 2, conforme definido nos arts. 7º, 8º e 9º da Circular nº 3.749,
 de 2015;
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 9 de 15
+
 III - “Ativos nível 3” = somatório dos valores dos instrumentos financeiros
 apreçados segundo metodologia de avaliação por modelo, conforme disposta na Resolução nº
 4.277, de 31 de outubro de 2013; e
 IV - DB, INLCR e AN3 = valores definidos conforme os incisos VIII, IX e X do
 art. 15.
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 9 de 16
-
 Seção VI
 Da Apuração do Indicador “Atividade no exterior”
 Art. 14. O indicador “Atividade no exterior” é apurado com base na seguinte
 fórmula:
-Atividade no exterior  10.000   Ativo externo  Passivo externo  , em que:
+Atividade no exterior = 10.000   Ativo externo + Passivo externo  , em que:
 2
 
 
@@ -447,14 +456,15 @@ informações divulgadas pelo Comitê de Basileia para Supervisão Bancária, di
 eletrônico http://www.bis.org/bcbs/gsib/:
 I - ETB = valor referente ao denominador Total exposures as defined for use in
 the Basel III leverage ratio;
+
+Circular nº 3.751, de 19 de março de 2015
+
+Página 10 de 15
+
 II - AIF = valor referente ao denominador Intra-financial system assets;
 III - PIF = valor referente ao denominador Intra-financial system liabilities;
 IV - TVM = valor referente ao denominador Total marketable securities;
 V - PAG = valor referente ao denominador Payments;
-Circular nº 3.751, de 19 de março de 2015
-
-Página 10 de 16
-
 VI - CUST = valor referente ao denominador Assets under custody;
 VII - ORIG = valor referente ao denominador Values of underwritten
 transactions in debt and equity markets;
@@ -481,15 +491,14 @@ II - ao total de depósitos, deduzido dos valores correspondentes aos depósitos
 a) mencionados no art. 10, inciso I, alínea “a”;
 b) com emissão de certificado recebidos das instituições referidas no parágrafo
 único do art. 8º;
+Circular nº 3.751, de 19 de março de 2015
+
+Página 11 de 15
+
 c) recebidos de bancos centrais; e
 d) titulados por contraparte não elegível para classificação de suas exposições na
 categoria “varejo”, conforme definida nos §§ 1º e 2º do art. 24 da Circular nº 3.644, de 2013;
 III - às receitas operacionais, nos termos do Cosif;
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 11 de 16
-
 IV - à receita líquida, que consiste no valor referido no inciso III do caput
 deduzido do valor correspondente às despesas de intermediação financeira, nos termos da Carta
 Circular nº 3.316, de 30 de abril de 2008;
@@ -522,10 +531,9 @@ ou através de banco correspondente, denominados em:
 a) peso mexicano;
 b) dólar da Nova Zelândia; e
 c) rublo russo.
-
 Circular nº 3.751, de 19 de março de 2015
 
-Página 12 de 16
+Página 12 de 15
 
 CAPÍTULO IV
 DA REMESSA DE INFORMAÇÕES AO BANCO CENTRAL DO BRASIL
@@ -538,34 +546,9 @@ II - pelas demais instituições financeiras sujeitas à apuração das IAISG, n
 pertencentes a conglomerados, no caso de prestação de informações de cada entidade.
 CAPÍTULO V
 DA DIVULGAÇÃO DE INFORMAÇÕES
-Art. 18. Devem ser divulgadas informações relativas às IAISG, conforme os
-formatos padronizados definidos nos:
-I - Anexo 1, no prazo máximo de 120 (cento e vinte) dias após a respectiva database de apuração, em milhares de reais; e
-II - Anexo 2, no prazo máximo de 12 (doze) meses após a respectiva data-base de
-apuração, em pontos-base.
-Parágrafo único. O Departamento de Supervisão Bancária (Desup) poderá
-determinar a divulgação de informações suplementares às previstas nesta Circular, caso sejam
-verificadas inconsistências nas informações divulgadas.
-Art. 19. As informações de que trata o art. 18 devem estar disponíveis em um
-único local, de acesso público e de fácil localização, em seção específica no sítio da instituição
-na internet.
-§ 1º As informações de que trata o caput devem estar disponíveis juntamente
-com aquelas relativas à gestão de risco, à apuração do montante dos ativos ponderados pelo risco
-(RWA) e à apuração do Patrimônio de Referência (PR), conforme disposto no art. 18 da Circular
-nº 3.678, de 31 de outubro de 2013.
-§ 2º A instituição deve publicar, em conjunto com as demonstrações financeiras
-publicadas, a localização das informações mencionadas no caput no seu sítio na internet.
-Art. 20. As instituições sujeitas à apuração das IAISG devem disponibilizar as
-informações de que trata o art. 18 referentes, no mínimo, aos cinco últimos anos, acompanhadas
-de avaliação comparativa entre as informações relativas à data-base atual e à data-base
-imediatamente anterior e de explicação para as variações relevantes.
-Parágrafo único. Fica dispensada a divulgação das IAISG, incluindo a avaliação
-comparativa mencionada no caput para datas-base anteriores a 31 de dezembro de 2015.
-
-Circular nº 3.751, de 19 de março de 2015
-
-Página 13 de 16
-
+Art. 18. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
+Art. 19. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
+Art. 20. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
 CAPÍTULO VI
 DAS DISPOSIÇÕES FINAIS
 Art. 21. Observado o disposto no parágrafo único do art. 3º, o Desup poderá, em
@@ -586,97 +569,16 @@ Este texto não substitui o publicado no DOU de 23/3/2015, Seção 1, p. 14-16, 
 
 Circular nº 3.751, de 19 de março de 2015
 
-Página 14 de 16
+Página 13 de 15
 
-Anexo 1
-Valores dos Indicadores do Índice de Importância Sistêmica Global
-Número
-Item
-Valor (R$ mil)
-da linha
-Indicador Porte
-1
-Exposição total bruta
-Indicador Interconexão
-2
-Ativo interfinanceiro
-3
-Passivo interfinanceiro
-4
-Títulos e valores mobiliários
-Indicador Substituição
-5
-Pagamentos
-6
-Custódia
-7
-Originação
-Indicador Complexidade
-8
-Derivativos de balcão
-9
-Instrumentos não elegíveis ao LCR
-10
-Ativos nível 3
-Indicador Atividade no exterior
-11
-Ativo externo
-12
-Passivo externo
+(Anexo 1 revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
 
 Circular nº 3.751, de 19 de março de 2015
 
-Página 15 de 16
+Página 14 de 15
 
-Anexo 2
-Participação Relativa nos Indicadores do Índice de Importância Sistêmica Global
-Número da
-Item
-Pontos-base
-linha
-Indicador Porte
-1
-Exposição total bruta / ETB × 10.000
-2
-Indicador Porte
-Indicador Interconexão
-3
-Ativo interfinanceiro / AIF × 10.000
-4
-Passivo interfinanceiro / PIF × 10.000
-5
-Títulos e valores mobiliários / TVM × 10.000
-6
-Indicador Interconexão
-Indicador Substituição
-7
-Pagamentos / PAG × 10.000
-8
-Custódia / CUST × 10.000
-9
-Originação / ORIG × 10.000
-10
-Indicador Substituição
-Indicador Complexidade
-11
-Derivativos de balcão /DB × 10.000
-12
-Instrumentos não elegíveis ao LCR / INLCR × 10.000
-13
-Ativos nível 3 / AN3 × 10.000
-14
-Indicador de Complexidade
-Indicador Atividade no exterior
-15
-Ativo externo / AE × 10.000
-16
-Passivo externo / PE × 10.000
-17
-Indicador de Atividade no exterior
-Índice de Importância Sistêmica Global (ISG)
-18
-ISG
+(Anexo 2 revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
 
 Circular nº 3.751, de 19 de março de 2015
 
-Página 16 de 16
+Página 15 de 15

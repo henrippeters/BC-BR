@@ -8,14 +8,17 @@ ementa: "Dispõe sobre as formas de atuação do Banco Central do Brasil no merc
 revogada: false
 responsavel: "SECRE"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "1"
+versao_normativo: "2"
 publicacao: "Publicada no DOU de 25/2/2021, Seção 1, p. 147/148."
-normas_vinculadas: ["RESOLUÇÃO BCB 180/2022", "CIRCULAR 3132/2002", "CIRCULAR 2960/2000"]
+atualizacoes: ["Resolução BCB nº 606/2026 - Alteração a partir de 27/11/2026."]
+normas_vinculadas: ["RESOLUÇÃO BCB 606/2026", "RESOLUÇÃO BCB 180/2022", "CIRCULAR 3132/2002", "CIRCULAR 2960/2000"]
 referencias: ["Constituição Federal, art. 164, § 2º.", "Lei nº 4.595/1964, art. 10, inciso XII.", "Revoga Circulares BCB ns. 2.960/2000 e 3.132/2002."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=75"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-22
 ---
 # Resolução BCB N° 75
+
+Resolução Nº 75
 
 RESOLUÇÃO
 BCB Nº 75, DE 23 DE FEVEREIRO DE 2021
@@ -36,9 +39,9 @@ dispõe sobre as formas de atuação do Banco Central do Brasil no mercado
 secundário de títulos públicos federais para fins de política monetária.
 
 Art. 2º  Nas operações
-de que trata esta Resolução, são elegíveis os títulos públicos federais registrados
-no Sistema Especial de Liquidação e de Custódia (Selic) livres e desembaraçados
-de quaisquer ônus ou gravames.
+de que trata esta Resolução, são elegíveis os títulos públicos federais
+registrados no Sistema Especial de Liquidação e de Custódia (Selic) livres e
+desembaraçados de quaisquer ônus ou gravames.
 
 Art. 3º  O Banco Central
 do Brasil poderá efetuar operações de compra e venda no mercado secundário de
@@ -70,7 +73,7 @@ II - com ou sem acordo
 de livre movimentação do título.
 
 § 2º  Os prazos das
-operações compromissadas a que se referem os incisos I e II  do **caput** correspondem
+operações compromissadas a que se referem os incisos I e II do **caput** correspondem
 ao período compreendido entre a data da liquidação da operação de compra ou de
 venda, inclusive, e a respectiva data da liquidação do compromisso de revenda
 ou de recompra, exclusive, enquanto os prazos dos títulos a que se referem os
@@ -138,12 +141,24 @@ apresentação das propostas;
 IX - o critério de preço
 para liquidação das propostas aceitas;
 
-X - o limite do número
-de propostas por instituição; e
+~~X - o
+limite do número de propostas por instituição; e~~
 
-XI - a metodologia de cálculo
-do preço da recompra ou
-da revenda, quando couber.
+X - o
+limite do número de propostas por instituição; [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+~~XI - a
+metodologia de cálculo do preço da~~ ~~recompra ou da revenda, quando couber.~~
+
+XI - a
+metodologia de cálculo do preço da recompra ou da revenda, quando couber; e [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+XII - o
+percentual de distanciamento entre preços, de acordo com o disposto no art.
+14-A, *caput*, inciso III, quando couber. [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
 
 Parágrafo único.  Os
 critérios e as condições específicas de cada atuação serão divulgados pelo
@@ -204,9 +219,9 @@ se refere o inciso I do **caput** do art. 3º, imputável à contraparte por
 deficiência no pagamento, a contraparte pagará ao Banco Central do Brasil valor
 compensatório correspondente à aplicação, sobre o valor financeiro do
 compromisso de recompra, pelo período compreendido entre o dia estabelecido
-para a liquidação do compromisso de recompra e o dia do pagamento do valor compensatório,
-da taxa Selic, definida consoante a regulamentação em vigor, apurada para cada
-dia útil do período.
+para a liquidação do compromisso de recompra e o dia do pagamento do valor
+compensatório, da taxa Selic, definida consoante a regulamentação em vigor,
+apurada para cada dia útil do período.
 
 Parágrafo único.  A
 compensação a que se refere o **caput** não isenta a contraparte de liquidar
@@ -295,8 +310,59 @@ uma unidade, contratado no início da operação objeto da recompra ou da revend
 respectivamente.
 
 Art.
+14-A.  A antecipação do compromisso de
+revenda assumido pela instituição financeira compradora de que trata o art. 3º,
+*caput*, inciso II, conjugada com nova operação compromissada de venda de
+títulos pelo Banco Central do Brasil será realizada, em qualquer data, sempre
+que: [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+I - a instituição financeira tenha
+manifestado sua adesão ao procedimento previsto no *caput*; [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+II - a operação compromissada objeto do compromisso de
+revenda a ser antecipado e a nova operação compromissada de venda de títulos
+pelo Banco Central do Brasil tenham acordo de livre movimentação do título e
+remuneração atrelada à taxa Selic; [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+III - o
+valor absoluto da razão,
+medida em termos percentuais, entre o preço unitário original de venda do
+título, atualizado, até a data de antecipação, de acordo com o percentual
+aplicado sobre o fator de juros diário da taxa Selic, deduzido de uma unidade,
+contratado no início da operação compromissada original, e o preço unitário do
+título, divulgado pelo Banco Central do Brasil, na referida data, deduzido de
+uma unidade, seja igual ou superior ao percentual de distanciamento de preços
+predefinido pelo Banco Central do Brasil; [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+IV - a revenda seja efetuada ao preço atualizado, até
+a data da antecipação, à razão de 100% (cento por cento) do percentual aplicado
+sobre o fator de juros diário da taxa Selic, deduzido de uma unidade,
+contratado no início da operação compromissada original; [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+V - a revenda a ser antecipada e a nova operação
+compromissada de venda tenham por objeto títulos com o mesmo código de
+identificação no Selic, a mesma data de vencimento e a mesma quantidade; e [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+VI - a data da liquidação da revenda e o percentual
+aplicado sobre o fator de juros diário da taxa Selic, deduzido de uma unidade,
+contratados na operação compromissada original sejam mantidos na nova operação
+compromissada de venda. [(Incluído, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
+
+~~Art. 15.  O
+Banco Central do Brasil atuará como agente de cálculo para a apuração dos
+valores financeiros de que tratam os arts. 9º a 14.~~
+
+Art.
 15.  O Banco Central do Brasil atuará como agente de cálculo para a apuração
-dos valores financeiros de que tratam os arts. 9º a 14.
+dos valores financeiros de que tratam os arts. 9º a 14-A. [(Redação dada, a partir de 27/11/2026,
+pela Resolução BCB nº 606, de 19/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606)
 
 Art. 16.
 Na hipótese de ocorrência de evento de pagamento de cupom de juros pelo emissor
@@ -345,6 +411,7 @@ II - a Circular nº
 Art. 22.  Esta Resolução
 entra em vigor na data de sua publicação.
 
-Bruno Serra Fernandes
+[Bruno](http://www.bcb.gov.br/pre/quemequem/port/reinaldolegrazie.asp?idpai=quem) Serra Fernandes
+
 Diretor de Política
 Monetária

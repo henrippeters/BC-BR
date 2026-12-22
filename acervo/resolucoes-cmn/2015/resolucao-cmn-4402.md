@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.444/2015 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 4444/2015", "RESOLUÇÃO 3308/2005"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Lei nº 10.185/2001, art. 1º, § 5º.", "Decreto-Lei nº 73/1966, art. 28.", "Decreto-Lei nº 261/1967, art. 4º.", "Lei Complementar nº 109/2001, art. 9º, § 1º.", "Altera Resolução CMN nº 3.308/2005 - Dá nova redação a: Anexo I, art. 4º, III (com exigibilidade a partir de 31/12/2015); Anexo I, art. 15, caput; Anexo I, art. 15, I e II; Anexo II, art. 1º, caput; Anexo III, art. 1º, VII. Inclui: art. 3º-A. Revoga: Anexo II, art. 3º, III; Anexo II, art. 3º, §§ 4º e 5º; Anexo II, art. 4º, VIII; Anexo III, art. 1º, VI."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4402"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2015/pdf/res_4402_v1_o.pdf"
-sha256_arquivo: d72bf1a9057517bf4e2ba20d77b0ce6184144cd7a726d72eb5f01ac7bca22123
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48565/Res_4402_v2_L.pdf"
+sha256_arquivo: de0370bcd6b7749f3edae28ed4c637df49401488d2ad94d5a3dea81daad23dec
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.402
 
 RESOLUÇÃO Nº 4.402, DE 26 DE MARÇO DE 2015
+Documento normativo revogado, a partir de 22/5/2016, pela Resolução nº 4.444, de 13/11/2015.
 Altera a Resolução nº 3.308, 31 de agosto de 2005,
 que disciplina a aplicação dos recursos das reservas,
 das provisões e dos fundos das sociedades

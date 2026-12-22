@@ -12,15 +12,17 @@ atualizacoes: ["Resolução BCB nº 157/2021 - Revogação total, a partir de 1�
 normas_vinculadas: ["RESOLUÇÃO BCB 157/2021", "RESOLUÇÃO 3568/2008", "CIRCULAR 3672/2013", "CIRCULAR 3530/2011", "CIRCULAR 3280/2005"]
 referencias: ["Lei nº 4.131/1962, art. 23.", "Lei nº 4.595/1964, arts. 9º, 10 e 11.", "Resolução CMN nº 3.568/2008.", "Circular BCB nº 3.280/2005, art. 2º.", "Altera RMCCI 1-Índice, 1-1, 1-3-1, 1-3-2-1, 1-3-5, 1-3-7, 1-5-1, 1-6, 1-8-2-5, 1-8-2-24, 1-9-1, 1-9-2, 1-10-2-1, 1-11-1, 1-11-2, 1-11-4, 1-11-6, 1-11-9-2, 1-12-1, 1-12-2, 1-12-3, 1-12-4, 1-12-5, 1-14-6, 1-15, 1-16-2, 2-2."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3401"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2008/pdf/circ_3401_v1_o.pdf"
-sha256_arquivo: 6bc32268ec75e90796e6bd3e4001137e158f12b3693db887bdf8ceac15f50e56
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47847/Circ_3401_v2_L.pdf"
+sha256_arquivo: 35e6d550483f10f5751524c5d5bd14268051f94cf39f99a931ca9f92eb6a966a
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.401
 
 Página 1 de 2
 
 CIRCULAR Nº 3.401
+Documento normativo revogado, a partir de 1º/12/2021, pela Resolução BCB nº 157, de
+28/10/2021.
 Altera o Regulamento do Mercado de Câmbio
 e Capitais Internacionais (RMCCI).
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 13 de
@@ -52,12 +54,12 @@ a) seção 1;
 b) seção 2;
 c) seção 4;
 d) seção 6;
-e) seção 9, subseção 2;
-X - capítulo 12:
 Circular nº 3.401, de 15 de agosto de 2008
 
 Página 2 de 2
 
+e) seção 9, subseção 2;
+X - capítulo 12:
 a) seção 1;
 b) seção 2;
 c) seção 3;
@@ -100,9 +102,6 @@ Agentes do Mercado..............................................................
 2
 
 Contrato de Câmbio............................................................................................................
-
-3
-
 Disposições Preliminares - 1
 Celebração e Registro no Sisbacen - 2
 Adiantamento sobre Contrato de Câmbio - 3
@@ -111,20 +110,20 @@ Liquidação - 5
 Cancelamento ou Baixa - 6
 Encargo Financeiro - 7
 
+3
+
 Operações Interbancárias no País e Instituições Financeiras no País e no Exterior..........
-
-4
-
 Operações Interbancárias no País - 1
 Operações Interbancárias Eletrônicas no País - 2
 Operações com Instituições no Exterior - 3
 
+4
+
 Posição de Câmbio e Limite Operacional...........................................................................
-
-5
-
 Posição de Câmbio - 1
 Limite Operacional - 2
+
+5
 
 Documentação das operações e cadastramento de clientes..............................................
 
@@ -133,6 +132,44 @@ Documentação das operações e cadastramento de clientes......................
 Acompanhamento das Operações......................................................................................
 
 7
+
+Codificação das Operações de Câmbio..............................................................................
+Disposições Gerais - 1
+Natureza de Operação - 2
+Relação de Vínculo - 3
+Forma de Entrega da Moeda Estrangeira - 4
+
+8
+
+Transferências Financeiras.................................................................................................
+Disposições Gerais - 1
+Transporte Internacional - 2
+(Revogado) - 3
+Remessas Governamentais - 4
+Compromissos no Mercado Interno - 5
+
+9
+
+Viagens Internacionais, Cartão de Uso Internacional e Transferências Postais.................
+Viagens Internacionais - 1
+Cartão de Uso Internacional - 2
+Transferências Postais - 3
+Serviços Turísticos - 4
+
+10
+
+Exportação..........................................................................................................................
+Disposições Gerais - 1
+Contratação de Câmbio - 2
+Ingresso de Receita de Exportação - 3
+Recebimento Antecipado - 4
+Comissão de Agente - 5
+(Revogado) - 6
+Cancelamento de Contrato de Câmbio - 7
+Baixa de Contrato de Câmbio - 8
+Câmbio Simplificado - 9
+
+11
 
 Circular nº 3.401, de 15.8.2008
 
@@ -146,78 +183,22 @@ TÍTULO
 
 Índice do Título
 
-Codificação das Operações de Câmbio..............................................................................
-
-8
-
-Disposições Gerais - 1
-Natureza de Operação - 2
-Relação de Vínculo - 3
-Forma de Entrega da Moeda Estrangeira - 4
-
-Transferências Financeiras.................................................................................................
-
-9
-
-Disposições Gerais - 1
-Transporte Internacional - 2
-(Revogado) - 3
-Remessas Governamentais - 4
-Compromissos no Mercado Interno - 5
-
-Viagens Internacionais, Cartão de Uso Internacional e Transferências Postais.................
-
-10
-
-Viagens Internacionais - 1
-Cartão de Uso Internacional - 2
-Transferências Postais - 3
-Serviços Turísticos - 4
-
-Exportação..........................................................................................................................
-Disposições Gerais - 1
-Contratação de Câmbio - 2
-Ingresso de Receita de Exportação - 3
-Recebimento Antecipado - 4
-Comissão de Agente - 5
-(Revogado) - 6
-Cancelamento de Contrato de Câmbio - 7
-Baixa de Contrato de Câmbio - 8
-
-Circular nº 3.401, de 15.8.2008
-
-11
-
-3
-REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
-TÍTULO
-
-:
-
-1 - Mercado de Câmbio
-
-Índice do Título
-
-Câmbio Simplificado - 9
 Exportações Financiadas - 10
-
 Importação...........................................................................................................................
-
-12
-
 Disposições Gerais - 1
 Contratação, Alteração, Prorrogação, Cancelamento, Baixa e Liquidação de
 Contrato de Câmbio - 2
-
 Pagamento Antecipado e Pagamento à Vista - 3
 Câmbio Simplificado - 4
 Multa sobre Operações de Importação - 5
-
 Contas de Domiciliados no Exterior em Moeda Nacional e Transferências Internacionais
 em Reais.............................................................................................................................
-13
 Disposições Gerais - 1
 Movimentações - 2
+
+12
+
+13
 
 Conta em Moeda Estrangeira..............................................................................................
 Disposições Gerais - 1
@@ -232,40 +213,23 @@ Estrangeiros Transitoriamente no País e Brasileiros Residentes no Exterior - 7
 Sociedades Seguradoras, Resseguradoras e Corretoras de Resseguro - 8
 Transportadores Residentes, Domiciliados ou com sede no Exterior - 9
 Agentes Autorizados a Operar no Mercado de Câmbio - 10
-
-Circular nº 3.401, de 15.8.2008
+(Revogado) - 11
 
 14
-
-4
-REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
-TÍTULO
-
-:
-
-1 - Mercado de Câmbio
-
-Índice do Título
-
-(Revogado) - 11
 
 Operações com Ouro..........................................................................................................
 
 15
 
 Países com Disposições Cambiais Especiais.....................................................................
-
-16
-
 Disposições Gerais - 1
 Conselho de Segurança das Nações Unidas (CSNU) - 2
 Cuba – 3
 Hungria – 4
 
+16
+
 Convênio de Pagamentos e Créditos Recíprocos (CCR)...................................................
-
-17
-
 Disposições Gerais - 1
 Definições - 2
 Autorização para Operar no Sistema - 3
@@ -274,6 +238,8 @@ Instrumentos de Pagamento Admissíveis - 5
 Pagamentos do Banco Central do Brasil - 6
 Recolhimentos ao Banco Central do Brasil - 7
 Registros e Compensação Diária - 8
+
+17
 
 ANEXO
 
@@ -293,7 +259,7 @@ Modelo de contrato de câmbio de compra tipo 3..................................
 
 Circular nº 3.401, de 15.8.2008
 
-5
+3
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
@@ -341,6 +307,7 @@ Encargo financeiro - modelo de comunicação ao síndico da massa falida........
 
 Encargo financeiro - modelo de cobrança do banco sob intervenção ou em liquidação
 extrajudicial..........................................................................................................................
+
 13
 
 Modelo de comunicação do banco sob intervenção ou em liquidação extrajudicial...........
@@ -349,22 +316,12 @@ Modelo de comunicação do banco sob intervenção ou em liquidação extrajudic
 
 Ajuste Brasil / Hungria - Modelo de carta apresentando o resumo e a apuração dos
 valores líquidos a pagar e/ou a receber..............................................................................
+
 15
-
-Circular nº 3.401, de 15.8.2008
-
-6
-REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
-TÍTULO
-
-:
-
-1 - Mercado de Câmbio
-
-Índice do Título
 
 Ajuste Brasil / Hungria - Modelo de declaração de reembolso devido ao Banco Central
 do Brasil relativo a operações de venda de câmbio............................................................
+
 16
 
 Ajuste Brasil / Hungria - Modelo de solicitação de reembolso............................................
@@ -752,7 +709,7 @@ câmbio para liquidação pronta não sujeitas ou vinculadas a registro no Banco
 
 As características de impressão do contrato de câmbio simplificado constante do anexo 11 deste
 título podem ser adaptadas pela instituição autorizada, sem necessidade de prévia anuência do
-Banco Central do Brasil.. (NR)
+Banco Central do Brasil. (NR)
 
 5.
 
@@ -832,7 +789,7 @@ a) tipo 1: destinado à contratação de câmbio de exportação de mercadorias 
 b) tipo 2: destinado à contratação de câmbio de importação de mercadorias com:
 I-
 
-prazo de pagamento até 360 dias, não sujeito a registro no Banco Central do Brasil, ou ;
+prazo de pagamento até 360 dias, não sujeito a registro no Banco Central do Brasil; ou,
 
 II - parcelas à vista ou pagas antecipadamente, mesmo quando sujeitas a registro no Banco
 Central do Brasil;
@@ -846,10 +803,8 @@ estas e banqueiros no exterior a título de arbitragem, sendo as compras tipo 5 
 e) tipos 7 e 8: alteração de contrato de câmbio, sendo as compras tipo 7 e as vendas tipo 8;
 f) tipos 9 e 10: cancelamento de contrato de câmbio, sendo as compras tipo 9 e as vendas tipo
 10, usados, também, por adaptação, para a realização das baixas da posição cambial;
-
 g) contrato de câmbio simplificado, com uso de boleto: restrito às situações específicas previstas
 neste título.
-
 11.
 
 Cláusulas ajustadas entre as partes devem ser inseridas nos contratos de câmbio por meio da
@@ -865,29 +820,6 @@ regulamentares aplicáveis à matéria".
 b) para as alterações contratuais:
 CLÁUSULA 5: "A presente alteração subordina-se às normas, condições e exigências legais e
 regulamentares aplicáveis à matéria, permanecendo inalterados os dados constantes do
-
-Circular nº 3.401, de 15.8.2008
-
-3
-REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
-TÍTULO
-
-:
-
-1 - Mercado de Câmbio
-
-CAPÍTULO
-
-:
-
-3 - Contrato de Câmbio
-
-SEÇÃO
-
-:
-
-1 - Disposições Preliminares
-
 contrato de câmbio descrito acima, exceto no que expressamente modificado pelo presente
 instrumento de alteração".
 c) (Revogado)
@@ -1344,7 +1276,6 @@ em que o banco comprador das divisas fica desobrigado do recolhimento do encargo
 9.
 
 O montante em moeda nacional do encargo financeiro de que se trata será apurado observandose a seguinte fórmula:
-
 EF =
 
 (RLFT - VTC) x VME x TX1
@@ -1356,7 +1287,6 @@ VME x J x t x TX2
 36.000
 
 onde:
-
 a) EF =
 
 valor do encargo financeiro, em moeda nacional;
@@ -1364,6 +1294,20 @@ valor do encargo financeiro, em moeda nacional;
 b) RLFT =
 
 fator de remuneração da LFT entre a data da contratação da operação de câmbio e
+a data do seu cancelamento ou baixa;
+
+c) VTC =
+
+variação da taxa de câmbio de compra para a moeda da operação, entre a data da
+contratação da operação de câmbio e a data do seu cancelamento ou baixa;
+
+d) VME =
+
+valor em moeda estrangeira do cancelamento ou da baixa;
+
+e) TX1 =
+
+taxa de câmbio da operação que se cancela ou se baixa;
 
 Circular nº 3.401, de 15.8.2008
 
@@ -1387,22 +1331,7 @@ SEÇÃO
 
 7 - Encargo Financeiro
 
-a data do seu cancelamento ou baixa;
-
 10.
-
-c) VTC =
-
-variação da taxa de câmbio de compra para a moeda da operação, entre a data da
-contratação da operação de câmbio e a data do seu cancelamento ou baixa;
-
-d) VME =
-
-valor em moeda estrangeira do cancelamento ou da baixa;
-
-e) TX1 =
-
-taxa de câmbio da operação que se cancela ou se baixa;
 
 f) J =
 
@@ -1431,42 +1360,18 @@ c) RLFT: índice acumulado (última coluna da linha relativa à data-início), m
 
 A variação da taxa de câmbio (VTC) no período será obtida efetuando-se a seguinte operação:
 
+VTC =
+
+12.
+
 Taxa de compra, para a moeda, disponível no Sisbacen, transação
 PTAX800, opção 5 - cotações para contabilidade, referente ao dia
 do cancelamento ou da baixa.
-VTC =
-
-----------------------------------------------------------------------------------------------
-
-Circular nº 3.401, de 15.8.2008
-
-x 100
-
-4
-REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
-TÍTULO
-
-:
-
-1 - Mercado de Câmbio
-
-CAPÍTULO
-
-:
-
-3 - Contrato de Câmbio
-
-SEÇÃO
-
-:
-
-7 - Encargo Financeiro
-
-Taxa de compra, para a moeda, disponível no Sisbacen, transação
+---------------------------------------------------------------------------------------------Taxa de compra, para a moeda, disponível no Sisbacen, transação
 PTAX800, opção 5 - cotações para contabilidade, referente ao dia
 da contratação da operação
 
-12.
+x 100
 
 O encargo financeiro de que trata este título não se aplica a cancelamento ou baixa de valor igual
 ou inferior a US$ 5.000,00 (cinco mil dólares dos Estados Unidos), ou o equivalente em outra
@@ -1589,7 +1494,7 @@ A realização de operações no mercado de câmbio está sujeita à comprovaç�
 3.A
 
 Sem prejuízo do dever de identificação dos clientes, nas operações de compra e de venda de
-moeda estrangeira até US$ 3.000,00 (três mil dólares dos Estados Unidos), ou do seu equivalente
+moeda estrangeira até US$3.000,00 (três mil dólares dos Estados Unidos), ou do seu equivalente
 em outras moedas, é dispensada a apresentação de documentação referente aos negócios
 jurídicos subjacentes.
 
@@ -1624,6 +1529,18 @@ poder verificar o arquivo de imediato e sem ônus.
 A ficha cadastral deve conter os seguintes dados e estar associada aos seguintes documentos
 comprobatórios:
 a) no caso de pessoa jurídica de direito privado:
+I-
+
+firma ou denominação - cópia do ato constitutivo e, caso tenha havido
+atualização, cópia de sua última atualização;
+
+II - endereço completo e telefone - cópia do documento que ateste o endereço
+(certificado expedido por autoridade competente ou conta emitida por
+concessionária de serviço público);
+III - cópia do último balanço registrado, se houver obrigatoriedade, referente a
+período encerrado há não mais de 18 (dezoito) meses;
+IV - banco(s) com o(s) qual(is) opera e mantém conta corrente;
+V - no caso de assinatura manual no contrato de câmbio ou no boleto, cartão de
 
 Circular nº 3.401, de 15.8.2008
 
@@ -1641,19 +1558,6 @@ CAPÍTULO
 
 6 - Documentação das operações e cadastramento de clientes
 
-I-
-
-firma ou denominação - cópia do ato constitutivo e, caso tenha havido
-atualização, cópia de sua última atualização;
-
-II - endereço completo e telefone - cópia do documento que ateste o endereço
-(certificado expedido por autoridade competente ou conta emitida por
-concessionária de serviço público);
-III - cópia do último balanço registrado, se houver obrigatoriedade, referente a
-período encerrado há não mais de 18 (dezoito) meses;
-
-IV - banco(s) com o(s) qual(is) opera e mantém conta corrente;
-V - no caso de assinatura manual no contrato de câmbio ou no boleto, cartão de
 autógrafos contendo nome, qualificação e espécime das assinaturas dos
 representantes autorizados pela empresa a assinar contratos de câmbio;
 b) no caso de pessoa jurídica de direito público ou de representação de governo estrangeiro,
@@ -1664,7 +1568,6 @@ contratos de câmbio;
 c) no caso de pessoa física: nome, documento de identidade (e órgão emissor) ou do passaporte,
 conforme o caso, número de inscrição no CPF, endereço residencial e comercial,
 nacionalidade e profissão. (NR)
-
 8.
 
 Os documentos de que tratam o item anterior devem ser mantidos pelos agentes autorizados pelo
@@ -1700,17 +1603,25 @@ Circular nº 3.401, de 15.8.2008
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
 
-: 1 - Mercado de Câmbio
+: 1
+
+- Mercado de Câmbio
 
 CAPÍTULO
 
-: 8 - Codificação de Operações de Câmbio
+: 8
+
+- Codificação de Operações de Câmbio
 
 SEÇÃO
 
-: 2 - Natureza de Operação
+: 2
 
-SUBSEÇÃO : 5 - Seguros
+- Natureza de Operação
+
+SUBSEÇÃO : 5
+
+- Seguros
 
 NATUREZA DA OPERAÇÃO
 
@@ -1769,24 +1680,6 @@ Seguros - demais seguros
 Transferências - Outras 4/
 
 25937
-
-Circular nº 3.401, de 15.8.2008
-
-2
-REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
-TÍTULO
-
-: 1 - Mercado de Câmbio
-
-CAPÍTULO
-
-: 8 - Codificação de Operações de Câmbio
-
-SEÇÃO
-
-: 2 - Natureza de Operação
-
-SUBSEÇÃO : 5 - Seguros
 
 OBSERVAÇÕES
 1/
@@ -1899,7 +1792,6 @@ Pagamento à vista (Importação)
 Outros
 
 Clube de Paris
-
 10
 
 Vencimentos 1983/1984 Fase I
@@ -1911,6 +1803,18 @@ Vencimentos 1985 Fase II
 12
 
 Vencimentos 1986 Fase II
+
+13
+
+Vencimentos entre 01.01.1987 e 31.07.1987 Fase III - A
+
+16
+
+Vencimentos entre 01.08.1988 e 31.03.1990 Fase III - C
+
+17
+
+Vencimentos entre 01.04.1990 e 31.08.1993 Fase IV
 
 Circular nº 3.401, de 15.8.2008
 
@@ -1936,20 +1840,7 @@ SEÇÃO
 
 SUBSEÇÃO : 24 - Grupo
 
-13
-
-Vencimentos entre 01.01.1987 e 31.07.1987 Fase III - A
-
-16
-
-Vencimentos entre 01.08.1988 e 31.03.1990 Fase III - C
-
-17
-
-Vencimentos entre 01.04.1990 e 31.08.1993 Fase IV
-
 OBSERVAÇÕES
-
 1/
 
 Registra os fechamentos simultâneos de compra e de venda de moeda estrangeira, sem expedição
@@ -2264,22 +2155,18 @@ Comércio Exterior - Secex. (NR)
 
 São vedadas instruções para pagamento ou para crédito no exterior a terceiros, de qualquer
 valor de exportação, exceto nos casos de:
-
-a)
-
-comissão de agente e parcelas de outra natureza devidas a terceiros residentes ou domiciliados
-no exterior, previstas no respectivo registro de exportação constante do Sistema Integrado de
-Comércio Exterior - Siscomex ;
-
-b)
-
-exportações conduzidas por intermediário no exterior, cujo valor individual seja de até
+a) comissão de agente e parcelas de outra natureza devidas a terceiros residentes ou
+domiciliados no exterior, previstas no respectivo registro de exportação constante do Sistema
+Integrado de Comércio Exterior - Siscomex;
+b) exportações conduzidas por intermediário no exterior, cujo valor individual seja de até
 US$10.000,00 (dez mil dólares dos Estados Unidos) ou seu equivalente em outras moedas.
 
 9.
 
 O disposto no item 2 não se aplica aos valores de exportação com curso no Convênio de
 Pagamentos e Créditos Recíprocos, bem como àqueles objeto de financiamento concedido pelo
+Banco Nacional de Desenvolvimento Econômico e Social (BNDES) ou pelo Tesouro Nacional, os
+quais devem observar a regulamentação específica.
 
 Circular nº 3.401, de 15.8.2008
 
@@ -2301,8 +2188,6 @@ SEÇÃO
 
 1 - Disposições Gerais
 
-Banco Nacional de Desenvolvimento Econômico e Social (BNDES) ou pelo Tesouro Nacional, os
-quais devem observar a regulamentação específica.
 10.
 
 O recebimento de exportação pode ocorrer em moeda nacional desde que esteja previsto no
@@ -2364,6 +2249,11 @@ b) o fornecimento, no País, de combustíveis, lubrificantes e de produtos para 
 bordo para os quais haja registro de exportação com despacho averbado no Siscomex;
 c) as mercadorias admitidas em Depósito Alfandegado Certificado (DAC).
 
+18.
+
+Adicionalmente às disposições de caráter geral, devem ser observados os aspectos específicos
+tratados em capítulos próprios deste regulamento, incluindo, no que couber, os capítulos 16
+
 Circular nº 3.401, de 15.8.2008
 
 3
@@ -2384,13 +2274,8 @@ SEÇÃO
 
 1 - Disposições Gerais
 
-18.
-
-Adicionalmente às disposições de caráter geral, devem ser observados os aspectos específicos
-tratados em capítulos próprios deste regulamento, incluindo, no que couber, os capítulos 16
 (Países com Disposições Cambiais Especiais) e 17 (Convênio de Pagamentos e Créditos
 Recíprocos).
-
 19.
 
 A regularização de contrato de câmbio de exportação ocorre mediante prorrogação, liquidação,
@@ -2826,7 +2711,7 @@ máximo entre a contratação e a liquidação da operação de câmbio. (NR)
 3.
 
 É permitida a contratação de câmbio por pessoa diversa do importador indicado na
-correspondente Declaração de Importação, nas seguintes situações :
+correspondente Declaração de Importação, nas seguintes situações:
 a) alteração da denominação social do importador;
 b) concordata ou falência do importador, facultada a contratação do câmbio pelo garantidor,
 estabelecido no País, co-responsável pelo pagamento da importação;
@@ -3237,7 +3122,6 @@ A multa não será aplicada nas seguintes situações:
 a) pagamentos de mercadorias embarcadas no exterior até o dia 31.03.1997, inclusive;
 b) pagamentos de importações de petróleo e derivados, classificadas nos seguintes itens da
 Nomenclatura Comum do Mercosul - NCM:
-
 2709.00
 
 - Óleos brutos de petróleo ou de minerais betuminosos
@@ -3274,6 +3158,10 @@ Nomenclatura Comum do Mercosul - NCM:
 
 - Propano
 
+2711.13.00
+
+- Butanos
+
 Circular nº 3.401, de 15.8.2008
 
 4
@@ -3293,10 +3181,6 @@ SEÇÃO
 :
 
 5 - Multa sobre Operações de Importação
-
-2711.13.00
-
-- Butanos
 
 2711.19.10
 
@@ -3618,7 +3502,7 @@ internet:
 http://www.un.org/sc/committees/1636/index.shtml;
 i) pelas pessoas e entidades listadas pelo comitê estabelecido pela Resolução n° 1.737, de
 23.12.2006, do CSNU, relativa ao Irã, estando referida lista disponível no seguinte endereço da
-internet: http://www.un.org/sc/committees/1737/pdf/consolidatedlistfinal.pdf . (NR)
+internet: http://www.un.org/sc/committees/1737/pdf/consolidatedlistfinal.pdf. (NR)
 
 2.
 
@@ -3645,32 +3529,21 @@ SEÇÃO
 :
 
 2 - Conselho de Segurança das Nações Unidas (CSNU)
-s
 
-a) alínea "a": Decretos n° 3.267, de 30.11.1999, 3.755, de 19.02.2001, 3.976, de 18.10.2001,
+a) alínea "a": Decretos n°s 3.267, de 30.11.1999, 3.755, de 19.02.2001, 3.976, de 18.10.2001,
 4.150, de 06.03.2002, e 4.599, de 19.02.2003, que dispõem sobre a execução no Território
-s
-Nacional das Resoluções do CSNU n° 1.267, de 15.10.1999, 1.333, de 19.12.2000, 1.373, de
+Nacional das Resoluções do CSNU n°s 1.267, de 15.10.1999, 1.333, de 19.12.2000, 1.373, de
 28.09.2001, 1.390, de 16.01.2002, e 1.455, de 17.01.2003, respectivamente;
 b) alínea "b": Decreto n° 4.775, de 09.07.2003, que dispõe sobre a execução no Território
 Nacional da Resolução n° 1.483, de 22.05.2003, do CSNU;
-s
-
-c) alínea "c": Decretos n° 5.096, de 01.06.2004, e 6.034, de 01.02.2007, que dispõem sobre a
-s
-execução no Território Nacional das Resoluções do CSNU n° 1.532, de 12.03.2004, e 1.731,
+c) alínea "c": Decretos n°s 5.096, de 01.06.2004, e 6.034, de 01.02.2007, que dispõem sobre a
+execução no Território Nacional das Resoluções do CSNU n°s 1.532, de 12.03.2004, e 1.731,
 de 20.12.2006, respectivamente;
-s
-
-d) alínea "d": Decretos n° 5.489, de 13.07.2005, 5.936, de 19.10.2006, e 5.696, de 07.02.2006,
-s
-que dispõem sobre a execução no Território Nacional das Resoluções do CSNU n° 1.596, de
+d) alínea "d": Decretos n°s 5.489, de 13.07.2005, 5.936, de 19.10.2006, e 5.696, de 07.02.2006,
+que dispõem sobre a execução no Território Nacional das Resoluções do CSNU n°s 1.596, de
 18.04.2005, 1.698, de 21.07.2006, e 1.649, de 21.12.2005, respectivamente;
-s
-
-e) alínea "e": Decretos n° 5.694, de 07.02.2006, e 6.033, de 01.02.2007, que dispõem sobre a
-s
-execução no Território Nacional das Resoluções do CSNU n° 1.643, de 15.12.2005, e 1.727,
+e) alínea "e": Decretos n°s 5.694, de 07.02.2006, e 6.033, de 01.02.2007, que dispõem sobre a
+execução no Território Nacional das Resoluções do CSNU n°s 1.643, de 15.12.2005, e 1.727,
 de 15.12.2006, respectivamente;
 f) alínea "f": Decreto n° 5.470, de 16.06.2005, que dispõe sobre a execução no Território Nacional
 da Resolução n° 1.591, de 29.03.2005, do CSNU;
@@ -3678,11 +3551,8 @@ g) alínea "g": Decreto n° 5.957, de 07.11.2006, que dispõe sobre a execução
 Nacional da Resolução n° 1.718, de 14.10.2006, do CSNU;
 h) alínea "h": Decreto n° 5.695, de 07.02.2006, que dispõe sobre a execução no Território
 Nacional da Resolução n° 1.636, de 31.10.2005, do CSNU;
-s
-
-i) alínea "i": Decretos n° 6.045, de 21.02.2007, 6.118, de 22.05.2007, e 6.448, de 07.05.2008,
-s
-que dispõem sobre a execução no Território Nacional das Resoluções do CSNU n° 1.737, de
+i) alínea "i": Decretos n°s 6.045, de 21.02.2007, 6.118, de 22.05.2007, e 6.448, de 07.05.2008,
+que dispõem sobre a execução no Território Nacional das Resoluções do CSNU n°s 1.737, de
 23.12.2006, 1.747, de 24.03.2007,e 1.803, de 03.03.2008, respectivamente. (NR)
 
 Circular nº 3.401, de 15.8.2008

@@ -12,14 +12,14 @@ atualizacoes: ["Resolução CMN nº 2.535/1998 - Revogação total."]
 normas_vinculadas: ["RESOLUÇÃO 2535/1998"]
 referencias: ["MCR 19-4-7-\"c\"."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1046"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1046_v2_l.pdf"
-sha256_arquivo: b697b04c656f86997d423b6691d040ecbfc95fd509dbff12dd0744e9a239f134
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38811/C_Circ_1046_v2_L.pdf"
+sha256_arquivo: cc787236d92daff5bc687b42fdee9b0e5da75b3adcc84710c534979fcda0c604
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.046
 
 CARTA-CIRCULAR Nº 1046
-Documento normativo revogado pela Resolução 2.535, de 26/08/1998.
+Documento normativo revogado pela Resolução nº 2.535, de 26/08/1998.
 Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 Comunicamos que a regalia do MCR 19-4-7-c foi estendida para as coberturas
 efetuadas até 04 de junho de 1984.
@@ -119,4 +119,4 @@ adicional devido ao PROAGRO, de acordo com as normas regulamentares, calculado d
 seguinte forma (indicar o percentual. a base de incidência - discriminando a parcela de crédito e
 de recursos próprios - e a época de cobrança)”.
 
-Carta-Circular nº. 819, de 05.10.83.
+Carta-Circular nº 1.046, de 28 de junho de 1984

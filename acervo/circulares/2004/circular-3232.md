@@ -13,13 +13,14 @@ atualizacoes: ["Circular BCB n° 3.275/2005 - Alteração, a partir 1º/3/2005: 
 normas_vinculadas: ["CARTA CIRCULAR 3822/2017", "CARTA CIRCULAR 3444/2010", "CARTA CIRCULAR 3205/2005", "CARTA CIRCULAR 2775/1997", "CIRCULAR 3913/2018", "CIRCULAR 3806/2016", "CIRCULAR 3779/2016", "CIRCULAR 3600/2012", "CIRCULAR 3564/2011", "CIRCULAR 3546/2011", "CIRCULAR 3475/2009", "CIRCULAR 3276/2005", "CIRCULAR 3275/2005", "CIRCULAR 3264/2011", "CIRCULAR 2717/1996"]
 referencias: ["Cita Lei Complementar n° 105/2001.", "Cita Lei n° 8.666/1993 art. 25, caput; art. 58, § 1°; art. 65, II, \"b\", \"c\" e \"d\".", "Revoga Circular BCB n° 2.717/1996.", "Revoga Carta Circular BCB n° 2.775/1997."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3232"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2004/pdf/circ_3232_v6_l.pdf"
-sha256_arquivo: 139b9dfc5b7ff95d4818d79fefd6502d068e49d6f7deb1e15da267e94ffb024c
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46426/Circ_3232_v9_L.pdf"
+sha256_arquivo: a79f7e29df1052c2e0980133334024f62920811499db626f608e8003120d66ec
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.232
 
 CIRCULAR Nº 3.232
+Documento normativo revogado, a partir de 1º/10/2018, pela Circular nº 3.913, de 5/9/2018.
 Divulga novo Regulamento do Sisbacen Sistema de Informações Banco Central.
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 24 de
 março de 2004,
@@ -267,11 +268,12 @@ Art. 35. Nessa modalidade, o ressarcimento de custos dar-se-á pelo pagamento de
 valor específico pela utilização do serviço.
 Parágrafo único. Os valores dos serviços serão estabelecidos pelo Banco Central
 do Brasil e sua fixação será objeto de prévia divulgação.
-SEÇÃO III
+
 Circular nº 3.232, de 6 de abril de 2004
 
 7
 
+SEÇÃO III
 DO PAGAMENTO
 Art. 36. O ressarcimento será feito em parcelas mensais, correspondentes aos
 valores do credenciamento, acrescido do valor correspondente ao tráfego digital e/ou serviço
@@ -308,7 +310,6 @@ Parágrafo segundo. Eventuais alterações nos valores de que trata este artigo,
 objeto de comunicação oficial às instituições usuárias e a sua vigência dar-se-á a partir do
 primeiro dia do mês seguinte ao da divulgação, inclusive para as instituições que tenham sido
 credenciadas há menos de um ano.
-
 Circular nº 3.232, de 6 de abril de 2004
 
 8
@@ -413,68 +414,86 @@ Circular nº 3.232, de 6 de abril de 2004
 11
 
 ANEXO AO REGULAMENTO DO SISBACEN
-1. O ressarcimento por utilização dos recursos computacionais do Banco Central do Brasil
-será realizado mediante a utilização dos seguintes valores:
-I - para o tráfego de dados relacionado ao documento de código 3040 – Dados de Risco de
-Crédito:
+(Anexo com redação dada pela Circular nº 3.806, de 3/8/2016.)
+1. O ressarcimento por utilização dos recursos computacionais do Banco Central
+do Brasil será realizado mediante a utilização dos seguintes valores:
+I - para o tráfego de dados relacionado ao documento de código 3040 - Dados de
+Risco de Crédito:
 a) até 5 (cinco) megabytes mensais trafegados nas redes: isento;
-b) valor por megabyte trafegado nas redes que exceder a 5 (cinco) e até 800 (oitocentos)
-megabytes mensais: R$56,00 (cinquenta e seis reais); e
-c) valor por megabyte trafegado nas redes que exceder a 800 (oitocentos) megabytes
-mensais: R$80,00 (oitenta reais);
+b) valor por megabyte trafegado nas redes que exceder a 5 (cinco) e até 800
+(oitocentos) megabytes mensais: R$45,00 (quarenta e cinco reais);
+c) valor por megabyte trafegado nas redes que exceder a 800 (oitocentos)
+megabytes mensais: R$65,00 (sessenta e cinco reais); e
+d) no caso de substituição de documento anteriormente remetido para o Sistema
+de Informações de Créditos (SCR), processado e aceito, o valor do ressarcimento corresponderá
+a 10% do maior entre os valores calculados para cada um dos dois documentos, tendo por base
+os critérios definidos nas alíneas “a” a “c” deste inciso, acrescido da diferença entre esses valores
+quando a quantidade de megabytes do documento enviado em substituição for maior que a do
+documento substituído;
 II - para o tráfego de dados das demais informações:
 a) até 5 (cinco) megabytes mensais trafegados nas redes: isento;
-b) valor por megabyte trafegado nas redes que exceder a 5 (cinco) e até 800 (oitocentos)
-megabytes mensais: R$112,00 (cento e doze reais); e
-c) valor por megabyte trafegado nas redes que exceder a 800 (oitocentos) megabytes
-mensais: R$160,00 (cento e sessenta reais).
-2. Ficam isentos do ressarcimento pelo megabyte trafegado com o Banco Central do
-Brasil:
+b) valor por megabyte trafegado nas redes que exceder a 5 (cinco) e até 800
+(oitocentos) megabytes mensais: R$112,00 (cento e doze reais); e
+c) valor por megabyte trafegado nas redes que exceder a 800 (oitocentos)
+megabytes mensais: R$160,00 (cento e sessenta reais).
+2. Ficam isentos do ressarcimento pelo megabyte trafegado com o Banco Central
+do Brasil:
 I - o usuário especial;
 II - as entidades administradoras de sistemas de registro e de liquidação financeira
-autorizadas pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários
-(CVM), quando no exercício exclusivo da função de registradora de operações realizadas
-pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco
-Central do Brasil, conforme estabelecido na regulamentação.
-3. Não será cobrado o tráfego realizado em ambiente de homologação, que serve para
-testes dos vários sistemas, quando o teste for de iniciativa do Banco Central do Brasil.
-4. O ressarcimento pelas consultas a clientes no Sistema de Informações de Créditos (SCR)
-será realizado mediante a utilização dos seguintes valores:
-I - quando realizada por meio de página web: R$1,30 (um real e trinta centavos), sendo
-isentas as primeiras 500 (quinhentas) pesquisas efetivadas no mês;
-II - quando utilizado o web service: R$0,13 (treze centavos de real) por consulta; e
-III - quando realizada por meio de arquivo: R$0,04 (quatro centavos de real), sendo isentas
-as primeiras 50.000 (cinquenta mil) consultas efetivadas no mês.
+autorizadas pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários (CVM),
+quando no exercício exclusivo da função de registradora de operações realizadas pelas
+instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do
+Brasil, conforme estabelecido na regulamentação.
+3. Não será cobrado o tráfego realizado em ambiente de homologação, que serve
+para testes dos vários sistemas, quando o teste for de iniciativa do Banco Central do Brasil.
+
 Circular nº 3.232, de 6 de abril de 2004
 
 12
 
-5. A correção on-line realizada no SCR de dados informados no documento de código
-3040 – Dados de Risco de Crédito, por meio de página web, deve ser objeto de
-ressarcimento mediante a cobrança de R$1,30 (um real e trinta centavos) por tela gravada,
-para dados de cliente e para dados agregados.
-6. O ressarcimento pelo registro e consultas de operações no Sistema Câmbio será
-realizado mediante a utilização dos seguintes valores:
-I - registro de evento de câmbio: R$1,00 (um real), sendo isentos os primeiros 5.000 (cinco
-mil) efetivados no mês;
-II - consulta ao desempenho cambial: R$6,00 (seis reais);
-III - incorporação de contrato de câmbio: R$0,10 (dez centavos de real) por contrato; e
-IV - consulta geral:
+4. O ressarcimento pelas consultas a clientes no SCR será realizado mediante a
+utilização dos seguintes valores:
+I - quando realizada por meio de página web: R$1,10 (um real e dez centavos),
+sendo isentas as primeiras 500 (quinhentas) pesquisas efetivadas no mês;
+II - quando utilizado o web service : R$0,11 (onze centavos de real) por consulta;
+e
+III - quando realizada por meio de arquivo: R$0,03 (três centavos de real), sendo
+isentas as primeiras 50.000 (cinquenta mil) consultas efetivadas no mês.
+5. A correção on-line realizada no SCR de dados informados no documento de
+código 3040 - Dados de Risco de Crédito, por meio de página web, deve ser objeto de
+ressarcimento mediante a cobrança de R$1,30 (um real e trinta centavos) por tela gravada, para
+dados de cliente e para dados agregados.
+6. O ressarcimento pelo registro e consultas de operações no Sistema Câmbio/TIR
+será realizado mediante a utilização dos seguintes valores:
+I - registro de lançamentos e anulação de TIR, por meio de mensageria; e registro
+de evento de câmbio: R$1,00 (um real), sendo isentos os primeiros 5.000 (cinco mil) registros
+efetivados no mês;
+II - lançamento de TIR, por meio de arquivo consolidado: R$0,10 (dez centavos
+de real) por registro;
+III - consulta ao desempenho cambial: R$6,00 (seis reais);
+IV - incorporação de contrato de câmbio: R$0,10 (dez centavos de real) por
+contrato; e
+V - consulta geral:
 a) resposta por mensagem: R$3,00 (três reais); e
-b) resposta por arquivo: R$3,00 (três reais) + custo do arquivo em bytes.
-7. O ressarcimento pelo uso das funcionalidades do Sistema BC Correio será realizado
-considerando as franquias cumulativas nos dois ambientes de acesso (web ou web
+b) resposta por arquivo: R$3,00 (três reais), mais o custo do arquivo em bytes.
+7. O ressarcimento pelo uso das funcionalidades do Sistema BC Correio será
+realizado considerando as franquias cumulativas nos dois ambientes de acesso (web ou web
 service), mediante a utilização dos seguintes valores:
 I - cancelamento de correio eletrônico: R$0,18 (dezoito centavos de real);
-II - leitura de correio eletrônico: R$0,18 (dezoito centavos de real), sendo isentas as
-primeiras 510 (quinhentos e dez) em cada ambiente de acesso, efetivadas no mês;
-III - operações de transmissão, retransmissão, destinação, arquivamento e reserva de
-correio eletrônico: R$0,18 (dezoito centavos de real), sendo isentas as primeiras 150 (cento
-e cinquenta) em cada ambiente de acesso, efetivadas no mês; e
-IV - listagem de correio eletrônico: R$0,18 (dezoito centavos de real), sendo isentas as primeiras
-3.045 (três mil e quarenta e cinco) em cada ambiente de acesso, listadas no mês.
-(Anexo ao Regulamento com redação dada pela Circular nº 3.600, de 20/6/2012.)
+II - leitura de correio eletrônico: R$0,18 (dezoito centavos de real), sendo isentas
+as primeiras 510 (quinhentas e dez) em cada ambiente de acesso, efetivadas no mês;
 
 Circular nº 3.232, de 6 de abril de 2004
 
 13
+
+III - operações de transmissão, retransmissão, destinação, arquivamento e reserva
+de correio eletrônico: R$0,18 (dezoito centavos de real), sendo isentas as primeiras 150 (cento e
+cinquenta) em cada ambiente de acesso, efetivadas no mês; e
+IV - listagem de correio eletrônico: R$0,18 (dezoito centavos de real), sendo
+isentas as primeiras 3.045 (três mil e quarenta e cinco) em cada ambiente de acesso, listadas no
+mês.
+
+Circular nº 3.232, de 6 de abril de 2004
+
+14

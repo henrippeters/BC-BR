@@ -12,13 +12,14 @@ atualizacoes: ["Resolução CMN nº 4.589/2017 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO 4589/2017", "RESOLUÇÃO 3204/2004", "RESOLUÇÃO 3201/2004", "RESOLUÇÃO 2827/2001"]
 referencias: ["Lei nº 4.595/1964, art. 9º.", "Cita Lei nº 9.496/1997.", "Cita MP nº 2.185-35/2001.", "Cita Resolução CMN nº 3.153/2003.", "Altera Resolução CMN nº 2.827/2001: Altera art. 9º-B, I; Altera art. 9º-B, II; Altera art. 9º-B, § 6º."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3191"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2004/pdf/res_3191_v1_o.pdf"
-sha256_arquivo: 967a32754d338a5b46a2ee1a17b52a93c353324dd7700f66271d7cf7842d58c5
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46414/Res_3191_v2_L.pdf"
+sha256_arquivo: 4f5f0c3f4b946a3d5d5135ed78e65df756f833f58cb9ea34fd90cd5a1e0d019c
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.191
 
 RESOLUÇÃO Nº 3.191
+Documento normativo revogado, a partir de 1º/1/2018, pela Resolução nº 4.589, de 29/6/2017.
 Contingenciamento de Crédito ao Setor
 Público e Alteração de Limites - Alterações na
 Resolução nº. 2.827, de 30 de março de 2001.

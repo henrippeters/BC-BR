@@ -12,14 +12,14 @@ atualizacoes: ["Ciurcular BCB nº 3280/2005 - Revogação total, a partir de 14/
 normas_vinculadas: ["CIRCULAR 3280/2005", "CIRCULAR 2650/1995"]
 referencias: ["Lei nº 4.595/1964, arts. 9º e 11.", "Medida Provisória nº 142/2003.", "Circular BCB nº 2.650/1995.", "Altera CNC 12-7."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3211"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2003/pdf/circ_3211_v2_l.pdf"
-sha256_arquivo: 8cce6541705e01f95ac1a3203ffb0c908ff14cc74e961b84321d6f884e390bbb
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46503/Circ_3211_v2_L.pdf"
+sha256_arquivo: f6e166dcb841be9e7a9902124b7cb13766d25ef4931e6e0296af9769cbb8c860
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.211
 
-CIRCULAR Nº 3211
-Documento normativo revogado pela Circular 3280, de 09/03/2005.
+CIRCULAR Nº 3.211
+Documento normativo revogado, a partir de 14/3/2005, pela Circular nº 3.280, de 9/3/2005.
 Elimina a exigência de recolhimento
 antecipado ao Banco Central do valor
 referente a instrumento de pagamento relativo
@@ -42,11 +42,14 @@ Consolidação das Normas Cambiais - CNC, que constitui o Regulamento sobre o Co
 Pagamentos e Créditos Recíprocos.
 Art. 3º Esta Circular entra em vigor na data de sua publicação.
 Brasília, 4 de dezembro de 2003.
+
 Alexandre Schwartsman
 Diretor
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
-Circular nº 3211, de 04 de dezembro de 2003.
+Circular nº 3.211, de 4 de dezembro de 2003.
+
+1
 
 CONSOLIDAÇÃO DAS NORMAS CAMBIAIS
 CAPÍTULO: ALADI - Convênio de Pagamentos e Créditos Recíprocos - 12
@@ -85,7 +88,9 @@ Banco Central do Brasil, de forma automática, no Resumo Diário do banco no mes
 a) juros calculados com base na prime rate vigente na data de início da fluência
 dos juros, acrescida do spread de 2% a.a. (d por cento ao ano), pelo período compreendido entre
 
-Circular nº 3211, de 04 de dezembro de 2003.
+Circular nº 3.211, de 4 de dezembro de 2003.
+
+2
 
 CONSOLIDAÇÃO DAS NORMAS CAMBIAIS
 CAPÍTULO: ALADI - Convênio de Pagamentos e Créditos Recíprocos - 12
@@ -125,11 +130,15 @@ total ou parcialmente.
 de valores superiores ao saldo do limite operacional concedido à instituição.
 ---------------------------------------------------------------------
 
-Circular nº 3211, de 04 de dezembro de 2003.
+Circular nº 3.211, de 4 de dezembro de 2003.
+
+3
 
 CONSOLIDAÇÃO DAS NORMAS CAMBIAIS
 CAPÍTULO: ALADI - Convênio de Pagamentos e Créditos Recíprocos - 12
 TÍTULO: Recolhimento ao Banco Central do Brasil - 7
 --------------------------------------------------------------------OBS.: Retransmitida por ter sido divulgada sem o anexo CNC.
 
-Circular nº 3211, de 04 de dezembro de 2003.
+Circular nº 3.211, de 4 de dezembro de 2003.
+
+4

@@ -13,9 +13,9 @@ atualizacoes: ["Circular BCB nº 3.947/2019 - Alteração, a partir de 1º/10/20
 normas_vinculadas: ["RESOLUÇÃO BCB 266/2022", "RESOLUÇÃO 4193/2013", "CIRCULAR 3947/2019", "CIRCULAR 3637/2013", "CIRCULAR 3636/2013", "CIRCULAR 3635/2013", "CIRCULAR 3634/2013", "CIRCULAR 3388/2008", "RESOLUÇÃO BCB 580/2026"]
 referencias: ["Lei nº 4.595/1964, art. 9º; art. 10, IX; art. 11, VII.", "Resolução CMN nº 4.193/2013, art. 3º, § 2º, art. 15.", "Cita Circulares BCB nº 3.634/2013; 3.635/2013; 3.636/2013; 3.637/2013.", "Revoga, a partir de 1°/10/2013, Circular BCB nº 3.388/2008."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3645"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3645_v1_o.pdf"
-sha256_arquivo: 4314314bb76ab911b02b1086b8d202e0df109870399b33c806c22ac47fd5f201
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48992/Circ_3645_v3_L.pdf"
+sha256_arquivo: 0b532e6828cebc1bb835309b7489dd0d0254a78499dd4fc005b10714bfa2cdd4
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.645
 
@@ -28,8 +28,10 @@ de que tratam as Circulares ns. 3.634, 3.635, 3.636, e
 3.637, todas de 4 de março de 2013.
 A Diretoria Colegiada do Banco Central do Brasil, em sessão extraordinária
 realizada em 1º de março de 2013, com base no disposto nos arts. 9º, 10, inciso IX, e 11, inciso
-VII, da Lei nº 4.595, de 31 de dezembro de 1964, e nos arts. 3º, § 2º, e 15 da Resolução nº 4.193,
-de 1º de março de 2013,
+VII, da Lei nº 4.595, de 31 de dezembro de 1964, nos arts. 9º, inciso II, e 15 da Lei nº 12.865, de
+9 de outubro de 2013, no art. 3º, §2º, da Resolução CMN nº 4.958, de 21 de outubro de 2021, e
+no art. 3º, § 2º, da Resolução BCB nº 200, de 11 de março de 2022, (Redação dada, a partir de
+1º/7/2023, pela Resolução BCB nº 266, de 25/11/2022.)
 RESOLVE:
 Art. 1º Para o cálculo da parcela RWAJUR1 do Patrimônio de Referência Exigido
 (PRE), de que trata a Circular nº 3.634, de 4 de março de 2013, os valores dos parâmetros Mpret,
@@ -38,9 +40,12 @@ Financeiro (Desig).
 Art. 2º Para o cálculo das parcelas RWAJUR2, RWAJUR3 e RWAJUR4 do PRE, de
 que tratam as Circulares ns. 3.635, 3.636 e 3.637, todas de 4 de março de 2013, devem ser
 utilizados os seguintes valores para os parâmetros Mext, Mpco e Mjur:
-I - Mext = 3,70, para a parcela RWAJUR2;
-II - Mpco = 2,70, para a parcela RWAJUR3; e
-III - Mjur = 2,00, para a parcela RWAJUR4.
+I - Mext = 3,5, para a parcela RWAJUR2; (Redação dada, a partir de 1º/10/2019,
+pela Circular nº 3.947, de 25/6/2019.)
+II - Mpco = 3,0, para a parcela RWAJUR3; e (Redação dada, a partir de 1º/10/2019,
+pela Circular nº 3.947, de 25/6/2019.)
+III - Mjur = 2,5, para a parcela RWAJUR4. (Redação dada, a partir de 1º/10/2019,
+pela Circular nº 3.947, de 25/6/2019.)
 Art. 3º Esta Circular entra em vigor em 1º de outubro de 2013.
 Art. 4º Fica revogada, a partir de 1º de outubro de 2013, a Circular nº 3.388, de 4
 de junho de 2008.

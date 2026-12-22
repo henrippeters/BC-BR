@@ -12,9 +12,9 @@ atualizacoes: ["Carta Circular BCB nº 1.010/1984 - Relaciona pessoas físicas e
 normas_vinculadas: ["CARTA CIRCULAR 1010/1984", "RESOLUÇÃO 2535/1998"]
 referencias: ["MCR 2-2-16-\"a\".", "Cita MCR 2- documento nº 7."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1007"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1007_v3_l.pdf"
-sha256_arquivo: f8893c1f86572842e869b4608088f824d475af38bb0cc789889aa695881ef322
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38773/C_Circ_1007_v3_L.pdf"
+sha256_arquivo: 4b1cf2e4c3e299917c9a9d8efd1d12f1d8ab8caa027d77fc5452d45feb59d4f1
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.007
 
@@ -267,8 +267,6 @@ Júlio de Castilhos (RS);
 68, Carmo (RJ);
 – LUIZ JOSÉ DOS SANTOS, CPF: 275.332.631–20, Picos (PI);
 – LUIZ REINALDO NIZIO, CPF: 027.039.479–68, Rio Branco do Sul (PR);
-– LUIZ PAULO NOSSAR, CPF: 030.201.427–68, Valença (RI); (Excluída pela
-Carta-Circular 1.010, de 28/03/1984.)
 – MANOEL ANTUNES, CPF: 113.787.606–97, Petrópolis (RJ);
 – MANOEL DO CARMO MARQUES, CPF: 010.511.994–68, São José do
 Belmonte (PE);
@@ -283,10 +281,10 @@ Pinhais (PR);
 –MARCOS PEREIRA COELHO, CPF; 022.553.166–68, Dourados (MS);
 – MARIA DA CRUZ CARLOS BARCELLOS CORREA, CPF: 119.265.707–15,
 São João da Barra (RJ);
-Carta–Circular nº 1007, de 22 março de 1984
-
 – MARINALDO BASTOS FIGUEIREDO, CPF: 003.596.455–34, Barra (BA);
 – MÁRIO BORGES DE QUEIROZ, CPF: 435.105.076–49, São Francisco Sales
+Carta–Circular nº 1007, de 22 março de 1984
+
 (MG);
 – MAURO BARROS DE ARAÚJO LOPES, CPF: 123.799.640–68, Júlio de
 Castilhos (RS);
@@ -317,9 +315,9 @@ Castilhos (RS);
 – PEDRO FERNANDES DE CARVALHO, CPF: 178.798.849–04, Jaguaruna
 (SC);
 – PEDRO GUERIZOLI FILHO, CPF: 005.269.217–91, Sumidouro (RJ);
+– PEDRO LOPES DE ASSIS, CPF; 472.330.527–00, Macaé (RJ);
 Carta–Circular nº 1007, de 22 março de 1984
 
-– PEDRO LOPES DE ASSIS, CPF; 472.330.527–00, Macaé (RJ);
 – PLINIO LUIZ CHIOQUETTA, CPF: 071.341.509–68, Pato Branco (PR);
 – RAIMUNDO DOLA DE CASTRO, CPF: 048.855.893–04, Fortaleza (CE);
 – RAIMUNDO MULATO DE SANTANA, CPF: 111.524.273–34, Iracema (CE);
@@ -350,9 +348,9 @@ Conquista (BA);
 – SERGIO PASCHOAL ZULO, CPF: 707.874.927–87, Macaé (RJ);
 – SILVIO BRUCH, CPF: 289.069.939–00, Angelina (SC);
 – SUL BRASIL DE AZEVEDO, CPF: 007.909.900–91, Júlio de Castilhos (RS);
+– TADAO HITOMI, CPF: 377.841.708–82, Macaé (RJ);
 Carta–Circular nº 1007, de 22 março de 1984
 
-– TADAO HITOMI, CPF: 377.841.708–82, Macaé (RJ);
 – TEODORO MARKOSKI JOSEFI, CPF: 097.587.989–87, Laranjeiras do Sul
 (PR);
 – TOBIAS PARANAHYBA NETO, CPF: 070.996.656–34, Goiânia (GO);

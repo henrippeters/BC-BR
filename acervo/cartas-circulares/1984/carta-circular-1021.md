@@ -12,14 +12,14 @@ atualizacoes: ["Resolução CMN nº 2.535/1998 - Revogação total."]
 normas_vinculadas: ["CIRCULAR 920/1985", "CIRCULAR 849/1984", "RESOLUÇÃO 2535/1998"]
 referencias: ["Esclarece Circular BCB nº 849/1984."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1021"
-arquivo: "https://www.bcb.gov.br/pre/normativos/c_circ/1984/pdf/c_circ_1021_v2_l.pdf"
-sha256_arquivo: 343f50c51b86a592843bdf8096693becb12da88a724430fa887549d47b8f4b86
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/38787/C_Circ_1021_v2_L.pdf"
+sha256_arquivo: cece4ce8dd30275a6b72de11f6d266e0ea414608fd8b43b8b0b84177ca5ba141
+baixado_em: 2026-12-22
 ---
 # Carta Circular Nº 1.021
 
-CARTA-CIRCULAR Nº 1021
-(Circular 920, de 01/03/1985, exclui este normativo do capítulo 39 do MCR.)
+CARTA-CIRCULAR Nº 1.021
+(Documento normativo revogado pela Resolução nº 2.535, de 26/8/1998.)
 Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 Com referência à Circular nº 849 de 09.03.84, retificamos os seguintes nomes de
 municípios:

@@ -13,14 +13,14 @@ atualizacoes: ["Circular BCB nº 2.258/1992 - Revogação art. 2º.", "Circular 
 normas_vinculadas: ["CIRCULAR 2804/98", "CIRCULAR 2271/93", "CIRCULAR 2258/92", "CIRCULAR 2027/91", "CIRCULAR 2018/91", "CIRCULAR 2006/91", "CIRCULAR 1363/71", "RESOLUÇÃO 1933/92", "RESOLUÇÃO 1852/91"]
 referencias: ["Resolução CMN nº 1.933/1992.", "Lei nº 8.383/1991, art. 48.", "Lei nº 8.177/1991.", "Lei nº 4.595/1964, art. 4º, XII.", "Resolução CMN nº 1.852/1991, art. 11.", "Cita Ato Declaratório CST nº 002/1992.", "Altera Resolução CMN nº 1.852/1991 - Dá nova redação ao art. 2º, II, \"a\" e \"b\".", "Altera Circular BCB nº 2.006/1991 - Revoga art. 2º.", "Altera Circular BCB nº 2.027/1991 - Revoga: art. 1º, parágrafo único; arts. 2º e 3º.", "Revoga Circular BCB nº 2.018/1991."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2194"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/1992/pdf/circ_2194_v3_l.pdf"
-sha256_arquivo: d88fa34f7495fbd3b1a956ee19db10a5c607935478bde67c750d73ff947c8c28
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/43904/Circ_2194_v3_L.pdf"
+sha256_arquivo: 00d5aee01ccdfd60167402da478c20e494e845c3c67104c8776d7dfcf9c205f2
+baixado_em: 2026-12-22
 ---
 # Circular Nº 2.194
 
-CIRCULAR Nº 2194
-Documento normativo revogado pela Resolução 2.804, de 11/02/1998.
+CIRCULAR Nº 2.194
+Documento normativo revogado pela Circular nº 2.804, de 11/2/1998.
 Dispõe sobre a forma de atualização dos
 limites mínimos de capital realizado e
 patrimônio líquido, de que tratam a Resolução

@@ -13,9 +13,9 @@ atualizacoes: ["Circular BCB nº 3.674/2013 - Alteração, a partir de 1º/1/201
 normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 257/2022", "INSTRUÇÃO NORMATIVA BCB 118/2021", "INSTRUÇÃO NORMATIVA BCB 81/2021", "RESOLUÇÃO BCB 470/2025", "RESOLUÇÃO BCB 291/2023", "RESOLUÇÃO 4193/2013", "RESOLUÇÃO 3464/2007", "CARTA CIRCULAR 3695/2015", "CARTA CIRCULAR 3688/2014", "CIRCULAR 4003/2020", "CIRCULAR 3947/2019", "CIRCULAR 3674/2013", "CIRCULAR 3641/2013", "CIRCULAR 3639/2013", "CIRCULAR 3638/2013", "CIRCULAR 3637/2013", "CIRCULAR 3636/2013", "CIRCULAR 3635/2013", "CIRCULAR 3634/2013", "CIRCULAR 3478/2009", "CIRCULAR 3477/2009"]
 referencias: ["Lei nº 4.595/1964, art. 9º; art. 10, IX; art. 11, VII.", "Resolução CMN nº 4.193/2013, art. 3º, § 2º, art. 15.", "Cita Resolução CMN nº 3.464/2007.", "Cita Circulares BCB ns. 3.477/2009, 3.634/2013, 3.635/2013, 3.636/2013, 3.637/2013, 3.638/2013, 3.639/2013, 3.641/2013.", "Revoga, a partir de 1°/10/2013, a Circular BCB nº 3.478/2009."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3646"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3646_v2_l.pdf"
-sha256_arquivo: 1ccf5e43cde66a7bba14daf8886434d587d7d1295bf63ba935557048b4f49973
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48991/Circ_3646_v5_L.pdf"
+sha256_arquivo: e1d7243652c44b068b64aa56290edc76cca8265ff0d787c035ab975b42e8fe03
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.646
 
@@ -123,73 +123,46 @@ de mercado ao perfil de risco da instituição.
 Requisitos Quantitativos
 Art. 6º O valor diário referente à parcela RWAMINT deve corresponder à seguinte
 fórmula:
-
-
-
-  M 60
- 1
-  M 60
-
-
-
- 1
-
-RWAMINT t  max   max    VaRt i ,VaRt 1    max     sVaRt i , sVaRt 1   RWAMINT ( Parcial) t , S M  RWAMPADt  ,
-F
-60
-F
-60
-
-
-i
-
-1
-i
-
-1
-
-
-
-
-
-
-
-
-
-
-
-
-
 
-
-
-
-
-em que: (Redação dada pela Circular nº 3.674, de 31/10/2013.)
-I - F = fator estabelecido no art. 4º da Resolução nº 4.193, de 2013;
-II - RWAMINTt = valor diário referente à parcela do RWAMINT, para o dia útil t
-III - VaR = valor em risco (VaR) do dia útil t;
 Circular nº 3.646, de 4 de março de 2013
 
 Página 3 de 14
 
-IV - sVaR = VaR estressado do dia útil t;
+,
+em que: (Redação dada, a partir de 1º/7/2023, pela Resolução BCB nº 291, de
+8/2/2023.)
+I - F = fator definido no art. 4º da Resolução CMN nº 4.958, de 21 de outubro de
+2021; (Redação dada, a partir de 1º/7/2023, pela Resolução BCB nº 291, de 8/2/2023.)
+II - RWAMINTt = valor diário referente à parcela do RWAMINT, para o dia útil t;
+III - VaRt = valor em risco (VaR) do dia útil t;
+IV - sVaRt = VaR estressado do dia útil t;
 V - M = multiplicador definido no art. 13;
-VI - RWAMPADt = valor diário referente à soma das parcelas relativas ao cálculo
-do capital requerido para risco de mercado mediante abordagens padronizadas, para o dia útil t,
-calculadas conforme as Circulares ns. 3.634, 3.635, 3.636, 3.637, 3.638, 3.639 e 3.641, todas de
-2013; (Redação dada pela Circular nº 3.674, de 31/10/2013.)
-VII - SM = fator de cálculo paralelo para modelos internos de risco de mercado; e
-(Redação dada pela Circular nº 3.674, de 31/10/2013.)
-VIII - RWAMINT(Parcial)t = valor da parcela do RWA relativa ao risco de mercado
+VI - RWAFLOORt = valor diário referente à soma dos componentes da parcela
+RWAMPAD definidos nos incisos I a VII do § 1º do art. 3º da Resolução CMN nº 4.958, de 2021,
+para o dia útil t; (Redação dada, a partir de 1º/7/2023, pela Resolução BCB nº 291, de 8/2/2023.)
+VII - SM = fator de cálculo paralelo para modelos internos de risco de mercado;
+(Redação dada, a partir de 1º/7/2023, pela Resolução BCB nº 291, de 8/2/2023.)
+VIII - RWAMINT(Parcial) t = valor da parcela do RWA relativa ao risco de mercado
 calculada por conglomerado que faz uso parcial de modelos internos de risco de mercado, de que
-tratam os §§ 2º e 3º deste artigo, para o dia útil t. (Incluído pela Circular nº 3.674, de
-31/10/2013.)
+tratam os §§ 2º e 3º deste artigo, para o dia útil t; (Redação dada, a partir de 1º/7/2023, pela
+Resolução BCB nº 291, de 8/2/2023.)
+IX - RWADRC = valor da parcela RWA relativa às exposições ao risco de crédito
+dos instrumentos financeiros classificados na carteira de negociação, definida no inciso VIII do §
+1º do art. 3º da Resolução CMN nº 4.958, de 2021; e (Incluído, a partir de 1º/7/2023, pela
+Resolução BCB nº 291, de 8/2/2023.)
+X - RWACVA = valor da parcela RWA relativa às exposições ao risco de variação
+do valor dos instrumentos financeiros derivativos em decorrência da variação da qualidade
+creditícia da contraparte, definida no inciso IX do § 1º do art. 3º da Resolução CMN nº 4.958, de
+2021. (Incluído, a partir de 1º/7/2023, pela Resolução BCB nº 291, de 8/2/2023.)
+Circular nº 3.646, de 4 de março de 2013
+
+Página 4 de 14
+
 § 1º O fator SM é igual a:
 I - 0,90 (noventa centésimos), ao longo do primeiro ano de uso do modelo interno
 de risco de mercado, contado a partir da data em que autorizada sua utilização; e
-II - 0,80 (oitenta centésimos), a partir do segundo ano de uso do modelo interno
-de risco de mercado, contado a partir da data em que autorizada sua utilização.
+II - 0,80 (oitenta centésimos), a partir do segundo ano de uso do modelo interno de
+risco de mercado, contado a partir da data em que autorizada sua utilização.
 (Parágrafo 1º com redação dada pela Circular nº 3.674, de 31/10/2013.)
 § 2º Para as exposições não consideradas relevantes em determinados fatores de
 risco de mercado, admite-se o uso parcial em que o valor diário referente às parcelas do RWA
@@ -209,11 +182,6 @@ implementação, sujeito à autorização do Banco Central do Brasil, para a apu
 referente à parcela RWAMINT.
 Art. 7º Os fatores de risco utilizados para mensuração do risco de mercado das
 exposições devem ser classificados nas seguintes categorias:
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 4 de 14
-
 I - taxa de juros;
 II - taxa de câmbio;
 III - preço de ações; e
@@ -224,6 +192,11 @@ mercados em que a instituição possua exposição relevante.
 modelo interno de risco de mercado deve utilizar estruturas a termo e número de vértices
 suficientes para avaliar adequadamente os riscos de todos os instrumentos financeiros com os
 quais a instituição opere.
+
+Circular nº 3.646, de 4 de março de 2013
+
+Página 5 de 14
+
 § 3º Correlações entre fatores de risco podem ser incorporadas ao modelo interno
 de risco de mercado, desde que o processo de apuração seja consistente e passível de verificação.
 Art. 8º O VaR mencionado no art. 6º, inciso III, deve ser apurado diariamente,
@@ -249,10 +222,6 @@ eventualmente utilizados.
 § 3º O uso das prerrogativas de que trata o § 1o deste artigo deve ser
 fundamentado em critérios consistentes e passíveis de verificação, com informações
 documentadas e disponíveis ao Banco Central do Brasil.
-Circular nº 3.646, de 4 de março de 2013
-
-Página 5 de 14
-
 § 4º O resultado do VaR utilizando-se a prerrogativa de que trata o inciso I do §
 1º deste artigo deve ser comparado ao resultado do VaR considerando-se um período histórico
 mínimo de um ano, devendo ser utilizado, para fins do cálculo da parcela RWAMINT, o maior
@@ -265,6 +234,11 @@ maior entre estes dois valores. (Incluído pela Circular nº 3.674, de 31/10/201
 Art. 10. O VaR estressado (sVaR) mencionado no art. 6º, inciso IV, deve ser
 apurado de forma a replicar o cálculo do VaR que seria feito em um determinado período
 histórico de estresse, porém utilizando a carteira atual da instituição.
+
+Circular nº 3.646, de 4 de março de 2013
+
+Página 6 de 14
+
 § 1º O cálculo do sVaR deve observar o disposto no arts. 8º e 9o, sendo facultada
 a apuração semanal.
 § 2º Todos os parâmetros do modelo devem estar calibrados com dados referentes
@@ -285,11 +259,6 @@ II - periodicidade mínima mensal;
 III - utilização de diversos períodos de observação;
 IV - utilização de diversos intervalos de confiança; e
 V - abrangência de todas as operações de forma conjunta e de forma segmentada.
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 6 de 14
-
 § 2º O resultado efetivo corresponde à variação do valor da carteira até o final do
 dia, incluídas as operações intradia e desconsiderados os valores não relacionados às variações
 de preços de mercado, tais como tarifas, corretagens e comissões.
@@ -299,20 +268,16 @@ mercado de um dia à carteira do final do dia útil anterior.
 Multiplicador M
 Art. 13. O valor do multiplicador M mencionado no art. 6º, inciso V, deve ser
 calculado com base na seguinte fórmula:
-M=3+A
+M = 3 + Abkt + Aqlt, em que:
+I - Abkt = adicional relativo aos testes de aderência; e
 
-+ A , em que:
+Circular nº 3.646, de 4 de março de 2013
 
-I-A
+Página 7 de 14
 
-= adicional relativo aos testes de aderência; e
-
-II - A
-
-= adicional relativo à avaliação qualitativa, cujo valor está compreendido
-
+II - Aqlt = adicional relativo à avaliação qualitativa, cujo valor está compreendido
 entre 0 e 1.
-Art. 14. O valor do adicional A deve ser apurado nas datas-base de 31 de
+Art. 14. O valor do adicional Abkt deve ser apurado nas datas-base de 31 de
 março, 30 de junho, 30 de setembro e 31 de dezembro, da seguinte forma:
 I - identificação, entre os últimos 250 dias úteis, do número de dias nos quais
 ocorreram perdas efetivas que excederam o respectivo VaR, considerando o total da carteira,
@@ -336,7 +301,7 @@ excederam o VaR
 § 1º
 documentadas.
 
-A
+Abkt
 0,00
 0,40
 0,50
@@ -347,20 +312,21 @@ A
 
 As perdas mencionadas nos incisos I e II devem ser analisadas e
 
-Circular nº 3.646, de 4 de março de 2013
-
-Página 7 de 14
-
 § 2º As informações de que trata o § 1o devem ser enviadas ao Banco Central do
 Brasil até o 15º dia útil posterior às respectivas datas-base mencionadas no caput.
-§ 3º O novo valor do A deve ser utilizado a partir do 1o dia útil do segundo mês
+§ 3º O novo valor do Abkt deve ser utilizado a partir do 1o dia útil do segundo mês
 subsequente às respectivas datas-base mencionadas no caput.
 § 4º Com base na análise das informações de que trata o § 2o, o Banco Central do
 Brasil pode exigir ajustes no modelo interno da instituição, sem prejuízo do disposto no art. 1 o, §
 1o.
-Art. 15. O valor do adicional A é determinado pelo Banco Central do Brasil,
+Art. 15. O valor do adicional Aqlt é determinado pelo Banco Central do Brasil,
 para cada instituição, com base na avaliação dos aspectos qualitativos do modelo interno de risco
 de mercado e da estrutura de gestão do risco de mercado.
+
+Circular nº 3.646, de 4 de março de 2013
+
+Página 8 de 14
+
 Testes de Estresse
 Art. 16. Devem ser realizadas simulações de condições extremas de mercado
 (testes de estresse), com periodicidade mínima semanal, que componham um programa rigoroso
@@ -383,11 +349,6 @@ riscos.
 Art. 17. Devem ser elaborados cenários que:
 I - reproduzam períodos históricos de estresse do mercado;
 II - reproduzam períodos de maiores perdas da instituição; e
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 8 de 14
-
 III - simulem, de forma prospectiva, adversidades baseadas em características da
 carteira da instituição e do ambiente macroeconômico que representem condições severas, mas
 plausíveis.
@@ -399,6 +360,11 @@ ser aprovado e periodicamente revisado pela diretoria da instituição.
 Parágrafo único. A diretoria deve considerar os resultados dos testes de estresse
 na definição das políticas e estratégias da instituição, sem prejuízo do disposto no art. 3º, inciso
 V, da Resolução nº 3.464, de 26 de junho de 2007.
+
+Circular nº 3.646, de 4 de março de 2013
+
+Página 9 de 14
+
 Validação
 Art. 19. As instituições devem possuir processo de validação que analise
 criticamente seus modelos internos de risco de mercado.
@@ -421,11 +387,6 @@ utilizados no modelo, incluindo testes, homologações e certificações;
 IX - a compatibilidade dos cálculos realizados pelos sistemas e da lógica
 operacional com as premissas e metodologias adotadas;
 X - a integridade, a abrangência e a adequação da documentação do modelo; e
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 9 de 14
-
 XI - o conteúdo e a abrangência dos relatórios de mensuração de risco.
 § 2o O processo de validação constitui responsabilidade exclusiva da instituição,
 a quem cabe demonstrar a adequação e a aderência do modelo utilizado ao seu perfil de risco.
@@ -436,6 +397,11 @@ perfil de risco da instituição.
 assegurar a robustez do modelo em relação a aspectos estruturais específicos, tais como
 concentração em determinados fatores de risco, risco de base e demais riscos potenciais não
 presentes na carteira usual da instituição.
+
+Circular nº 3.646, de 4 de março de 2013
+
+Página 10 de 14
+
 § 5º O processo de validação deve ser independente dos processos de
 desenvolvimento e de utilização do modelo e deve ser conduzido por pessoal tecnicamente
 capacitado.
@@ -460,11 +426,6 @@ V - integridade dos testes de aderência e sua utilização efetiva na verifica�
 desempenho e no aprimoramento do modelo;
 VI - cumprimento das políticas de gerenciamento de risco, incluídas as estruturas
 de limites e políticas relacionadas;
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 10 de 14
-
 VII - suficiência e qualificação técnica dos profissionais das áreas de negócio,
 operacionais, de gerenciamento de risco, de tecnologia da informação, bem como de quaisquer
 outras envolvidas no desenvolvimento, validação e utilização do modelo interno;
@@ -473,55 +434,21 @@ IX - envolvimento da diretoria da instituição no processo de gestão de risco 
 mercado; e
 X - tempestividade e qualidade das informações prestadas ao conselho de
 administração.
+
+Circular nº 3.646, de 4 de março de 2013
+
+Página 11 de 14
+
 § 1º O processo de avaliação de que trata este artigo, que é de responsabilidade da
 auditoria interna da instituição, deve ser independente dos processos de desenvolvimento e de
 utilização do modelo e ser conduzido por pessoal tecnicamente capacitado.
 § 2º O disposto nos incisos I, II e VII do caput deve ser realizado de forma
 independente do processo de validação de que trata o art. 19.
 Divulgação de Informações
-Art. 21. A partir da outorga da autorização de que trata o art. 1o, a instituição deve
-evidenciar em relatório de acesso público as seguintes informações:
-I - para as datas-base de 31 de março, 30 de junho, 30 de setembro e 31 de
-dezembro:
-a) VaR máximo, mínimo, médio e do final do trimestre, apurados com utilização
-dos parâmetros mencionados no art. 8o, para a totalidade da carteira e para as categorias de
-fatores de risco estabelecidas no art. 7o;
-b) sVaR máximo, mínimo, médio e do final do trimestre, apurados de acordo com
-o disposto no art. 10, para a totalidade da carteira e para as categorias de fatores de risco
-estabelecidas no art. 7º;
-c) resultados das comparações de que trata o art. 14, incisos I e II, acompanhados
-de análise das exceções identificadas; e
-d) valor referente à parcela RWAMINT; e
-II - com periodicidade mínima anual:
-a) políticas, procedimentos e metodologias de apreçamento;
-b) características do modelo interno;
-c) indicação dos fatores de risco e das instituições para os quais é exercida a
-faculdade prevista nos §§ 2o e 3o do art. 6o;
-d) descrição dos testes de estresse de que tratam os arts. 16 e 17;
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 11 de 14
-
-e) descrição dos testes de aderência de que trata o art. 12; e
-f) descrição do processo de validação de que trata o art. 19.
-§ 1º A atualização das informações:
-I - previstas no inciso I do caput deve ser efetuada no prazo máximo de sessenta
-dias para as datas-base de 31 de março, 30 de junho, e 30 de setembro, e noventa dias para a
-data-base de 31 de dezembro; e
-II - previstas no inciso II do caput deve ser efetuada no prazo máximo de noventa
-dias após o período ao qual a informação se refere.
-§ 2º As informações previstas no inciso I do caput referentes aos cinco últimos
-anos devem estar disponíveis para consulta pública no mesmo local, acompanhadas de avaliação
-comparativa e de explicação para as variações relevantes.
-Art. 22. A instituição deve divulgar informações adicionais que julgue relevantes,
-de forma a assegurar a apropriada transparência de seu modelo interno de risco de mercado.
-Parágrafo único. O Banco Central do Brasil poderá determinar a divulgação de
-informações adicionais às previstas nesta Circular.
-Art. 23. As informações de que tratam os arts. 21 e 22 devem estar disponíveis
-juntamente com aquelas previstas na Circular nº 3.477, de 24 de dezembro de 2009.
-Art. 24. O diretor indicado nos termos do art. 10 da Resolução nº 3.464, de 2007,
-é responsável pelas informações a serem divulgadas na forma dos arts. 21 e 22.
+Art. 21. (Revogado, a partir de 4/5/2020, pela Circular nº 4.003, de 16/4/2020.)
+Art. 22. (Revogado, a partir de 4/5/2020, pela Circular nº 4.003, de 16/4/2020.)
+Art. 23. (Revogado, a partir de 4/5/2020, pela Circular nº 4.003, de 16/4/2020.)
+Art. 24. (Revogado, a partir de 4/5/2020, pela Circular nº 4.003, de 16/4/2020.)
 Outros requisitos
 Art. 25. A instituição deve estar utilizando modelos internos de VaR para gestão
 de risco de mercado, observado o art. 2º , inciso I, por um período mínimo de dois anos antes da
@@ -536,11 +463,6 @@ isoladamente não sejam relevantes, mas que o sejam em conjunto.
 Art. 27. A relevância de alterações, de exposições e de fatores de risco deve ser
 definida segundo critérios consistentes e passíveis de verificação, adequadamente documentados
 e sujeitos à avaliação do Banco Central do Brasil.
-
-Circular nº 3.646, de 4 de março de 2013
-
-Página 12 de 14
-
 Art. 28. O Banco Central do Brasil poderá autorizar plano de adequação de
 eventuais requisitos não plenamente atendidos, desde que não comprometam o modelo interno
 ou a gestão de risco de mercado da instituição.
@@ -552,6 +474,10 @@ Art. 30. As instituições referidas no art. 1º interessadas em utilizar modelo
 internos de risco de mercado devem solicitar autorização ao Banco Central do Brasil, por meio
 de requerimento protocolado em uma das Gerências Administrativas Regionais, dirigido ao
 Departamento de Supervisão de Banco e Conglomerados Bancários (Desup), assinado pelo
+Circular nº 3.646, de 4 de março de 2013
+
+Página 12 de 14
+
 diretor-presidente da instituição e pelos diretores indicados na forma dos arts. 10 da Resolução nº
 3.464, de 2007, e 14, da Resolução nº 4.193, de 1º de março de 2013.
 Parágrafo único. A solicitação de que trata o caput deve ser acompanhada da
@@ -577,10 +503,6 @@ Art. 31. As instituições que solicitarem a autorização serão submetidas a p
 de seleção e priorização, que definirá aquelas que terão seus modelos internos analisados.
 Parágrafo único. No processo de seleção e priorização de que trata o caput serão
 levados em consideração os seguintes critérios:
-Circular nº 3.646, de 4 de março de 2013
-
-Página 13 de 14
-
 I - completude e adequação dos documentos mencionados no art. 31;
 II - histórico da instituição no Banco Central do Brasil quanto às avaliações de
 riscos e controles, à solidez econômico-financeira, à transparência no relacionamento com o
@@ -591,6 +513,10 @@ III - estágio de desenvolvimento do modelo interno e da estrutura de
 gerenciamento de risco de mercado;
 IV - proporção do valor diário referente à parcela RWAMINT da instituição, de que
 trata a Resolução nº 4.193, de 2013, em relação ao RWA agregado do sistema financeiro;
+Circular nº 3.646, de 4 de março de 2013
+
+Página 13 de 14
+
 V - proporção do valor diário referente à parcela RWAMINT em relação ao RWA
 da instituição;
 VI - atuação e nível de especialização voltados para tesouraria;
@@ -613,6 +539,7 @@ referência esta Circular.
 Luiz Awazu Pereira da Silva
 Diretor de Regulação do Sistema Financeiro
 Este texto não substitui o publicado no DOU de 7/3/2013, Seção 1, p. 21-23, e no Sisbacen.
+
 Circular nº 3.646, de 4 de março de 2013
 
 Página 14 de 14

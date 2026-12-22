@@ -12,14 +12,14 @@ atualizacoes: ["Circular BCB nº 3.280/2005 - Revogação total, a partir de 14/
 normas_vinculadas: ["CIRCULAR 3280/2005", "CIRCULAR 3231/2004", "RESOLUÇÃO 3217/2004", "RESOLUÇÃO 2342/1996"]
 referencias: ["Resolução CMN nº 2.342/19.", "Cita Resolução CMN nº 3.217/2004.", "Cita Circular BCB nº 3.231/2004.", "Revoga CNC 1-6."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3264"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2004/pdf/circ_3264_v2_l.pdf"
-sha256_arquivo: 646e77ca0f96522630a284184cdd3ebc09ab2915b3257d75a82c51baffead7b4
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46310/Circ_3264_v2_L.pdf"
+sha256_arquivo: e80b210f06ef8d725cdb8e0f3a756bbfb18c4add483685e6901e29bf250e780f
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.264
 
-CIRCULAR Nº 3264
-Documento normativo revogado pela Circular 3280, de 09/03/2005.
+CIRCULAR Nº 3.264
+Documento normativo revogado, a partir de 14/3/2005, pela Circular nº 3.280, de 9/3/2005.
 Divulga alterações no
 Câmbio de Importação.
 
@@ -43,6 +43,7 @@ Art. 3º Esta Circular entra em vigor na data de sua publicação.
 Art. 4º Fica sem efeito o título 1 do capítulo 6 da CNC divulgado pela Circular
 3.231, de 2 de abril de 2004.
 Brasília, 8 de dezembro de 2004.
+
 Alexandre Schwartsman
 Diretor
 
@@ -50,8 +51,6 @@ Paulo Sérgio Cavalheiro
 Diretor
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
-
-Circular nº 3264, de 08 de dezembro de 2004
 
 -------------------------------------------------------------------------------------------------------------------CONSOLIDAÇÃO DAS NORMAS CAMBIAIS
 CAPÍTULO: Importação - 6
@@ -91,7 +90,9 @@ aduaneiro especial ou atípico.
 exterior, inicialmente admitida em regime aduaneiro especial ou atípico, é considerada
 nacionalizada após a conclusão do respectivo despacho aduaneiro de importação para consumo.
 
-Circular nº 3264, de 08 de dezembro de 2004
+Circular nº 3.264, de 8 de dezembro de 2004
+
+2
 
 -------------------------------------------------------------------------------------------------------------------CONSOLIDAÇÃO DAS NORMAS CAMBIAIS
 CAPÍTULO: Importação - 6
@@ -128,7 +129,9 @@ a) como regra geral, na data do pagamento; ou
 b) nas importações financiadas por instituições do exterior, na data do
 desembolso; ou
 
-Circular nº 3264, de 08 de dezembro de 2004
+Circular nº 3.264, de 8 de dezembro de 2004
+
+3
 
 -------------------------------------------------------------------------------------------------------------------CONSOLIDAÇÃO DAS NORMAS CAMBIAIS
 CAPÍTULO: Importação - 6
@@ -156,4 +159,6 @@ conforme previsto no título 14 deste capítulo.
 19. O pagamento de mercadorias ingressadas no País sem registro no Siscomex
 deve ser efetuado em conformidade com as disposições do capítulo 2 da CNC. (NR)
 
-Circular nº 3264, de 08 de dezembro de 2004
+Circular nº 3.264, de 8 de dezembro de 2004
+
+4

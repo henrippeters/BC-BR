@@ -13,13 +13,14 @@ atualizacoes: ["Resolução CMN nº 4.903/2021 - Revogação total, a partir de 
 normas_vinculadas: ["CARTA CIRCULAR 3751/2016", "CARTA CIRCULAR 3721/2015", "RESOLUÇÃO CMN 4903/2021"]
 referencias: ["Lei nº 4.595/1964, art. 4º, VI; art. 9º.", "Lei nº 4.829/1965, arts. 4º e 14.", "Cita Lei nº 10.522/2002, art. 4º, §§ 1º e 2º.", "Cita MCR 2-1, 3-4-31, 4-1, 6-2, 9-3-1, 9-4, 9-4-1.", "Altera, a partir de 1º/7/2014, MCR 1-4-4-B; 2-3, itens 8 e 14; 2-4-3-\"a\"-I; 3-2-5; 3-3, itens 12 e 14; 3-4, itens 3-A, 18, 23, 30 e 31; 4-3-1; 8-1-1.", "Inclui, a partir de 1º/7/2014, MCR 1-1-14; 3-2-10-A.", "Revoga, a partir de 1º/7/2014, MCR 3-4, itens 10, 19 e 21."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4342"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2014/pdf/res_4342_v1_o.pdf"
-sha256_arquivo: 0f1e36aace410c3c78c5692deb416001117aed48385243a945c137040b326ff6
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48706/Res_4342_v2_L.pdf"
+sha256_arquivo: 44fe06290e084773f9b490076453f30075ccc1442001214d97982d0c3728c28e
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 4.342
 
 RESOLUÇÃO Nº 4.342, DE 20 DE JUNHO DE 2014
+Documento normativo revogado, a partir de 1º/5/2021, pela Resolução CMN nº 4.903/2021.
 Dispõe sobre ajustes nas normas de financiamento
 de custeio, de investimento e de comercialização
 com recursos do crédito rural, a partir de 1º de julho
@@ -28,7 +29,7 @@ O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezem
 de 1964, torna público que o Conselho Monetário Nacional, em sessão extraordinária realizada
 em 20 de junho de 2014, tendo em vista as disposições do art. 4º, inciso VI, da Lei nº 4.595, de
 1964, e dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965,
-RESOLVEU:
+RESOLV EU:
 Art. 1º A Seção 1 (Introdução) do Capítulo 1 (Disposições Preliminares) do
 Manual de Crédito Rural (MCR) passa a vigorar acrescida do item 14:
 “14 - Considera-se ano agrícola, para os efeitos deste manual, o período de
@@ -52,9 +53,9 @@ b) a prorrogação do penhor, inclusive decorrente de prorrogação da
 obrigação garantida prevista na alínea “a”, ocorre mediante a averbação à
 margem do registro respectivo, por requerimento do credor e do devedor.”
 (NR)
+
 “14 - A hipoteca pode ter prazo de até 30 (trinta) anos, renováveis por meio
 de novo título e de novo registro, se requerida por ambas as partes.” (NR)
-
 Art. 4º O inciso I da alínea “a” do item 3 da Seção 4 (Despesas) do Capítulo 2
 (Condições Básicas) do MCR passa a vigorar com a seguinte redação:
 “I - obrigatórios (MCR 6-2): taxa efetiva de juros de 6,5% a.a. (seis inteiros
@@ -91,15 +92,15 @@ nas alíneas “a” e “b” do item 9, observadas, ainda, as seguintes condi�
 específicas:
 ..........................................................................................................................
 b) quando se tratar de operação de investimento para a finalidade de que
-trata a alínea “b” do item 9, o valor do crédito previsto no caput fica
-limitado ao montante correspondente à renovação de, no máximo, 20%
-(vinte por cento) da área total cultivada, por beneficiário, por ano agrícola.”
-(NR)
+trata a alínea “b” do item 9, o valor do crédito previsto n o caput fica
 
 Resolução nº 4.342, de 20 de junho de 2014
 
 Página 2 de 8
 
+limitado ao montante correspondente à renovação de, no máximo, 20%
+(vinte por cento) da área total cultivada, por beneficiário, por ano agrícola.”
+(NR)
 Art. 7º Os itens 3-A, 18, 23, 30 e 31 da Seção 4 (Créditos de Comercialização) do
 Capítulo 3 do MCR passam a vigorar com a seguinte redação:
 “3-A - A soma dos créditos de comercialização ao amparo de recursos
@@ -135,33 +136,28 @@ casca
 Arroz longo em casca
 Café arábica e robusta
 beneficiados, grão cru e
-colhidos na safra
-Borracha natural
-cultivada
-
 Resolução nº 4.342, de 20 de junho de 2014
 
-Unidades da Federação/Regiões
+Unidades da Federação/Regiões Período de contratação do
 Amparadas
+financiamento
 Sul, Sudeste e BA-Sul
+1º/3 a 28/2
 Centro-Oeste
+1º/5 a 30/4
 Norte e Nordeste (exceto BA-Sul)
+1º/7 a 30/6
 Sul, Sudeste e BA-Sul
+1º/3 a 28/2
 Centro-Oeste
+1º/5 a 30/4
 Norte e Nordeste (exceto BA-Sul)
+1º/7 a 30/6
 Sul, Sudeste, Centro-Oeste e
+1º/7 a 30/6
 Nordeste
 Todo o território nacional
-
-Período de contratação do
-financiamento
-1º/3 a 28/2
-1º/5 a 30/4
-1º/7 a 30/6
-1º/3 a 28/2
-1º/5 a 30/4
-1º/7 a 30/6
-
+1º/2 a 31/1
 Todo o território nacional
 
 1º/2 a 31/1
@@ -174,24 +170,22 @@ Todo o território nacional
 
 1º/4 a 31/3
 
-Todo o território nacional
-
-1º/1 a 31/12
-
-1º/7 a 30/6
-1º/2 a 31/1
-
 Página 3 de 8
 
+colhidos na safra
+Borracha natural
+cultivada
 Cacau cultivado
 (amêndoa)
 Caroço de algodão
 
+Todo o território nacional
 Norte, Nordeste, Centro-Oeste e
 ES
 Sul, Sudeste e BA-Sul
 Centro-Oeste
 
+1º/1 a 31/12
 1º/7/ a 30/6
 1º/3 a 28/2
 1º/5 a 30/4
@@ -244,7 +238,6 @@ Juta/Malva prensada
 Laranja
 Leite
 Mamona em baga
-
 Milho
 
 Milho pipoca
@@ -299,7 +292,6 @@ Todo o território nacional
 1º/1 a 31/12
 
 Sorgo
-
 Uva Industrial
 
 Sul, Sudeste, Centro-Oeste, Norte,
@@ -317,45 +309,37 @@ b) Produtos da Safra de Verão – Sementes:
 Produtos
 Algodão
 Amendoim
-Arroz longo fino
-Arroz longo
 
 Resolução nº 4.342, de 20 de junho de 2014
 
-Unidades da Federação/Regiões
+Unidades da Federação/Regiões Período de contratação do
 Amparadas
-Sul, Sudeste e BA-Sul
-Centro-Oeste
-Norte e Nordeste (exceto BA-Sul)
-Todo o território nacional
-
-Período de contratação do
 financiamento
+Sul, Sudeste e BA-Sul
 1º/3 a 28/2
+Centro-Oeste
 1º/5 a 30/4
+Norte e Nordeste (exceto BA-Sul)
 1º/7 a 30/6
-1º/2 a 31/1
-
 Todo o território nacional
-
 1º/2 a 31/1
 
 Página 4 de 8
 
+Arroz longo fino
+Arroz longo
 Feijão
 Feijão caupi
 Juta/Malva
-
 Milho híbrido
 
 Milho variedade
-
 Soja
-
 Sorgo híbrido
 
 Sorgo variedade
 
+Todo o território nacional
 Sul, Sudeste, Centro-Oeste e BASul
 Norte e Nordeste (exceto BA-Sul)
 Norte e Nordeste
@@ -382,6 +366,7 @@ Sul do Piauí
 Nordeste (exceto Oeste da BA, Sul
 do Maranhão e Sul do Piauí)
 
+1º/2 a 31/1
 1º/11 a 31/10
 1º/1 a 31/12
 1º/1 a 31/12
@@ -430,11 +415,9 @@ Produtos
 Regiões Amparadas
 
 Aveia
-
-Sul
-
 Cevada
 
+Sul
 Centro-Oeste, Sudeste e Sul
 
 Girassol
@@ -455,58 +438,50 @@ Página 5 de 8
 
 e) Produtos Extrativistas:
 Produtos
-
-Unidades da Federação/Regiões
-Amparadas
-
 Açaí (fruto)
 
+Unidades da Federação/Regiões Período de contratação do
+Amparadas
+financiamento
 Norte e Nordeste
 
 Andiroba (amêndoa)
+Norte e Nordeste
 Babaçu (amêndoa)
+Norte, Nordeste e MT
 Baru (fruto)
+Bioma Cerrado
 Borracha natural
+Bioma Amazônico
 (Cernambi)
 Cacau (amêndoa)
+Norte
 Castanha-do-Brasil com
+Norte e MT
 casca
 Cera de Carnaúba (Tipo
+Nordeste
 4)
 Juçara (fruto)
-Macaúba (fruto)
-Mangaba (fruto)
-
-Norte e Nordeste
-Norte, Nordeste e MT
-Bioma Cerrado
-
-Pequi (fruto)
-Piaçava (fibra)
-Pinhão (fruto)
-Pó cerífero de carnaúba
-(tipo B)
-Umbu (fruto)
-
-Período de contratação do
-financiamento
-
-Bioma Amazônico
-Norte
-Norte e MT
-Nordeste
-
-1º/7 a 30/6
-
 Sul, Sudeste e Nordeste
+Macaúba (fruto)
 CE, MG e MS
+Mangaba (fruto)
 Centro-Oeste, Nordeste e Sudeste
 Centro-Oeste, Norte, Nordeste e
+Pequi (fruto)
 Sudeste
+Piaçava (fibra)
 BA e Norte
+Pinhão (fruto)
 Sul, MG e SP
+Pó cerífero de carnaúba
 Nordeste
+(tipo B)
+Umbu (fruto)
 Nordeste e MG
+
+1º/7 a 30/6
 
 ”(NR)
 “31 - Os produtos amparados no FEE e valores de referência são:
@@ -578,7 +553,7 @@ II - 180 (cento e oitenta) dias para alho, amendoim, arroz, aveia, borracha
 natural cultivada, café, canola, casulo de seda, cevada, farinha de mandioca,
 fécula de mandioca, goma e polvilho, girassol, guaraná, juta e malva
 embonecada e prensada, mamona, milho, milho pipoca, sorgo, sisal, trigo,
-triticale, e para os produtos constantes no MCR 3-4-31;
+triticale, e para os produtos constantes no MCR 3-4-31 ;
 ..........................................................................................................................
 V - 120 (cento e vinte) dias para os demais produtos amparados;
 ...............................................................................................................” (NR)
@@ -595,7 +570,7 @@ c) limites de crédito:
 I - custeio: R$660.000,00 (seiscentos e sessenta mil reais) por beneficiário
 em cada safra, vedada à concessão de crédito de custeio, na mesma safra,
 nas condições estabelecidas no MCR 6-2 ou com recursos equalizados;
-II - investimento: R$385.000,00 (trezentos e oitenta e cinco mil reais) por
+II - investimento: R$385.000,00 (trezentos e oitenta e cinco mil reais) po r
 beneficiário, por ano agrícola;
 ..........................................................................................................................
 IV - a soma dos créditos de custeio rural, em cada ano agrícola, fica limitada

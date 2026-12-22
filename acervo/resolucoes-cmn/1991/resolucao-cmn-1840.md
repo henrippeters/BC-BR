@@ -12,13 +12,15 @@ atualizacoes: ["Resolução CMN nº 4.962/2021 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4962/2021", "CIRCULAR 1988/1991"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, incisos V e XXXI; 9º e 57.", "Lei nº 8.056/1990, art. 2º, § 2º.", "Lei nº 8.201/1991.", "Decreto nº 55.762/1965, arts. 50 e 52."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1840"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/1991/pdf/res_1840_v1_o.pdf"
-sha256_arquivo: d1a4dbeaf81490480d2345794bd9a783a19e5b6118c551bc636099f062ee56b4
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/44314/Res_1840_v2_L.pdf"
+sha256_arquivo: 5e3af8294ff0280c9dc3b30777931c4967df49fccabd50c9cdbfa4e8b981b2a2
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 1.840
 
 RESOLUÇÃO N° 1840
+Documento normativo revogado, a partir de 1º/11/2021, pela Resolução CMN nº 4.962, de
+21/10/2021.
 Institui plano de conversão da dívida externa
 para fins ambientais.
 O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de
@@ -53,11 +55,11 @@ ou outros valores componentes do ativo do Banco Central do Brasil.
 Art. 4º. Enquanto não transformados nos títulos públicos federais, os recursos
 eventualmente convertidos permanecerão depositados no Banco Central do Brasil, remunerados
 nas seguintes condições básicas:
-- Taxa de juros: 6% a.a. (seis por cento ao ano), fixa;
 Resolução n° 1840, de 16 de julho de1991.
 
+- Taxa de juros: 6% a.a. (seis por cento ao ano), fixa;
 - Moeda: moeda nacional;
-- Negociabilidade: os depósitos não serão negociáveis e permanecerão em nome
+- Negociabilidade: os depósitos não serão negociáveis e permanecerão em nom e
 da instituição financeira responsável pela aplicação;
 - Pagamento dos juros: mensal e postecipado;
 - Atualização monetária: correção cambial.
@@ -69,7 +71,7 @@ recursos, os títulos deverão ser alocados a outros projetos aprovados e indica
 Técnica de Avaliação de Projetos Ambientais, ou retornados ao Tesouro Nacional.
 Art. 6º. Cabe à comissão referida no art. 3º desta Resolução, nos termos do art. 2º
 do Decreto de 28.06.91, avaliar e aprovar os projetos enquadráveis para os fins desta Resolução
-bem como decidir sobre a prioridade dos projetos a que se destinam as doações, em função da
+bem como decidir sobre a prioridade dos projetos a que se destinam as doações, em f unção da
 limitação de valor que for estabelecida para o plano de conversão da dívida externa para fins
 ambientais.
 Art. 7º. Poderá o Banco Central do Brasil, em articulação com a Comissão
@@ -83,6 +85,7 @@ Art. 9º. O Banco Central do Brasil baixará as normas complementares e adotará
 medidas necessárias à execução do disposto nesta Resolução.
 Art. 10. Esta Resolução entra em vigor na data de sua publicação.
 Brasília (DF), 16 de julho de 1991
+
 Francisco Roberto André Gros
 Presidente
 Este texto não substitui o publicado no DOU e no Sisbacen.

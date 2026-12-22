@@ -13,9 +13,9 @@ atualizacoes: ["Circular BCB nº 3.947/2019 - Alteração, a partir de 1º/10/20
 normas_vinculadas: ["RESOLUÇÃO BCB 447/2024", "RESOLUÇÃO BCB 266/2022", "RESOLUÇÃO 4193/2013", "CIRCULAR 3961/2019", "CIRCULAR 3947/2019", "CIRCULAR 3674/2013", "CIRCULAR 3646/2013", "CIRCULAR 3368/2007", "RESOLUÇÃO BCB 580/2026"]
 referencias: ["Lei nº 4.595/1964, arts. 9º; 10, inciso IX; e 11, inciso VII.", "Resolução CMN n° 4.193/2013, arts. 3º, § 2º, e 15.", "Revoga, a partir de 1°/10/2013, Circular BCB n° 3.368/2007."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3639"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3639_v1_o.pdf"
-sha256_arquivo: 97f590511e2ec7dccb124e7c43755e54f3ffc755faca83269f6a1c09a1a7dcd6
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48998/Circ_3639_v5_L.pdf"
+sha256_arquivo: 742f5e00e8250b663e69ca88b41cf820d6641a8dae3968c65d92637210538d1d
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.639
 
@@ -25,41 +25,46 @@ parcela dos ativos ponderados pelo risco (RWA),
 referente às exposições sujeitas à variação dos
 preços de mercadorias (commodities) cujo
 requerimento de capital é calculado mediante
-abordagem padronizada (RWACOM), de que trata a
-Resolução nº 4.193, de 1º de março de 2013.
+abordagem padronizada (RWACOM). (Redação
+dada, a partir de 1º/7/2023, pela Resolução BCB nº
+266, de 25/11/2022.)
 A Diretoria Colegiada do Banco Central do Brasil, em sessão extraordinária
 realizada em 1º de março de 2013, com base no disposto nos arts. 9º, 10, inciso IX, e 11, inciso
-VII, da Lei nº 4.595, de 31 de dezembro de 1964, e nos arts. 3º, § 2º, e 15 da Resolução nº 4.193,
-de 1º de março de 2013,
+VII, da Lei nº 4.595, de 31 de dezembro de 1964, nos arts. 9º, inciso II, e 15 da Lei nº 12.865, de
+9 de outubro de 2013, no art. 3º, §2º, da Resolução CMN nº 4.958, de 21 de outubro de 2021, e
+no art. 3º, § 2º, da Resolução BCB nº 200, de 11 de março de 2022, (Redação dada, a partir de
+1º/7/2023, pela Resolução BCB nº 266, de 25/11/2022.)
 RESOLVE:
 Art. 1º O cálculo diário da parcela dos ativos ponderados pelo risco (RWA),
 relativa às exposições sujeitas à variação dos preços de mercadorias (commodities) cujo
-requerimento de capital é calculado mediante abordagem padronizada (RWACOM), de que trata a
-Resolução nº 4.193, de 1º de março de 2013, deve ser efetuado com base na seguinte fórmula:
+requerimento de capital é calculado mediante abordagem padronizada (RWACOM), de que tratam
+a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de
+março de 2022, deve ser efetuado com base na seguinte fórmula:
 
 
 
 1  ''' n
-RWACOM    F   ELi   F IV  EB  , em que:
+RWACOM =   F   ELi  + F IV  EB  , em que:
 F 
-i 1
+i =1
 
 
 
-
+(
 
-
+)
 
-I - F = fator estabelecido no art. 4º da Resolução 4.193, de 2013;
+(Caput com redação dada, a partir de 1º/7/2023, pela Resolução BCB nº 266, de
+25/11/2022.)
+I - F = 8% (oito por cento); (Redação dada, a partir de 1º/1/2025, pela Resolução
+BCB nº 447, de 19/12/2024.)
+a) (Revogada, a partir de 1º/1/2025, pela Resolução BCB nº 447, de 19/12/2024.)
+b) (Revogada, a partir de 1º/1/2025, pela Resolução BCB nº 447, de 19/12/2024.)
 II - F'" = fator aplicável ao somatório das exposições líquidas (ELi), igual a 0,15
 (quinze centésimos);
 III - n = número de tipos de mercadorias nas quais estão referenciadas as
 exposições;
-IV - F
-
-IV
-
-= fator aplicável à exposição bruta (EB), igual a 0,03 (três centésimos);
+IV - FIV = fator aplicável à exposição bruta (EB), igual a 0,03 (três centésimos);
 
 V - ELi = exposição líquida da mercadoria “i”, representativa do valor, expresso
 em reais, apurado mediante o valor absoluto da soma de todas as posições compradas menos o
@@ -68,15 +73,25 @@ incluídas aquelas detidas por intermédio de instrumentos financeiros derivativ
 VI - EB = exposição bruta, representativa do somatório dos valores absolutos,
 expressos em reais, de cada posição comprada e de cada posição vendida referenciada em
 mercadorias.
-
-§ 1º O cálculo referido no caput aplica-se às operações sujeitas à variação do
-preço de mercadorias negociadas nos mercados de bolsa ou balcão organizado, inclusive aos
-instrumentos financeiros derivativos, com exceção das operações referenciadas em ouro ativo
-financeiro ou instrumento cambial.
+§ 1º O cálculo do valor diário da parcela RWACOM referido no caput aplica-se às
+operações mantidas em aberto no dia a que se refira a apuração, sujeitas à variação do preço de
+mercadorias negociadas nos mercados de bolsa ou balcão organizado, inclusive aos instrumentos
+financeiros derivativos, com exceção das operações referenciadas em ouro ativo financeiro ou
+instrumento cambial. (Redação dada, a partir de 1º/10/2019, pela Circular nº 3.947, de
+25/6/2019.)
+§ 1º-A Na apuração da exposição bruta de posições em instrumentos financeiros
+derivativos que tenham mesmo ativo objeto, mesma data de vencimento, mesmo local de entrega
+e que sejam denominadas na mesma moeda, deve ser considerado apenas o valor absoluto da
+diferença entre as posições compradas e as posições vendidas. (Incluído, a partir de 1º/1/2020,
+pela Circular nº 3.961, de 24/9/2019.)
 § 2º As instituições devem manter à disposição do Banco Central do Brasil os
 critérios utilizados para determinar os ativos considerados em cada tipo de mercadoria.
-Art. 2º Para a apuração das exposições líquidas (ELi) e da exposição bruta (EB),
-o número de unidades-padrão obtido da mercadoria de referência (sacas, arrobas, etc.) deve ser
+§ 3º O cálculo de que trata esta Resolução aplica-se aos instrumentos
+classificados na carteira bancária e aos instrumentos classificados na carteira de negociação,
+conforme definidas na regulamentação em vigor. (Incluído, a partir de 1º/7/2023, pela Resolução
+BCB nº 266, de 25/11/2022.)
+Art. 2º Para a apuração das exposições líquidas (ELi) e da exposição bruta (EB), o
+número de unidades-padrão obtido da mercadoria de referência (sacas, arrobas, etc.) deve ser
 multiplicado pelo respectivo valor de mercado, expresso em reais, da mercadoria no mercado à
 vista.
 § 1º A metodologia de apuração do valor de mercado, expresso em reais, das
@@ -90,6 +105,11 @@ seu tamanho e pelo delta da opção, que é definido como a variação do preço
 fundos de investimento devem ser tratados de forma consistente com base na composição
 proporcional de suas carteiras ou, na sua impossibilidade, como uma posição em uma
 mercadoria.
+
+Circular nº 3.639, de 4 de março de 2013
+
+Página 2 de 3
+
 § 4º Não integram a base de cálculo da parcela RWACOM as operações nas quais a
 instituição atue exclusivamente como intermediadora, não assumindo quaisquer direitos ou
 obrigações para com as partes.
@@ -104,11 +124,6 @@ respectivas operações.
 Art. 4º Esta Circular entra em vigor em 1º de outubro de 2013.
 Art. 5º Fica revogada, a partir de 1º de outubro de 2013, a Circular nº 3.368, de
 12 de setembro de 2007.
-
-Circular nº 3.639, de 4 de março de 2013
-
-Página 2 de 3
-
 Parágrafo único. As citações à Circular nº 3.368, de 2007, passam a ter como
 referência esta Circular.
 

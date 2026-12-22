@@ -13,9 +13,9 @@ atualizacoes: ["Circular BCB nº 3.667/2013 - Alteração: art. 3º.", "Circular
 normas_vinculadas: ["CIRCULAR 3691/2013", "CIRCULAR 3667/2013", "CIRCULAR 3280/2005", "RESOLUÇÃO 3568/2008"]
 referencias: ["Lei nº 4.131/1962, art. 23.", "Lei nº 4.595/1964, art. 9º; art. 10, VII; art. 11, III.", "Resolução CMN nº 3.568/2008.", "Circular BCB n° 3.280/2005.", "Altera RMCCI 1-Índice (a partir de 1°/10/2013).", "Inclui RMCCI 1-8-A (a partir de 1°/10/2013).", "Revoga RMCCI 1-8 (a partir de 1°/10/2013)."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3626"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3626_v3_l.pdf"
-sha256_arquivo: 0ae2088662110e578531bbbdc5c066e0a4f3af55804f5fae4b9d551af21e7e10
-baixado_em: 2026-11-10
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49020/Circ_3626_v3_L.pdf"
+sha256_arquivo: 6811b81c4415e88d84f03798523845d7b3c80eb03d4946c85abc2d542b82f908
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.626
 
@@ -47,7 +47,6 @@ Diretor de Política Econômica
 
 Anthero de Moraes Meirelles
 Diretor de Fiscalização
-
 Este texto não substitui o publicado no DOU de 20/2/2013, Seção 1, p. 44-47, e no Sisbacen.
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
@@ -140,7 +139,7 @@ Cancelamento e Baixa de Contrato de Câmbio - 7
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 2 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO: 1 - Mercado de Câmbio
@@ -158,8 +157,8 @@ Multa sobre Operações de Importação - 5
 
 12
 
-Contas de Domiciliados no Exterior em Moeda Nacional e Transferências Internacionais
-em Reais
+Contas de Domiciliados no Exterior em Moeda Nacional e Transferências Internacionais em
+Reais
 Disposições Gerais - 1
 Movimentações - 2
 Cumprimento de Ordens de Pagamento em Reais - 3
@@ -168,13 +167,13 @@ Cumprimento de Ordens de Pagamento em Reais - 3
 
 Conta em Moeda Estrangeira..........................................................................................
 Disposições Gerais - 1
-Contas de Movimentação Restrita de Agências de Turismo e Prestadores de
-Serviços Turísticos - 2
+Contas de Movimentação Restrita de Agências de Turismo e Prestadores de Serviços
+Turísticos - 2
 Embaixadas, Legações Estrangeiras e Organismos Internacionais - 3
 Empresa Brasileira de Correios e Telégrafos - ECT - 4
 Empresas Administradoras de Cartão de Crédito Internacional - 5
-Empresas Encarregadas da Implementação e Desenvolvimento de Projetos
-do Setor Energético - 6
+Empresas Encarregadas da Implementação e Desenvolvimento de Projetos do Setor
+Energético - 6
 Estrangeiros Transitoriamente no País e Brasileiros Residentes no Exterior - 7
 Sociedades Seguradoras, Resseguradoras e Corretoras de Resseguro - 8
 Transportadores Residentes, Domiciliados ou com sede no Exterior - 9
@@ -194,8 +193,8 @@ Disposições Gerais - 1
 Conselho de Segurança das Nações Unidas (CSNU) - 2
 Cuba - 3
 Hungria - 4
-Países que não aplicam as recomendações do Grupo de Ação contra a
-Lavagem de Dinheiro e o Financiamento do Terrorismo - GAFI- 5
+Países que não aplicam as recomendações do Grupo de Ação contra a Lavagem de
+Dinheiro e o Financiamento do Terrorismo - GAFI- 5
 
 16
 
@@ -216,7 +215,7 @@ Disposições Específicas sobre Importações - 11
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-2
+Página 3 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO: 1 - Mercado de Câmbio
@@ -263,13 +262,13 @@ Modelo de comunicação do banco sob intervenção ou em liquidação extrajudic
 
 14
 
-Ajuste Brasil / Hungria - Modelo de carta apresentando o resumo e a apuração dos
-valores líquidos a pagar e/ou a receber
+Ajuste Brasil / Hungria - Modelo de carta apresentando o resumo e a apuração dos valores
+líquidos a pagar e/ou a receber
 
 15
 
-Ajuste Brasil / Hungria - Modelo de declaração de reembolso devido ao Banco Central
-do Brasil relativo a operações de venda de câmbio
+Ajuste Brasil / Hungria - Modelo de declaração de reembolso devido ao Banco Central do Brasil
+relativo a operações de venda de câmbio
 
 16
 
@@ -281,13 +280,16 @@ CCR - Modelo de carta para adesão ao Convênio
 
 18
 
+(Revogado) Circular nº 3.530/2011
+(Revogado) Circular nº 3.530/2011
+(Revogado) Circular nº 3.530/2011
 CCR - Modelo de comunicação sobre "operação triangular"
-
-23
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-3
+23
+
+Página 4 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -298,32 +300,30 @@ SEÇÃO
 
 1.
 
-As codificações relativas à natureza das operações constantes deste título constituem o Código
-de Classificação a que se refere o § 1° do art. 23 da Lei nº 4.131, de 3 de setembro de 1962.
+As codificações relativas à natureza das operações constantes deste título constituem o Código de
+Classificação a que se refere o § 1° do art. 23 da Lei nº 4.131, de 3 de setembro de 1962.
 
 2.
 
-A classificação incorreta sujeita as instituições financeiras e demais instituições autorizadas a
-funcionar pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, às
-penalidades previstas na legislação e a outras sanções administrativas por parte do Banco
-Central do Brasil.
+A classificação incorreta sujeita as instituições financeiras e demais instituições autorizadas a funcionar
+pelo Banco Central do Brasil, autorizadas a operar no mercado de câmbio, às penalidades previstas na
+legislação e a outras sanções administrativas por parte do Banco Central do Brasil.
 
 3.
 
-A existência de códigos para classificação de operações e a possibilidade de efetuar registros
-no Sistema Câmbio não elidem a responsabilidade das partes envolvidas quanto à observância
-de disposições legais, bem como de normas e procedimentos específicos definidos pelo Banco
-Central do Brasil ou outros órgãos/entidades governamentais.
+A existência de códigos para classificação de operações e a possibilidade de efetuar registros no Sistema
+Câmbio não elidem a responsabilidade das partes envolvidas quanto à observância de disposições legais,
+bem como de normas e procedimentos específicos definidos pelo Banco Central do Brasil ou outros
+órgãos/entidades governamentais.
 
 4.
 
-As operações de câmbio relativas a transferências financeiras do e para o exterior, a título de
-devolução de valores não aplicados na finalidade originalmente indicada ou transferidos de
-forma indevida, devem ser:
+As operações de câmbio relativas a transferências financeiras do e para o exterior, a título de devolução de
+valores não aplicados na finalidade originalmente indicada ou transferidos de forma indevida, devem ser:
 a)
 
-classificadas sob o mesmo código de natureza da operação de câmbio a que se vincula a
-devolução, com utilização do código de grupo "49 - devolução de valores"; e
+classificadas sob o mesmo código de natureza da operação de câmbio a que se vincula a devolução,
+com utilização do código de grupo "49 - devolução de valores"; e
 
 b)
 
@@ -331,19 +331,17 @@ vinculadas ao contrato de câmbio original.
 
 5.
 
-Na hipótese de devolução de valores relativos a operações objeto de registro no Banco Central
-do Brasil, deve ser indicado no campo próprio do contrato de câmbio de devolução, o número
-do respectivo registro.
+Na hipótese de devolução de valores relativos a operações objeto de registro no Banco Central do Brasil,
+deve ser indicado no campo próprio do contrato de câmbio de devolução, o número do respectivo registro.
 
 6.
 
-Dúvidas com relação à aplicação das disposições contidas neste capítulo podem ser dirimidas
-com o Departamento de Monitoramento do Sistema Financeiro (Desig) do Banco Central do
-Brasil.
+Dúvidas com relação à aplicação das disposições contidas neste capítulo podem ser dirimidas com o
+Departamento de Monitoramento do Sistema Financeiro (Desig) do Banco Central do Brasil.
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 5 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -362,39 +360,39 @@ SUBSEÇÃO : 1 - Definições Gerais
 A natureza da operação é integrada por doze elementos, como segue:
 a)
 
-código da natureza do fato que origina a operação de câmbio: composto pelos cinco
-algarismos iniciais (subseções 2 a 14);
+código da natureza do fato que origina a operação de câmbio: composto pelos cinco algarismos
+iniciais (subseções 2 a 14);
 
 b)
 
-natureza do cliente comprador ou vendedor da moeda estrangeira, no país: composta
-pelos dois algarismos seguintes (subseção 15);
+natureza do cliente comprador ou vendedor da moeda estrangeira, no país: composta pelos dois
+algarismos seguintes (subseção 15);
 
 c)
 
-indicação relativa à existência ou não de aval do governo brasileiro, concedido
-diretamente pela União ou por conta desta (subseção 16);
+indicação relativa à existência ou não de aval do governo brasileiro, concedido diretamente pela
+União ou por conta desta (subseção 16);
 
 d)
 
-natureza do pagador/recebedor no exterior: representada pelo nono e décimo algarismos
-(subseção 17); e
+natureza do pagador/recebedor no exterior: representada pelo nono e décimo algarismos (subseção
+17); e
 
 e)
 
-identificação do grupo ao qual pertence a operação: representada pelos dois últimos
-algarismos (subseção 18).
+identificação do grupo ao qual pertence a operação: representada pelos dois últimos algarismos
+(subseção 18).
 
 Para fins de classificação das operações cursadas no mercado de câmbio, conceitua-se:
 a)
 
-curto prazo: obrigações e direitos cujo prazo total para pagamento/recebimento não
-exceda a 360 dias;
+curto prazo: obrigações e direitos cujo prazo total para pagamento/recebimento não exceda a 360
+dias;
 
 b)
 
-longo prazo: obrigações e direitos cujo vencimento final ocorra em prazo superior a 360
-dias ou que não tenham vencimento determinado.
+longo prazo: obrigações e direitos cujo vencimento final ocorra em prazo superior a 360 dias ou que
+não tenham vencimento determinado.
 
 A presente seção está dividida nas seguintes subseções:
 SUBSEÇÃO
@@ -443,9 +441,9 @@ Grupo
 17
 18
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 6 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -479,9 +477,9 @@ Ajustes em transações comerciais
 
 12043
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 7 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -586,9 +584,9 @@ Ferroviário e aeroespacial
 
 22923
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 8 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -656,9 +654,9 @@ Outros serviços relacionados a seguros
 
 27911
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 9 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -694,9 +692,9 @@ Saques
 
 32119
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 10 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -768,9 +766,9 @@ Outras transferências de capital
 
 37224
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 11 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -845,8 +843,7 @@ Consultoria de negócios e relações públicas
 
 47142
 
-Publicidade, pesquisas de mercado e de opinião e participações em feiras e
-exposições
+Publicidade, pesquisas de mercado e de opinião e participações em feiras e exposições
 
 47159
 
@@ -896,11 +893,11 @@ Direitos de exploração/utilização
 Fornecimento de
 Tecnologia
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
 47506
 
-1
+Página 12 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -995,9 +992,9 @@ Créditos de carbono/direitos de emissão
 
 47939
 
-Circular nº 3.626 de 19 defevereiro de 2013
+Circular nº 3.626 de 19 de fevereiro de 2013
 
-2
+Página 13 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1093,7 +1090,7 @@ Juros de mora e multas por atraso de pagamento
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 14 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1207,7 +1204,7 @@ Participação do Brasil no capital de organismos internacionais
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 15 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1231,7 +1228,7 @@ Compra e venda de imóveis no exterior
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-2
+Página 16 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1352,7 +1349,7 @@ Financiamentos
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 17 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1408,7 +1405,7 @@ Compra e venda de imóveis no país
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-2
+Página 18 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1416,7 +1413,7 @@ TÍTULO
 CAPÍTULO : 8-A - Codificação das Operações de Câmbio
 SEÇÃO
 : 2 - Natureza da Operação
-SUBSEÇÃO : 11 - Arbitragens
+SUBSEÇÃO : 11 - Arbitragem
 
 NATUREZA DA OPERAÇÃO
 
@@ -1442,7 +1439,7 @@ Liquidação futura
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 19 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1475,14 +1472,14 @@ Com ouro
 
 93024
 
-Operações com instituição bancária do exterior, em contrapartida a reais em espécie
-recebidos do ou enviados para o exterior
+Operações com instituição bancária do exterior, em contrapartida a reais em espécie recebidos
+do ou enviados para o exterior
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
 90500
 
-1
+Página 20 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1516,13 +1513,13 @@ Vendas de mercado ao Banco Central
 
 95101
 
-NOTA: Esta subseção não abrange as operações de compra ou de venda de moeda estrangeira
-ao Banco Central para, respectivamente, constituição ou liberação de depósitos em moeda
-estrangeira que se classificam na subseção 14.
+NOTA: Esta subseção não abrange as operações de compra ou de venda de moeda estrangeira ao Banco
+Central para, respectivamente, constituição ou liberação de depósitos em moeda estrangeira que se
+classificam na subseção 14.
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 21 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1536,8 +1533,8 @@ NATUREZA DA OPERAÇÃO
 
 Nº CÓDIGO
 
-Ajuste da posição cambial relativamente a operações com informações enviadas via
-aplicativo PSTAW10
+Ajuste da posição cambial relativamente a operações com informações enviadas via aplicativo
+PSTAW10
 
 99000
 
@@ -1565,14 +1562,14 @@ Pagamento da dívida externa para aplicação em projetos ambientais
 
 99183
 
-Agências de turismo e meios de hospedagem de turismo - operações com bancos e
-outras instituições integrantes do SFN
+Agências de turismo e meios de hospedagem de turismo - operações com bancos e outras
+instituições integrantes do SFN
 
 33606
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 22 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1665,7 +1662,7 @@ Agentes e representantes de entidades no exterior
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 23 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1677,14 +1674,14 @@ SUBSEÇÃO : 16 - Aval do Governo Brasileiro
 
 1.
 
-A existência de aval do Governo brasileiro (diretamente concedido pela União ou por conta
-desta) deve ser indicada por:
+A existência de aval do Governo brasileiro (diretamente concedido pela União ou por conta desta)
+deve ser indicada por:
 S - nas transações com aval do Governo brasileiro;
 N - nas transações sem aval do Governo brasileiro.
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 24 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1775,7 +1772,7 @@ Sem pagador/recebedor no exterior
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 25 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1843,7 +1840,7 @@ Outros
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 26 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO
@@ -1879,12 +1876,13 @@ Operação em que cliente e/ou pagador/recebedor não é empresa
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 27 de 28
 
 REGULAMENTO DO MERCADO DE CÂMBIO E CAPITAIS INTERNACIONAIS
 TÍTULO : 1 - Mercado de Câmbio
 CAPÍTULO: 8-A - Codificação das Operações de Câmbio
-SEÇÃO : 4 - Forma de Entrega da Moeda Estrangeira
+SEÇÃO
+: 4 - Forma de Entrega da Moeda Estrangeira
 
 FORMA DE ENTREGA
 
@@ -1928,4 +1926,4 @@ Simbólica
 
 Circular nº 3.626 de 19 de fevereiro de 2013
 
-1
+Página 28 de 28

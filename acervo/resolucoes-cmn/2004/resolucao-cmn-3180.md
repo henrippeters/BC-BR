@@ -12,13 +12,15 @@ atualizacoes: ["Resolução CMN nº 4.880/2020 - Revogação total, a partir de 
 normas_vinculadas: ["RESOLUÇÃO CMN 4880/2020", "RESOLUÇÃO 2938/2002", "RESOLUÇÃO 2932/2002", "CIRCULAR 3495/2010", "CIRCULAR 3322/2006"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, inciso VIII, e 9º.", "Altera Resolução CMN nº 2.932/2002 - Dá nova redação art. 7º. Inclui art. 6º-A.", "Revoga Resolução CMN nº 2.938/2002."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3180"
-arquivo: "https://www.bcb.gov.br/pre/normativos/res/2004/pdf/res_3180_v1_o.pdf"
-sha256_arquivo: 4edffabd5d213f1b662469e6f99d56722e062b9b79205b489bc959c94e57691e
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/46436/Res_3180_v2_L.pdf"
+sha256_arquivo: a555f85d9fb65effd2f5ac8a8b2cb6fd42ff5c1bdcb7114e0c199bbe196deadc
+baixado_em: 2026-12-22
 ---
 # Resolução Nº 3.180
 
-RESOLUÇÃO Nº 3180
+RESOLUÇÃO Nº 3.180
+Documento normativo revogado, a partir de 1º/3/2021, pela Resolução CMN nº 4.880, de
+23/12/2020.
 Altera disposições relativas à suspensão do
 atendimento ao público nas dependências das
 instituições financeiras e demais instituições
@@ -28,7 +30,7 @@ O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei 4.595, de 31 de
 dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão
 realizada em 29 de março de 2004, tendo em vista o disposto no art. 4º, inciso VIII, da referida
 lei,
-R E S O L V E U:
+RESOLVEU:
 Art. 1º Incluir o art. 6º-A e alterar o art. 7º da Resolução 2.932, de 28 de fevereiro
 de 2002, que passam a vigorar com a seguinte redação:
 "Art. 6º-A As instituições financeiras e demais instituições autorizadas a
@@ -51,13 +53,13 @@ interesse público, em situações especiais que venham a se apresentar, em todo
 território nacional;
 III - revogado. (NR)"
 Art. 2º Esta resolução entra em vigor na data de sua publicação.
+Resolução nº 3180, de 29 de março de 2004
+
 Art. 3º Fica revogada a Resolução 2.938, de 8 de março de 2002.
 Brasília, 29 de março de 2004.
-Resolução nº 3180, de 29 de março de 2004
 
 Afonso Sant'Anna Bevilaqua
 Presidente, interino
-
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
 Resolução nº 3180, de 29 de março de 2004

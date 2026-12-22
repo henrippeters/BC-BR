@@ -12,13 +12,14 @@ atualizacoes: ["Circular BCB nº 3.482/2010 - Dá nova redação ao art. 14.", "
 normas_vinculadas: ["RESOLUÇÃO BCB 130/2021", "RESOLUÇÃO 3442/2007", "RESOLUÇÃO 3198/2004", "RESOLUÇÃO 2682/1999", "CIRCULAR 3482/2010", "CIRCULAR 3192/2003", "CIRCULAR 2676/1996"]
 referencias: ["Lei nº 4.595/1964, art. 10, inciso IX.", "Lei nº 11.795/2008, arts. 6º e 7º.", "Resolução CMN nº 2.682/1999, arts. 12 e 13.", "Resolução CMN nº 3.442/2007, arts. 23, 26 e 46.", "Cita o Regulamento anexo à Resolução CMN nº 3.198/2004, arts. 1º; 5º; 10; 21, incisos II e III.", "Cita o Regulamento anexo à Circular BCB nº 3.192/2003, arts. 1º; 5º; 13, incisos II e III.", "Revoga Circular BCB nº 2.676/1996."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3467"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2009/pdf/circ_3467_v2_l.pdf"
-sha256_arquivo: 1b77968375e00a3f20f5b8fa1888964b43751d6f8465db64542b648e7a138121
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/47518/Circ_3467_v3_L.pdf"
+sha256_arquivo: 665d9d04646534feab1ac15daeaee93ec71f08b4db5024b5822eed4e2466934d
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.467
 
-CIRCULAR Nº 3467
+CIRCULAR Nº 3.467
+Documento normativo revogado, a partir de 1º/1/2022, pela Resolução BCB nº 130, de 20/8/2021.
 Estabelece critérios para elaboração dos relatórios
 de avaliação da qualidade e adequação do sistema
 de controles internos e de descumprimento de
@@ -28,7 +29,7 @@ A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 11 de
 setembro de 2009, com base nos arts. 10, inciso IX, da Lei nº 4.595, de 31 de dezembro de 1964, 6º e
 7º da Lei nº 11.795, de 8 de outubro de 2008, 13 da Resolução nº 2.682, de 21 de dezembro de 1999, e
 46 da Resolução nº 3.442, de 28 de fevereiro de 2007,
-D E C I D I U:
+DECIDIU:
 Art. 1º O relatório de avaliação da qualidade e adequação do sistema de controles
 internos, inclusive sistemas de processamento eletrônico de dados e de gerenciamento de riscos,
 elaborado como resultado do trabalho de auditoria independente, conforme previsto no art. 21, inciso
@@ -49,10 +50,9 @@ investimento e caixas econômicas;
 II - demais instituições autorizadas a funcionar pelo Banco Central do Brasil obrigadas a
 constituir comitê de auditoria nos termos do art. 10 do Regulamento anexo à Resolução nº 3.198, de
 2004.
+
 § 2º Para as administradoras de consórcio, cooperativas de crédito e demais instituições
 financeiras não enquadradas no § 1º, o relatório mencionado no caput deve abordar obrigatoriamente a
-Circular nº 3467, de 14 de setembro de 2009
-
 descrição dos controles referidos no inciso III, sem prejuízo de relato sobre os demais aspectos
 estabelecidos neste artigo, quando relevantes.
 Art. 2º A descrição dos aspectos relativos ao ambiente de controle previsto no art. 1°,
@@ -87,10 +87,13 @@ deve abordar as atividades de acompanhamento sistemático, de forma a permitir a
 cumprimento dos objetivos da instituição, dos limites estabelecidos e das leis e regulamentos
 aplicáveis, bem como assegurar a pronta correção de desvios, incluindo, pelo menos, os seguintes
 elementos:
+
+Circular nº 3.467, de 14 de setembro de 2009
+
+2
+
 I - políticas e procedimentos a respeito da segregação de atividades, de modo a evitar
 conflitos de interesse e acúmulo de funções incompatíveis;
-Circular nº 3467, de 14 de setembro de 2009
-
 II - políticas de autorizações específicas e gerais;
 III - normas para elaboração dos relatórios contábeis e administrativos;
 IV - processos de revisão e conciliação contábil, bem como procedimentos de inspeção
@@ -121,11 +124,13 @@ II - atribuições da auditoria interna relativas aos controles internos, à ges
 à frequência dos trabalhos de auditoria nos últimos doze meses;
 III - atividades de monitoramento contínuo realizadas durante o desenvolvimento das
 operações; e
+
+Circular nº 3.467, de 14 de setembro de 2009
+
+3
+
 IV - testes periódicos de segurança dos sistemas de informações, em especial dos
 mantidos em meio eletrônico.
-
-Circular nº 3467, de 14 de setembro de 2009
-
 Art. 7º O relatório de descumprimento de dispositivos legais e regulamentares, previsto
 no art. 21, inciso III, do Regulamento anexo à Resolução nº 3.198, de 2004, e no art. 13, inciso III, do
 Regulamento anexo à Circular nº 3.192, de 2003, pode ser apresentado como parte do relatório de
@@ -158,12 +163,15 @@ determinaram a decisão e a ciência do auditor substituído, o qual, na hipóte
 deve apontar as justificativas de sua discordância.
 § 3º A documentação a que se refere o § 2º deve ser mantida na instituição à disposição
 do Banco Central do Brasil pelo prazo de 5 (cinco) anos.
+
+Circular nº 3.467, de 14 de setembro de 2009
+
+4
+
 § 4º As disposições deste artigo se aplicam também, no que couber, à substituição
 periódica do responsável técnico pela auditoria de cooperativa de crédito, quando a auditoria de
 demonstrações contábeis for realizada por entidade de auditoria cooperativa de que trata o art. 23 da
 Resolução nº 3.442, de 2007.
-Circular nº 3467, de 14 de setembro de 2009
-
 Art. 11. Os dados relativos ao diretor responsável pelo acompanhamento, supervisão e
 cumprimento das normas e procedimentos de contabilidade e de auditoria, designado na forma dos
 arts. 5º do Regulamento anexo à Resolução nº 3.198, de 2004, e 5º do Regulamento anexo à Circular
@@ -192,16 +200,22 @@ Art. 14. Os relatórios de que tratam os arts. 1º e 7º devem ser elaborados na
 estabelecida nesta circular a partir da data-base de 30 de junho de 2010. (Redação dada pela Circular
 3.482, de 20/01/2010)
 Art. 15. Esta circular entra em vigor na data de sua publicação.
+
+Circular nº 3.467, de 14 de setembro de 2009
+
+5
+
 Art. 16. Fica revogada a Circular nº 2.676, de 10 de abril de 1996.
 Brasília, 14 de setembro de 2009.
 
-Circular nº 3467, de 14 de setembro de 2009
-
 Anthero de Moraes Meirelles
 Diretor
-Este texto não substitui o publicado no DOU e no Sisbacen.
-
-Circular nº 3467, de 14 de setembro de 2009
 
 Antonio Gustavo Matos do Vale
 Diretor
+
+Este texto não substitui o publicado no DOU e no Sisbacen.
+
+Circular nº 3.467, de 14 de setembro de 2009
+
+6

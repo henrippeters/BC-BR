@@ -9,13 +9,13 @@ revogada: false
 responsavel: "SECRE"
 versao_texto: "PDF do portal do BCB"
 publicacao: "Publicado no DOU de 9/3/2015, Seção 1, p. 21-27, retificado no DOU de 11/3/2015, Seção 1, p. 36."
-atualizacoes: ["Circular BCB nº 3.762/2015 - Nova redação: art. 4º, § 2º, IV e V; art. 6º, II, V, VII, X; art. 6º, §§ 1º, 2º, 4º, 5º, 6º; art. 8º, §§ 5º e 6º; art. 9º, §§ 6º e 7º; art. 18, I e II; art. 22, caput; art. 23, I, \"a\", \"b\", \"c\"; art. 23, III; art. 23, §§ 1º a 4º; art. 27, VII; art. 36, caput, I, II; art. 38, II, III e IV; Anexo. Inclusão: art. 4º, § 8º; art. 13, § 8º; art. 18, parágrafo único; art. 23, §§ 5º e 6º; art. 34, parágrafo único; art. 36, § 2º. Renumeração: art. 36, parágrafo único como § 1º. Revogação: art. 4º, § 2º, VI e VII; art. 6º, XI; art. 38, V.", "Circular BCB nº 3.826/2017 - Nova redação: art. 3º, inciso II; art. 11, caput; art. 14, caput; art. 18, caput; art. 22, caput; art. 23, § 1º; art. 46, caput; art. 50, parágrafo único; Anexo. Renomeação: Seções II e IV do Capítulo VI e Subseção III da Seção II do Capítulo VI. Inclusão: art. 11, §§ 5º e 6º; art. 14, § 4º; art. 18, §§ 1º e 2º; art. 20, §§ 1º e 2º; art. 22, § 3º; arts. 45-A e 45-B. Revogação: art. 11, § 2º; art. 14, § 1º; art. 21, § 7º; art. 22, incisos I a III e §§ 1º e 2º; art. 38, inciso IV.", "Circular BCB nº 3.841/2017 - Nova redação: art. 6º, inciso VII; art. 13, inciso II; art. 13, §§ 1º a 3º; art. 16, inciso II, art. 16, §§ 1º e 2º; art. 20, § 1º; art. 31, § 1º; art. 39, inciso IV; e Anexo único. Inclusão: art. 4º, §§ 9º e 10; art. 25, § 4º; art. 27, incisos VIII a X; art. 27, §§ 3º e 4º; art. 4º-A; art. 4º-B; art. 45-C; art. 45-D. Revogação: art. 13, inciso I; art. 16, inciso I; art. 29, inciso I. Alteração a partir de 1º/1/2018 - Nova redação: art. 12, inciso I, \"a\" e \"b\"; art. 12, inciso II, \"a\"; art. 38, inciso II. Inclusão art. 38, §§ 4º a 6º. Revogação art. 12, inciso I, \"c\"; art. 38, inciso II, \"a\" e \"b\".", "Circular BCB nº 3.869/2017 - Nova redação a partir de 1/1/2018: art. 11, caput e §§ 1º, 3º, 4º e 5º; art. 12, inciso II; Anexo único. Revogação, a partir de 1º/1/2018: art. 11, § 6º.", "Circular BCB nº 3.905/2018 - Nova redação: art. 14, § 2º, incisos I e II; art. 45-C.", "Circular BCB nº 3.930/2019 - Revogação, a partir de 1º/1/2020: arts. 46 a 49; e Anexo Único.", "Circular BCB nº 3.986/2020 - Alteração, a partir de 2/3/2020 - Nova redação: art. 6º, inciso X."]
-normas_vinculadas: ["CARTA CIRCULAR 3859/2017", "CARTA CIRCULAR 3835/2017", "CARTA CIRCULAR 3834/2017", "CARTA CIRCULAR 3812/2017", "CARTA CIRCULAR 3768/2016", "CARTA CIRCULAR 3756/2016", "CIRCULAR 3986/2020", "CIRCULAR 3930/2019", "CIRCULAR 3905/2018", "CIRCULAR 3876/2018", "CIRCULAR 3869/2017", "CIRCULAR 3841/2017", "CIRCULAR 3826/2017", "CIRCULAR 3762/2015", "CIRCULAR 3761/2015", "CIRCULAR 3751/2015", "CIRCULAR 3683/2013", "CIRCULAR 3680/2013", "CIRCULAR 3678/2013", "CIRCULAR 3644/2013", "RESOLUÇÃO 4401/2015", "RESOLUÇÃO 4280/2013", "RESOLUÇÃO 4263/2013", "RESOLUÇÃO 4090/2012", "RESOLUÇÃO 2921/2002", "RESOLUÇÃO BCB 54/2020", "RESOLUÇÃO BCB 171/2021", "INSTRUÇÃO NORMATIVA BCB 258/2022", "INSTRUÇÃO NORMATIVA BCB 399/2023", "RESOLUÇÃO BCB 478/2025"]
+atualizacoes: ["Circular BCB nº 3.762/2015 - Nova redação: art. 4º, § 2º, IV e V; art. 6º, II, V, VII, X; art. 6º, §§ 1º, 2º, 4º, 5º, 6º; art. 8º, §§ 5º e 6º; art. 9º, §§ 6º e 7º; art. 18, I e II; art. 22, caput; art. 23, I, \"a\", \"b\", \"c\"; art. 23, III; art. 23, §§ 1º a 4º; art. 27, VII; art. 36, caput, I, II; art. 38, II, III e IV; Anexo. Inclusão: art. 4º, § 8º; art. 13, § 8º; art. 18, parágrafo único; art. 23, §§ 5º e 6º; art. 34, parágrafo único; art. 36, § 2º. Renumeração: art. 36, parágrafo único como § 1º. Revogação: art. 4º, § 2º, VI e VII; art. 6º, XI; art. 38, V.", "Circular BCB nº 3.826/2017 - Nova redação: art. 3º, inciso II; art. 11, caput; art. 14, caput; art. 18, caput; art. 22, caput; art. 23, § 1º; art. 46, caput; art. 50, parágrafo único; Anexo. Renomeação: Seções II e IV do Capítulo VI e Subseção III da Seção II do Capítulo VI. Inclusão: art. 11, §§ 5º e 6º; art. 14, § 4º; art. 18, §§ 1º e 2º; art. 20, §§ 1º e 2º; art. 22, § 3º; arts. 45-A e 45-B. Revogação: art. 11, § 2º; art. 14, § 1º; art. 21, § 7º; art. 22, incisos I a III e §§ 1º e 2º; art. 38, inciso IV.", "Circular BCB nº 3.841/2017 - Nova redação: art. 6º, inciso VII; art. 13, inciso II; art. 13, §§ 1º a 3º; art. 16, inciso II, art. 16, §§ 1º e 2º; art. 20, § 1º; art. 31, § 1º; art. 39, inciso IV; e Anexo único. Inclusão: art. 4º, §§ 9º e 10; art. 25, § 4º; art. 27, incisos VIII a X; art. 27, §§ 3º e 4º; art. 4º-A; art. 4º-B; art. 45-C; art. 45-D. Revogação: art. 13, inciso I; art. 16, inciso I; art. 29, inciso I. Alteração a partir de 1º/1/2018 - Nova redação: art. 12, inciso I, \"a\" e \"b\"; art. 12, inciso II, \"a\"; art. 38, inciso II. Inclusão art. 38, §§ 4º a 6º. Revogação art. 12, inciso I, \"c\"; art. 38, inciso II, \"a\" e \"b\".", "Circular BCB nº 3.869/2017 - Nova redação a partir de 1/1/2018: art. 11, caput e §§ 1º, 3º, 4º e 5º; art. 12, inciso II; Anexo único. Revogação, a partir de 1º/1/2018: art. 11, § 6º.", "Circular BCB nº 3.905/2018 - Nova redação: art. 14, § 2º, incisos I e II; art. 45-C.", "Circular BCB nº 3.930/2019 - Revogação, a partir de 1º/1/2020: arts. 46 a 49; e Anexo Único.", "Circular BCB nº 3.986/2020 - Alteração, a partir de 2/3/2020 - Nova redação: art. 6º, inciso X.", "Resolução BCB nº 614/2026 - Alteração a partir de 1º/7/2027."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 399/2023", "INSTRUÇÃO NORMATIVA BCB 258/2022", "RESOLUÇÃO BCB 614/2026", "RESOLUÇÃO BCB 478/2025", "RESOLUÇÃO BCB 171/2021", "RESOLUÇÃO BCB 54/2020", "RESOLUÇÃO 4401/2015", "RESOLUÇÃO 4280/2013", "RESOLUÇÃO 4263/2013", "RESOLUÇÃO 4090/2012", "RESOLUÇÃO 2921/2002", "CARTA CIRCULAR 3859/2017", "CARTA CIRCULAR 3835/2017", "CARTA CIRCULAR 3834/2017", "CARTA CIRCULAR 3812/2017", "CARTA CIRCULAR 3768/2016", "CARTA CIRCULAR 3756/2016", "CIRCULAR 3986/2020", "CIRCULAR 3930/2019", "CIRCULAR 3905/2018", "CIRCULAR 3876/2018", "CIRCULAR 3869/2017", "CIRCULAR 3841/2017", "CIRCULAR 3826/2017", "CIRCULAR 3762/2015", "CIRCULAR 3761/2015", "CIRCULAR 3751/2015", "CIRCULAR 3683/2013", "CIRCULAR 3680/2013", "CIRCULAR 3678/2013", "CIRCULAR 3644/2013"]
 referencias: ["Lei nº 4.595/1964, art. 10, IX; art. 11, VII.", "Resolução CMN nº 4.090/2012.", "Resolução CMN nº 4.401/2015.", "Cita Lei nº 12.865/2013, art. 6º, V.", "Cita Lei nº 13.097/2015.", "Cita Resoluções CMN ns 2.921/2002, 4.263/2013, 4.280/2013.", "Cita Circular BCB nº 3.644/2013, art. 19, V; art. 24, § 2º.", "Cita Circular BCB nº 3.678/2013, art. 18, caput e §§ 1º a 3º.", "Cita Circular BCB nº 3.680/2013, art. 2º, II.", "Cita Circular BCB nº 3.683/2013, art. 2º, II."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3749"
-arquivo: "https://www.bcb.gov.br/pre/normativos/circ/2015/pdf/circ_3749_v2_l.pdf"
-sha256_arquivo: 9b598563f003801fe46e2073eb64ad28c03d2822c1b83cfba570a5d2725ecaf7
-baixado_em: 2026-11-11
+arquivo: "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48569/Circ_3749_v8_L.pdf"
+sha256_arquivo: 7617217b468f5cca706fc52c5346444a8f1d78e08353bb5198874f5519bf31c4
+baixado_em: 2026-12-22
 ---
 # Circular Nº 3.749
 
@@ -47,7 +47,8 @@ Art. 3º O cenário de estresse padronizado mencionado no art. 2º considera
 choques idiossincráticos e de mercado que resultariam para a instituição, no período de trinta
 dias, em:
 I - perda parcial das captações de varejo;
-II - perda parcial da capacidade de captação de atacado sem colateral;
+II - perda parcial da capacidade de captação de atacado; (Redação dada pela
+Circular nº 3.826, de 26/1/2017.)
 III - perda parcial da capacidade de captar recursos no curto prazo;
 IV - saídas adicionais de recursos, contratualmente previstas, devido ao
 rebaixamento da classificação de risco de crédito da instituição, em até três níveis, incluindo
@@ -90,7 +91,7 @@ definitivo ou vendidos com compromisso de recompra, ou oferecidos como garantia.
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 2 de 37
+Página 2 de 38
 
 I - operacionalmente não tempestivamente monetizáveis durante períodos de
 estresse, observado que:
@@ -110,11 +111,13 @@ II - monetizáveis com perda significativa do seu preço, considerando-se um
 período de trinta dias;
 III - que devem, contratualmente, ser mantidos em carteira;
 IV - recebidos como colateral, inclusive em operações de swap de colateral ou de
-aluguel de ativos, cujos vencimentos das operações sejam inferiores a trinta dias, ou cujos titulares tenham direito de saque nos próximos trinta dias sem necessidade de consentimento prévio
-da instituição; (Redação dada pela Circular nº 3.762, de 20/8/2015.)
+aluguel de ativos, cujos vencimentos das operações sejam inferiores a trinta dias, ou cujos
+titulares tenham direito de saque nos próximos trinta dias sem necessidade de consentimento
+prévio da instituição; (Redação dada pela Circular nº 3.762, de 20/8/2015.)
 V - mantidos em instituições do conglomerado prudencial que não tenham acesso
-aos mercados nos quais esses ativos são negociados e que não possam ser transferidos por qualquer motivo para outras instituições do conglomerado prudencial que detenham acesso a esses
-mercados. (Redação dada pela Circular nº 3.762, de 20/8/2015.)
+aos mercados nos quais esses ativos são negociados e que não possam ser transferidos por
+qualquer motivo para outras instituições do conglomerado prudencial que detenham acesso a
+esses mercados. (Redação dada pela Circular nº 3.762, de 20/8/2015.)
 VI - (Revogado pela Circular nº 3.762, de 20/8/2015.)
 VII - (Revogado pela Circular nº 3.762, de 20/8/2015.)
 § 3º Deve ser gerenciada a necessidade de liquidez em cada moeda para a qual
@@ -130,7 +133,7 @@ do LCR por valor não superior ao de mercado.
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 3 de 37
+Página 3 de 38
 
 § 7º Para fins do disposto no inciso IX do caput, excetuam-se:
 I - as obrigações de instituições enquadradas na alínea “b”, do inciso VIII do art.
@@ -140,6 +143,37 @@ III - os títulos de que trata o inciso II do art. 9º.
 § 8º Os ativos recebidos em operações de compra com compromisso de revenda
 não se enquadram no disposto no inciso IV do § 2º. (Incluído pela Circular nº 3.762, de
 20/8/2015.)
+§ 9º Para fins da avaliação do requisito de que trata o inciso III do caput, a
+instituição deve considerar, entre outros, em relação aos ativos, a volatilidade, o eventual hedge
+para risco de mercado, a qualidade creditícia dos emissores, o grau de subordinação, a
+capacidade de a instituição obter liquidez por meio da venda definitiva ou de operações
+compromissadas e a estabilidade relativa dos referenciais de mercado, tais como preços e
+volumes de negociação, levando em conta as características dos mercados e as jurisdições onde
+os ativos são negociados. (Incluído pela Circular nº 3.841, de 27/7/2017.)
+§ 10. Na consideração dos elementos mencionados no § 9º, a instituição deve
+utilizar critérios consistentes e passíveis de verificação. (Incluído pela Circular nº 3.841, de
+27/7/2017.)
+Art. 4º-A O excesso de HQLA mantido em entidades integrantes do
+conglomerado prudencial somente pode ser reconhecido no estoque de HQLA se:
+I - não houver restrição quanto à sua disponibilidade para uso pela entidade
+controladora, inclusive em casos de estresse; e
+II - estiver livre de qualquer impedimento ou restrição legal, regulatória,
+estatutária ou contratual para sua transferência para entidades que compõem o conglomerado
+prudencial.
+Parágrafo único. O excesso de HQLA de que trata o caput deve ser mensurado
+pela diferença entre o estoque de HQLA mantido pela entidade integrante do conglomerado
+prudencial e o total de saídas líquidas de caixa previstas para os próximos trinta dias para essa
+mesma entidade.
+(Artigo 4º-A incluído pela Circular nº 3.841, de 27/7/2017.)
+Art. 4º-B As instituições devem manter processos para identificar e monitorar
+possíveis restrições à transferência de liquidez de que trata o inciso II do art. 4º-A e para avaliar
+os potenciais riscos de liquidez decorrentes dessas restrições para o conglomerado prudencial
+como um todo. (Incluído pela Circular nº 3.841, de 27/7/2017.)
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 4 de 38
+
 CAPÍTULO V
 DA COMPOSIÇÃO DO ESTOQUE DE HQLA
 Art. 5º O estoque de HQLA é composto por ativos de Nível 1 e de Nível 2.
@@ -160,16 +194,12 @@ inciso II do caput, limitadas ao montante de resgate permitido pelo regulador lo
 dada pela Circular nº 3.762, de 20/8/2015.)
 VI - títulos públicos federais brasileiros aceitos pelo Banco Central do Brasil em
 operações de redesconto intradia;
-VII - títulos públicos federais brasileiros líquidos emitidos no exterior; (Redação
-dada pela Circular nº 3.762, de 20/8/2015.)
+VII - títulos públicos federais brasileiros líquidos emitidos em moeda estrangeira,
+até o limite das saídas líquidas de caixa na respectiva moeda decorrente das operações da
+instituição no Brasil; (Redação dada pela Circular nº 3.841, de 27/7/2017.)
 VIII - títulos líquidos emitidos ou garantidos por:
 a) governos centrais de países estrangeiros, respectivos bancos centrais e
 entidades do setor público (Public Sector Entities – PSEs) que tenham uma classificação de
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 4 de 37
-
 risco melhor ou igual a AA-, ou classificação equivalente, conferida por agência de classificação
 de risco registrada ou reconhecida no Brasil pela Comissão de Valores Mobiliários (CVM); e
 b) organismos multilaterais e Entidades Multilaterais de Desenvolvimento
@@ -177,10 +207,15 @@ b) organismos multilaterais e Entidades Multilaterais de Desenvolvimento
 IX - títulos líquidos emitidos em moeda local ou estrangeira pelo governo central
 ou pelo banco central de demais países, até o limite das saídas líquidas de caixa na respectiva
 moeda, das subsidiárias localizadas no respectivo país;
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 5 de 38
+
 X - montante de reservas compulsórias totais recolhidas no Banco Central do
 Brasil, não consideradas nas parcelas de que tratam os incisos II, III e IV do caput, limitado a
-15% do total de ativos de Nível 1 da instituição no Brasil. (Redação dada pela Circular nº 3.762,
-de 20/8/2015.)
+30% do total de ativos de Nível 1 da instituição no Brasil. (Redação dada, a partir de 2/3/2020,
+pela Circular nº 3.986, de 20/2/2020.)
 XI - (Revogado pela Circular nº 3.762, de 20/8/2015.)
 § 1º As reservas livres ou a liberar de que trata o inciso II do caput correspondem
 à parcela do saldo do valor depositado em banco central, em espécie ou títulos, excedente ao
@@ -208,11 +243,6 @@ o inciso X do caput está limitado aos valores recolhidos no Banco Central do Br
 descontadas as parcelas de que tratam os incisos II, III e IV do caput. (Redação dada pela
 Circular nº 3.762, de 20/8/2015.)
 § 7º Os títulos de que trata o inciso VI do caput incluem:
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 5 de 37
-
 I - o excedente de títulos depositados como garantias em câmaras de liquidação no
 Brasil, entendendo-se por excedente o valor total depositado, deduzido do total de garantias
 requeridas, quando positivo; e
@@ -221,6 +251,10 @@ cotista exclusiva.
 § 8º Para fins do disposto nesta Circular, considera-se PSEs as instâncias
 governamentais de nível inferior à federação, incluindo governos regionais e autoridades locais,
 como estados e municípios, bem como autarquias.
+Circular nº 3.749, de 5 de março de 2015
+
+Página 6 de 38
+
 Seção II
 Dos HQLA de Nível 2
 Art. 7º Os Ativos de Alta Liquidez de Nível 2 podem ser:
@@ -247,11 +281,6 @@ requisitos mínimos estabelecidos nos §§ 3º e 4º.
 § 1º Pode ser considerado no inciso I do caput o valor dos títulos não
 considerados no Nível 1, de que trata o inciso IX do art. 6º, por excederem as saídas líquidas de
 caixa, desde que atendam a todos os critérios para elegibilidade ao Nível 2A.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 6 de 37
-
 § 2º Ao saldo dos títulos de que tratam os incisos I a III do caput deve ser
 aplicado um fator de ponderação de 85% (oitenta e cinco por cento), de forma a reduzir o valor
 considerado dos ativos.
@@ -262,6 +291,10 @@ estresse, caracterizados pelo fato de que seu valor não pode ter sofrido uma qu
 últimos cinco anos de negociação do título.
 § 4º Para serem considerados HQLA de Nível 2A, devem ser observadas as
 seguintes condições quanto aos títulos de que tratam os incisos II e III do caput:
+Circular nº 3.749, de 5 de março de 2015
+
+Página 7 de 38
+
 I - os títulos devem ter uma classificação de risco de longo prazo melhor ou igual
 a AA-, ou classificação equivalente, conferida por agência de classificação de risco registrada ou
 reconhecida no Brasil pela CVM; ou, na ausência de uma classificação de risco de longo prazo,
@@ -290,11 +323,6 @@ ponderação definido no § 5º do art 9º.
 Seção IV
 Dos HQLA de Nível 2B
 Art. 9º Consideram-se Ativos de Alta Liquidez de Nível 2B:
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 7 de 37
-
 I - títulos líquidos emitidos ou garantidos por governos centrais de países
 estrangeiros, respectivos bancos centrais que tenham uma classificação de risco melhor ou igual
 a BBB-, ou classificação equivalente, conferida por agência de classificação de risco registrada
@@ -306,6 +334,11 @@ II - títulos de securitização colateralizados por carteira de financiamento p
 aquisição de imóvel residencial, que atendam aos seguintes requisitos mínimos:
 a) não sejam emitidos pela própria instituição ou por instituição de seu
 conglomerado prudencial;
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 8 de 38
+
 b) não tenham os créditos imobiliários originados na própria instituição ou em
 instituição de seu conglomerado prudencial;
 c) tenham uma classificação de risco de longo prazo melhor ou igual a AA, ou
@@ -332,10 +365,6 @@ III - títulos privados emitidos por empresas não financeiras e não pertencent
 conglomerado prudencial, que atendam aos seguintes requisitos mínimos:
 a) tenham uma classificação de risco de longo prazo entre A+ e BBB-, ou
 classificação equivalente, conferida por agência de classificação de risco registrada ou
-Circular nº 3.749, de 5 de março de 2015
-
-Página 8 de 37
-
 reconhecida no Brasil pela CVM; ou, na ausência de uma classificação de risco de longo prazo,
 tenham uma classificação de risco de curto prazo equivalente; ou na ausência de uma
 classificação de risco conferida por agência de classificação de risco registrada ou reconhecida
@@ -347,6 +376,11 @@ por cento) em um período de trinta dias desde a sua emissão, ou, no mínimo, n
 anos de negociação do título;
 c) tenham sido negociados no mercado secundário por, no mínimo, 60% (sessenta
 por cento) dos dias, nos últimos doze meses; e
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 9 de 38
+
 d) o volume total para compor o HQLA de Nível 2B não pode exceder 25% (vinte
 e cinco por cento) do volume médio mensal de negociação do título nos últimos noventa dias; e
 IV - ações líquidas de empresas não financeiras e não pertencentes ao
@@ -372,11 +406,6 @@ e cinco por cento) do volume médio mensal de negociação da ação nos último
 § 1º As instituições devem ter sistemas adequados para mensurar e controlar os
 riscos dos ativos de que trata o caput, bem como para avaliar seus critérios de elegibilidade a
 HQLA.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 9 de 37
-
 § 2º Pode ser considerado no inciso I do caput o valor dos títulos não
 considerados no Nível 1, de que trata o inciso IX do art. 6º, por excederem as saídas líquidas de
 caixa, desde que atendam a todos os critérios para elegibilidade ao Nível 2B.
@@ -387,6 +416,11 @@ elegibilidade aos Níveis 2A ou 2B não devem ser incluídos no estoque de HQLA 
 um fator de ponderação de 75% (setenta e cinco por cento).
 § 5º Ao saldo dos instrumentos de que tratam os incisos I, III e IV do caput deve
 ser aplicado um fator de ponderação de 50% (cinquenta por cento).
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 10 de 38
+
 § 6º A classificação de risco de que trata a alínea “c” do inciso II e a alínea “a” do
 inciso III do caput, no caso de títulos emitidos em moeda local de determinada jurisdição, pode
 considerar a escala nacional desta jurisdição, caso disponível. (Redação dada pela Circular nº
@@ -402,29 +436,43 @@ várias categorias de obrigações e compromissos, registrados no passivo ou for
 fatores de ponderação.
 Seção I
 Das Captações de Varejo
-Art. 11. Para fins do disposto nesta Circular, são consideradas captações de
-varejo os depósitos, as emissões próprias de instrumentos financeiros e as operações
-compromissadas com títulos emitidos por instituição do próprio conglomerado prudencial em
-que a contraparte seja pessoa natural ou pessoa jurídica de direito privado de pequeno porte.
-§ 1º Para ser considerada pessoa jurídica de direito privado de pequeno porte para
-fins do LCR a contraparte deve:
-I - ser gerenciada pela instituição como cliente de varejo;
-II - possuir na instituição exposições correntes e captações, incluindo créditos e
-débitos decorrentes de operações com derivativos, calculadas separadamente, inferiores a
-R$3.000.000,00 (três milhões de reais);
-III - observar o disposto no inciso II do § 2º do art. 24 da Circular nº 3.644, de
-2013.
+Art. 11. Para fins do dispostos nesta Circular, são consideradas captações de
+varejo os depósitos mantidos na instituição financeira cuja contraparte seja:
+I - pessoa natural; ou
+II - pessoa jurídica de direito privado que atenda aos seguintes requisitos:
+a) seja gerenciada pela instituição como cliente de varejo;
+b) o somatório das exposições correntes e das captações da instituição financeira
+com a pessoa jurídica, incluindo créditos e débitos decorrentes de operações com derivativos,
+calculadas separadamente, seja inferior a R$3.000.000,00 (três milhões de reais); e
+c) tenha receita bruta anual inferior ao limite estabelecido no inciso I do § 1º do
+art. 24 da Circular nº 3.644, de 2013.
+(Caput do artigo 11 com redação dada, a partir de 1º/1/2018, pela Circular nº
+3.869, de 19/12/2017.)
+§ 1º Para o cálculo de que trata a alínea “b” do inciso II, deve-se considerar a
+exposição líquida resultante de operações com derivativos. (Redação dada, a partir de 1º/1/2018,
+pela Circular nº 3.869, de 19/12/2017.)
+§ 2º (Revogado pela Circular nº 3.826, de 26/1/2017.)
+§ 3º Para fins do disposto no caput, devem ser consideradas como única
+contraparte a pessoa natural ou jurídica ou as contrapartes conectadas, assim consideradas as que
+compartilhem o risco de crédito ou o risco de liquidez perante a instituição, inclusive por meio
+de relação de controle, conforme critérios previstos no § 2º do art. 22 da Resolução nº 4.557, de
+2017. (Redação dada, a partir de 1º/1/2018, pela Circular nº 3.869, de 19/12/2017.)
 Circular nº 3.749, de 5 de março de 2015
 
-Página 10 de 37
+Página 11 de 38
 
-§ 2º As emissões e as operações de que trata o caput devem ser adquiridas por
-clientes da própria instituição, sem intermediação ou emissão do instrumento de captação no
-mercado financeiro.
-§ 3º Para o cálculo de que trata o inciso II do § 1º, deve-se considerar a exposição
-líquida resultante de operações com derivativos.
-§ 4º Para fins do disposto neste artigo, a consideração de contraparte deve
-observar a definição prevista no inciso I do § 2º do art. 24 da Circular nº 3.644, de 2013.
+§ 4º Para fins do LCR, incluem-se como captações de varejo os depósitos à vista
+e a prazo. (Redação dada, a partir de 1º/1/2018, pela Circular nº 3.869, de 19/12/2017.)
+§ 5º Para fins do disposto no caput, captações equivalentes a depósitos podem ser
+consideradas como captações de varejo, desde que atendam aos seguintes critérios
+adicionalmente:
+I - sejam realizadas com cliente da própria instituição, sem oferta ou colocação
+pública no mercado de captais; e
+II - sejam resgatáveis diretamente na instituição, no mínimo, pelo valor financeiro
+da emissão.
+(Parágrafo 5º com redação dada, a partir de 1º/1/2018, pela Circular nº 3.869, de
+19/12/2017.)
+§ 6º (Revogado, a partir de 1º/1/2018, pela Circular nº 3.869, de 19/12/2017.)
 Art. 12. São consideradas captações estáveis aquelas referenciadas na moeda do
 país em que foi feita a captação, garantidas pelo Fundo Garantidor de Créditos (FGC), ou pelo
 Fundo Garantidor do Cooperativismo de Crédito (FGCoop), ou por outra entidade que ofereça
@@ -433,47 +481,50 @@ torne o resgate altamente improvável, caracterizado pela observância de pelo m
 seguintes critérios:
 I - no caso em que a contraparte seja pessoa natural:
 a) que o cliente possua conta corrente ou de poupança na instituição há pelo
-menos três anos;
+menos três anos e seja usuário de pelo menos outro produto ou serviço da instituição além da
+conta corrente ou de poupança; ou (Redação dada, a partir de 1º/1/2018, pela Circular nº 3.841,
+de 27/7/2017.)
 b) que o cliente receba benefícios regulares, como salário ou pensão, na
-instituição; ou
-c) que o cliente faça uso de pagamentos regulares agendados por meio de débito
-automático em conta-corrente;
-II - no caso em que a contraparte seja pessoa jurídica de direito privado de
-pequeno porte:
+instituição; (Redação dada, a partir de 1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
+c) (Revogada, a partir de 1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
+II - no caso em que a contraparte seja a pessoa jurídica de direito privado de que
+trata o inciso II do art. 11: (Redação dada, a partir de 1º/1/2018, pela Circular nº 3.869, de
+19/12/2017.)
 a) que o cliente possua conta corrente ou de poupança na instituição há pelo
-menos três anos; ou
+menos três anos e seja usuário de pelo menos outro produto ou serviço da instituição além da
+conta corrente ou de poupança; ou (Redação dada, a partir de 1º/1/2018, pela Circular nº 3.841,
+de 27/7/2017.)
 b) que o cliente efetue sua gestão de caixa na instituição, conforme definido no §
 13 do art. 15.
 § 1º O seguro efetivo de que trata o caput é aquele que:
+Circular nº 3.749, de 5 de março de 2015
+
+Página 12 de 38
+
 a) seja capaz de garantir a capacidade de realizar pagamentos imediatos para as
 garantias de créditos oferecidas;
 b) possua o objeto de suas coberturas claramente definido;
 c) seja de conhecimento público; e
 d) possua capacidade legal para exercer seu mandato, seja operacionalmente
 independente, transparente e mantenha boas práticas de prestação de contas.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 11 de 37
-
 § 2º As captações de varejo que não atenderem os critérios estabelecidos neste
 artigo são consideradas menos estáveis.
 Art. 13. Devem ser consideradas saídas de caixa de varejo:
-I - 3% (três por cento) dos saldos correspondentes a captações de varejo
-consideradas estáveis, cujo seguro-depósito seja do FGC ou do FGCoop;
-II - 5% (cinco por cento) dos saldos correspondentes a demais captações de varejo
-consideradas estáveis; e
+I - (Revogado pela Circular nº 3.841, de 27/7/2017.)
+II - 5% (cinco por cento) dos saldos correspondentes a captações de varejo
+consideradas estáveis; e (Redação dada pela Circular nº 3.841, de 27/7/2017.)
 III - dos saldos correspondentes a captações de varejo consideradas menos
 estáveis:
 a) 20% (vinte por cento), no caso de pessoa natural cujo somatório das captações
 na instituição seja igual ou superior a R$1.500.000,00 (um milhão e quinhentos mil reais);
 b) 10% (dez por cento) dos demais saldos.
-§ 1º Os saldos considerados nos incisos I e II do caput estão limitados ao valor
-coberto pelo seguro-depósito.
-§ 2º As parcelas das captações tratadas nos incisos I e II do caput que excederem
-o limite do seguro-depósito devem ser consideradas nos saldos de que trata o inciso III do caput.
-§ 3º O disposto nos incisos I a III do caput aplica-se ao saldo das captações de
-varejo:
+§ 1º Os saldos considerados no inciso II do caput estão limitados ao valor coberto
+pelo seguro-depósito.(Redação dada pela Circular nº 3.841, de 27/7/2017.)
+§ 2º As parcelas das captações tratadas no inciso II do caput que excederem o
+limite do seguro-depósito devem ser consideradas nos saldos de que trata o inciso III do caput.
+(Redação dada pela Circular nº 3.841, de 27/7/2017.)
+§ 3º O disposto nos incisos II e III do caput aplica-se ao saldo das captações de
+varejo: (Redação dada pela Circular nº 3.841, de 27/7/2017.)
 I - independentemente da existência de colateral;
 II - com vencimento ou notificação para resgate em até trinta dias;
 III - com vencimento superior a trinta dias, caso ofereçam liquidez diária ao
@@ -482,6 +533,11 @@ IV - com vencimento superior a trinta dias, caso não haja vedação legal,
 regulamentar ou contratual para resgate antecipado; ou caso não haja a cobrança de uma
 penalidade significativa para o saque antecipado, definida como a perda de valor maior que o
 rendimento real da operação.
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 13 de 38
+
 § 4º Para depósitos com vencimento acima de trinta dias, mesmo que haja
 vedação legal, regulamentar ou contratual ou a cobrança de penalidade significativa para o saque
 antecipado, o saldo total dessas captações deve compor as saídas de caixa das captações de
@@ -490,11 +546,6 @@ cobrança de penalidade significativa.
 § 5º A instituição deve estabelecer controles e critérios adequados para identificar
 o caráter de excepcionalidade de que trata o § 4º, que sejam documentados e passíveis de
 verificação.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 12 de 37
-
 § 6º O Banco Central do Brasil poderá determinar a reclassificação dos depósitos
 com vencimento acima de trinta dias e com vedação legal, regulamentar ou contratual ou
 penalidade significativa para o saque antecipado caso considere inadequados os controles ou os
@@ -502,39 +553,44 @@ critérios de que trata o § 5º.
 § 7º Para o cálculo do somatório das captações de que trata a alínea “a” do inciso
 III do caput, deve-se considerar a exposição líquida resultante de operações com derivativos se a
 posição líquida em derivativos do cliente for positiva.
-§ 8º Quando o seguro depósito oferecer cobertura para mais de um tipo de depósito, captação, ou emissão, a instituição deve considerar como segurado primeiramente os passivos com vencimentos mais longos, ou aqueles nos quais as contrapartes adquirem direito de saque em prazo maior. (Incluído pela Circular nº 3.762, de 20/8/2015.)
+§ 8º Quando o seguro depósito oferecer cobertura para mais de um tipo de
+depósito, captação, ou emissão, a instituição deve considerar como segurado primeiramente os
+passivos com vencimentos mais longos, ou aqueles nos quais as contrapartes adquirem direito de
+saque em prazo maior. (Incluído pela Circular nº 3.762, de 20/8/2015.)
 Seção II
-Das Captações de Atacado Sem Colateral
-Art. 14. São consideradas captações de atacado sem colateral aquelas que tenham
-como contraparte pessoas jurídicas e para as quais não haja colateral que garanta o risco de
-crédito da operação, conforme definido no caput do art. 20, exceto as consideradas captações de
-varejo.
-§ 1º As emissões próprias de instrumentos financeiros e as operações
-compromissadas com títulos emitidos por instituição do próprio conglomerado prudencial
-adquiridas por clientes da própria instituição, sem intermediação ou emissão do instrumento de
-captação no mercado financeiro, podem ser consideradas como as captações de atacado sem
-colateral de que trata o caput para fins de apuração do LCR.
+Das Captações de Atacado
+(Seção renomeada pela Circular nº 3.826, de 26/1/2017.)
+Art. 14. São consideradas captações de atacado aquelas que tenham como
+contraparte pessoas jurídicas e para as quais não haja colateral que garanta o risco de crédito da
+operação, conforme definido no caput do art. 20. (Redação dada pela Circular nº 3.826, de
+26/1/2017.)
+§ 1º (Revogado pela Circular nº 3.826, de 26/1/2017.)
 § 2º Os saldos a serem considerados no cálculo das saídas de caixa correspondem
 às captações com possibilidade de resgate em até trinta dias e com vencimento superior a trinta
 dias, caso ofereçam liquidez diária ao cliente ou a opção de resgate em até trinta dias,
 considerando que:
-I - para as opcionalidades de resgate que dependam da discricionariedade da
-instituição em permitir seu exercício, devem ser levados em consideração fatores reputacionais,
-que podem limitar a habilidade da instituição em não permitir o exercício da opção;
-II - se os agentes de mercado têm a expectativa de resgatar a captação antes do seu
-vencimento, a instituição deve assumir a possibilidade de resgate para fins do cálculo do LCR.
+I - devem ser levados em consideração fatores reputacionais que podem limitar a
+habilidade da instituição em exercer ou não exercer opcionalidades que permitam a liquidação
+antecipada ou a renovação de suas captações; (Redação dada pela Circular nº 3.905, de
+21/6/2018.)
+II - se os agentes de mercado têm a expectativa de que a captação seja liquidada
+pela instituição antes do seu vencimento contratual, essa expectativa deve ser assumida para fins
+do cálculo das saídas de caixa no LCR. (Redação dada pela Circular nº 3.905, de 21/6/2018.)
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 14 de 38
+
 § 3º As saídas de caixa de que tratam os arts. 14 a 18 devem excluir aquelas
 referentes a depósitos já considerados no § 7º do art. 24 e no § 7º do art. 37.
+§ 4º Não são consideradas captações de atacado aquelas que atenderem ao
+disposto no caput e forem consideradas como captações de varejo. (Incluído pela Circular nº
+3.826, de 26/1/2017.)
 Subseção I
 Dos Depósitos Operacionais
 Art. 15. São considerados depósitos operacionais os recursos mantidos na
 instituição provenientes de clientes de atacado destinados a liquidação, custódia, ou gestão de
 caixa, desde que esses serviços sejam prestados pela instituição.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 13 de 37
-
 § 1º Os serviços de que trata o caput devem atender aos seguintes requisitos:
 I - o cliente depende da instituição para que os serviços lhe sejam prestados nos
 próximos trinta dias;
@@ -557,6 +613,11 @@ depósitos operacionais, que atenda aos seguintes requisitos:
 I - seja documentada e passível de verificação;
 II - seja suficientemente granular para mensurar adequadamente o risco de resgate
 em caso de estresse idiossincrático; e
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 15 de 38
+
 III - leve em consideração a probabilidade de o cliente de atacado manter saldos
 acima da média em relação ao necessário, criando, inclusive, indicadores para identificar os
 clientes que não estejam gerenciando seus depósitos operacionais de forma eficiente.
@@ -570,10 +631,6 @@ cinco menores saldos do somatório dos depósitos à vista dos mesmos clientes n
 anteriores à data-base de cálculo do LCR, desde que observado o disposto neste artigo.
 § 6º O montante dos depósitos à vista acima do resultado calculado no § 5º não
 são considerados depósitos operacionais e devem ser tratados como depósitos de atacado.
-Circular nº 3.749, de 5 de março de 2015
-
-Página 14 de 37
-
 § 7º A metodologia de que trata o § 3º deverá ser submetida a um processo de
 validação independente do processo de desenvolvimento que avalie, no mínimo, a adequação da
 metodologia aos critérios listados neste artigo.
@@ -598,6 +655,10 @@ provisão de guarda, reporte, processamento de ativos ou a execução de procedi
 operacionais e administrativos de atividades relacionadas, em nome do cliente, no processo de
 transação e manutenção de ativos financeiros, estando limitados às seguintes atividades:
 I - liquidação de transações com títulos e valores mobiliários;
+Circular nº 3.749, de 5 de março de 2015
+
+Página 16 de 38
+
 II - transferência de pagamentos contratuais;
 III - processamento de colaterais;
 IV - provisão de custódia relacionada aos serviços de gestão de caixa;
@@ -608,11 +669,6 @@ depósitos com liberação condicionada (escrow), transferência de fundos, tran
 serviços de agência, incluindo serviços de pagamento e de liquidação e certificados de depósito.
 § 13. Para fins do disposto neste artigo e na alínea “b” do inciso II do art. 12, são
 considerados serviços de gestão de caixa a provisão de produtos e serviços aos clientes para o
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 15 de 37
-
 gerenciamento dos seus fluxos de caixa, ativos e passivos e para a condução das transações
 financeiras necessárias para a continuidade do seu negócio, estando limitados às seguintes
 atividades:
@@ -621,19 +677,23 @@ II - coleta e cobrança de recursos;
 III - administração da folha de pagamentos; e
 IV - controle sobre o desembolso de recursos.
 Art. 16. Devem ser consideradas saídas de caixa de depósitos operacionais:
-I - 3% (três por cento) dos saldos correspondentes a depósitos operacionais
-cobertos por seguro-depósito do FGC ou do FGCoop;
-II - 5% (cinco por cento) dos saldos correspondentes a demais depósitos
-operacionais cobertos por outros seguros-depósito efetivos, conforme critérios estabelecidos no §
-1º do art. 12;
+I - (Revogado pela Circular nº 3.841, de 27/7/2017.)
+II - 5% (cinco por cento) dos saldos correspondentes a depósitos operacionais
+cobertos por seguro-depósito do FGC ou do FGCoop ou por outros segurosdepósito efetivos,
+conforme critérios estabelecidos no § 1º do art. 12; (Redação dada pela Circular nº 3.841, de
+27/7/2017.)
 III - 25% (vinte e cinco por cento) dos saldos correspondentes a demais depósitos
 operacionais.
-§ 1º Os saldos referentes aos incisos I e II do caput são limitados ao valor do
-seguro-depósito, considerando o valor médio por cliente do saldo total dos depósitos
-operacionais.
+§ 1º Os saldos referentes ao inciso II do caput são limitados ao valor do segurodepósito, considerando o valor médio por cliente do saldo total dos depósitos operacionais.
+(Redação dada pela Circular nº 3.841, de 27/7/2017.)
 § 2º Devem ser considerados nos saldos de que trata o inciso III do caput toda a
-captação oriunda de depósitos operacionais que não se enquadre nas definições dos incisos I e II
-do caput, inclusive o valor do saldo dessas captações que ultrapasse o valor do limite do segurodepósito.
+captação oriunda de depósitos operacionais que não se enquadre nas definições do inciso II do
+caput, inclusive o valor do saldo dessas captações que ultrapasse o valor do limite do segurodepósito. (Redação dada pela Circular nº 3.841, de 27/7/2017.)
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 17 de 38
+
 Subseção II
 Dos Depósitos de Cooperativas Filiadas
 Art. 17. Devem ser consideradas saídas de caixa de depósitos de cooperativas
@@ -646,18 +706,14 @@ II - prestação de serviços de centralização financeira, definida contratual
 estatutariamente, compreendendo os depósitos das cooperativas filiadas em que o banco
 cooperativo captador e as cooperativas aplicadoras participem de um mesmo fundo garantidor de
 crédito.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 16 de 37
-
 § 2º O Banco Central do Brasil poderá determinar a reclassificação dos depósitos
 de cooperativas filiadas caso esses depósitos não sejam realizados em função do disposto nos
 incisos I e II do § 1º.
 Subseção III
-Das Demais Captações Sem Colateral
-Art. 18. Devem ser consideradas demais saídas de caixa de captações de atacado
-sem colateral:
+Das Demais Captações de Atacado
+(Subseção renomeada pela Circular nº 3.826, de 26/1/2017.)
+Art. 18. Devem ser consideradas demais saídas de caixa de captações de atacado:
+(Redação dada pela Circular nº 3.826, de 26/1/2017.)
 I - 40% (quarenta por cento) dos saldos correspondentes a captações de cliente de
 atacado de que trata o art. 14, provenientes de empresas não-financeiras, de governos centrais e
 respectivos bancos centrais, de organismos multilaterais e EMDs de que trata o art. 19, inciso V,
@@ -672,10 +728,19 @@ de outra entidade que ofereça seguro depósito efetivo, observado o disposto no
 III - 100% (cem por cento) dos saldos correspondentes a demais captações de
 atacado, não colateralizadas e não enquadradas nos arts. 15 a 17 ou nos incisos I ou II deste
 artigo.
-Parágrafo único. Quando o seguro depósito oferecer cobertura para mais de um
-tipo de depósito, captação, ou emissão, a instituição deve considerar como segurado
-primeiramente os passivos com vencimentos mais longos, ou aqueles nos quais as contrapartes
-adquirem direito de saque em prazo maior. (Incluído pela Circular nº 3.762, de 20/8/2015.)
+§ 1º As demais captações de atacado de que trata o inciso III do caput devem
+incluir todas as emissões de títulos e valores mobiliários vincendos em trinta dias,
+independentemente da contraparte provedora de recursos, observado o disposto no § 4º do art.
+14. (Incluído pela Circular nº 3.826, de 26/1/2017.)
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 18 de 38
+
+§ 2º Quando o seguro depósito oferecer cobertura para mais de um tipo de
+depósito, captação, ou emissão, a instituição deve considerar como segurado primeiramente os
+passivos com vencimentos mais longos, ou aqueles nos quais as contrapartes adquirem direito de
+saque em prazo maior. (Incluído pela Circular nº 3.826, de 26/1/2017.)
 Art. 19. Devem ser consideradas saídas de caixa dos saldos referentes aos
 depósitos a prazo com garantia especial do FGC (DPGE) com vencimento nos próximos trinta
 dias:
@@ -683,18 +748,18 @@ I - 100% (cem por cento) do saldo caso não haja limite regulamentar para sua
 renovação nos próximos trinta dias; ou
 II - 0% (zero por cento) do saldo caso haja limite regulamentar para sua renovação
 nos próximos trinta dias.
+
 Seção III
 Das Captações Colateralizadas
 Art. 20. São consideradas captações de atacado colateralizadas aquelas em que o
 colateral garante o risco de crédito da operação em caso de falência, insolvência, liquidação ou
 decretação de regimes especiais.
-Parágrafo único. As captações de que trata o caput:
-Circular nº 3.749, de 5 de março de 2015
-
-Página 17 de 37
-
-I - incluem as operações de venda com compromisso de recompra; e
-II - não incluem aquelas enquadradas no art. 22.
+§ 1º As captações de que tratam o caput estão limitadas a operações
+compromissadas, empréstimo de títulos e valores mobiliários, swaps de colateral e operações
+equivalentes. (Redação dada pela Circular nº 3.841, de 27/7/2017.)
+§ 2º Não devem ser consideradas captações colateralizadas aquelas cujo colateral
+for de emissão de instituição do próprio conglomerado prudencial. (Incluído pela Circular nº
+3.826, de 26/1/2017.)
 Art. 21. Devem ser consideradas saídas de caixa de captações de atacado
 colateralizadas com vencimento, ou passíveis de serem liquidadas, nos próximos trinta dias:
 I - 0% (zero por cento) dos saldos correspondentes se o colateral for elegível a
@@ -707,6 +772,10 @@ IV - 50% (cinquenta por cento) dos saldos correspondentes se o colateral for
 elegível a HQLA de Nível 2B, conforme definido no art. 9º, incisos I, III e IV; e
 V - 100% (cem por cento) dos saldos correspondentes se o colateral não se
 enquadrar nos incisos I a IV.
+Circular nº 3.749, de 5 de março de 2015
+
+Página 19 de 38
+
 § 1º As captações de que tratam os incisos I a V do caput incluem aquelas em
 que o colateral seja de titularidade de terceiros e tenha sido recebido em garantia de outra
 operação com vencimento acima de trinta dias.
@@ -728,32 +797,33 @@ na jurisdição onde a instituição está sediada ou tenha subsidiária.
 compromisso de recompra, com vencimento nos próximos trinta dias, se o colateral for de
 titularidade de terceiro e tenha sido recebido em garantia de outra operação com vencimento
 também nos próximos trinta dias.
+§ 7º (Revogado pela Circular nº 3.826, de 26/1/2017.)
+Seção IV
+Das Demais Captações
+(Seção renomeada pela Circular nº 3.826, de 26/1/2017.)
+Art. 22. Devem ser consideradas saídas de caixa correspondentes a operações de
+captação estruturadas 100% (cem por cento) dos saldos com vencimento nos próximos trinta dias
+ou com vencimento superior a trinta dias caso permitam a liquidação antecipada da operação.
+(Redação dada pela Circular nº 3.826, de 26/1/2017.)
+I - (Revogado pela Circular nº 3.826, de 26/1/2017.)
+II - (Revogado pela Circular nº 3.826, de 26/1/2017.)
+III - (Revogado pela Circular nº 3.826, de 26/1/2017.)
+§ 1º (Revogado pela Circular nº 3.826, de 26/1/2017.)
+§ 2º (Revogado pela Circular nº 3.826, de 26/1/2017.)
+§ 3º As operações de que trata o caput incluem:
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 18 de 37
+Página 20 de 38
 
-§ 7º Para as captações de que trata o caput do art. 20 colateralizadas por ativo de
-emissão própria ou de emissão de instituição pertencente ao mesmo conglomerado prudencial
-deve ser considerado o percentual de saída de caixa previsto no inciso V do caput.
-Seção IV
-Das Emissões no Mercado Financeiro
-Art. 22. Devem ser consideradas saídas de caixa correspondentes a emissões de
-títulos e valores mobiliários vincendos em trinta dias, emitidos com intermediação, ou
-diretamente no mercado financeiro: (Redação dada pela Circular nº 3.762, de 20/8/2015.)
-I - 100% (cem por cento) dos saldos das emissões não colateralizadas;
-II - 100% (cem por cento) dos saldos das emissões colateralizadas; e
-III - 100% (cem por cento) dos saldos referentes a Certificados de Operações
-Estruturadas (COE) de que trata a Resolução nº 4.263, de 5 de setembro de 2013, com
-vencimento nos próximos trinta dias ou com vencimento acima de trinta dias, desde que, nesse
-último caso, contenham opcionalidades que permitam liquidação antecipada.
-§ 1º As emissões de que trata o caput devem considerar as opcionalidades
-embutidas que permitiriam a antecipação do resgate ou da recompra do título.
-§ 2º Para as operações de que trata o inciso III do caput, admite-se classificação e
-tratamento de acordo com as definições das captações previstas nas Seções I e II deste Capítulo,
-desde que atendam aos seguintes requisitos:
-I - sejam emitidos diretamente pelo banco para o cliente; e
-II - constituam investimento com valor nominal protegido.
+I - as captações resultantes da securitização de ativos;
+II - as emissões de títulos garantidos por ativos da instituição emissora, como a
+Letra Imobiliária Garantida (LIG) de que trata a Lei nº 13.097, de 19 de janeiro de 2015, e
+covered bonds em geral; e
+III - as emissões de notas estruturadas, como os Certificados de Operações
+Estruturadas (COE) de que trata a Resolução nº 4.263, de 5 de setembro de 2013, e operações
+estruturadas similares.
+(Parágrafo 3º incluído pela Circular nº 3.826, de 26/1/2017.)
 Seção V
 Das Saídas de Caixa Contratuais
 Art. 23. Devem ser consideradas saídas de caixa contratuais:
@@ -767,11 +837,6 @@ operações de comércio exterior, a operações de repasse e a operações de c
 b) montante em operações de financiamento a comércio exterior a serem
 contratadas ou a ser depositado em bancos correspondentes; (Redação dada pela Circular nº
 3.762, de 20/8/2015.)
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 19 de 37
-
 c) montante a ser pago nos próximos trinta dias decorrente do vencimento de
 obrigações com provedores de recursos de operações de repasse e de captações para
 financiamento de comércio exterior; (Redação dada pela Circular nº 3.762, de 20/8/2015.)
@@ -788,6 +853,10 @@ novembro de 2013;
 II - 100% (cem por cento) dos desembolsos para liquidação de operações
 estruturadas com vencimento nos próximos trinta dias ou com vencimento superior a trinta dias
 que contenham opcionalidades que permitam a liquidação antecipada;
+Circular nº 3.749, de 5 de março de 2015
+
+Página 21 de 38
+
 III - 100% (cem por cento) do montante a ser recolhido em bancos centrais ou a
 ser liberado em operações de crédito direcionadas a serem contratadas nos próximos trinta dias
 para cumprir recolhimentos compulsórios e direcionamentos de crédito exigíveis na data-base de
@@ -808,17 +877,12 @@ conforme definido no art. 9º, inciso II;
 d) 50% (cinquenta por cento) do valor de mercado dos títulos a serem vinculados
 caso o ativo esteja considerado HQLA de Nível 2B para o cálculo do LCR, conforme definido no
 art. 9º, incisos I, III e IV; e
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 20 de 37
-
 VI - 100% (cem por cento) dos pagamentos mínimos, contratualmente previstos,
 de principal, taxas ou juros referentes a captações sem vencimento ou com vencimento acima de
 trinta dias, quando exigíveis nos próximos trinta dias.
 § 1º Para fins do disposto no inciso II do caput, consideram-se operações
 estruturadas aquelas representativas de um conjunto único e indivisível de direitos e obrigações,
-que não se enquadrem como COE. (Redação dada pela Circular nº 3.762, de 20/8/2015.)
+que não se enquadrem no art. 22. (Redação dada pela Circular nº 3.826, de 26/1/2017.)
 § 2º O montante de que trata o inciso III do caput corresponde à diferença entre
 os valores exigíveis dos recolhimentos compulsórios e dos direcionamentos de crédito na database de apuração do LCR e os valores depositados em bancos centrais. (Redação dada pela
 Circular nº 3.762, de 20/8/2015.)
@@ -829,6 +893,10 @@ II - os valores a liberar em operações dedutíveis e em operações de crédit
 direcionadas já contratadas; e
 III - caixa e demais itens considerados no cumprimento de direcionamentos de
 crédito e de recolhimentos compulsórios.
+Circular nº 3.749, de 5 de março de 2015
+
+Página 22 de 38
+
 (Parágrafo 3º com redação dada pela Circular nº 3.762, de 20/8/2015.)
 § 4º O cálculo de que trata o § 2º deve considerar os valores exigíveis futuros de
 requerimentos compulsórios e de exigibilidades de direcionamento de crédito quando, na database, houver períodos de cálculo já finalizados, mas cujos períodos de movimentação se
@@ -846,11 +914,6 @@ Das Operações de Derivativos
 Art. 24. Devem ser consideradas saídas de caixa relacionadas a operações de
 derivativos 100% (cem por cento) do somatório das estimativas de pagamento nos próximos
 trinta dias, apuradas por contraparte.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 21 de 37
-
 § 1º Para as operações que estejam sujeitas ao pagamento de ajustes diários, a
 estimativa de que trata o caput será o valor do ajuste diário a pagar, independentemente do prazo
 de vencimento do contrato.
@@ -869,6 +932,11 @@ contratos derivativos serão exercidos sempre que o resultado seja favorável ao
 do exercício considerando as opcionalidades dos derivativos.
 § 6º Nas estimativas de saídas de caixa das operações passíveis de serem
 liquidadas em trinta dias de que trata este artigo, deve-se:
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 23 de 38
+
 I - deduzir do valor a pagar a devolução dos HQLA dados em garantia,
 considerando os fatores de ponderação aplicáveis definidos nos arts. 6º a 9º; e
 II - adicionar ao valor a pagar a devolução dos HQLA recebidos em garantia, caso
@@ -886,11 +954,6 @@ Seção VII
 Das Exigências Adicionais de Colateral
 Art. 25. Devem ser consideradas saídas de caixa relacionadas a exigências de
 colateral:
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 22 de 37
-
 I - 100% (cem por cento) da chamada adicional de margem de garantia ou
 montante a ser desembolsado a partir de posições com derivativos ou de outras operações
 financeiras que possuam cláusula de gatilho devido ao rebaixamento da classificação de risco de
@@ -911,6 +974,11 @@ consentimento prévio da instituição;
 VI - 100% (cem por cento) da diferença entre os valores dos ativos recebidos em
 garantia que compõem o estoque de ativos HQLA e os valores de outros ativos HQLA de nível
 inferior, após aplicação do fator de ponderação, quando os ativos recebidos em garantia podem
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 24 de 38
+
 ser substituídos, pela contraparte, por outros ativos HQLA de nível inferior, sem necessidade de
 consentimento prévio da instituição; e
 VII - 100% (cem por cento) da estimativa de chamadas adicionais de margem de
@@ -926,14 +994,15 @@ operação ou do colateral.
 substituição do HQLA recebido em garantia por HQLA de diferentes níveis de liquidez, a
 instituição deve assumir que o colateral substituto será o de menor liquidez no LCR
 contratualmente possível de ser substituído pela contraparte.
+§ 4º O impacto do rebaixamento da classificação de risco da instituição de que
+trata o inciso I do caput deve considerar o impacto em todos os tipos de margem de garantia e
+gatilhos contratuais que alteram os direitos da instituição de utilizar colaterais recebidos de
+clientes e não segregados em suas próprias operações. (Incluído pela Circular nº 3.841, de
+27/7/2017.)
 Seção VIII
 Das Linhas de Crédito e de Liquidez
 Art. 26. Devem ser consideradas saídas de caixa referentes a linhas de crédito e
 de liquidez:
-Circular nº 3.749, de 5 de março de 2015
-
-Página 23 de 37
-
 I - percentual variável das linhas de crédito irrevogáveis incondicionalmente e
 revogáveis condicionalmente nos próximos trinta dias, concedidas e não utilizadas:
 a) 5% (cinco por cento) do valor não sacado, caso a contraparte seja cliente de
@@ -947,6 +1016,10 @@ e resseguradora; câmaras de compensação e liquidação que atuam como contrap
 entidades fiduciárias; e entidades beneficiárias; e
 d) 100% (cem por cento) do valor não sacado, caso a contraparte seja instituição
 que não se enquadre nas alíneas “a” a “c”;
+Circular nº 3.749, de 5 de março de 2015
+
+Página 25 de 38
+
 II - percentual variável das linhas de liquidez irrevogáveis incondicionalmente e
 revogáveis condicionalmente nos próximos trinta dias, concedidas e não utilizadas:
 a) 5% (cinco por cento) do valor não sacado, caso a contraparte seja cliente de
@@ -969,11 +1042,6 @@ cliente em data futura, com possibilidade de saque a qualquer momento do prazo v
 contrato, que não sejam consideradas de liquidez.
 § 2º As linhas concedidas a fundos de hedge, fundos do mercado monetário e
 SPEs devem ser consideradas na sua totalidade como linhas de liquidez.
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 24 de 37
-
 § 3º O cálculo do valor concedido e não utilizado pode ser descontado pelo valor
 dos colaterais elegíveis a HQLA, que garantam a linha de crédito ou de liquidez considerando os
 fatores de ponderação aplicáveis definidos nos arts. 6º a 9º, desde que:
@@ -987,6 +1055,11 @@ mercado do colateral.
 apenas o limite de saque deve ser considerado saída de caixa para fins das definições deste
 artigo.
 § 5º Para fins do disposto no inciso I do caput, são consideradas:
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 26 de 38
+
 I - entidades fiduciárias: pessoas jurídicas autorizadas a gerir bens e direitos em
 nome e por conta de terceiros, incluindo administradores e gestores de recursos, de fundos de
 investimento, de clubes de investimento e de fundos de pensão, entidades de previdência
@@ -1011,24 +1084,38 @@ III - 2% (dois por cento) do montante não sacado das linhas de crédito e de
 liquidez incondicionalmente revogáveis;
 IV - o maior valor entre a maior garantia não judicial prestada, incluindo fiança e
 aval, e 1% (um por cento) do saldo total dessas operações, incluindo as garantias judiciais;
-Circular nº 3.749, de 5 de março de 2015
-
-Página 25 de 37
-
 V - o maior valor entre a maior garantia relacionada a obrigações de comércio
 exterior e 5% (cinco por cento) do saldo total dessas operações;
 VI - 100% (cem por cento) das posições vendidas de clientes cujos ativos
-vendidos ou dados em garantia, entregues pela instituição, sejam de titularidade de terceiros; e
+vendidos ou dados em garantia, entregues pela instituição, sejam de titularidade de terceiros;
 VII - 100% (cem por cento) do maior valor entre o montante total de ativos
 recebidos pela instituição com o objetivo de realizar operações de formador de mercado (market
 maker), e o maior desembolso observado, em período de trinta dias, nos últimos cinco anos,
-relacionado a operações de formador de mercado. (Redação dada pela Circular nº 3.762, de
+relacionado a operações de formador de mercado; (Redação dada pela Circular nº 3.762, de
 20/8/2015.).
+VIII - 100% (cem por cento) das saídas de caixa previstas para os próximos trinta
+dias em função da possibilidade de a instituição vir a prestar suporte financeiro a entidades não
+consolidadas; (Incluído pela Circular nº 3.841, de 27/7/2017.)
+IX - 1% (um por cento) dos saldos relativos a depósitos judiciais; e (Incluído pela
+Circular nº 3.841, de 27/7/2017.)
+Circular nº 3.749, de 5 de março de 2015
+
+Página 27 de 38
+
+X - 100% (cem por cento) das saídas de caixa previstas para os próximos trinta
+dias em função de obrigações contingentes, contratuais ou nãocontratuais, não previstas nos
+incisos I a VIII.(Incluído pela Circular nº 3.841, de 27/7/2017.)
 § 1º Na saída de caixa de que trata o inciso II do caput não se incluem os
 colaterais e ativos recebidos como garantia em operações definidas no inciso II do art. 31.
 § 2º Na apuração da maior garantia prestada e do saldo total dessas operações de
 que tratam os incisos IV e V do caput, deve-se considerar somente o montante passível de ser
 desembolsado pela instituição nos próximos trinta dias.
+§ 3º A saída de caixa de que trata o inciso VIII deve ser calculada quando houver
+a expectativa de que a instituição será o principal provedor de liquidez da entidade quando ela
+enfrentar estresse de liquidez. (Incluído pela Circular nº 3.841, de 27/7/2017.)
+§ 4º A metodologia para apuração das saídas de caixa de que tratam os incisos
+VIII e X deve ser definida e aplicada, pela instituição, com base em critérios consistentes e
+passíveis de verificação. (Incluído pela Circular nº 3.841, de 27/7/2017.)
 Seção X
 Das Demais Saídas de Caixa
 Art. 28. Deve ser considerada saída de caixa 100% (cem por cento) do montante
@@ -1036,7 +1123,7 @@ de demais obrigações passíveis de serem liquidadas nos próximos trinta dias 
 arts. 10 a 27.
 Art. 29. Não devem ser considerados como saída de caixa para fins do cálculo do
 LCR:
-I - o resgate de depósitos judiciais;
+I - (Revogado pela Circular nº 3.841, de 27/7/2017.)
 II - os custos e as despesas operacionais; e
 III - as operações passivas vinculadas, realizadas segundo o disposto na Resolução
 nº 2.921, de 17 de janeiro de 2002.
@@ -1053,7 +1140,7 @@ mais tardia possível para o pagamento, a partir dos direitos contratuais das co
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 26 de 37
+Página 28 de 38
 
 Seção I
 Dos Empréstimos Colateralizados
@@ -1081,9 +1168,9 @@ as operações de compra de títulos com compromisso de revenda com vencimento n
 trinta dias e cujo título recebido tenha sido vendido em definitivo ou dado em garantia de outra
 operação com vencimento acima de trinta dias ou que possa ser estendida para além dos
 próximos trinta dias.
-§ 1º Os empréstimos de que trata o inciso I do caput incluem as operações de
-compra com compromisso de revenda que não se enquadrem nos requisitos do inciso II do
-caput.
+§ 1º Para fins do disposto no caput, empréstimos colateralizados estão limitados a
+operações compromissadas, empréstimo de títulos e valores mobiliários, swaps de colateral e
+operações equivalentes. (Redação dada pela Circular nº 3.841, de 27/7/2017.)
 § 2º Não devem ser considerados empréstimos colateralizados aqueles cujo
 colateral for de emissão do tomador dos recursos ou de instituição de seu conglomerado
 prudencial.
@@ -1097,7 +1184,7 @@ do cálculo realizado para as alíneas “b” a “e”.
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 27 de 37
+Página 29 de 38
 
 § 5º Não devem ser consideradas no cálculo do LCR as operações de compra com
 compromisso de revenda, com vencimento nos próximos trinta dias, se o título comprado tiver
@@ -1136,7 +1223,7 @@ c) valor a receber de clientes referentes a créditos cedidos cujos recebimentos
 administrados pela instituição cedente.
 Circular nº 3.749, de 5 de março de 2015
 
-Página 28 de 37
+Página 30 de 38
 
 Parágrafo único. Pagamentos mínimos, contratualmente previstos, de principal,
 taxas ou juros referentes a operações sem vencimento concedidas, quando exigíveis nos
@@ -1175,7 +1262,7 @@ III - resgate das cotas previstas pelo regulamento do fundo ou gestor do fundo.
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 29 de 37
+Página 31 de 38
 
 § 2º As cotas de fundos de investimentos de que trata o caput se referem àquelas
 que não integram as demonstrações contábeis de que trata a Resolução nº 4.280, de 31 de
@@ -1215,7 +1302,7 @@ valor a receber na estimativa de que trata o § 6º 100% (cem por cento) do valo
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 30 de 37
+Página 32 de 38
 
 § 8º Para fins do disposto no inciso II do § 6º é necessário que a instituição possa
 legalmente e seja operacionalmente capaz de reutilizar o colateral em novas operações de
@@ -1239,31 +1326,23 @@ d) 50% (cinquenta por cento) do valor de mercado dos títulos a serem
 desvinculados ou liberados, caso o ativo seja elegível a HQLA de Nível 2B, conforme definido
 no art. 9º, incisos I, III e IV;
 II - 100% (cem por cento) da expectativa de recebimentos referentes ao
-pagamento de instrumentos de pagamento pós-pagos esperados para os próximos trinta dias,
-considerando:
-a) como expectativa de recebimento: o saldo faturado atual a receber nos
-próximos trinta dias de instrumentos de pagamento pós-pagos multiplicado pelo menor valor
-percentual recebido desses instrumentos nos últimos doze meses do saldo total de faturas
-emitidas; e
-b) o saldo a receber de que trata a alínea “a” deste inciso pode incluir os valores a
-receber relativos a compras à vista, compras parceladas, saques efetivados, empréstimos
-concedidos, crédito rotativo, pagamentos de contas e respectivas tarifas;
-(Inciso II com redação dada pela Circular nº 3.762, de 20/8/2015.)
+pagamento de instrumentos de pagamento pós-pagos esperados para os próximos trinta dias;
+(Redação dada, a partir de 1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
+a) (Revogada, a partir de 1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
+b) (Revogada, a partir de 1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
 III - 100% (cem por cento) das seguintes entradas de caixa referentes a operações
 de compra de carteiras de crédito:
 a) valor a receber dos cedentes, referente ao pagamento das parcelas das carteiras
 adquiridas, quando os cedentes permanecem administrando o recebimento das parcelas; e
-Circular nº 3.749, de 5 de março de 2015
-
-Página 31 de 37
-
 b) montante a receber do banco cessionário, decorrente de operações de venda de
 carteira de crédito já contratadas e que serão liquidadas nos próximos trinta dias;
 (Inciso III com redação dada pela Circular nº 3.762, de 20/8/2015.)
-IV - 100% (cem por cento) de demais entradas de caixa contratuais com
-vencimento nos próximos trinta dias, não previstas nos arts. 31 a 37 ou nos incisos I a III deste
-artigo, observados os critérios previstos no art. 30. (Redação dada pela Circular nº 3.762, de
-20/8/2015.).
+IV - (Revogado pela Circular nº 3.826, de 26/1/2017.)
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 33 de 38
+
 V - (Revogado pela Circular nº 3.762, de 20/8/2015.)
 § 1º As entradas de caixa consideradas no inciso I do caput incluem:
 I - os ativos que a instituição tenha a receber nos próximos trinta dias em função
@@ -1289,18 +1368,30 @@ ponderação de 0% (zero por cento).
 § 3º Os ativos a que se referem o inciso I do caput e os incisos II e IV do § 1º não
 podem estar sendo considerados no estoque de HQLA da instituição na data-base de apuração do
 LCR.
-Art. 39. Não devem ser consideradas entradas de caixa:
+§ 4º A expectativa de recebimento de que trata o inciso II do caput deve
+corresponder ao saldo faturado atual a receber pela instituição nos próximos trinta dias de
+instrumentos de pagamento pós-pagos multiplicado pelo menor valor percentual recebido desses
+instrumentos nos últimos doze meses do saldo total de faturas emitidas. (Incluído, a partir de
+1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
+§ 5º Deve ser deduzido da expectativa de recebimentos de que trata o inciso II do
+caput, o saldo faturado atual a receber referente a operações de crédito e similares realizadas
+entre a instituição e seus clientes. (Incluído, a partir de 1º/1/2018, pela Circular nº 3.841, de
+27/7/2017.)
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 32 de 37
+Página 34 de 38
 
+§ 6º Os recebimentos referentes a operações de crédito e similares de que trata o §
+5º devem ser tratados conforme o disposto na Seção II do Capítulo VII desta Circular e no inciso
+IV do art. 39.(Incluído, a partir de 1º/1/2018, pela Circular nº 3.841, de 27/7/2017.)
+Art. 39. Não devem ser consideradas entradas de caixa:
 I - depósitos operacionais da instituição em outras instituições financeiras;
 II - depósitos de cooperativas filiadas na cooperativa central;
 III - linhas de crédito, linhas de liquidez ou outra linha contingente que a
 instituição tenha com outras instituições financeiras;
 IV - expectativa de recebimento referente a pagamentos de linhas de crédito
-rotativo utilizadas, excetuando-se aquelas de que trata o inciso II do art. 38;
+rotativo utilizadas; (Redação dada pela Circular nº 3.841, de 27/7/2017.)
 V - expectativa de recebimento de operações concedidas sem vencimento,
 observado o disposto no parágrafo único do art. 33;
 VI - entradas de caixa relacionadas a receitas não financeiras;
@@ -1324,62 +1415,61 @@ II - deve ser mantido um estoque de HQLA consistente com a necessidade de
 liquidez por moeda relevante; e
 III - devem ser identificados possíveis descasamentos, por moeda, entre o estoque
 de HQLA e as saídas líquidas de caixa previstas.
+
+Circular nº 3.749, de 5 de março de 2015
+
+Página 35 de 38
+
 Parágrafo único. A instituição deverá definir e adotar critérios consistentes e
 passíveis de verificação para classificação da relevância das moedas.
 Art. 44. Devem ser ativamente monitoradas e controladas a exposição ao risco de
 liquidez e a necessidade de captações para cada instituição do conglomerado prudencial e para
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 33 de 37
-
 cada agência ou subsidiária no exterior, bem como para o conglomerado como um todo, levando
 em consideração limites legais, regulatórios e operacionais na transferência de ativos líquidos.
 Art. 45. No cálculo do LCR não devem ser incluídos itens em duplicidade.
+Art. 45-A. Admite-se a utilização de estimativas para parâmetros e montantes
+cuja apuração diária seja de elevada complexidade operacional e para os quais a variação diária
+esperada não represente risco de o cálculo diário do indicador deixar de refletir adequadamente a
+liquidez de curto prazo da instituição, na forma de apuração do LCR.
+§ 1º Os parâmetros e montantes de que trata o caput devem ser atualizados no
+mínimo uma vez por mês ou na ocorrência de evento relevante não esperado.
+§ 2º As metodologias utilizadas nas estimativas de que trata o caput devem ser
+baseadas em critérios consistentes e passíveis de verificação, com informações e alterações
+relevantes documentadas.
+§ 3º As estimativas utilizadas segundo a prerrogativa prevista no caput devem ser
+informadas ao Banco Central do Brasil, no relatório de que trata o art. 50.
+(Artigo 45-A incluído pela Circular nº 3.826, de 26/1/2017.)
+Art. 45-B. O Banco Central do Brasil poderá determinar ajustes na apuração do
+LCR da instituição caso julgue inadequados os processos e metodologias utilizadas. (Incluído
+pela Circular nº 3.826, de 26/1/2017.)
+Art. 45-C. No cálculo do LCR em bases consolidadas, para subsidiária ou agência
+integrante do conglomerado prudencial localizada em jurisdição estrangeira membro do Comitê
+de Basileia para Supervisão Bancária, devem ser utilizadas, quando existentes, as definições de
+captação de varejo e respectivas saídas de caixa previstas na regulamentação relativa ao LCR
+dessa jurisdição em substituição àquelas estabelecidas nesta Circular. (Redação dada pela
+Circular nº 3.905, de 21/6/2018.)
+Art. 45-D. A instituição deve informar imediatamente ao Banco Central do Brasil
+caso haja expectativa de que não será possível cumprir os limites mínimos do LCR estabelecidos
+no art. 5º da Resolução nº 4.401, de 27 de fevereiro de 2015. (Incluído pela Circular nº 3.841, de
+27/7/2017.)
 CAPÍTULO IX
 DA DIVULGAÇÃO DE INFORMAÇÕES REFERENTES AO LCR
-Art. 46. As instituições de que trata o art. 3º da Resolução nº 4.401, de 2015,
-devem divulgar informações relativas à apuração do LCR conforme formato padrão definido no
-Anexo I.
-§ 1º Devem ser divulgadas explicações qualitativas das informações de que trata
-o caput.
-§ 2º O valor das informações de que trata o caput deve ser calculado a partir da
-média simples dos valores diários observados, considerando os dias do trimestre referente à database informada.
-§ 3º Deve ser informada a quantidade de observações diárias usadas no cálculo
-dos valores médios divulgados conforme requerido no caput.
-§ 4º Para as datas-base de divulgação de informações anteriores a 1º de janeiro de
-2017, a média de que trata o § 2º pode considerar valores de final de mês observados,
-considerando os meses do trimestre referente à data-base informada.
-Art. 47. As informações de que trata o art. 46 devem ser divulgadas
-trimestralmente, relativas às datas-base de 31 de março, 30 de junho, 30 de setembro e 31 de
-dezembro, para as informações de natureza quantitativa e para as explicações qualitativas dessas
-informações.
-Parágrafo único. A atualização das informações deve ser feita no prazo máximo
-de sessenta dias para as datas-base de 31 de março, 30 de junho e 30 de setembro, e de noventa
-dias para a data-base de 31 de dezembro.
-Art. 48. As informações de que trata o art. 46 devem estar disponíveis em um
-único local, de acesso público e de fácil localização, em seção específica no sítio da instituição
-na internet.
-Parágrafo único. As informações mencionadas no caput devem estar disponíveis
-juntamente com as relativas à gestão de riscos, à apuração do montante dos ativos ponderados
-pelo risco (RWA) e à apuração do Patrimônio de Referência (PR), na forma do art. 18, caput e
-§§ 1º a 3º, da Circular nº 3.678, de 31 de outubro de 2013.
-Art. 49. Devem ser disponibilizadas as informações de que trata o art. 46
-referentes, no mínimo, aos cinco últimos anos.
-Parágrafo único. Fica dispensada a divulgação das informações para datas-base
-anteriores a 1º de abril de 2016.
+Art. 46. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
+Art. 47. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 34 de 37
+Página 36 de 38
 
+Art. 48. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
+Art. 49. (Revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
 CAPÍTULO X
 DO ENCAMINHAMENTO DE INFORMAÇÕES
 Art. 50. Deve ser encaminhado ao Banco Central do Brasil, na forma a ser por ele
 estabelecida, relatório detalhando a apuração do LCR.
 Parágrafo único. As informações utilizadas para a apuração do LCR devem ser
-mantidas à disposição do Banco Central do Brasil pelo prazo de cinco anos, permitindo o
-monitoramento do LCR por moeda.
+mantidas à disposição do Banco Central do Brasil pelo prazo de, no mínimo, doze meses.
+(Redação dada pela Circular nº 3.826, de 26/1/2017.)
 Art. 51. O diretor indicado nos termos do art. 9º da Resolução nº 4.090, de 24 de
 maio de 2012, é responsável pelas informações de que trata esta Circular.
 CAPÍTULO XI
@@ -1393,159 +1483,10 @@ de 11/3/2015, Seção 1, p. 36, e no Sisbacen.
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 35 de 37
+Página 37 de 38
 
-ANEXO
-(Anexo alterado pela Circular nº 3.762, de 20/8/2015.)
-Informações sobre o indicador Liquidez de Curto Prazo (LCR)
-Valor Médio1
-Valor Ponderado
-(R$ mil)
-Médio2 (R$ mil)
-Número
-da linha
-1
-Número
-da linha
-2
-3
-4
-5
-6
-
-7
-8
-9
-10
-11
-12
-
-13
-14
-15
-16
-Número
-da linha
-17
-18
-19
-20
-
-Ativos de Alta Liquidez (HQLA)
-Total de Ativos de Alta Liquidez
-(HQLA)
-Saídas de Caixa
-Captações de varejo, das quais:
-Captações estáveis
-Captações menos estáveis
-Captações de atacado não
-colateralizadas, das quais:
-Depósitos operacionais (todas as
-contrapartes) e depósitos de
-cooperativas filiadas
-Depósitos não-operacionais (todas as
-contrapartes)
-Demais captações de atacado não
-colateralizadas
-Captações de atacado colateralizadas
-Requerimentos adicionais, dos quais:
-Relacionados a exposição a derivativos
-e a outras exigências de colateral
-Relacionados a perda de captação por
-meio de emissão de instrumentos de
-dívida
-Relacionados a linhas de crédito e de
-liquidez
-Outras obrigações contratuais
-Outras obrigações contingentes
-Total de saídas de caixa
-Entradas de Caixa
-Empréstimos colateralizados
-Operações concedidas em aberto,
-integralmente adimplentes
-Outras entradas de caixa
-Total de entradas de caixa
-Valor Total Ajustado3
-(R$ mil)
-
-21
-22
-23
-
-Total HQLA
-Total de saídas líquidas de caixa
-LCR (%)
-
-1
-
-Corresponde ao saldo total referente ao item de entradas ou saídas de caixa.
-Corresponde ao valor após aplicação dos fatores de ponderação.
-3
-Corresponde ao valor calculado após a aplicação dos fatores de ponderação e dos limites (Nível 2 e 2B e entradas
-de caixa)
-2
+(Anexo único revogado, a partir de 1º/1/2020, pela Circular nº 3.930, de 14/2/2019.)
 
 Circular nº 3.749, de 5 de março de 2015
 
-Página 36 de 37
-
-Instrução de preenchimento da Tabela “Informações sobre o indicador Liquidez de Curto
-Prazo (LCR)”
-Número
-Instrução de Preenchimento
-da linha
-1
-Soma dos HQLA, antes da aplicação de qualquer limite, excluindo ativos que não se
-enquadram nos requerimentos operacionais, conforme arts. 4º a 9º
-2
-Soma das linhas 3 e 4
-3
-Conforme art. 13, incisos I e II, e arts. 11 e 12
-4
-Conforme art. 13, inciso III, e arts. 11 e 12
-5
-Soma das linhas 6, 7 e 8
-6
-Conforme arts. 15 a 17
-7
-Conforme incisos I, II e III do art. 18 e art. 19
-8
-Conforme inciso I do art. 22
-9
-Conforme art. 20 e 21
-10
-Soma das linhas 11, 12 e 13
-11
-Conforme arts. 23 e 25
-12
-Requerimentos de caixa adicionais, relacionados a perda de captação por meio de
-emissão de instrumentos financeiros, conforme incisos II e III do art. 22
-13
-Conforme art. 26
-14
-Conforme arts. 23 e 28
-15
-Conforme art. 27
-16
-Soma das linhas 2, 5, 9, 10, 14 e 15
-17
-Conforme art. 31
-18
-Conforme arts. 32, 33 e alínea “a” do inciso III do art. 38
-19
-Conforme arts. 34 a 38, exceto alínea “a” do inciso III do art. 38
-20
-Soma das linhas 17, 18 e 19
-21
-Total do HQLA após a aplicação de limites aplicáveis no HQLA de Nível 2 e de
-Nível 2B, conforme o art. 7º
-22
-Linha 16 subtraída da linha 20, após a aplicação de limite nas entradas de caixa,
-conforme parágrafo único do art. 2º
-23
-Valor do indicador Liquidez de Curto Prazo (LCR), após a aplicação de limites no
-HQLA de Nível 2 e de Nível 2B e nas entradas de caixa
-
-Circular nº 3.749, de 5 de março de 2015
-
-Página 37 de 37
+Página 38 de 38
