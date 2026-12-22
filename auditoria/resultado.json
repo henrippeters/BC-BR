@@ -1,16 +1,14 @@
 {
   "consulta": "2026-12-22",
   "total_indice": 61289,
-  "comparacoes_marcadores": 61261,
+  "comparacoes_marcadores": 61289,
   "marcadores_divergentes": 0,
   "fichas_processadas": 61289,
   "faltam_fichas": 0,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "ausente_no_acervo": 28,
-    "texto_coincidente": 61233,
+    "texto_coincidente": 61262,
     "ocr_requer_revisao_visual": 24,
-    "pendente": 3,
-    "texto_divergente": 1
+    "pendente": 3
   }
 }
