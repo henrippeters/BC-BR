@@ -35,23 +35,21 @@ jobs:
           if [[ ! -s auditoria/inventario.jsonl || "$ultima_consulta" != "$(date -u +%F)" ]]; then
             python auditar/conferir.py --indice --limite 0
           fi
-          if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then
-            python -u auditar/reparar.py
-            python auditar/conferir.py --limite 0
-            git add acervo auditoria
-            if ! git diff --cached --quiet; then
-              git commit -m "Integrar redações reconferidas com o BCB e preservar evidências"
-              git pull --rebase origin main
-              git push origin HEAD:main
-            fi
-          fi
           tamanho=60
           if jq -e '.faltam_fichas > 0' auditoria/resultado.json >/dev/null; then tamanho=240; fi
           for lote in $(seq 1 24); do
             python -u auditar/conferir.py --limite "$tamanho"
-            git add auditoria
+            if jq -e '.interrupcao_portal == null and
+              (((.resultados_redacao.ausente_no_acervo // 0) + (.resultados_redacao.texto_divergente // 0)) > 0)' auditoria/resultado.json >/dev/null; then
+              python -u auditar/reparar.py
+              python auditar/conferir.py --limite 0
+              if jq -e '((.resultados_redacao.ausente_no_acervo // 0) + (.resultados_redacao.texto_divergente // 0)) > 0' auditoria/resultado.json >/dev/null; then
+                echo "::warning::Reparos retidos para revisão. Consultar auditoria/reparos."
+              fi
+            fi
+            git add acervo auditoria
             if ! git diff --cached --quiet; then
-              git commit -m "Registrar conferências individuais e pendências no BCB"
+              git commit -m "Registrar conferências, reparos confirmados e pendências no BCB"
               git pull --rebase origin main
               for tentativa in 1 2 3; do
                 if git push origin HEAD:main; then break; fi

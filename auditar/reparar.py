@@ -28,6 +28,10 @@ def apply(row):
     finally:
         if proof.read_bytes()!=original:
             proof.write_bytes(original)
+    if res.get("redacao") not in ("ausente_no_acervo","texto_divergente"):
+        return None,"reconferir_situacao"
+    if prior.get("ocr") or prior.get("erro_extracao"):
+        return None,"extracao_anterior_insegura"
     title,uri,text=original.decode("utf8").split("\n\n",2)
     if not evidence or res.get("ocr") or res.get("erro_extracao"):
         return None,"extracao_inconclusiva"
@@ -53,8 +57,12 @@ def apply(row):
     for k in ("revogado","cancelado"):
         if bool(row[k])!=bool(res[k]):
             return None,"marcador_indice_divergente"
-    if res.get("sha256_pdf") and res["sha256_pdf"]!=prior.get("sha256_pdf"):
+    if res.get("sha256_pdf")!=prior.get("sha256_pdf"):
         return None,"pdf_alterado"
+    if not all(k in evidence["doc"] for k in ("Revogado","Cancelado")):
+        return None,"marcadores_ausentes"
+    if not all(k in res and k in row and row[k] is not None for k in ("revogado","cancelado")):
+        return None,"marcadores_incompletos"
     path,md,_=conversor.montar(row,dict(conteudo=[evidence["doc"]],_vista=evidence["view"]),c.TODAY,
         (evidence["body"],res.get("arquivo_oficial",""),res.get("sha256_pdf","")))
     path=Path("acervo")/path.relative_to(conversor.RAIZ)
