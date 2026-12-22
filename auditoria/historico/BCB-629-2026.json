@@ -1,0 +1,121 @@
+{
+  "ato": "Resolução BCB 629/2026",
+  "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0629.md",
+  "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=629",
+  "sha256_resposta": "ba4262c2787376860d9f199be9c0a9aa86d04d0bf949a46e07ad6089bc8b9672",
+  "dou": [
+    {
+      "pagina": 176,
+      "sha256": "36110501d3d1c6390154f9310a796f360001fd3256b507fc014a0220ba60d068",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=176&data=17/12/2026&captchafield=firstAccess"
+    },
+    {
+      "pagina": 177,
+      "sha256": "48d25340d8daa155a98fb1a018d3d593f3d1cda2697ca35af3dac8ba0c624a72",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=177&data=17/12/2026&captchafield=firstAccess"
+    },
+    {
+      "pagina": 178,
+      "sha256": "d7a29cab820d4e3ece306b350afb6ab67eaf00544bc520737991e747fc5462f6",
+      "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=178&data=17/12/2026&captchafield=firstAccess"
+    }
+  ],
+  "confronto": "Arts. 1º a 21 em sequência no DOU, seção 1. Removidos cabeçalhos de página, espaços, pontuação, acentos e marcas de formatação. Conferência textual normalizada, sem validar alterações posteriores ou o enquadramento de qualquer empresa.",
+  "art_21_inicio": "2027-01-01",
+  "art_2": {
+    "inicio_posterior_se_servico_iniciado_depois": [
+      "II",
+      "IV"
+    ],
+    "paragrafos_2_a_4": "Custódia contratada ou serviços técnicos externos não afastam as obrigações. Intermediação sem custódia inclui as contas off-chain do art. 4º com identificação do custodiante."
+  },
+  "art_1": [
+    "saldos contábeis",
+    "custódia",
+    "provas de reservas",
+    "staking, operações referidas no art. 31, § 1º, II, da Resolução 520 e posições remuneradas de tesouraria quando realizadas"
+  ],
+  "periodos": [
+    {
+      "de": "2027-01-01",
+      "ate_inclusive": "2027-07-31",
+      "art_11": {
+        "art_2": [
+          "I"
+        ],
+        "diaria": [
+          "I",
+          "II"
+        ],
+        "mensal": [
+          "III",
+          "IV"
+        ],
+        "tesouraria_propria": "dispensada",
+        "apuracao": "Resolução BCB 520, redação original"
+      },
+      "art_12": {
+        "art_2": [
+          "II",
+          "III",
+          "IV"
+        ],
+        "diaria": [],
+        "mensal": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "prorrogacao": "Apenas II a IV do art. 1º podem ser remetidos até o fim do prazo de remessa da data-base de julho de 2027."
+      }
+    },
+    {
+      "de": "2027-08-01",
+      "ate_inclusive": null,
+      "art_11": {
+        "art_2": [
+          "I"
+        ],
+        "diaria": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "mensal": [],
+        "substituicao": "Para obrigadas ao Balancete Patrimonial Analítico, o inciso I do art. 1º passa a mensal em substituição à frequência diária.",
+        "tesouraria_propria": "incluída",
+        "apuracao": "Resolução BCB 629"
+      },
+      "art_12": {
+        "art_2": [
+          "II",
+          "III",
+          "IV"
+        ],
+        "diaria": [
+          "II",
+          "III",
+          "IV"
+        ],
+        "mensal": [
+          "I"
+        ]
+      }
+    }
+  ],
+  "art_12": "Apuração pela Resolução 629, inciso I do art. 1º conforme Balancete Patrimonial Analítico. II a IV incluem tesouraria própria.",
+  "art_13": "Mensal pelo último dia do mês, abrangendo fluxos e operações do mês.",
+  "art_14": "Dias não úteis mantêm remessas separadas por data-base com o prazo aplicável à data-base do primeiro dia útil seguinte.",
+  "art_15": {
+    "erro_proprio_dias_uteis_desde_identificacao": 5,
+    "solicitacao_bcb": "prazo fixado pelo BCB"
+  },
+  "art_16": "Comunicar impossibilidade até o fim do prazo, informando causa e previsão de regularização. Remeter pendências ao restabelecer as condições.",
+  "art_19": {
+    "guarda_minima_anos": 5,
+    "desde": "data-base da informação"
+  },
+  "art_20": "Consultar regulamentação complementar para prazo e formato. Periodicidade não define vencimento."
+}
