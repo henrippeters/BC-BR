@@ -1,0 +1,957 @@
+{
+  "base": "auditoria/historico/versoes.jsonl.gz",
+  "escopo": "41 pares de respostas fora do confronto de PDFs. Comparação dos campos coletados. As respostas podem divergir sem mudança de redação. Para os 34 atos a partir do ID 53065, leitura da cláusula no arquivo integral com espaços normalizados. Datas por publicação são as informadas pelo BCB. Nulo indica prova insuficiente. A vigência geral não resolve todos os efeitos, transições e remissões.",
+  "atos": [
+    {
+      "id": "48569",
+      "arquivo": "acervo/circulares/2015/circular-3749.md",
+      "respostas": [
+        "e444df8a22f543381f249afd0967de1c78d706ea2e85303b6dfbba212013113c",
+        "6b9937bde50aacdb98aa14bca5ba2f7626b27f2bf5c67c366111e9d6bb617732"
+      ],
+      "versoes": [
+        null,
+        null
+      ],
+      "campos_distintos": [
+        "alteracoes"
+      ],
+      "publicacao": "Publicado no DOU de 9/3/2015, Seção 1, p. 21-27, retificado no DOU de 11/3/2015, Seção 1, p. 36."
+    },
+    {
+      "id": "51306",
+      "arquivo": "acervo/resolucoes-bcb/2021/resolucao-bcb-0070.md",
+      "respostas": [
+        "ca0e1ad65243e3d59cd42e5e8ddfa4baae9280506dbefd5ea3a8b0641933c06d",
+        "34b829ae88fedf108d63d00a10d01f99260ddcdfd77e82092757d17046c5cbfe"
+      ],
+      "versoes": [
+        1,
+        2
+      ],
+      "campos_distintos": [
+        "versao",
+        "revogado",
+        "alteracoes",
+        "clausulas"
+      ],
+      "publicacao": null,
+      "revogacao": {
+        "por": "Resolução BCB 620/2026, arts. 2º e 3º",
+        "inicio": null,
+        "condicao": "publicação da Resolução 620"
+      }
+    },
+    {
+      "id": "51484",
+      "arquivo": "acervo/resolucoes-bcb/2021/resolucao-bcb-0129.md",
+      "respostas": [
+        "4d2ec152739ecfa4345ce0fb55baf774bacdd1eec76a252c72a2eb2199c0e680",
+        "d7e6aba952dddc987d858db21e40e1dd224db82c61e570905c43361a7d6dbf6c"
+      ],
+      "versoes": [
+        2,
+        2
+      ],
+      "campos_distintos": [],
+      "publicacao": "Publicada no DOU de 23/8/2021, Seção 1, p. 249/250."
+    },
+    {
+      "id": "51730",
+      "arquivo": "acervo/resolucoes-cmn/2022/resolucao-cmn-4995.md",
+      "respostas": [
+        "2c53ba113f3e322befd60fec72d71387797960521b132c8e7ed142323bfba4c1",
+        "116df4ef6c28331afa8cb77ba8ea2eb9b895a2fb83dccac822718480d4817645"
+      ],
+      "versoes": [
+        23,
+        24
+      ],
+      "campos_distintos": [
+        "versao",
+        "alteracoes"
+      ],
+      "publicacao": "Publicada no DOU de 28/3/2022, Seção 1, p. 35/36."
+    },
+    {
+      "id": "51985",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2023/instrucao-normativa-bcb-0353.md",
+      "respostas": [
+        "3ead195c4cbe3edc8c69d3a39d46248df826f644b9bcdd29d91e9a699ac312e7",
+        "3c138851e2ad5fc5ec0ba7d9045985d15da1d6ecca4fa6336f37cbddc26513c8"
+      ],
+      "versoes": [
+        1,
+        2
+      ],
+      "campos_distintos": [
+        "versao",
+        "revogado",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 17/2/2023, Seção 1, p. 205.",
+      "revogacao": {
+        "por": "IN BCB 791/2026, arts. 2º e 3º",
+        "inicio": "2026-12-07"
+      }
+    },
+    {
+      "id": "52177",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2023/instrucao-normativa-bcb-0428.md",
+      "respostas": [
+        "0f6462ac7efc910d25ce7db0ef5c3782bea77fd6b94336e02107abce6e4158bb",
+        "ac5d331fd31297e1dc20de7d112c96e5ffbbbe736e54ef5aa0a601389683b005"
+      ],
+      "versoes": [
+        12,
+        12
+      ],
+      "campos_distintos": [
+        "alteracoes"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2023, Seção 1, p. 191-206."
+    },
+    {
+      "id": "52182",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2023/instrucao-normativa-bcb-0433.md",
+      "respostas": [
+        "896f38301a8ae106b6eaf79a37896d395af612d7f344ba7f13657500ebd286a7",
+        "b82a3e181a83ed2dbe3206dbef67d320e01cd81f3f6fdcb1acfca01a22539170"
+      ],
+      "versoes": [
+        10,
+        10
+      ],
+      "campos_distintos": [
+        "alteracoes"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2023, Seção 1, p. 232-237."
+    },
+    {
+      "id": "53065",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0612.md",
+      "respostas": [
+        "7bcb557b1187b638a2b50510796db092dc1b63b3c41287fbd3a33e6328f63d70",
+        "22308c9ae3862dfa1254057703e1c1304f942f0a8af6862b50ba328e5899d047"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 7/12/2026, Seção 1, p. 365.",
+      "clausula": "Art. 4º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-07"
+        ]
+      ]
+    },
+    {
+      "id": "53066",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0613.md",
+      "respostas": [
+        "62ba720663cb93da3c450d4b87576e4c9e65753b94a0e997909a00a698bbeb1c",
+        "99fc0519cbd5193f7858062a559db74a150f9709c592e98d6c5c1cf2da715161"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 7/12/2026, Seção 1, p. 366.",
+      "clausula": "Art. 4º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-07"
+        ]
+      ]
+    },
+    {
+      "id": "53067",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0792.md",
+      "respostas": [
+        "3b4c98170020c9878ddbc20139f39a664767a4a8caf45ecdbe92de3bcd7a3930",
+        "cf17b2060383d9ed4c49ca57353660a6739abb6f6f4e150b52729d346df0a793"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 10/12/2026, Seção 1, p. 165/166.",
+      "clausula": "Art. 6º Esta Instrução Normativa entra em vigor em 1º de janeiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "53068",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0614.md",
+      "respostas": [
+        "2e6af4053b70320f91441e8db48aed40a0b54670b6560c6e4dd8077f8d1165f5",
+        "9d7ec3ac9ef7368d84b66436fa6cdab4bea4f38c954a84ac8f4f97f8080abb4a"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 223-227.",
+      "clausula": "Art. 38. Esta Resolução entra em vigor em 1º de julho de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-07-01"
+        ]
+      ]
+    },
+    {
+      "id": "53069",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0615.md",
+      "respostas": [
+        "93dce81106390eae9c68118aa143606ee2c59fa011a54e0913da2c7234742602",
+        "acc7da54c1fa0bc7f37735f6a28b25e9485ad668b426db1eb961ff701e8f322b"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 227/228.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-14"
+        ]
+      ]
+    },
+    {
+      "id": "53070",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0616.md",
+      "respostas": [
+        "22f6769eb0a757baf8589ec13312f3b82f1f5ab643b28c2619b5628f22073b42",
+        "e17fc4812d425bc8958343b4ae3a12f77558c2bc0d99b5dfb9c73dc7608888de"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 228.",
+      "clausula": "Art. 7º Esta Resolução entra em vigor em 1º de janeiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "53071",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0617.md",
+      "respostas": [
+        "5d2a948e59d57a9a575e26aac2d544c3933128e5eddf1b823384bed0e214ce5a",
+        "48978c08ad75fd2aba3760e129ef873de6bc60197c35f68da80c4ceaafeec0f7"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 228.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-14"
+        ]
+      ]
+    },
+    {
+      "id": "53072",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0618.md",
+      "respostas": [
+        "38ecb542105d1820a22b8ef4ec526958ebe1761467a11359893dc78107dbc0a9",
+        "ad688c711a2ec22a4a8c034b8dbcadbbc5e85549b596b7fe4d9ca7e735f1efd2"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 228.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor: I - na data de sua publicação, em relação à parte do art. 1º que altera os arts. 95-A e 108 da Resolução BCB nº 352, de 23 de novembro de 2023; e II - em 1º de janeiro de 2027, em relação aos demais dispositivos.",
+      "entrada_em_vigor": [
+        [
+          "Art. 1º quanto aos arts. 95-A e 108 da Res. BCB 352",
+          "2026-12-14"
+        ],
+        [
+          "demais dispositivos",
+          "2027-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "53073",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0619.md",
+      "respostas": [
+        "b58578adf9cf773938d659f041b6306bf843442be1b35b1376a25b6dfc0e9f09",
+        "9eb8a38b90b1fe5a72bb77beb4d9511cc54f6a78cdbf09f049c134e05c137b10"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "clausulas"
+      ],
+      "publicacao": null,
+      "clausula": "Art. 4º Esta Resolução entra em vigor em 1º de janeiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "53074",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0620.md",
+      "respostas": [
+        "fba3c8f9225a7a758bea9b4347560d17d7b5a924a373ab3fff84f36cdde601b0",
+        "ff41dd7d642bacff9cb77e52844ca243852dafdf7561980d24aa0e720626b4ea"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "clausulas"
+      ],
+      "publicacao": null,
+      "clausula": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "53075",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0621.md",
+      "respostas": [
+        "b9284bfb8c509ea54a1d45d26f46093e65316b6f53fae7887bc9be006b78f4f1",
+        "301fe2621e25464e0fbdd059548311e973480d044b6205b5b012903a987c5a81"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "clausulas"
+      ],
+      "publicacao": null,
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "53076",
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5354.md",
+      "respostas": [
+        "e090bb2adf3fed8af239ce1dcbe1fc431484bbc88c82f17486fcf724715c7a64",
+        "30b46cd2028764ab68b503e6e8da63cf18f5397c27a4e11116a8f9acab7e5dbb"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 64/65.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-14"
+        ]
+      ]
+    },
+    {
+      "id": "53079",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0622.md",
+      "respostas": [
+        "83ffd49abb49372ec32edb46399b1669b0892e82c019a21f524b64e6effdea3a",
+        "2d33ccba23f8555a454f242b8eaf2900e6c574641be6f750ca9f0f934c5976fb"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 17/12/2026, Seção 1, p. 176.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor: I - em 5 de julho de 2027, quanto à parte do art. 1º que altera o art. 3º, § 5º, da Resolução BCB nº 339, de 24 de agosto de 2023; e II - na data de sua publicação, quanto aos demais dispositivos.",
+      "entrada_em_vigor": [
+        [
+          "Art. 1º quanto ao art. 3º, § 5º da Res. BCB 339",
+          "2027-07-05"
+        ],
+        [
+          "demais dispositivos",
+          "2026-12-17"
+        ]
+      ]
+    },
+    {
+      "id": "53080",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0623.md",
+      "respostas": [
+        "536d63bcdf1949b78d5b5014c8d88679bca309d375ce2206343f6f9e8040eccc",
+        "e88984a4698b839a286186072f57515154eab68ceb9bf5e20029ad746f2aef9b"
+      ],
+      "versoes": [
+        0,
+        0
+      ],
+      "campos_distintos": [],
+      "publicacao": null,
+      "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53081",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0624.md",
+      "respostas": [
+        "20a869965cc0f5d2984184ec1b377f5c5af3c020c12a16498ad5d03425ae128c",
+        "33d786f4e625d1b9288b72654fddf5d5a641cf495bf5f03e77fa7ada600cbb7a"
+      ],
+      "versoes": [
+        0,
+        0
+      ],
+      "campos_distintos": [],
+      "publicacao": null,
+      "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53082",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0625.md",
+      "respostas": [
+        "94fe83b4133f21969ff1d448e73922b555e3ce47e39bfb4d61762d40c90b01f0",
+        "5b31f7e973239c9953426fb2480590ca95d7a693aa1aa77231f6b250ecb4fddb"
+      ],
+      "versoes": [
+        0,
+        0
+      ],
+      "campos_distintos": [],
+      "publicacao": null,
+      "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53083",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0626.md",
+      "respostas": [
+        "4ac068cc1fdc66b9a51147ffe0672e2fa74471dd79cbd689276788f92c401ff6",
+        "d96fbc0565e57f806e1a6cdcb260f408367ad84c639eefd245d39e73d260d0d0"
+      ],
+      "versoes": [
+        0,
+        0
+      ],
+      "campos_distintos": [],
+      "publicacao": null,
+      "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53084",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0627.md",
+      "respostas": [
+        "cd922b2ff779ca36c080e6ea2fe4a50c78c55af4169932d4e672757f86248aa2",
+        "7a8db65cd381e00325c73e9c0481dffc4d38c9f4466bbdc70d56d17f019af956"
+      ],
+      "versoes": [
+        0,
+        0
+      ],
+      "campos_distintos": [],
+      "publicacao": null,
+      "clausula": "Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53085",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0628.md",
+      "respostas": [
+        "05d3df786d36a13aad4a7657ba699f799e9c77483ab133aea73b57535317ba1c",
+        "c7948628dd6a17a1d5f6c891f3accef012d3adfa6bc99b50d668f95f6721cbd1"
+      ],
+      "versoes": [
+        0,
+        0
+      ],
+      "campos_distintos": [],
+      "publicacao": null,
+      "clausula": "Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53086",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0629.md",
+      "respostas": [
+        "7678dd4e1493f70e8bcaac0c22f854f8eb445386b671028c31ce2feab5676b7c",
+        "ba4262c2787376860d9f199be9c0a9aa86d04d0bf949a46e07ad6089bc8b9672"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 17/12/2026, Seção 1, p. 176-178.",
+      "clausula": "Art. 21. Esta Resolução entra em vigor em 1º de janeiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "53087",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0630.md",
+      "respostas": [
+        "939ebd10d2fb1777d17e222122d58313b1bea710502fcb71369a853d9a5c96f4",
+        "ac36f5bf6f3442d704d76818bd5642fbeec7cd8a5acfdf28fa4b52a9987eff96"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 17/12/2026, Seção 1, p. 178.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-17"
+        ]
+      ]
+    },
+    {
+      "id": "53088",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0795.md",
+      "respostas": [
+        "42edda949e932771935d86104cc67a9bf76cb1e3c1c9d7b7c2f84b4961bc8ee5",
+        "0cacf48155d62ac2555d807b97345f16b043ae57a5f5ec547f3cf19e5073c1d4"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 17/12/2026, Seção 1, p. 178 .",
+      "clausula": "Art. 3º Esta Instrução Normativa entra em vigor na data da sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-17"
+        ]
+      ]
+    },
+    {
+      "id": "53089",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0796.md",
+      "respostas": [
+        "3c7340b47fb7cff6e312fa5e885509a958dc474bcf4c3942c88f9cdf32e11438",
+        "22f6d7708b1182f0adda8d686a58ee823888bc9a31a92f9c8443506a16cfb834"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "clausulas"
+      ],
+      "publicacao": null,
+      "clausula": "Art. 6º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "53091",
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5355.md",
+      "respostas": [
+        "29c37e8eb1cf06722d492c4e7c8fb8998122ad57b043fadfe3c317d96cc9c891",
+        "967103a964f62c2adad0b93cee6bd5e12f8fe8e18ce545593d670ce54c2d07cf"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 58.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor em 10 de janeiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-01-10"
+        ]
+      ]
+    },
+    {
+      "id": "53092",
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5356.md",
+      "respostas": [
+        "ec3474d262261746725908e743665feada5cffd162c6c4190fc57bbba76631fc",
+        "40a622dea79d768ca37e13e65bbc74b58c6c654db79163ed83374cbc217372c6"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 58.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-21"
+        ]
+      ]
+    },
+    {
+      "id": "53094",
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5358.md",
+      "respostas": [
+        "f42be6a3695797f792d86cafc289865476ca5744b3ca18367920ffccf83bb3b3",
+        "453fe1b914b562ed46b525b6771fe557834a5f3631144ec85e4b7c0d44d130cf"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 59.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-21"
+        ]
+      ]
+    },
+    {
+      "id": "53096",
+      "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5360.md",
+      "respostas": [
+        "b74bc4d804fd21a6c164ae1c69ece7648d02a15edb2b3aaad949dc342cce0c94",
+        "ea9a1febb8010ba9377922d5d7bb0a0b64f59b3c572b2005b9315c1c1dc720f3"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 18/12/2026, Seção 1, p. 205/206.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-18"
+        ]
+      ]
+    },
+    {
+      "id": "53097",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0631.md",
+      "respostas": [
+        "ce65ba344966ac2cc6aec01431a91e3df4dd765b106d3fdfeaaf2b7f7316d98c",
+        "5f48a4dbd05edf3a267173ccedff3cc0c12a5b0a5f113e18b6cd4ef45b8a8166"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 173.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-21"
+        ]
+      ]
+    },
+    {
+      "id": "53098",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0632.md",
+      "respostas": [
+        "2c25757014f97264722ce8305bf31d573d711e6a0a04fec301c09353c46e6ea5",
+        "aafee1b9199f56ac4ab4b9c4927578ce9d6718457b9c476ed084d593e5faef15"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 174.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor na data da sua publicação.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2026-12-21"
+        ]
+      ]
+    },
+    {
+      "id": "53099",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0633.md",
+      "respostas": [
+        "b4df5379194e0bd3b71710c509f6203960ca96f93fa917c97b53ca78290d1b9a",
+        "fe374b0aafa01d0b1b5fead81cac6caf2c1f4589057e3231f9fd04bf6c1c35f1"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 174.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53101",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0635.md",
+      "respostas": [
+        "0a1cbc0a9843a34098951c2192cca4654291da3c78fa81ab643bf7d67249924a",
+        "49bdc53749198160271dd245850c7f0c6b36d97e72029cb719a3c45316b8c4c4"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 175.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53103",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0637.md",
+      "respostas": [
+        "b43b7273f93b89e87a486fd8ec3e5ad1a050fb276a21ff5630cc4785b4826a83",
+        "8f68c279a0662435ab88a21a8831425b4bec6c7723f47cae7ba1cb0cc2f0f7cf"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 175/176.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53104",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0638.md",
+      "respostas": [
+        "8a1d0130e03f1ea4898bd9954091823b262dd6d498bbf634b902793302697da9",
+        "fe680a1c8c775499c8867a5f3cc06cef41c7f30d4152bbcbb126c0db93be2612"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao",
+        "clausulas"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 176.",
+      "clausula": "Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.",
+      "entrada_em_vigor": [
+        [
+          "cláusula geral",
+          "2027-02-15"
+        ]
+      ]
+    },
+    {
+      "id": "53106",
+      "arquivo": "acervo/resolucoes-bcb/2026/resolucao-bcb-0639.md",
+      "respostas": [
+        "982454119249cd3bc713df205ac9b0e4b26c84315d2534af26bf3b63191e2b42",
+        "ea65834e104001caa81240bdb58733c85f1dc8b74502fc7bb4d6d82ee1ccb730"
+      ],
+      "versoes": [
+        0,
+        1
+      ],
+      "campos_distintos": [
+        "versao",
+        "publicacao"
+      ],
+      "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 176.",
+      "clausula": "Art. 3º Esta Resolução entra em vigor em: I - 1º de janeiro de 2027, em relação ao art. 2º; e II - 1º de março de 2027, em relação aos demais dispositivos.",
+      "entrada_em_vigor": [
+        [
+          "Art. 2º",
+          "2027-01-01"
+        ],
+        [
+          "demais dispositivos",
+          "2027-03-01"
+        ]
+      ]
+    }
+  ]
+}
