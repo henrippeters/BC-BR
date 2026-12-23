@@ -7,60 +7,14 @@
         "nao_publicado_segundo_bcb": 1
       },
       "fora_do_indice": [],
-      "rever_versao": [
-        {
-          "id": "51119",
-          "versao_observada": 5.0,
-          "versao_base": 6.0
-        },
-        {
-          "id": "51252",
-          "versao_observada": 5.0,
-          "versao_base": 6.0
-        },
-        {
-          "id": "51541",
-          "versao_observada": 3.0,
-          "versao_base": 4.0
-        },
-        {
-          "id": "52007",
-          "versao_observada": 2.0,
-          "versao_base": 3.0
-        },
-        {
-          "id": "52129",
-          "versao_observada": 5.0,
-          "versao_base": 6.0
-        },
-        {
-          "id": "52134",
-          "versao_observada": 8.0,
-          "versao_base": 9.0
-        },
-        {
-          "id": "52163",
-          "versao_observada": 6.0,
-          "versao_base": 7.0
-        },
-        {
-          "id": "52483",
-          "versao_observada": 4.0,
-          "versao_base": 5.0
-        },
-        {
-          "id": "52981",
-          "versao_observada": 2.0,
-          "versao_base": 3.0
-        }
-      ],
+      "rever_versao": [],
       "alcance": "Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação."
     },
     "indicadores": {
       "atos": 61295,
-      "respostas_distintas_por_ato": 61686,
-      "atos_com_variacao_de_resposta": 391,
-      "atos_com_clausula_nos_lotes": 8955,
+      "respostas_distintas_por_ato": 61695,
+      "atos_com_variacao_de_resposta": 400,
+      "atos_com_clausula_nos_lotes": 8956,
       "atos_com_historico_pdf": 35,
       "sem_resposta_com_hash": 0
     },

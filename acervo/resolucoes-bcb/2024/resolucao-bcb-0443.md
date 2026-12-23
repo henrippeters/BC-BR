@@ -8,13 +8,13 @@ ementa: "Disciplina o arranjo de pagamento do boleto, as espécies do instrument
 revogada: false
 responsavel: "DINOR"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "4"
+versao_normativo: "5"
 publicacao: "Publicada no DOU de 16/12/2024, Seção 1, p. 224-226."
-atualizacoes: ["Resolução BCB nº 467/2025 - Nova redação: art. 20, §§ 3º e 4º. Inclusão: art. 21, §§ 1º a 7º.", "Resolução BCB nº 515/2025 - Nova redação: art. 5º, § 2º; art. 12, caput e § 1º, inciso I; e art. 13, caput. Inclusão: art. 5º, § 1º-A; art. 12, § 3º; art. 12-A; art. 13, incisos I, II e III; art. 20, inciso V-A; e art. 24-A.", "Resolução BCB nº 596/2026 - Alteração a partir da data de publicação."]
-normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 611/2025", "RESOLUÇÃO BCB 596/2026", "RESOLUÇÃO BCB 594/2026", "RESOLUÇÃO BCB 587/2026", "RESOLUÇÃO BCB 515/2025", "RESOLUÇÃO BCB 467/2025", "RESOLUÇÃO BCB 150/2021", "RESOLUÇÃO CMN 4952/2021", "RESOLUÇÃO 4557/2017", "CIRCULAR 3956/2019", "CIRCULAR 3656/2013", "CIRCULAR 3598/2012"]
+atualizacoes: ["Resolução BCB nº 467/2025 - Nova redação: art. 20, §§ 3º e 4º. Inclusão: art. 21, §§ 1º a 7º.", "Resolução BCB nº 515/2025 - Nova redação: art. 5º, § 2º; art. 12, caput e § 1º, inciso I; e art. 13, caput. Inclusão: art. 5º, § 1º-A; art. 12, § 3º; art. 12-A; art. 13, incisos I, II e III; art. 20, inciso V-A; e art. 24-A.", "Resolução BCB nº 596/2026 - Alteração a partir da data de publicação.", "Resolução BCB nº 617/2026 - Alteração a partir da data de publicação."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 611/2025", "RESOLUÇÃO BCB 617/2026", "RESOLUÇÃO BCB 596/2026", "RESOLUÇÃO BCB 594/2026", "RESOLUÇÃO BCB 587/2026", "RESOLUÇÃO BCB 515/2025", "RESOLUÇÃO BCB 467/2025", "RESOLUÇÃO BCB 150/2021", "RESOLUÇÃO CMN 4952/2021", "RESOLUÇÃO 4557/2017", "CIRCULAR 3956/2019", "CIRCULAR 3656/2013", "CIRCULAR 3598/2012"]
 referencias: ["Lei nº 4.595/1964, arts. 9º e 11, inciso VI.", "Lei nº 10.214/2001, art. 10.", "Lei nº 12.865/2013, art. 9º.", "Resolução CMN nº 4.557/2017.", "Resolução CMN nº 4.952/2021, arts. 4º e 12.", "Resolução BCB nº 150/2021.", "Revoga, a partir de 3/2/2025, Circulares BCB ns. 3.598/2012, 3.656/2013 e 3.956/2019."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=443"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-23
 ---
 # Resolução BCB N° 443
 
@@ -810,11 +810,29 @@ trata o inciso I do *caput*, quando possibilitar a emissão de boletos de
 proposta, deverá conter cláusula disciplinando a obrigação do beneficiário em obter
 a manifestação prévia de que trata o art. 8º.
 
+~~Art. 23.  O
+disposto nesta Resolução, referente ao boleto de cobrança dinâmico, deverá ser
+observado, para cada tipo de ativo financeiro, a partir de cento e oitenta dias
+após a aprovação pelo Banco Central do Brasil do primeiro sistema de
+escrituração, de registro ou de depósito centralizado do respectivo tipo de ativo
+financeiro.~~
+
 Art. 23.  O disposto nesta Resolução,
 referente ao boleto de cobrança dinâmico, deverá ser observado, para cada tipo
-de ativo financeiro, a partir de cento e oitenta dias após a aprovação pelo
-Banco Central do Brasil do primeiro sistema de escrituração, de registro ou de
-depósito centralizado do respectivo tipo de ativo financeiro.
+de ativo financeiro: [(Redação
+dada pela Resolução BCB nº 617, de 10/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=617)
+
+I - a partir de trezentos dias após a
+aprovação, pelo Banco Central do Brasil, do primeiro sistema de escrituração,
+de registro ou de depósito centralizado do primeiro ativo financeiro que possa
+ser vinculado a boleto de cobrança dinâmico; e [(Incluído
+pela Resolução BCB nº 617, de 10/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=617)
+
+II - a partir de cento e oitenta dias
+após a aprovação, pelo Banco Central do Brasil, do primeiro sistema de
+escrituração, de registro ou de depósito centralizado dos demais tipos de
+ativos financeiros que possam ser vinculados a boleto dessa espécie. [(Incluído
+pela Resolução BCB nº 617, de 10/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=617)
 
 Art. 24.  A estrutura de gerenciamento
 de riscos das instituições emissoras deve prever a adoção de procedimentos que

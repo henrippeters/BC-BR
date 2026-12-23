@@ -8,13 +8,13 @@ ementa: "Consolida normas sobre os arranjos de pagamento, aprova o regulamento q
 revogada: false
 responsavel: "SECRE"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "3"
+versao_normativo: "4"
 publicacao: "Publicada no DOU de 8/10/2021, Seção 1, p. 47-52."
-atualizacoes: ["Resolução BCB nº 289/2023 - Alteração, a partir de 1º/3/2023 - Nova redação: art. 2º, inciso III. Inclusão: art. 2º, inciso III, \"a\" e \"b\".", "Resolução BCB nº 522/2025 - Nova redação: art. 2º, incisos I, \"a\", e II, \"b\", e § 2º; e art. 5º, caput e incisos I, II e III. Alteração Anexo I à Resolução BCB nº 150/2021 - Nova redação: art. 2º, incisos VIII, IX e XI; art. 3º, parágrafo único, inciso I; art. 4º, incisos I, \"a\", \"e\" e \"f\", III, V e VI; art. 6º; art. 13, inciso I e § 1º; art. 15, caput e §§ 1º e 2º; art. 16, incisos III e IV e § 6º; art. 17, inciso IV; art. 19, incisos XI, XII, XVII, XX e XXI, § 1º, inciso I, e § 4º, inciso I; art. 20, incisos I, IV, VI, VII, IX, \"f\" e \"g\", e X e §§ 1º e 3º; denominação Seção IV do Capítulo IV; art. 22, caput e § 1º; denominação Seção V do Capítulo IV; art. 24, caput, § 1º, incisos III, IV e V, e §§ 2º e 3º; art. 25, caput; art. 26, caput e incisos IV e V; art. 28, caput, incisos I, II e III e §§ 1º a 4º; art. 30, § 3º, inciso I, \"a\"; denominação Seção I do Capítulo VI; art. 31, parágrafo único, inciso I; art. 32, caput, inciso III e parágrafo único; art. 33, caput, incisos I a IV, §§ 1º, inciso III, 2º, 4º, incisos I a V, e 5º; art. 34, caput; art. 35, caput; art. 40, incisos VI e VII e § 3º, inciso III; art. 42, caput e inciso II; e art. 47, inciso I, \"c\", e parágrafo único, inciso VI. Inclusão: art. 2º, incisos XII a XXXI; art. 4º, incisos I, \"g\", \"h\" e \"i\", e VII e parágrafo único; art. 13, § 3º; art. 16, inciso III, \"a\" a \"e\"; art. 19, inciso XXII e §§ 1º-A, 1º-B, 1º-C, 5º, 6º, 7º e 8º; art. 20, § 5º; Capítulo IV, Seção III-A; arts. 21-A e 21-B; Capítulo IV, Seção IV-A; art. 23-A; art. 24, § 1º, inciso VI; art. 26, incisos VI e VII; art. 27, §§ 1º e 2º; art. 28, inciso IV e § 1º-A; art. 30, §§ 5º-A e 11 a 17; art. 32, incisos III-A a III-E; art. 33, incisos V a IX e §§ 6º a 11; arts. 33-A e 33-B; art. 34, §§ 1º e 2º; art. 35, parágrafo único; arts. 35-A a 35-G; art. 40, inciso VIII e § 5º; art. 40-A; art. 42, parágrafo único; e arts. 42-A e 42-B. Revogação: art. 22, § 1º, incisos I e II, e § 2º; art. 23; art. 30, §§ 6º a 9º; art. 32, parágrafo único, incisos I a III; e art. 37, §§ 5º a 7º."]
-normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 622/2025", "INSTRUÇÃO NORMATIVA BCB 585/2025", "INSTRUÇÃO NORMATIVA BCB 335/2022", "INSTRUÇÃO NORMATIVA BCB 301/2022", "INSTRUÇÃO NORMATIVA BCB 247/2022", "INSTRUÇÃO NORMATIVA BCB 181/2021", "RESOLUÇÃO BCB 522/2025", "RESOLUÇÃO BCB 515/2025", "RESOLUÇÃO BCB 467/2025", "RESOLUÇÃO BCB 443/2024", "RESOLUÇÃO BCB 437/2024", "RESOLUÇÃO BCB 363/2023", "RESOLUÇÃO BCB 356/2023", "RESOLUÇÃO BCB 341/2023", "RESOLUÇÃO BCB 319/2023", "RESOLUÇÃO BCB 317/2023", "RESOLUÇÃO BCB 289/2023", "RESOLUÇÃO BCB 266/2022", "RESOLUÇÃO BCB 246/2022", "RESOLUÇÃO BCB 237/2022", "RESOLUÇÃO BCB 202/2022", "RESOLUÇÃO BCB 198/2022", "RESOLUÇÃO BCB 105/2021", "RESOLUÇÃO BCB 89/2021", "RESOLUÇÃO BCB 80/2021", "RESOLUÇÃO BCB 57/2020", "RESOLUÇÃO BCB 10/2020", "RESOLUÇÃO CMN 5077/2023", "RESOLUÇÃO 4282/2013", "RESOLUÇÃO 2554/1998", "CARTA CIRCULAR 3943/2019", "CIRCULAR 4031/2020", "CIRCULAR 4020/2020", "CIRCULAR 3989/2020", "CIRCULAR 3980/2020", "CIRCULAR 3925/2018", "CIRCULAR 3886/2018", "CIRCULAR 3854/2017", "CIRCULAR 3843/2017", "CIRCULAR 3842/2017", "CIRCULAR 3815/2016", "CIRCULAR 3765/2015", "CIRCULAR 3735/2014", "CIRCULAR 3724/2014", "CIRCULAR 3705/2014", "CIRCULAR 3682/2013", "CIRCULAR 3598/2012", "CIRCULAR 3224/2004", "CIRCULAR 3115/2002", "RESOLUÇÃO BCB 548/2026", "INSTRUÇÃO NORMATIVA BCB 714/2026", "INSTRUÇÃO NORMATIVA BCB 716/2026", "RESOLUÇÃO BCB 594/2026", "RESOLUÇÃO BCB 596/2026"]
+atualizacoes: ["Resolução BCB nº 289/2023 - Alteração, a partir de 1º/3/2023 - Nova redação: art. 2º, inciso III. Inclusão: art. 2º, inciso III, \"a\" e \"b\".", "Resolução BCB nº 522/2025 - Nova redação: art. 2º, incisos I, \"a\", e II, \"b\", e § 2º; e art. 5º, caput e incisos I, II e III. Alteração Anexo I à Resolução BCB nº 150/2021 - Nova redação: art. 2º, incisos VIII, IX e XI; art. 3º, parágrafo único, inciso I; art. 4º, incisos I, \"a\", \"e\" e \"f\", III, V e VI; art. 6º; art. 13, inciso I e § 1º; art. 15, caput e §§ 1º e 2º; art. 16, incisos III e IV e § 6º; art. 17, inciso IV; art. 19, incisos XI, XII, XVII, XX e XXI, § 1º, inciso I, e § 4º, inciso I; art. 20, incisos I, IV, VI, VII, IX, \"f\" e \"g\", e X e §§ 1º e 3º; denominação Seção IV do Capítulo IV; art. 22, caput e § 1º; denominação Seção V do Capítulo IV; art. 24, caput, § 1º, incisos III, IV e V, e §§ 2º e 3º; art. 25, caput; art. 26, caput e incisos IV e V; art. 28, caput, incisos I, II e III e §§ 1º a 4º; art. 30, § 3º, inciso I, \"a\"; denominação Seção I do Capítulo VI; art. 31, parágrafo único, inciso I; art. 32, caput, inciso III e parágrafo único; art. 33, caput, incisos I a IV, §§ 1º, inciso III, 2º, 4º, incisos I a V, e 5º; art. 34, caput; art. 35, caput; art. 40, incisos VI e VII e § 3º, inciso III; art. 42, caput e inciso II; e art. 47, inciso I, \"c\", e parágrafo único, inciso VI. Inclusão: art. 2º, incisos XII a XXXI; art. 4º, incisos I, \"g\", \"h\" e \"i\", e VII e parágrafo único; art. 13, § 3º; art. 16, inciso III, \"a\" a \"e\"; art. 19, inciso XXII e §§ 1º-A, 1º-B, 1º-C, 5º, 6º, 7º e 8º; art. 20, § 5º; Capítulo IV, Seção III-A; arts. 21-A e 21-B; Capítulo IV, Seção IV-A; art. 23-A; art. 24, § 1º, inciso VI; art. 26, incisos VI e VII; art. 27, §§ 1º e 2º; art. 28, inciso IV e § 1º-A; art. 30, §§ 5º-A e 11 a 17; art. 32, incisos III-A a III-E; art. 33, incisos V a IX e §§ 6º a 11; arts. 33-A e 33-B; art. 34, §§ 1º e 2º; art. 35, parágrafo único; arts. 35-A a 35-G; art. 40, inciso VIII e § 5º; art. 40-A; art. 42, parágrafo único; e arts. 42-A e 42-B. Revogação: art. 22, § 1º, incisos I e II, e § 2º; art. 23; art. 30, §§ 6º a 9º; art. 32, parágrafo único, incisos I a III; e art. 37, §§ 5º a 7º.", "Resolução BCB nº 630/2026 - Alteração a partir da data de publicação."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 793/2026", "INSTRUÇÃO NORMATIVA BCB 716/2026", "INSTRUÇÃO NORMATIVA BCB 714/2026", "INSTRUÇÃO NORMATIVA BCB 622/2025", "INSTRUÇÃO NORMATIVA BCB 585/2025", "INSTRUÇÃO NORMATIVA BCB 335/2022", "INSTRUÇÃO NORMATIVA BCB 301/2022", "INSTRUÇÃO NORMATIVA BCB 247/2022", "INSTRUÇÃO NORMATIVA BCB 181/2021", "RESOLUÇÃO BCB 630/2026", "RESOLUÇÃO BCB 617/2026", "RESOLUÇÃO BCB 596/2026", "RESOLUÇÃO BCB 594/2026", "RESOLUÇÃO BCB 548/2026", "RESOLUÇÃO BCB 522/2025", "RESOLUÇÃO BCB 515/2025", "RESOLUÇÃO BCB 467/2025", "RESOLUÇÃO BCB 443/2024", "RESOLUÇÃO BCB 437/2024", "RESOLUÇÃO BCB 363/2023", "RESOLUÇÃO BCB 356/2023", "RESOLUÇÃO BCB 341/2023", "RESOLUÇÃO BCB 319/2023", "RESOLUÇÃO BCB 317/2023", "RESOLUÇÃO BCB 289/2023", "RESOLUÇÃO BCB 266/2022", "RESOLUÇÃO BCB 246/2022", "RESOLUÇÃO BCB 237/2022", "RESOLUÇÃO BCB 202/2022", "RESOLUÇÃO BCB 198/2022", "RESOLUÇÃO BCB 105/2021", "RESOLUÇÃO BCB 89/2021", "RESOLUÇÃO BCB 80/2021", "RESOLUÇÃO BCB 57/2020", "RESOLUÇÃO BCB 10/2020", "RESOLUÇÃO CMN 5077/2023", "RESOLUÇÃO 4282/2013", "RESOLUÇÃO 2554/1998", "CARTA CIRCULAR 3943/2019", "CIRCULAR 4031/2020", "CIRCULAR 4020/2020", "CIRCULAR 3989/2020", "CIRCULAR 3980/2020", "CIRCULAR 3925/2018", "CIRCULAR 3886/2018", "CIRCULAR 3854/2017", "CIRCULAR 3843/2017", "CIRCULAR 3842/2017", "CIRCULAR 3815/2016", "CIRCULAR 3765/2015", "CIRCULAR 3735/2014", "CIRCULAR 3724/2014", "CIRCULAR 3705/2014", "CIRCULAR 3682/2013", "CIRCULAR 3598/2012", "CIRCULAR 3224/2004", "CIRCULAR 3115/2002"]
 referencias: ["Lei nº 12.865/2013, arts. 6º, 9º e 15", "Resolução CMN nº 4.282/2013.", "Cita Lei nº 9.784/1999.", "Cita Resolução CMN nº 2.554/1998.", "Cita Resolução BCB nº 80/2021, art. 16.", "Cita Resolução BCB nº 105/2021, Regulamento anexo, art. 36, inciso II.", "Cita Circulares BCB ns. 3.115/2002, 3.224/2004 e 3.598/2012.", "Altera, a partir de 1º/11/2021, Circular BCB nº 3.705/2014 - Revoga: arts. 2º e 3º.", "Altera, a partir de 1º/11/2021, Circular BCB nº 3.980/2020 - Revoga: art. 2º.", "Altera, a partir de 1º/11/2021, Circular BCB nº 4.020/2020 - Revoga: art. 5º.", "Revoga, a partir de 1º/11/2021, Circulares BCB ns. 3.682/2013, 3.724/2014, 3.735/2014, 3.765/2015, 3.815/2016, 3.842/2017, 3.843/2017, 3.854/2017, 3.886/2018, 3.925/2018, 3.989/2020 e 4.031/2020.", "Revoga, a partir de 1º/11/2021, Resoluções BCB ns. 10/2020, 57/2020 e 89/2021.", "Revoga, a partir de 1º/11/2021, Carta Circular BCB nº 3.943/2019."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=150"
-baixado_em: 2026-11-10
+baixado_em: 2026-12-23
 ---
 # Resolução BCB N° 150
 
@@ -35,12 +35,13 @@ Resolução nº 4.282, de 4 de novembro de 2013,
 
 R E S O L V E :
 
-Art. 1º  Fica aprovado, na forma do Anexo I, o
-Regulamento sobre a Prestação de Serviços de Pagamento no Âmbito dos Arranjos
-de Pagamento Integrantes do Sistema de Pagamentos Brasileiro (SPB).
+Art. 1º
+Fica aprovado, na forma do Anexo I, o Regulamento sobre a Prestação de
+Serviços de Pagamento no Âmbito dos Arranjos de Pagamento Integrantes do
+Sistema de Pagamentos Brasileiro (SPB).
 
-Art. 2º  Não integram o SPB os arranjos de pagamento
-(arranjos):
+Art. 2º
+Não integram o SPB os arranjos de pagamento (arranjos):
 
 I - de propósito limitado, quando os
 instrumentos de pagamento forem:
@@ -66,8 +67,8 @@ de serviços públicos prestados diretamente pelo poder público ou sob regime
 jurídico de outorga, concessão, permissão ou autorização; ou
 
 d) emitidos e aceitos exclusivamente no âmbito
-de um arranjo fechado, nos termos do inciso I do art. 2º do Anexo I a esta Resolução,
-e que sejam destinados exclusivamente para o pagamento:
+de um arranjo fechado, nos termos do inciso I do art. 2º do Anexo I a esta
+Resolução, e que sejam destinados exclusivamente para o pagamento:
 
 1. de um tipo de produto ou serviço
 específico;
@@ -120,14 +121,14 @@ arranjo de pagamento não integrante do SPB com base nos critérios estabelecido
 no inciso II do **caput** passa a integrar o SPB caso o seu instituidor seja
 responsável por outro arranjo de pagamento integrante do SPB.
 
-~~§ 2º  O instituidor de arranjo de pagamento não
-integrante do SPB com base no inciso II do **caput** deve acompanhar a
-evolução dos limites indicados e, ao verificar a superação de qualquer desses
-limites por algum dos arranjos por ele instituído, deve, ressalvados os casos
-de dispensa previstos no art. 21 do Anexo I a esta Resolução, apresentar pedido
-de autorização de todos os arranjos por ele instituídos que não estejam
-enquadrados nos incisos I ou III do **caput**, no prazo de 90 (noventa)
-dias, contados a partir da data de superação.~~
+~~§ 2º
+O instituidor de arranjo de pagamento não integrante do SPB com base no
+inciso II do **caput** deve acompanhar a evolução dos limites indicados e,
+ao verificar a superação de qualquer desses limites por algum dos arranjos por
+ele instituído, deve, ressalvados os casos de dispensa previstos no art. 21 do
+Anexo I a esta Resolução, apresentar pedido de autorização de todos os arranjos
+por ele instituídos que não estejam enquadrados nos incisos I ou III do **caput**,
+no prazo de 90 (noventa) dias, contados a partir da data de superação.~~
 
 § 2º  O instituidor de arranjo de pagamento
 (instituidor) não integrante do SPB com base no inciso II do *caput* deve
@@ -139,36 +140,38 @@ instituídos que não estejam enquadrados nos incisos I ou III do *caput*,
 no prazo de noventa dias, contados a partir da data de superação. [(Redação dada pela Resolução BCB nº 522, de
 10/11/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
 
-§ 3º  Ressalvados
-os casos de dispensa previstos no art. 21 do Anexo I a esta Resolução, a
-instituição de novos arranjos de pagamento não enquadrados nos incisos I e III
-do **caput** por instituidor responsável por arranjo que já integra o SPB
-deve ser precedida de autorização nos termos da regulação vigente.
+§ 3º
+Ressalvados os casos de dispensa previstos no art. 21 do Anexo I a esta Resolução,
+a instituição de novos arranjos de pagamento não enquadrados nos incisos I e
+III do **caput** por instituidor responsável por arranjo que já integra o
+SPB deve ser precedida de autorização nos termos da regulação vigente.
 
-§ 4º  Enquadram-se
-na alínea “d” do inciso I do **caput** unicamente os arranjos de pagamento
-cujo modelo de negócios conste da Relação de Modelos de Negócios de Arranjos de
-Pagamentos de Propósito Limitado, presente no Anexo II a esta Resolução.
+§ 4º
+Enquadram-se na alínea “d” do inciso I do **caput** unicamente os
+arranjos de pagamento cujo modelo de negócios conste da Relação de Modelos de
+Negócios de Arranjos de Pagamentos de Propósito Limitado, presente no Anexo II
+a esta Resolução.
 
-Art. 3º  Caso o Banco Central do Brasil considere que
-determinado arranjo oferece risco ao normal funcionamento das transações de
-pagamentos de varejo com base no parâmetro definido no art. 6º, parágrafo
-único, inciso VI, da Resolução nº 4.282, de 2013, decidirá por sua integração
-ao SPB e oficiará seu instituidor sobre a decisão.
+Art. 3º
+Caso o Banco Central do Brasil considere que determinado arranjo oferece
+risco ao normal funcionamento das transações de pagamentos de varejo com base
+no parâmetro definido no art. 6º, parágrafo único, inciso VI, da Resolução nº
+4.282, de 2013, decidirá por sua integração ao SPB e oficiará seu instituidor
+sobre a decisão.
 
-Parágrafo único.  As normas aplicáveis aos arranjos que integram
-o SPB, inclusive quanto à eventual necessidade de autorização para que seja
-instituído, passarão a se aplicar ao arranjo e a seu instituidor após 30
+Parágrafo único.  As normas aplicáveis aos arranjos que
+integram o SPB, inclusive quanto à eventual necessidade de autorização para que
+seja instituído, passarão a se aplicar ao arranjo e a seu instituidor após 30
 (trinta) dias, contados da data do recebimento da comunicação referida no **caput**,
 salvo se o Banco Central do Brasil especificar prazo diverso em sua decisão ou
 condicionar o início ou a continuidade das atividades do arranjo à obtenção de
 autorização.
 
-Art. 4º  A fim de permitir a avaliação dos riscos ao
-normal funcionamento das transações de pagamentos de varejo, o Banco Central do
-Brasil poderá determinar que o instituidor de arranjo não integrante do SPB,
-nos termos do art. 2º desta Resolução, preste informações na forma e no prazo
-definidos na requisição.
+Art. 4º
+A fim de permitir a avaliação dos riscos ao normal funcionamento das
+transações de pagamentos de varejo, o Banco Central do Brasil poderá determinar
+que o instituidor de arranjo não integrante do SPB, nos termos do art. 2º desta
+Resolução, preste informações na forma e no prazo definidos na requisição.
 
 ~~Art. 5º  As instituições de pagamento autorizadas a
 funcionar pelo Banco Central do Brasil que, na forma do inciso II do art. 36 do
@@ -284,11 +287,11 @@ Art. 8º
 Esta Resolução entra em vigor em 1º de novembro de 2021.
 
 João Manoel Pinho de Mello
+
 Diretor de
 Organização do Sistema Financeiro e de Resolução
 
-ANEXO I À RESOLUÇÃO BCB Nº 150, DE 6 DE
-OUTUBRO DE 2021
+ANEXO I À RESOLUÇÃO BCB Nº 150, DE 6 DE OUTUBRO DE 2021
 
 REGULAMENTO SOBRE A PRESTAÇÃO DE SERVIÇOS DE PAGAMENTO NO ÂMBITO DOS
 ARRANJOS DE PAGAMENTO INTEGRANTES DO SISTEMA DE PAGAMENTOS BRASILEIRO (SPB)
@@ -1480,6 +1483,27 @@ Central do Brasil.
 processo de autorização das alterações nos documentos, de que trata o *caput*,
 observará os critérios de avaliação definidos no art. 16, § 1º. [(Incluído pela Resolução BCB nº 522, de
 10/11/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
+
+Art. 20-A.  A autorização para
+instituição de arranjo de pagamento de que trata o art. 16 bem como a
+autorização das alterações no regulamento de que trata o art. 20 não eximem o
+instituidor nem os participantes do cumprimento da legislação e da
+regulamentação que lhes sejam aplicáveis. [(Incluído pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
+
+Parágrafo único.
+Independentemente de prévia determinação do Banco Central do Brasil: [(Incluído pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
+
+I - o instituidor deve promover os ajustes necessários no regulamento
+e adotar as providências que lhe couberem para o cumprimento da legislação e da
+regulamentação aplicáveis ao arranjo; e [(Incluído pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
+
+II - os participantes devem adequar suas
+práticas e adotar as providências que lhes couberem para o cumprimento da
+legislação e da regulamentação aplicáveis. [(Incluído pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
 
 Art. 21.
 Fica dispensado da autorização para que seja instituído o arranjo de
@@ -2878,24 +2902,43 @@ usuário final recebedor, entre outros critérios a serem estabelecidos pelo
 instituidor. [(Incluído pela Resolução BCB nº 522, de
 10/11/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
 
-§ 3º  A utilização do fundo de
-garantia do instituidor em caso de situação extrema deve ser prevista no
-regulamento, devendo o instituidor manter à disposição do Banco Central do
-Brasil informações suficientes para comprovar, de forma contínua, sua
-capacidade de cumprir tal obrigação. [(Incluído pela Resolução BCB nº 522, de
-10/11/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
+~~§ 3º
+A utilização do fundo de garantia do instituidor em caso de situação
+extrema deve ser prevista no regulamento, devendo o instituidor manter à
+disposição do Banco Central do Brasil informações suficientes para comprovar,
+de forma contínua, sua capacidade de cumprir tal obrigação.~~ [~~(Incluído pela Resolução BCB nº 522, de
+10/11/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
 
-§ 4º  Eventual insuficiência de
-recursos no fundo de garantia do instituidor, ou a não constituição desse
-fundo, não o exime da responsabilidade de cobrir o fluxo financeiro residual
-das transações a serem liquidadas em situação extrema. [(Incluído pela Resolução BCB nº 522, de
-10/11/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
+§ 3º  O regulamento do arranjo
+deverá prever a constituição e a manutenção do fundo de garantia do
+instituidor, bem como os critérios e as condições para sua utilização em caso
+de situação extrema. [(Redação dada pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
+
+§ 3º-A  O instituidor deve manter
+à disposição do Banco Central do Brasil informações suficientes para comprovar,
+de forma contínua, sua capacidade de honrar as obrigações cobertas pelo fundo
+de garantia do instituidor. [(Incluído pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
+
+~~§ 4º
+Eventual insuficiência de recursos no fundo de garantia do instituidor,
+ou a não constituição desse fundo, não o exime da responsabilidade de cobrir o
+fluxo financeiro residual das transações a serem liquidadas em situação
+extrema.~~ [~~(Incluído pela Resolução BCB nº 522, de
+10/11/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
+
+§ 4º  A insuficiência de recursos
+no fundo de garantia do instituidor não exime o instituidor da responsabilidade
+de cobrir o fluxo financeiro residual das transações a serem liquidadas em
+situação extrema. [(Redação dada pela Resolução BCB nº 630, de
+15/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630)
 
 § 5º  O instituidor deve realizar,
 no mínimo de forma anual, testes operacionais de utilização dos mecanismos de
 gestão de riscos financeiros, com o envolvimento, inclusive, de participantes
-do arranjo e da entidade contratada para a realização da liquidação
-centralizada. [(Incluído pela Resolução BCB nº 522, de
+do arranjo e da entidade contratada para a realização da liquidação centralizada.
+[(Incluído pela Resolução BCB nº 522, de
 10/11/2025.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522)
 
 § 6º  Os testes de que trata o §
