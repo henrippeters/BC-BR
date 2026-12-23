@@ -1,0 +1,577 @@
+{
+ "corte": "2026-12-23",
+ "criterio": "Incidência de cada cláusula escalonada na operação indicada em cronologia-59.json. Texto de vigência cotejado com DOU por sequência alfanumérica sem acentos. Datas de publicação obtidas da edição identificada. Não atesta vigência atual, anexos ou a inexistência de modificadores posteriores.",
+ "paginas": {
+  "05152026113000187": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=187&data=30/11/2026&captchafield=firstAccess",
+   "sha256": "d865156578c47dbd9d700a5b65f1cb8142b4cd691021787f2d8c8cafa99d33a7"
+  },
+  "05152025063000094": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=94&data=30/06/2025&captchafield=firstAccess",
+   "sha256": "8652c56aadf85eb2c83429b19ce11d432309714bdadce71541be76b2918e1902"
+  },
+  "05152024122300090": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=90&data=23/12/2024&captchafield=firstAccess",
+   "sha256": "09af3c7b76c1eed3717e73eea338708aaad3c3f856fce9bfff97ae2abe5c156c"
+  },
+  "05152026030200235": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=235&data=02/03/2026&captchafield=firstAccess",
+   "sha256": "400be035c65e393cce175a08dfa347811e6a104faa2ee3297bf394fe32644695"
+  },
+  "05152024062700071": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=71&data=27/06/2024&captchafield=firstAccess",
+   "sha256": "01249b307a807b2b022e61ba6da25e1b483b13a3cc73413f3157868b9c210e94"
+  },
+  "05152024020200017": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=17&data=02/02/2024&captchafield=firstAccess",
+   "sha256": "6fa7699b7b267a0253c754e30d050b9a191ae5a65f578d6574f163f4c17442c2"
+  },
+  "05152025052600049": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=49&data=26/05/2025&captchafield=firstAccess",
+   "sha256": "5236524a1caee8b976b377b7c780f1b9d4501f19d4b7caac309d1557d18f9148"
+  },
+  "05152025052600050": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=50&data=26/05/2025&captchafield=firstAccess",
+   "sha256": "22f14eafb967584a486ad0d750120c6ac3f5969657280e94f2254dc0362a6da0"
+  },
+  "06032022123100001": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=1&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "709d3b6f8c58db6ecf7b8b5acbf1c6462cbcb43c624ef52a25d4c7606be8a009"
+  },
+  "06032022123100002": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=2&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "30455bc2efc1dcde27bd7ecb2f74978bb81105ef6da0cdb7823ffe120c87ab1f"
+  },
+  "06032022123100003": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=3&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "03eaec944af580ac1e2bd5a5ea982828e80e6b2e426e2da3484d9298d0539a5a"
+  },
+  "06032022123100004": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=4&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "d0a3fca0f83ba8cf4248002b4b9fc1cf3282e073cfa30e6b7d91b16ccc933f89"
+  },
+  "06032022123100005": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=5&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "c1a5214960f88e69a73f5a49fe42a3e6140e5f2733cb730ed21e66f90604631d"
+  },
+  "06032022123100006": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=6&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "4f1c11f6448d554fd358a83d83339e04820925286a17e3484d9f06db1d426d42"
+  },
+  "06032022123100007": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=7&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "7efbf7c96c37d92a6facc72e2863c1ede19092182939219f3d468b214f5bb16c"
+  },
+  "06032022123100008": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=8&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "cf4236d2b7d2f22e1a74710e59e775d65bd26f2bc6cadbf6f8c9bfc54554aadb"
+  },
+  "06032022123100009": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=9&data=31/12/2022&captchafield=firstAccess",
+   "sha256": "52fb5dece7a6b5101a5f6935832788f29d930c63d269d351bc202ba936b6e2be"
+  },
+  "05152026122100176": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=176&data=21/12/2026&captchafield=firstAccess",
+   "sha256": "b919699e132f4b155df0264addd12dbf348e5733fd290291e752dee496e05765"
+  },
+  "05152023061600095": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=95&data=16/06/2023&captchafield=firstAccess",
+   "sha256": "839926814827df1f553bec7f12a4af866535fd0201fd877d0c2a020ec2cc5466"
+  },
+  "05152024061700215": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=215&data=17/06/2024&captchafield=firstAccess",
+   "sha256": "38eacbf38648e3c9eb734e59156e7bb64a16e599284bad428209d4d68e00589d"
+  },
+  "05152023061600096": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=96&data=16/06/2023&captchafield=firstAccess",
+   "sha256": "c37fa3511d695ccfd9091d81be14bf09678fd2c44b8bed54c2add153cdfbc79e"
+  },
+  "05152021112900393": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=393&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "17e6ee6e4d4eca07dc641e386358c85b685e7b2fa4618d0e9cb1a275c2debf96"
+  },
+  "05152021112900394": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=394&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "9fdb55f0be101385857b93e004a41b360ebfa106491c387dc2f1e6fb2ffcfdce"
+  },
+  "05152021112900395": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=395&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "32ef72eb1f28c99c92b90bd6c3184f7a731f7fb0d354ee24bb3e91ea3f6551f5"
+  },
+  "05152021112900396": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=396&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "506e0cd48b164f0fb38dda64047fe469f77ea971ed1fc0f31e9f6ac2dece3743"
+  },
+  "05152021112900397": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=397&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "d57f9b292b9799757603750c08689320beabc2e7da09920504f3922b0ea2a93d"
+  },
+  "05152021112900398": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=398&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "47502e161964c610bc510a97d46e31db14148da0217cf43991dbcfcb466ef755"
+  },
+  "05152021112900399": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=399&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "7f234694a5dc4d8431790f786b899f4932bfb2187f422d409a20dcebdfbbde4d"
+  },
+  "05152021112900400": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=400&data=29/11/2021&captchafield=firstAccess",
+   "sha256": "b60a93b3d2805a616c74e5c50f346208ba94e015ecc05834565ccd77d46dab86"
+  },
+  "05152026121400228": {
+   "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=228&data=14/12/2026&captchafield=firstAccess",
+   "sha256": "ce8d90b129b4d24bee84de4b3e3dcd4bb74a5361d1898adcd02c003e04787c38"
+  }
+ },
+ "ocorrencias": [
+  {
+   "alvo": "52942",
+   "alterador": "53060",
+   "operacao": "Resolução BCB nº 611/2026 - Alteração a partir da data da publicação.",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, I",
+   "data": "2026-11-30",
+   "nota": "Revogação do art. 2º, I da BCB 579. A data de 2028 aplica-se aos demais dispositivos da BCB 611.",
+   "paginas": [
+    "05152026113000187"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=611",
+   "sha256": "fb9a8f90cba1c0abbd276b0a95416a5a02b0dec21e3fd6290d9d4e2afea57532",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - na data da sua publicação, em relação ao art. 2º; e",
+    "II - em 1º de janeiro de 2028, em relação aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "52604",
+   "alterador": "52642",
+   "operacao": "Resolução CMN nº 5.227/2025 - Revogação: art. 1º, na parte em que altera MCR 6-2-7-\"c\".",
+   "artigo_alterador": "4º, I",
+   "artigo_temporal": "5º, I",
+   "data": "2025-06-30",
+   "nota": "Somente a parte do art. 1º indicada na remissão.",
+   "paginas": [
+    "05152025063000094"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5227",
+   "sha256": "52acb40a8d77126d653f0d28e62464fb181f908ba062f704402f45fbcf49023e",
+   "clausula_dou": [
+    "Art. 5º Esta Resolução entra em vigor:",
+    "I - na data da publicação, quanto aos incisos I e II do art. 4º; e",
+    "II - em 1º de julho de 2025, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "52339",
+   "alterador": "52498",
+   "operacao": "Resolução CMN nº 5.193/2024 - Alteração, a partir de 2/1/2025 - Revogação: art. 1º.",
+   "artigo_alterador": "2º, III",
+   "artigo_temporal": "3º, II",
+   "data": "2025-01-02",
+   "nota": null,
+   "paginas": [
+    "05152024122300090"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5193",
+   "sha256": "777d8052951dfeec5562c2d69833c6aee7b7b3de7889fb08796abf2a02c8430b",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - na data de sua publicação, quanto à revogação do art. 3º da Resolução CMN nº 5.149, de 3 de julho de 2024, na parte em que dispõe sobre o item 8-A da Seção 9 do Capítulo 2 do MCR; e",
+    "II - em 2 de janeiro de 2025, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51913",
+   "alterador": "52843",
+   "operacao": "Instrução Normativa BCB nº 712/2026 - Revogação: art. 4º, parágrafo único.",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, II",
+   "data": "2026-03-02",
+   "nota": null,
+   "paginas": [
+    "05152026030200235"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=712",
+   "sha256": "7888117f59c77bc0e02c2e8f6c1fa856758a938d19bbe22a2576f73ec54c1c7f",
+   "clausula_dou": [
+    "Art. 3º Esta Instrução Normativa entra em vigor:",
+    "I - em 9 de março de 2026 em relação à inclusão do art. 10-E; e",
+    "II - na data da sua publicação, em relação às demais alterações."
+   ]
+  },
+  {
+   "alvo": "51913",
+   "alterador": "52843",
+   "operacao": "Instrução Normativa BCB nº 712/2026 - Alteração a partir de 9/3/2026 - Inclusão: Capítulo II, Seção X, e art. 10-E.",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, I",
+   "data": "2026-03-09",
+   "nota": "Data expressa para o art. 10-E. A seção é o seu contexto. Não estender o adiamento a outros comandos.",
+   "paginas": [
+    "05152026030200235"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=712",
+   "sha256": "7888117f59c77bc0e02c2e8f6c1fa856758a938d19bbe22a2576f73ec54c1c7f",
+   "clausula_dou": [
+    "Art. 3º Esta Instrução Normativa entra em vigor:",
+    "I - em 9 de março de 2026 em relação à inclusão do art. 10-E; e",
+    "II - na data da sua publicação, em relação às demais alterações."
+   ]
+  },
+  {
+   "alvo": "51809",
+   "alterador": "52301",
+   "operacao": "Resolução CMN nº 5.141/2024 - Revogação arts. 2º a 5º.",
+   "artigo_alterador": "4º, I, b",
+   "artigo_temporal": "5º, II",
+   "data": "2024-06-27",
+   "nota": null,
+   "paginas": [
+    "05152024062700071"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5141",
+   "sha256": "b9545e522792b9ec5b709c4ff22a4fa9fd0390cf09b8eeaa2e25bd3d231564d5",
+   "clausula_dou": [
+    "Art. 5º Esta Resolução entra em vigor:",
+    "I - em 1º de janeiro de 2025, quanto ao art. 4º, caput, inciso I, alínea “a”; e",
+    "II - na data de sua publicação, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51809",
+   "alterador": "52301",
+   "operacao": "Resolução CMN nº 5.141/2024 - Alteração, a partir de 1º/1/2025 - Revogação do art. 1º.",
+   "artigo_alterador": "4º, I, a",
+   "artigo_temporal": "5º, I",
+   "data": "2025-01-01",
+   "nota": null,
+   "paginas": [
+    "05152024062700071"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5141",
+   "sha256": "b9545e522792b9ec5b709c4ff22a4fa9fd0390cf09b8eeaa2e25bd3d231564d5",
+   "clausula_dou": [
+    "Art. 5º Esta Resolução entra em vigor:",
+    "I - em 1º de janeiro de 2025, quanto ao art. 4º, caput, inciso I, alínea “a”; e",
+    "II - na data de sua publicação, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51741",
+   "alterador": "52225",
+   "operacao": "Resolução CMN nº 5.119/2024 - Alteração, a partir de 2/2/2024 - Nova redação: art. 2º, incisos I e II. Inclusão: arts. 2º-A e 2º-B.",
+   "artigo_alterador": "3º",
+   "artigo_temporal": "6º, II",
+   "data": "2024-02-02",
+   "nota": null,
+   "paginas": [
+    "05152024020200017"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5119",
+   "sha256": "82e225366fd8fcc2608aa52602f0e56b732fc6b52318671e7830f503140b1ae5",
+   "clausula_dou": [
+    "Art. 6º Esta Resolução entra em vigor:",
+    "I - em 1º de julho de 2024, em relação ao art. 4º e ao inciso II do art. 5º; e",
+    "II - em 2 de fevereiro de 2024, em relação aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51741",
+   "alterador": "52603",
+   "operacao": "Resolução CMN nº 5.215/2025 - Nova redação: art. 2º, inciso II.",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, I, b",
+   "data": "2025-05-26",
+   "nota": null,
+   "paginas": [
+    "05152025052600049",
+    "05152025052600050"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5215",
+   "sha256": "bf89e8336d4cdee30f0a63563df7a9677fbe8bd93ef304418255c666eed5617a",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - na data de sua publicação, nas partes que alteram:",
+    "a) o inciso II do caput do art. 4º da Resolução nº 4.410, de 28 de maio de 2015; e",
+    "b) o inciso II do caput do art. 2º da Resolução CMN nº 5.006, de 24 de março de 2022; e",
+    "II - em 1º de agosto de 2025, em relação aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51741",
+   "alterador": "52603",
+   "operacao": "Resolução CMN nº 5.215/2025 - Alteração, a partir de 1º/8/2025 - Nova redação: art. 2º, § 2º. Inclusão: art. 2º, §§ 3º, 4º e 5º; e arts. 2º-C e 2º-D.",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, II",
+   "data": "2025-08-01",
+   "nota": null,
+   "paginas": [
+    "05152025052600049",
+    "05152025052600050"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5215",
+   "sha256": "bf89e8336d4cdee30f0a63563df7a9677fbe8bd93ef304418255c666eed5617a",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - na data de sua publicação, nas partes que alteram:",
+    "a) o inciso II do caput do art. 4º da Resolução nº 4.410, de 28 de maio de 2015; e",
+    "b) o inciso II do caput do art. 2º da Resolução CMN nº 5.006, de 24 de março de 2022; e",
+    "II - em 1º de agosto de 2025, em relação aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51529",
+   "alterador": "51957",
+   "operacao": "Resolução BCB nº 277/2022 - Revogação do art. 2º.",
+   "artigo_alterador": "86, XXI",
+   "artigo_temporal": "87, caput",
+   "data": "2022-12-31",
+   "nota": "As exceções do art. 87 atingem os arts. 12 e 29 da BCB 277.",
+   "paginas": [
+    "06032022123100001",
+    "06032022123100002",
+    "06032022123100003",
+    "06032022123100004",
+    "06032022123100005",
+    "06032022123100006",
+    "06032022123100007",
+    "06032022123100008",
+    "06032022123100009"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=277",
+   "sha256": "a2a1ef1ea0900c9802ff73c25800591cb90f5fe7845abeadd148984113b0987b",
+   "clausula_dou": [
+    "Art. 87. Esta Resolução entra em vigor na data de sua publicação, exceto seus seguintes dispositivos, que entram em vigor em 1º de julho de 2023:",
+    "I - o parágrafo único do art. 12;",
+    "II - o inciso III do art. 29;",
+    "III - o § 4º do art. 29."
+   ]
+  },
+  {
+   "alvo": "51515",
+   "alterador": "53106",
+   "operacao": "Resolução BCB nº 639/2026 - Alteração a partir de 1º/3/2027.",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, II",
+   "data": "2027-03-01",
+   "nota": "O art. 2º da BCB 639, vigente em 01/01/2027, prevê comunicação e opção antecipada de 01/01 a 28/02/2027. Obrigatoriedade em 01/03/2027.",
+   "paginas": [
+    "05152026122100176"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=639",
+   "sha256": "ea65834e104001caa81240bdb58733c85f1dc8b74502fc7bb4d6d82ee1ccb730",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor em:",
+    "I - 1º de janeiro de 2027, em relação ao art. 2º; e",
+    "II - 1º de março de 2027, em relação aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51393",
+   "alterador": "52076",
+   "operacao": "Resolução BCB nº 325/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I. Inclusão: art. 1º, §§ 1º e 2º; e art. 2º, §§ 1º e 2º.",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "2º, II",
+   "data": "2023-07-01",
+   "nota": null,
+   "paginas": [
+    "05152023061600095"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=325",
+   "sha256": "25c20b485c8ab6edd20c0649fd16100df5aabbbc4d7aaf8c25f2a0f6ed108503",
+   "clausula_dou": [
+    "Art. 2º Esta Resolução entra em vigor:",
+    "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 100, de 2021; e",
+    "II - em 1º de julho de 2023, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51393",
+   "alterador": "52076",
+   "operacao": "Resolução BCB nº 325/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II. Inclusão: art. 2º, inciso III.",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "2º, I",
+   "data": "2023-10-01",
+   "nota": null,
+   "paginas": [
+    "05152023061600095"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=325",
+   "sha256": "25c20b485c8ab6edd20c0649fd16100df5aabbbc4d7aaf8c25f2a0f6ed108503",
+   "clausula_dou": [
+    "Art. 2º Esta Resolução entra em vigor:",
+    "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 100, de 2021; e",
+    "II - em 1º de julho de 2023, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51376",
+   "alterador": "52295",
+   "operacao": "Resolução BCB nº 390/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 6º, caput, art. 7º, caput, art. 10, incisos I e II. Inclusão: art. 6º, §§ 1º e 2º. Revogação: art. 5º, art. 6º, parágrafo único, art. 9º e Anexo I.",
+   "artigo_alterador": "1º e 2º, I, b a e",
+   "artigo_temporal": "3º, III",
+   "data": "2025-01-01",
+   "nota": null,
+   "paginas": [
+    "05152024061700215"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=390",
+   "sha256": "51c71c94afe61505dae291ad10c4b8c136e44d8a7aa69c67ff80002adfbeed4a",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - em 1º de janeiro de 2030, no que se refere:",
+    "a) ao art. 1º, na parte em que altera o art. 4º da Resolução BCB nº 92, de 6 de maio de 2021; e",
+    "b) ao art. 2º, caput, inciso I, alínea “a”;",
+    "II - em 1º de julho de 2024, quanto ao disposto no art. 2º, caput, incisos II e III; e",
+    "III - em 1º de janeiro de 2025, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51376",
+   "alterador": "52295",
+   "operacao": "Resolução BCB nº 390/2024 - Alteração, a partir de 1º/1/2030 - Nova redação: art. 4º, caput e incisos II e III. Inclusão: art. 4º, §§ 4º e 5º. Revogação: art. 4º, §§ 2º e 3º.",
+   "artigo_alterador": "1º e 2º, I, a",
+   "artigo_temporal": "3º, I, a e b",
+   "data": "2030-01-01",
+   "nota": null,
+   "paginas": [
+    "05152024061700215"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=390",
+   "sha256": "51c71c94afe61505dae291ad10c4b8c136e44d8a7aa69c67ff80002adfbeed4a",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - em 1º de janeiro de 2030, no que se refere:",
+    "a) ao art. 1º, na parte em que altera o art. 4º da Resolução BCB nº 92, de 6 de maio de 2021; e",
+    "b) ao art. 2º, caput, inciso I, alínea “a”;",
+    "II - em 1º de julho de 2024, quanto ao disposto no art. 2º, caput, incisos II e III; e",
+    "III - em 1º de janeiro de 2025, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51350",
+   "alterador": "52079",
+   "operacao": "Resolução BCB nº 328/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I. Inclusão: art. 1º, §§ 1º e 2º; e art. 2º, §§ 1º, 2º e 3º. Revogação: art. 2º, parágrafo único.",
+   "artigo_alterador": "1º e 2º",
+   "artigo_temporal": "3º, II",
+   "data": "2023-07-01",
+   "nota": null,
+   "paginas": [
+    "05152023061600096"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=328",
+   "sha256": "bff4b1c9290c411e93c689ac1443108d72b8d1b0b3006149dd1b0b6537329222",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 84, de 2021; e",
+    "II - em 1º de julho de 2023, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51350",
+   "alterador": "52079",
+   "operacao": "Resolução BCB nº 328/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II. Inclusão: art. 2º, inciso III.",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, I",
+   "data": "2023-10-01",
+   "nota": null,
+   "paginas": [
+    "05152023061600096"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=328",
+   "sha256": "bff4b1c9290c411e93c689ac1443108d72b8d1b0b3006149dd1b0b6537329222",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 84, de 2021; e",
+    "II - em 1º de julho de 2023, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51304",
+   "alterador": "52077",
+   "operacao": "Resolução BCB nº 326/2023 - Alteração a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I; e art. 7º, caput e parágrafo único. Inclusão: art. 2º, §§ 1º, 2º e 3º; art. 4º, §§ 1º e 2º; e art. 7º, incisos I e II. Revogação: art. 2º, parágrafo único, e art. 4º, parágrafo único.",
+   "artigo_alterador": "1º e 2º",
+   "artigo_temporal": "3º, II",
+   "data": "2023-07-01",
+   "nota": null,
+   "paginas": [
+    "05152023061600096"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=326",
+   "sha256": "dfb45bc8f4c7fb93c9f474b695b6f39e4e3277e4d7c8a77c1042f15acbb5fd28",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º, os incisos III, IV e V do art. 3º e o § 3º do art. 4º da Resolução BCB nº 69, de 2021; e",
+    "II - em 1º de julho de 2023, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51304",
+   "alterador": "52077",
+   "operacao": " Resolução BCB nº 326/2023 - Alteração a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II; e art. 3º, inciso III. Inclusão: art. 2º, inciso III, art. 3º, incisos IV e V, e art. 4º, § 3º.",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, I",
+   "data": "2023-10-01",
+   "nota": null,
+   "paginas": [
+    "05152023061600096"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=326",
+   "sha256": "dfb45bc8f4c7fb93c9f474b695b6f39e4e3277e4d7c8a77c1042f15acbb5fd28",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º, os incisos III, IV e V do art. 3º e o § 3º do art. 4º da Resolução BCB nº 69, de 2021; e",
+    "II - em 1º de julho de 2023, quanto aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51182",
+   "alterador": "51596",
+   "operacao": "Resolução CMN nº 4.966/2021 - Alteração, a partir de 1º/1/2022 - Revogação: art. 13.",
+   "artigo_alterador": "80, XIX",
+   "artigo_temporal": "81, I, c",
+   "data": "2022-01-01",
+   "nota": "Usada a publicação inicial, em que o inciso XIX já alcançava o art. 13 da CMN 4.858.",
+   "paginas": [
+    "05152021112900393",
+    "05152021112900394",
+    "05152021112900395",
+    "05152021112900396",
+    "05152021112900397",
+    "05152021112900398",
+    "05152021112900399",
+    "05152021112900400"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4966",
+   "sha256": "058ac09dc183e5f8577a1e0723ab9f8910b265fe29a45de01cb4819324164489",
+   "clausula_dou": [
+    "Art. 81. Esta Resolução entra em vigor:",
+    "I - em 1º de janeiro de 2022, em relação:",
+    "a) ao art. 24;",
+    "b) aos arts. 76 a 78; e",
+    "c) ao inciso XIX do art. 80; e",
+    "II - em 1º de janeiro de 2025, em relação aos demais dispositivos."
+   ]
+  },
+  {
+   "alvo": "51151",
+   "alterador": "53072",
+   "operacao": "Resolução BCB nº 618/2026 - Alteração a partir de 1º/1/2027.",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, II",
+   "data": "2027-01-01",
+   "nota": "Alterações dos arts. 4º e 6º-A da BCB 15. O inciso I trata de outra resolução.",
+   "paginas": [
+    "05152026121400228"
+   ],
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=618",
+   "sha256": "ad688c711a2ec22a4a8c034b8dbcadbbc5e85549b596b7fe4d9ca7e735f1efd2",
+   "clausula_dou": [
+    "Art. 3º Esta Resolução entra em vigor:",
+    "I - na data de sua publicação, em relação à parte do art. 1º que altera os arts. 95-A e 108 da Resolução BCB nº 352, de 23 de novembro de 2023; e",
+    "II - em 1º de janeiro de 2027, em relação aos demais dispositivos."
+   ]
+  }
+ ]
+}
