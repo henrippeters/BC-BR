@@ -1,0 +1,2971 @@
+{
+ "criterio": "Sequência por data do ato modificador informada no portal. Operação transcrita do histórico do BCB. Cláusulas extraídas da versão indicada pelo hash. Datas referidas correspondem à cláusula, inclusive remissões à publicação segundo o cadastro. Conferir o dispositivo atingido, alterações posteriores e exceções antes de aplicar. Não constitui redação única válida para todas as datas.",
+ "atos": [
+  {
+   "id": "52967",
+   "titulo": "Resolução CMN N° 5.326",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=67&data=06/07/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5326",
+   "sha256": "a1cece5eb5b6d04e4ea9ec51224ae56228fe8649484b8f96c9b825627e9ed729",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52986",
+     "titulo": "Resolução CMN N° 5.333",
+     "data_ato": "7/8/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5333",
+     "sha256": "d56df819a865fbc954e05c97eff45e2f8101db451d39f58056d4a2e1aeda637e",
+     "publicacao": "Publicada no DOU de 10/8/2026, Seção 1, p. 24.",
+     "operacao": "Resolução CMN nº 5.333/2026 - Nova redação: art. 2º, caput e inciso II; e art. 5º. Revogação: art. 2º, § 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-08-10"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52966",
+   "titulo": "Resolução CMN N° 5.325",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=67&data=06/07/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5325",
+   "sha256": "df48a2c924448da840e33e3a9bba65460560332155f8eb6fb125f3a0e827e80d",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52975",
+     "titulo": "Resolução CMN N° 5.328",
+     "data_ato": "10/7/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5328",
+     "sha256": "aaf8f61bb1d8d3f7fbc2eb41cb7136e86481d8e1f5e6b099a7e12b65d726450f",
+     "publicacao": "Publicada no DOU de 13/7/2026, Seção 1, p. 145.",
+     "operacao": "Resolução CMN nº 5.328/2026 - Nova redação: art. 2º, incisos VI e VII e § 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-07-13"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52942",
+   "titulo": "Resolução BCB N° 579",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=199&data=29/06/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=579",
+   "sha256": "bfa4f1b7943587817a26addfd60e5a329a535109de6b26fd94b78493ae6110ef",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "53060",
+     "titulo": "Resolução BCB N° 611",
+     "data_ato": "26/11/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=611",
+     "sha256": "fb9a8f90cba1c0abbd276b0a95416a5a02b0dec21e3fd6290d9d4e2afea57532",
+     "publicacao": "Publicada no DOU de 30/11/2026, Seção 1, p. 187.",
+     "operacao": "Resolução BCB nº 611/2026 - Alteração a partir da data da publicação.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - na data da sua publicação, em relação ao art. 2º; e",
+       "data_referida": "2026-11-30"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de janeiro de 2028, em relação aos demais dispositivos.",
+       "data_referida": "2028-01-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "52911",
+   "titulo": "Resolução CMN N° 5.304",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=58&data=21/05/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5304",
+   "sha256": "b5300fd3fd85ed3e6088770539473576228a5f28489b312ec57fd447fdac2b03",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52952",
+     "titulo": "Resolução CMN N° 5.319",
+     "data_ato": "25/6/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5319",
+     "sha256": "982622104f8ed62c28ba12cd7725fee6510561f84fef924bbf235d36843746df",
+     "publicacao": "Publicada no DOU de 29/6/2026, Seção 1, p. 66.",
+     "operacao": "Resolução CMN nº 5.319/2026 - Nova redação: art. 7º, caput. Inclusão: art. 7º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-06-29"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52996",
+     "titulo": "Resolução CMN N° 5.337",
+     "data_ato": "27/8/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5337",
+     "sha256": "03515921d96cb0f91c70f12578a56a29359300cac10330d2c502fc6052c78974",
+     "publicacao": "Publicada no DOU de 31/8/2026, Seção 1, p. 17.",
+     "operacao": "Resolução CMN nº 5.337/2026 - Nova redação: art. 5º, incisos I e II.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-08-31"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53006",
+     "titulo": "Resolução CMN N° 5.341",
+     "data_ato": "14/9/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5341",
+     "sha256": "aac5afae259e056c1ee9d87d8448a5bdde20456e1b731eeff7d5d1d5e8401207",
+     "publicacao": "Publicada no DOU de 15/9/2026, Seção 1, p. 31.",
+     "operacao": "Resolução CMN nº 5.341/2026 - Alteração a partir da data da publicação.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-09-15"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53006",
+     "titulo": "Resolução CMN N° 5.341",
+     "data_ato": "14/9/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5341",
+     "sha256": "aac5afae259e056c1ee9d87d8448a5bdde20456e1b731eeff7d5d1d5e8401207",
+     "publicacao": "Publicada no DOU de 15/9/2026, Seção 1, p. 31.",
+     "operacao": "Resolução CMN nº 5.341/2026 - Nova redação: ementa; art. 1º, caput e parágrafo único; art. 2º, incisos I, \"a\", e II; art. 3º, caput; art. 5º, inciso III; e art. 6º. Revogação: art. 8º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-09-15"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52900",
+   "titulo": "Resolução CMN N° 5.300",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=79&data=07/05/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5300",
+   "sha256": "0473451da79b8bfd8e7f9a303bbbbd5f7a434d6f5af9fbe4b3d6479b049bde18",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52914",
+     "titulo": "Resolução CMN N° 5.307",
+     "data_ato": "26/5/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5307",
+     "sha256": "0290d57ac73eedc2a9b71061aa28d8d77bd1cf992f63e3d3f1f75a89198f23dd",
+     "publicacao": "Publicada no DOU de 28/5/2026, Seção 1, p. 48.",
+     "operacao": "Resolução CMN nº 5.307/2026 - Nova redação: art. 6º, inciso I, \"a\" e \"b\". Inclusão: art. 6º, inciso I, \"c\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-05-28"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52879",
+   "titulo": "Resolução CMN N° 5.296",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=35&data=27/04/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5296",
+   "sha256": "b869bc0f96fa61c48a0fff7ef2afce8cc7582992cd6459abd5d426a3ae1be5e6",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "53050",
+     "titulo": "Resolução CMN N° 5.348",
+     "data_ato": "19/11/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5348",
+     "sha256": "c6db510eac2f1d2f477f8cc7b1e907803cc75feeaf30f20c04bf0c03276889f1",
+     "publicacao": "Publicada no DOU extra de 24/11/2026, Seção 1, p. 23.",
+     "operacao": "Resolução CMN nº 5.348/2026 - Alteração a partir da data de publicação.",
+     "clausulas": [
+      {
+       "tipo": "citacao_ou_efeito",
+       "texto": "§ 5º A dispensa de que trata o § 4º produzirá efeitos até 31 de dezembro de 2029 ou até a data em que a instituição passar a apresentar saldo das captações de que trata o art. 2º, caput, inciso II, alíneas “a” e “b”, o que ocorrer primeiro.” (NR)",
+       "data_referida": null
+      },
+      {
+       "tipo": "citacao_ou_efeito",
+       "texto": "“Art. 14. Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "citacao_ou_efeito",
+       "texto": "I - em 1º de julho de 2027, em relação ao disposto nos arts. 4º, 7º e 8º; e",
+       "data_referida": "2027-07-01"
+      },
+      {
+       "tipo": "citacao_ou_efeito",
+       "texto": "II - em 1º de janeiro de 2027, quanto aos demais dispositivos.” (NR)",
+       "data_referida": "2027-01-01"
+      },
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-11-24"
+      }
+     ],
+     "aplicacao": "separar_regra_citada"
+    }
+   ]
+  },
+  {
+   "id": "52871",
+   "titulo": "Resolução CMN N° 5.292",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=64&data=17/04/2026&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5292",
+   "sha256": "1bf7897473ba8f1d1ada756d9798a4a47bf4031de5e775b2b08487f48396dc52",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52995",
+     "titulo": "Resolução CMN N° 5.336",
+     "data_ato": "27/8/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5336",
+     "sha256": "0d216564b5957f81c21d0c9b5e6b3b9c92da43726625526ea7e94e4094f67dab",
+     "publicacao": "Publicada no DOU de 31/8/2026, Seção 1, p. 17.",
+     "operacao": "Resolução CMN nº 5.336/2026 - Nova redação: ementa; art. 1º, caput e parágrafo único; art. 2º, caput; art. 3º, incisos II, \"a\", IV, \"a\", 1, e \"b\", e V; e art. 4º. Inclusão: art. 2º, § 3º; e art. 3º, inciso II, \"a\", 6.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-08-31"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52675",
+   "titulo": "Resolução CMN N° 5.242",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=46&data=25/08/2025&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5242",
+   "sha256": "fd0e6e285f93255253f054bc817486d4a6c529e85f160a95bf54a4561fc17a8d",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52682",
+     "titulo": "Resolução CMN N° 5.243",
+     "data_ato": "28/8/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5243",
+     "sha256": "f5f9269271e1982911ee4326feef2cf2526b31e314a42236366d3608e4feb8a4",
+     "publicacao": "Publicada no DOU de 1º/9/2025, Seção 1, p. 93/94.",
+     "operacao": "Resolução CMN nº 5.243/2025 - Nova redação: arts. 2º, inciso I, e 3º, § 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-09-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52707",
+     "titulo": "Resolução CMN N° 5.248",
+     "data_ato": "19/9/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5248",
+     "sha256": "0b043af7fd89e85d9bf74a3f238230057cb2009606a08989bbdf2af397c73e1d",
+     "publicacao": "Publicada no DOU de 22/09/2025, Seção 1, p. 70.",
+     "operacao": "Resolução CMN nº 5.248/2025 - Nova redação: art. 3º, § 4º, incisos I e II.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-09-22"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52758",
+     "titulo": "Resolução CMN N° 5.262",
+     "data_ato": "13/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5262",
+     "sha256": "d255f1e4cd590604ffa54e48edf15ae2694ec462e28f7f720652f47cfa3fa015",
+     "publicacao": "Publicada no DOU de 17/11/2025, Seção 1, p. 34.",
+     "operacao": "Resolução CMN nº 5.262/2025 - Nova redação: art. 1º, caput; art. 2º, incisos I e II e parágrafo único, inciso II; e art. 3º, inciso II, \"a\" a \"d\". Inclusão: arts. 2º-A e 3º, inciso II, \"e\" a \"h\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-17"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52660",
+   "titulo": "Resolução CMN N° 5.237",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=106&data=28/07/2025&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5237",
+   "sha256": "db9436ffdaa7c537ff1e2829f61a22330caa3858591e9bc75e52e140b8bae4e9",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52749",
+     "titulo": "Resolução Conjunta N° 14",
+     "data_ato": "3/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=14",
+     "sha256": "b4de54be546388f7356a8f4800a9e2e684169450ddc3c9f6e334c8a04032494c",
+     "publicacao": "Publicada no DOU de 4/11/2025, Seção 1, p. 118-120.",
+     "operacao": "Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: art. 5º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52604",
+   "titulo": "Resolução CMN N° 5.216",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=50&data=26/05/2025&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5216",
+   "sha256": "8989d8a1fcb69ae7b5c2e32819b694afba7b93f7dac933af33d099968eeb4a4a",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52642",
+     "titulo": "Resolução CMN N° 5.227",
+     "data_ato": "26/6/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5227",
+     "sha256": "52acb40a8d77126d653f0d28e62464fb181f908ba062f704402f45fbcf49023e",
+     "publicacao": "Publicada no DOU de 30/6/2025, Seção 1, p. 94.",
+     "operacao": "Resolução CMN nº 5.227/2025 - Revogação: art. 1º, na parte em que altera MCR 6-2-7-\"c\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 5º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - na data da publicação, quanto aos incisos I e II do art. 4º; e",
+       "data_referida": "2025-06-30"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2025, quanto aos demais dispositivos.",
+       "data_referida": "2025-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "52583",
+   "titulo": "Resolução CMN N° 5.209",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=48&data=06/05/2025&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5209",
+   "sha256": "dc172d26b2128b82438638a90a948bedcc7fec126ea2736eff7bbee6d11bba89",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52730",
+     "titulo": "Resolução CMN N° 5.254",
+     "data_ato": "10/10/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5254",
+     "sha256": "2c4678fa6b17a052903c818b4822de17a101e1a3831c893698ad1f0fd02e8a24",
+     "publicacao": "Publicada no DOU extra de 10/10/2025, Seção 1, p. 1.",
+     "operacao": "Resolução CMN nº 5.254/2025 - Nova redação: art. 1º, caput; art. 2º, caput e incisos I, II e IV; e art. 3º, caput. Inclusão: art. 1º, incisos I e II; art. 2º, §§ 2º e 3º; e arts. 3º-A e 3º-B.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-10-10"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52901",
+     "titulo": "Resolução CMN N° 5.301",
+     "data_ato": "5/5/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5301",
+     "sha256": "09414cbafb55e036688822ca53b5a3e13e40556a355012af7ef3132123f04f7a",
+     "publicacao": "Publicada no DOU de 07/05/2026, Seção 1, p. 79.",
+     "operacao": "Resolução CMN nº 5.301/2026 - Nova redação: arts. 1º, inciso II, e 3º-A, incisos I e III. Revogação: art. 3º-A, incisos I, “a” e “b”.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-05-07"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52449",
+   "titulo": "Instrução Normativa BCB N° 549",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=109&data=12/11/2024&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=549",
+   "sha256": "3b003db8d1c463c2d458c6913d9f64092126e0bb427d3b89ed11b7d04f5ea811",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52915",
+     "titulo": "Instrução Normativa BCB N° 738",
+     "data_ato": "27/5/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=738",
+     "sha256": "d42f33feae6f73e12ab69a31842124599c85ce768008a2a6c48ca048224c43e0",
+     "publicacao": null,
+     "operacao": "Instrução Normativa BCB nº 738/2026 - Nova redação: art. 5º, incisos II e III. Inclusão: art. 5º, inciso IV e § 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": null
+      }
+     ],
+     "ressalva": "Sem data de publicação informada pelo emissor. Não inferir da data do ato.",
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52354",
+   "titulo": "Resolução BCB N° 406",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=211&data=05/08/2024&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=406",
+   "sha256": "ade274824fa090b55b8637ad8b0c83cfde27ecb0c02ed3aad06be480c2f65366",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52795",
+     "titulo": "Resolução BCB N° 541",
+     "data_ato": "18/12/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=541",
+     "sha256": "bf325e9ac062debe28eebdcda843f268bfa6e1a96dedd07e1e2f19a2c4367aec",
+     "publicacao": "Publicada no DOU de 22/12/2025, Seção 1, p. 450.",
+     "operacao": "Resolução BCB nº 541/2025 - Nova redação: art. 6º, inciso II. Inclusão: art. 6º, inciso II, \"a\" e \"b\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-12-22"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52339",
+   "titulo": "Resolução CMN N° 5.158",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=54&data=25/07/2024&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5158",
+   "sha256": "7599a6044df53e5e519a152b62ef3d3f70ce7b1f2faa9c49684d28785251f283",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52498",
+     "titulo": "Resolução CMN N° 5.193",
+     "data_ato": "19/12/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5193",
+     "sha256": "777d8052951dfeec5562c2d69833c6aee7b7b3de7889fb08796abf2a02c8430b",
+     "publicacao": "Publicada no DOU de 23/12/2024, Seção 1, p. 90.",
+     "operacao": "Resolução CMN nº 5.193/2024 - Alteração, a partir de 2/1/2025 - Revogação: art. 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - na data de sua publicação, quanto à revogação do art. 3º da Resolução CMN nº 5.149, de 3 de julho de 2024, na parte em que dispõe sobre o item 8-A da Seção 9 do Capítulo 2 do MCR; e",
+       "data_referida": "2024-12-23"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 2 de janeiro de 2025, quanto aos demais dispositivos.",
+       "data_referida": "2025-01-02"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "52258",
+   "titulo": "Resolução CMN N° 5.130",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=82&data=26/04/2024&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5130",
+   "sha256": "32b0f597ce84c9797583e324a9c3ac385d72d48099fba89fd2767d5a30ad6e42",
+   "versao": 6.0,
+   "sequencia": [
+    {
+     "id": "52568",
+     "titulo": "Resolução CMN N° 5.205",
+     "data_ato": "17/4/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5205",
+     "sha256": "bc2e800a18a9ed992c74df0f260a18fb65578dbb7c42225c3b45deebc9899d46",
+     "publicacao": "Publicada no DOU de 22/4/2025, Seção 1, p. 29.",
+     "operacao": "Resolução CMN nº 5.205/2025 - Nova redação: art. 1º, caput; art. 2º, inciso II; art. 3º, caput, incisos II, III e VII e §§ 1º, 3º e 5º; e art. 4º. Inclusão: art. 3º, §§ 3º-A, 6º, 7º, 8º, 9º e 10; e arts. 3º-A e 3º-B.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-04-22"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52713",
+     "titulo": "Resolução CMN N° 5.250",
+     "data_ato": "25/9/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5250",
+     "sha256": "6d48f422fb38e4496f73d1e42a2f2a4ecff767d70f4b3e59657c8dbd98e061ea",
+     "publicacao": "Publicada no DOU de 29/9/2025, Seção 1, p. 35/36.",
+     "operacao": "Resolução CMN nº 5.250/2025 - Nova redação: arts. 3º, caput e §§ 3º e 4º; e 3º-A, caput e § 1º. Inclusão: art. 3º, § 11.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-09-29"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52856",
+     "titulo": "Resolução CMN N° 5.286",
+     "data_ato": "26/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5286",
+     "sha256": "d754fe90a46d409bfd06a9b402b59b37efa4dec9ce2d83b14643c72e8f057fc2",
+     "publicacao": "Publicada no DOU de 30/3/2026, Seção 1, p. 70.",
+     "operacao": "Resolução CMN nº 5.286/2026 - Inclusão: art. 2º, §§ 2º, 3º e 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-30"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52985",
+     "titulo": "Resolução CMN N° 5.332",
+     "data_ato": "30/7/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5332",
+     "sha256": "c5064d04b3729e917780ff542ca9c11b21371429e66efe1686e14510ad7db5d0",
+     "publicacao": "Publicada no DOU extra de 3/8/2026, Seção 1, p. 3.",
+     "operacao": "Resolução CMN nº 5.332/2026 - Nova redação: art. 3º, incisos IV e V, \"d\", e § 11, incisos II, \"b\", e VII. Inclusão: art. 3º, § 12.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-08-03"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52997",
+     "titulo": "Resolução CMN N° 5.338",
+     "data_ato": "27/8/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5338",
+     "sha256": "d805c7b3312cc4f497f03e1f3068e2b6211beb64797b86e58b2e20d009277445",
+     "publicacao": "Publicada no DOU de 31/8/2026, Seção 1, p. 17.",
+     "operacao": "Resolução CMN nº 5.338/2026 - Nova redação: art. 3º, inciso I e § 12, incisos III e V.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-08-31"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52225",
+   "titulo": "Resolução CMN N° 5.119",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=17&data=02/02/2024&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5119",
+   "sha256": "82e225366fd8fcc2608aa52602f0e56b732fc6b52318671e7830f503140b1ae5",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52323",
+     "titulo": "Resolução CMN N° 5.157",
+     "data_ato": "3/7/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5157",
+     "sha256": "a425910e087eb6c8e1c8e9956ed02845cec6bec21453bc23ffa387d717d28253",
+     "publicacao": "Publicada no DOU de 3/7/2024, Seção 1, p. 147, retificada no DOU de 4/7/2024, Seção 1, p. 70.",
+     "operacao": "Resolução CMN nº 5.157/2024 - Revogação: art. 4º e art. 5º, inciso II.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2024-07-03"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52224",
+   "titulo": "Resolução CMN N° 5.118",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=17&data=02/02/2024&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5118",
+   "sha256": "f9e736c67f596f89c3a991f16bc0e14d1fa72cc388a0a834361ae63d9d04f7fd",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52231",
+     "titulo": "Resolução CMN N° 5.121",
+     "data_ato": "1/3/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5121",
+     "sha256": "bf9bc73cbf14404290571ee3e09c00684fb8d08251eab84f7a70b35780a3c413",
+     "publicacao": "Publicada no DOU de 4/3/2024, Seção 1, p. 29.",
+     "operacao": "Resolução CMN nº 5.121/2024 - Nova redação: art. 3º, inciso I, \"b\". Inclusão: art. 2º, §§ 1º e 2º. Revogação: art. 2º, parágrafo único. ",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2024-03-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52363",
+     "titulo": "Resolução CMN N° 5.163",
+     "data_ato": "22/8/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5163",
+     "sha256": "3e3d9ea44a01d24e571ab3ecad63fc152abc9b06b52c72f2d67c45e47b95a474",
+     "publicacao": "Publicada no DOU de 23/8/2024, Seção 1, p. 104.",
+     "operacao": "Resolução CMN nº 5.163/2024 - Nova redação: ementa; art. 1º; e art. 3º, caput, inciso I,\"a\", e parágrafo único. Inclusão: art. 4º-A.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2024-08-23"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52600",
+     "titulo": "Resolução CMN N° 5.212",
+     "data_ato": "22/5/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5212",
+     "sha256": "400ffe2dbd7f4ecada9139f1cf364f6d7912103894cbc0c77dd5e42b046ea2ef",
+     "publicacao": "Publicada no DOU de 26/5/2025, Seção 1, p. 49.",
+     "operacao": "Resolução CMN nº 5.212/2025 - Nova redação: art. 3º, inciso I, \"a\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-05-26"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52123",
+   "titulo": "Resolução CMN N° 5.097",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=91&data=25/08/2023&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5097",
+   "sha256": "53df38d91bc2d944c04d8b04e50bf0de8297296609afb696ee8aac3256529952",
+   "versao": 6.0,
+   "sequencia": [
+    {
+     "id": "52304",
+     "titulo": "Resolução CMN N° 5.144",
+     "data_ato": "26/6/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5144",
+     "sha256": "90ecdb4299003d02cbd6098eb97d818e68c1796171b5f0a1d61b99bf6896008f",
+     "publicacao": "Publicada no DOU de 28/6/2024, Seção 1, p. 63.",
+     "operacao": "Resolução CMN nº 5.144/2024 - Nova redação: art. 3º, § 1º. Inclusão: art. 3º, § 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2024-06-28"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52647",
+     "titulo": "Resolução CMN N° 5.232",
+     "data_ato": "1/7/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5232",
+     "sha256": "f159ee8954acb6054a9babc223842566e06a392a18d455d5aff768bf99f666c7",
+     "publicacao": "Publicada no DOU Extra de 1º/7/2025, Seção 1, p. 6.",
+     "operacao": "Resolução CMN nº 5.232/2025 - Inclusão: art. 3º, § 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52857",
+     "titulo": "Resolução CMN N° 5.287",
+     "data_ato": "26/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5287",
+     "sha256": "4010c1f3cb4107b160da82d72dca732551cb6541b9992eb6515a16e22a59cea8",
+     "publicacao": "Publicada no DOU de 30/3/2026, Seção 1, p. 70.",
+     "operacao": "Resolução CMN nº 5.287/2026 - Inclusão: art. 3º, § 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-30"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52877",
+     "titulo": "Resolução CMN N° 5.294",
+     "data_ato": "23/4/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5294",
+     "sha256": "56da31b6cceab903787041d62da68b01e4f0b91122f126b0ee47d4ff83a6017b",
+     "publicacao": "Publicada no DOU de 27/4/2026, Seção 1, p. 34.",
+     "operacao": "Resolução CMN nº 5.294/2026 - Nova redação: art. 2º, inciso II, \"d\", item 2.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-04-27"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52913",
+     "titulo": "Resolução CMN N° 5.306",
+     "data_ato": "20/5/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5306",
+     "sha256": "4ad1e69beae2b3a5c0767299a65291addb0aca5ee2bd701bcf1c1aa6a3d3a851",
+     "publicacao": "Publicada no DOU de 21/5/2026, Seção 1, p. 59.",
+     "operacao": "Resolução CMN nº 5.306/2026 - Nova redação: art. 2º, inciso I. Inclusão:  art. 2º, inciso I, “a” a “c”.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-05-21"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "52121",
+   "titulo": "Resolução CMN N° 5.095",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=90&data=25/08/2023&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5095",
+   "sha256": "2ab05a299d88c7df095850544ffeaf5e53f663663bb21d9c3e13ac0824e79063",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52495",
+     "titulo": "Resolução CMN N° 5.190",
+     "data_ato": "19/12/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5190",
+     "sha256": "7cad1897802ef5e2a0990e7c2eb2f2ec212e408694509c7dcdea9bc5db132f75",
+     "publicacao": "Publicada no DOU de 23/12/2024, Seção 1, p. 88.",
+     "operacao": "Resolução CMN nº 5.190/2024 - Nova redação: art. 2º, incisos II, \"a\", \"b\", itens 1 e 2, e III, \"d\", \"e\" e \"f\". Inclusão: art. 2º, inciso III, \"g\". Revogação: art. 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2024-12-23"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52673",
+     "titulo": "Resolução CMN N° 5.240",
+     "data_ato": "22/8/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5240",
+     "sha256": "af0863248feebdd103b5a842167d34f6b06b4aba16a7d9278b60c6247f5f4e41",
+     "publicacao": "Publicada no DOU de 25/8/2025, Seção 1, p. 45.",
+     "operacao": "Resolução CMN nº 5.240/2025 - Nova redação: art. 2º, incisos I e II, \"a\", \"b\", itens 1 e 2, e \"c\". Inclusão: art. 2º, § 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-08-25"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53063",
+     "titulo": "Resolução CMN N° 5.353",
+     "data_ato": "26/11/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5353",
+     "sha256": "92d7bc9902fb3806c50971eb4902b0427ba1f38f7679c03e691881155fff3b14",
+     "publicacao": "Publicada no DOU extra de 27/11/2026, Seção 1, p. 2.",
+     "operacao": "Resolução CMN nº 5.353/2026 - Alteração a partir da data de publicação.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-11-27"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51987",
+   "titulo": "Resolução CMN N° 5.060",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=28&data=22/02/2023&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5060",
+   "sha256": "c8ce0aaffe63152c87974566feaeee605523ff5d46a5b7006b95ddeae4b027bb",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52749",
+     "titulo": "Resolução Conjunta N° 14",
+     "data_ato": "3/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=14",
+     "sha256": "b4de54be546388f7356a8f4800a9e2e684169450ddc3c9f6e334c8a04032494c",
+     "publicacao": "Publicada no DOU de 4/11/2025, Seção 1, p. 118-120.",
+     "operacao": "Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: art. 7º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52951",
+     "titulo": "Resolução CMN N° 5.318",
+     "data_ato": "25/6/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5318",
+     "sha256": "25b20b2e90105bd1b81de0426cf43f1b4f80be688dea2c3b4c24701ce4dc420b",
+     "publicacao": "Publicada no DOU de 29/6/2026, Seção 1, p. 65.",
+     "operacao": "Resolução CMN nº 5.318/2026 - Alteração, a partir de 1º/7/2026 - Nova redação: art. 6º, caput e incisos I, II e III. Inclusão: art. 6º, inciso IV e parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de julho de 2026.",
+       "data_referida": "2026-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51919",
+   "titulo": "Resolução CMN N° 5.047",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=22&data=28/11/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5047",
+   "sha256": "816f2fa8fb65b2d9ef68449beae7d54589c08f022cf7d2d4db7c91d33aa3a55c",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52749",
+     "titulo": "Resolução Conjunta N° 14",
+     "data_ato": "3/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=14",
+     "sha256": "b4de54be546388f7356a8f4800a9e2e684169450ddc3c9f6e334c8a04032494c",
+     "publicacao": "Publicada no DOU de 4/11/2025, Seção 1, p. 118-120.",
+     "operacao": "Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: art. 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51918",
+   "titulo": "Resolução CMN N° 5.046",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=22&data=28/11/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5046",
+   "sha256": "7f12f5e1522205b61b1d8bec91a85e25bcc5a9c1ea8c3ef4fca78fe805ecd738",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52749",
+     "titulo": "Resolução Conjunta N° 14",
+     "data_ato": "3/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=14",
+     "sha256": "b4de54be546388f7356a8f4800a9e2e684169450ddc3c9f6e334c8a04032494c",
+     "publicacao": "Publicada no DOU de 4/11/2025, Seção 1, p. 118-120.",
+     "operacao": "Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: art. 6º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51913",
+   "titulo": "Instrução Normativa BCB N° 330",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=223&data=25/11/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=330",
+   "sha256": "4e8fe0d136fb4f9352112508297627a1876823e29b143a9bd6967d0ee84bad52",
+   "versao": 8.0,
+   "sequencia": [
+    {
+     "id": "52356",
+     "titulo": "Instrução Normativa BCB N° 501",
+     "data_ato": "5/8/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=501",
+     "sha256": "7a35bfd48d54fa0dff8c3c013d437c22d226ce40f88e335b5f8c9f8e4b4ea3b0",
+     "publicacao": "Publicada no DOU de 6/8/2024, Seção 1, p. 164.",
+     "operacao": "Instrução Normativa BCB nº 501/2024 - Inclusão: Capítulo II, Seção VII, arts. 10-A e 10-B.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": "2024-08-06"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52534",
+     "titulo": "Instrução Normativa BCB N° 590",
+     "data_ato": "5/2/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=590",
+     "sha256": "b824b3fe9fa3553120ed481c1bcd81356ce38772426c9e94add56bd628680b08",
+     "publicacao": "Publicada no DOU de 7/2/2025, Seção 1, p. 126.",
+     "operacao": "Instrução Normativa BCB nº 590/2025 - Alteração, a partir de 3/3/2025, produzindo efeitos a partir de 3/5/2025 - Inclusão: Capítulo II, Seção VIII, e art. 10-C.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor em 3 de março de 2025, produzindo efeitos a partir de 2 de maio de 2025. (Redação dada pela Instrução Normativa BCB nº 592, de 19/3/2025.)",
+       "data_referida": "2025-03-03"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52598",
+     "titulo": "Instrução Normativa BCB N° 623",
+     "data_ato": "21/5/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=623",
+     "sha256": "5c5c054e79b2e7fd1d0a6a1e630ceb1b41af655d1a9877ae00215e2cc83fb3c4",
+     "publicacao": "Publicada no DOU de 23/5/2025, Seção 1, p. 270.",
+     "operacao": "Instrução Normativa BCB nº 623/2025 - Inclusão: Capítulo II, Seção IX, e art. 10-D.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor na data da sua publicação.",
+       "data_referida": "2025-05-23"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52843",
+     "titulo": "Instrução Normativa BCB N° 712",
+     "data_ato": "27/2/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=712",
+     "sha256": "7888117f59c77bc0e02c2e8f6c1fa856758a938d19bbe22a2576f73ec54c1c7f",
+     "publicacao": "Publicada no DOU de 2/3/2026, Seção 1, p. 235.",
+     "operacao": "Instrução Normativa BCB nº 712/2026 - Revogação: art. 4º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Instrução Normativa entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 9 de março de 2026 em relação à inclusão do art. 10-E; e",
+       "data_referida": "2026-03-09"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - na data da sua publicação, em relação às demais alterações.",
+       "data_referida": "2026-03-02"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52843",
+     "titulo": "Instrução Normativa BCB N° 712",
+     "data_ato": "27/2/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=712",
+     "sha256": "7888117f59c77bc0e02c2e8f6c1fa856758a938d19bbe22a2576f73ec54c1c7f",
+     "publicacao": "Publicada no DOU de 2/3/2026, Seção 1, p. 235.",
+     "operacao": "Instrução Normativa BCB nº 712/2026 - Alteração a partir de 9/3/2026 - Inclusão: Capítulo II, Seção X, e art. 10-E.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Instrução Normativa entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 9 de março de 2026 em relação à inclusão do art. 10-E; e",
+       "data_referida": "2026-03-09"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - na data da sua publicação, em relação às demais alterações.",
+       "data_referida": "2026-03-02"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52960",
+     "titulo": "Instrução Normativa BCB N° 754",
+     "data_ato": "1/7/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=754",
+     "sha256": "ef7c4e8b223a8347e515e6ccc5d20eb95a056be39237537f339e513e5d2de40e",
+     "publicacao": "Publicada no DOU de 2/7/2026, Seção 1, p. 112.",
+     "operacao": "Instrução Normativa BCB nº 754/2026 - Inclusão: Capítulo II, Seção XI, e art. 10-F. Produzindo efeitos a partir de 1º/10/2026 - Inclusão: Capítulo II, Seção XII, e art. 10-G. Produzindo efeitos a partir de 1º/11/2026 - Inclusão: Capítulo II, Seção XIII, e art. 10-H.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Instrução Normativa entra em vigor na data de sua publicação, produzindo efeitos: (Redação dada pela Instrução Normativa BCB nº 776, de 17/9/2026.)",
+       "data_referida": "2026-07-02"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53024",
+     "titulo": "Instrução Normativa BCB N° 779",
+     "data_ato": "1/10/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=779",
+     "sha256": "81d09ce1b4c95cbd8d5fc9f6b0da4da09712d1d435449580ac675d9bcb09d489",
+     "publicacao": "Publicada no DOU de 02/10/2026, Seção 1, p. 114.",
+     "operacao": "Instrução Normativa BCB nº 779/2026 - Alteração a partir da data de publicação.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor na data da sua publicação.",
+       "data_referida": "2026-10-02"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51849",
+   "titulo": "Resolução BCB N° 237",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=290&data=25/08/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=237",
+   "sha256": "12684322cd46c090e51c117c4e6c260b5efed34f0aa19af7b946de7d36204697",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52003",
+     "titulo": "Resolução BCB N° 300",
+     "data_ato": "16/3/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=300",
+     "sha256": "1d32e0c38a65adc3d896af566e763bfbbfeab795d75ea9ccabeff39967443625",
+     "publicacao": "Publicada no DOU de 20/3/2023, Seção 1, p. 196.",
+     "operacao": "Resolução BCB nº 300/2023 - Alteração, a partir de 3/7/2023 - Inclusão do art. 4º-A.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 3 de julho de 2023.",
+       "data_referida": "2023-07-03"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51809",
+   "titulo": "Resolução CMN N° 5.018",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=36&data=24/06/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5018",
+   "sha256": "2e7b62e65869826581ef1bd210457caba86c86d7c89e8b2646ac02d894f08bcb",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52103",
+     "titulo": "Resolução CMN N° 5.091",
+     "data_ato": "30/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5091",
+     "sha256": "762b10387d3f849b0915e2f18383f213337829256d5756766163fffaa1b4e19e",
+     "publicacao": "Publicada no DOU de 30/6/2023, Seção 1, p. 1.",
+     "operacao": "Resolução CMN nº 5.091/2023 - Alteração a partir de 1º/7/2023 - Nova redação: ementa.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Resolução entra em vigor em 1º de julho de 2023.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52301",
+     "titulo": "Resolução CMN N° 5.141",
+     "data_ato": "26/6/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5141",
+     "sha256": "b9545e522792b9ec5b709c4ff22a4fa9fd0390cf09b8eeaa2e25bd3d231564d5",
+     "publicacao": "Publicada no DOU de 27/6/2024, Seção 1, p. 71.",
+     "operacao": "Resolução CMN nº 5.141/2024 - Revogação arts. 2º a 5º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 5º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de janeiro de 2025, quanto ao art. 4º, caput, inciso I, alínea “a”; e",
+       "data_referida": "2025-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - na data de sua publicação, quanto aos demais dispositivos.",
+       "data_referida": "2024-06-27"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52301",
+     "titulo": "Resolução CMN N° 5.141",
+     "data_ato": "26/6/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5141",
+     "sha256": "b9545e522792b9ec5b709c4ff22a4fa9fd0390cf09b8eeaa2e25bd3d231564d5",
+     "publicacao": "Publicada no DOU de 27/6/2024, Seção 1, p. 71.",
+     "operacao": "Resolução CMN nº 5.141/2024 - Alteração, a partir de 1º/1/2025 - Revogação do art. 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 5º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de janeiro de 2025, quanto ao art. 4º, caput, inciso I, alínea “a”; e",
+       "data_referida": "2025-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - na data de sua publicação, quanto aos demais dispositivos.",
+       "data_referida": "2024-06-27"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51744",
+   "titulo": "Resolução CMN N° 5.009",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=46&data=28/03/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5009",
+   "sha256": "080094a988b7d82516b4aeacc4cc1aa3495a0cfc72d7b3f2769b405472b02d59",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52749",
+     "titulo": "Resolução Conjunta N° 14",
+     "data_ato": "3/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=14",
+     "sha256": "b4de54be546388f7356a8f4800a9e2e684169450ddc3c9f6e334c8a04032494c",
+     "publicacao": "Publicada no DOU de 4/11/2025, Seção 1, p. 118-120.",
+     "operacao": "Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: arts. 6º, 7º e 8º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52796",
+     "titulo": "Resolução BCB N° 542",
+     "data_ato": "18/12/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=542",
+     "sha256": "388b72e67640a8f2022b725d9806f906450cb0cccf6df57219ac33829adef87f",
+     "publicacao": "Publicada no DOU de 22/12/2025, Seção 1, p. 450/451.",
+     "operacao": "Resolução BCB nº 542/2025 - Revogação total a partir de 2/2/2026.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 11. Esta Resolução entra em vigor em 2 de fevereiro de 2026.",
+       "data_referida": "2026-02-02"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51741",
+   "titulo": "Resolução CMN N° 5.006",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=44&data=28/03/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5006",
+   "sha256": "9a239c4e93f5bd6c57acd270774c92762e54505235cd19dc799ceb1563a6ee21",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52225",
+     "titulo": "Resolução CMN N° 5.119",
+     "data_ato": "1/2/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5119",
+     "sha256": "82e225366fd8fcc2608aa52602f0e56b732fc6b52318671e7830f503140b1ae5",
+     "publicacao": "Publicada no DOU de 2/2/2024, Seção 1, p. 17.",
+     "operacao": "Resolução CMN nº 5.119/2024 - Alteração, a partir de 2/2/2024 - Nova redação: art. 2º, incisos I e II. Inclusão: arts. 2º-A e 2º-B.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 6º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de julho de 2024, em relação ao art. 4º e ao inciso II do art. 5º; e",
+       "data_referida": "2024-07-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 2 de fevereiro de 2024, em relação aos demais dispositivos.",
+       "data_referida": "2024-02-02"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52603",
+     "titulo": "Resolução CMN N° 5.215",
+     "data_ato": "22/5/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5215",
+     "sha256": "bf89e8336d4cdee30f0a63563df7a9677fbe8bd93ef304418255c666eed5617a",
+     "publicacao": "Publicada no DOU de 26/5/2025, Seção 1, p. 49/50.",
+     "operacao": "Resolução CMN nº 5.215/2025 - Nova redação: art. 2º, inciso II.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - na data de sua publicação, nas partes que alteram:",
+       "data_referida": "2025-05-26"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "a) o inciso II do caput do art. 4º da Resolução nº 4.410, de 28 de maio de 2015; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "b) o inciso II do caput do art. 2º da Resolução CMN nº 5.006, de 24 de março de 2022; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de agosto de 2025, em relação aos demais dispositivos.",
+       "data_referida": "2025-08-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52603",
+     "titulo": "Resolução CMN N° 5.215",
+     "data_ato": "22/5/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5215",
+     "sha256": "bf89e8336d4cdee30f0a63563df7a9677fbe8bd93ef304418255c666eed5617a",
+     "publicacao": "Publicada no DOU de 26/5/2025, Seção 1, p. 49/50.",
+     "operacao": "Resolução CMN nº 5.215/2025 - Alteração, a partir de 1º/8/2025 - Nova redação: art. 2º, § 2º. Inclusão: art. 2º, §§ 3º, 4º e 5º; e arts. 2º-C e 2º-D.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - na data de sua publicação, nas partes que alteram:",
+       "data_referida": "2025-05-26"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "a) o inciso II do caput do art. 4º da Resolução nº 4.410, de 28 de maio de 2015; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "b) o inciso II do caput do art. 2º da Resolução CMN nº 5.006, de 24 de março de 2022; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de agosto de 2025, em relação aos demais dispositivos.",
+       "data_referida": "2025-08-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51735",
+   "titulo": "Resolução CMN N° 5.000",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=37&data=28/03/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5000",
+   "sha256": "ff813dc69e08acd47786f6ed5fcb7fe283dfdb3a600be33b96daf2c90c674a78",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52749",
+     "titulo": "Resolução Conjunta N° 14",
+     "data_ato": "3/11/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20Conjunta&p2=14",
+     "sha256": "b4de54be546388f7356a8f4800a9e2e684169450ddc3c9f6e334c8a04032494c",
+     "publicacao": "Publicada no DOU de 4/11/2025, Seção 1, p. 118-120.",
+     "operacao": "Resolução Conjunta BCB/CMN nº 14/2025 - Revogação: art. 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+       "data_referida": "2025-11-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51716",
+   "titulo": "Resolução BCB N° 207",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=175&data=24/03/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=207",
+   "sha256": "38c41a043b5d458e4ee4ce4014c696f911c61697e3001e1e0015020d7c54c7cc",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52078",
+     "titulo": "Resolução BCB N° 327",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=327",
+     "sha256": "e01932e25dab78e609f4487237c7b9068e64a7b3e4908fa19b337b0d091d302d",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 96.",
+     "operacao": "Resolução BCB nº 327/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 1º, § 2º; art. 2º, caput; art. 3º, caput; e art. 4º, incisos I, II e III. Inclusão: art. 1º, §§ 1º-A e 2º, incisos I, II e III; art. 2º, §§ 1º e 2º; art. 3º, parágrafo único; e art. 4º, §§ 1º, 2º, 3º e 4º. Revogação: art. 2º, parágrafo único; e art. 4º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em 1º de julho de 2023.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52939",
+     "titulo": "Resolução BCB N° 577",
+     "data_ato": "23/6/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=577",
+     "sha256": "d49a9eb96796f478ec912629136c197f1e89bd5aaa3cb48b28ac5d04665d302c",
+     "publicacao": "Publicada no DOU de 26/6/2026, Seção 1, p. 120/121.",
+     "operacao": "Resolução BCB nº 577/2026 - Alteração a partir de 1º/7/2026 - Nova redação: art. 1º, § 1º-A; art. 2º, § 2º; art. 3º, parágrafo único; art. 4º, incisos I, II e III. Inclusão: art. 2º, § 2º, incisos I e II; art. 3º, parágrafo único, incisos I e II; art. 4º, inciso IV. Revogação: art. 4º, § 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Resolução entra em vigor em 1º de julho de 2026.",
+       "data_referida": "2026-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51698",
+   "titulo": "Resolução CMN N° 4.988",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=30&data=10/03/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4988",
+   "sha256": "9ff279d0070991106535caf87c8c2f5ef9d1e272f4b49b5270f261a8cdaf8231",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "51828",
+     "titulo": "Resolução CMN N° 5.035",
+     "data_ato": "26/7/2022",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5035",
+     "sha256": "8655877121a9c267ed7805d7556cf0e3e8c178ce9326582e936708b8fcd70c53",
+     "publicacao": "Publicada no DOU de 27/7/2022, Seção 1, p. 29.",
+     "operacao": "Resolução CMN nº 5.035/2022 - Nova redação: arts. 1º; 2º, caput e § 5º; 3º, caput e § 5º; e 5º, caput e § 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2022-07-27"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51691",
+   "titulo": "Resolução BCB N° 192",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=128&data=25/02/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=192",
+   "sha256": "5f0da6e3b1ebb0bcc926e5bd1c295bcefc5f25520555f1b98925d05b0823f8d0",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52797",
+     "titulo": "Resolução BCB N° 543",
+     "data_ato": "18/12/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=543",
+     "sha256": "f2e29eff75030abe352ff060b95e3393ddf8db369b8907902888139c65debae6",
+     "publicacao": "Publicada no DOU de 22/12/2025, Seção 1, p. 447.",
+     "operacao": "Resolução BCB nº 543/2025 - Alteração, a partir de 2/2/2026 - Revogação: art. 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 5º Esta Resolução entra em vigor em 2 de fevereiro de 2026.",
+       "data_referida": "2026-02-02"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51689",
+   "titulo": "Resolução BCB N° 190",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=128&data=25/02/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=190",
+   "sha256": "92814fd54b626735042d94ac4a81f285976c8cc355b1bf2e7983b0a5c4ab680e",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "51796",
+     "titulo": "Resolução BCB N° 227",
+     "data_ato": "13/4/2022",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=227",
+     "sha256": "5b79d3c0fd06e989aba7e5ee93ebf37118c2b6260fc65a1e87c6d8b1e779f972",
+     "publicacao": "Publicada no DOU de 18/4/2022, Seção 1, p. 291.",
+     "operacao": "Resolução BCB nº 227/2022 - Nova redação: arts. 2º e 3º.",
+     "clausulas": [
+      {
+       "tipo": "citacao_ou_efeito",
+       "texto": "“Art. 2º Esta Resolução entra em vigor em 1º de julho de 2022.” (NR)",
+       "data_referida": "2022-07-01"
+      },
+      {
+       "tipo": "caput",
+       "texto": "Art. 5º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2022-04-18"
+      }
+     ],
+     "aplicacao": "separar_regra_citada"
+    }
+   ]
+  },
+  {
+   "id": "51682",
+   "titulo": "Resolução CMN N° 4.984",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=23&data=21/02/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4984",
+   "sha256": "40dccd4452e359e02fa96819ef4a9ddeb98c5f47d83ef495838ffbe01963d006",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52217",
+     "titulo": "Resolução CMN N° 5.117",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5117",
+     "sha256": "63cfac79ab3d4e8aeb28f3ee9b1fd2a5f1e18a30ddee87f700b33b129c7fa95e",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 34.",
+     "operacao": "Resolução CMN nº 5.117/2024 - Alteração, a partir de 1º/3/2024 - Inclusão: art. 1º, §§ 1º e 2º. Revogação: art. 1º, parágrafo único. ",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 9º Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51661",
+   "titulo": "Resolução BCB N° 178",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=208&data=21/01/2022&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=178",
+   "sha256": "697755736d4e1471c948fe7b2d8f1429c5953582c8c83304fc050f57418cfde1",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52296",
+     "titulo": "Resolução BCB N° 391",
+     "data_ato": "12/6/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=391",
+     "sha256": "c735f7ced3375646a194629da0bba87147ab6895786024d3429ae9e340a7a561",
+     "publicacao": "Publicada no DOU de 17/6/2024, Seção 1, p. 215.",
+     "operacao": "Resolução BCB nº 391/2024 - Alteração a partir de 1º/7/2024 - Nova redação: Ementa; art. 1º; art.2º, caput. Inclusão: art. 2º, §§ 5º e 6º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em 1º de julho de 2024.",
+       "data_referida": "2024-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa e art. 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51634",
+   "titulo": "Resolução CMN N° 4.975",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=173&data=20/12/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4975",
+   "sha256": "962c670421c2ef44a2df795c2b35bf9155630f8b1ad39c4571aade0adffdccbd",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52127",
+     "titulo": "Resolução CMN N° 5.101",
+     "data_ato": "24/8/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5101",
+     "sha256": "691ea38ba632e5872385cdd8ac442cb30ab2928cb2468d420ca3545db18fac56",
+     "publicacao": "Publicada no DOU de 25/8/2023, Seção 1, p. 95.",
+     "operacao": "Resolução CMN nº 5.101/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 1º, parágrafo único; art. 2º, caput. Inclusão: art. 2º, §§ 5º e 6º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de outubro de 2023.",
+       "data_referida": "2023-10-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51611",
+   "titulo": "Resolução BCB N° 170",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=60&data=13/12/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=170",
+   "sha256": "4267a32f1590fe9a120f2e03a48ea0066e0d05a51cbec2ea8cd13fe89b1997cb",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52218",
+     "titulo": "Resolução BCB N° 367",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=367",
+     "sha256": "6ad62749f610df7543995ed8acdeae8c4aa86ade45a8d436d8d04d741de5b506",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 76-81.",
+     "operacao": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, caput; art. 2º, caput e § 4º, inciso I; art. 3º, caput; art. 5º, caput; art. 6º; art. 7º; e art. 9º, caput.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 34. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa e art. 1º, caput.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51597",
+   "titulo": "Resolução CMN N° 4.967",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=400&data=29/11/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4967",
+   "sha256": "8d1117c97558360cf227d8a4377c756f3499b79e0f6645242052078869cbec4d",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52216",
+     "titulo": "Resolução CMN N° 5.116",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5116",
+     "sha256": "06e052faf4f8980e98b4e3864bb94e96608237de66cb90b42948d8f43950cff5",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 33/34.",
+     "operacao": "Resolução CMN nº 5.116/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: art. 1º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51572",
+   "titulo": "Instrução Normativa BCB N° 179",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=40&data=26/10/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=179",
+   "sha256": "ccfed3362df2ad5f8d2fcf328b815614439b499da7a98730b702d074fcefa306",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52358",
+     "titulo": "Instrução Normativa BCB N° 503",
+     "data_ato": "7/8/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=503",
+     "sha256": "df787a2e42d847ab1b62525636ff7e3f12f2421e825aebf519f3766473ed65fc",
+     "publicacao": "Publicada no DOU de 8/8/2024, Seção 1, p. 76.",
+     "operacao": "Instrução Normativa BCB nº 503/2024 - Alteração a partir de 1º/1/2025 - Nova redação: Anexo. Inclusão: art. 1º, § 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Instrução Normativa entra em vigor em 1º de janeiro de 2025.",
+       "data_referida": "2025-01-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52831",
+     "titulo": "Instrução Normativa BCB N° 708",
+     "data_ato": "11/2/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=708",
+     "sha256": "3a43f1c7ba72d01900cf31b4c44a28f536bfb23670d22b71fde7503e0fa18c75",
+     "publicacao": "Publicada no DOU de 12/2/2026, Seção 1, p. 168.",
+     "operacao": "Instrução Normativa BCB nº 708/2026 - Nova redação: ementa; preâmbulo; art. 1º, caput e inciso II; art. 2º; e Anexo.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 5º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": "2026-02-12"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51549",
+   "titulo": "Instrução Normativa BCB N° 168",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=206&data=13/10/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=168",
+   "sha256": "a9dd77c92993128a06b7caad0e3b51946d971be75587967a60d00ece54eb5c5c",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "51607",
+     "titulo": "Instrução Normativa BCB N° 193",
+     "data_ato": "2/12/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=193",
+     "sha256": "5d735a365b93843095a59b3f631cadf1c24fa0dd5bfc4dcc79ec707496c9f005",
+     "publicacao": "Publicada no DOU de 3/12/2021, Seção 1, p. 104, retificada no DOU de 21/12/2021, Seção 1, p. 37.",
+     "operacao": "Instrução Normativa BCB nº 193/2021 - Alteração, a partir de 1º/1/2022 - Nova redação: arts. 1º e 6º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor em 1° de janeiro de 2022.",
+       "data_referida": "2022-01-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51529",
+   "titulo": "Resolução CMN N° 4.948",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=204&data=04/10/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4948",
+   "sha256": "e545a211221c3f861e3027f572c1386301e190b43ae1ff1b724947f8366f140b",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51914",
+     "titulo": "Resolução CMN N° 5.042",
+     "data_ato": "25/11/2022",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5042",
+     "sha256": "b58906105636e317b9348aa0a437b5e4fee6dc344608a40e5e9c791153070347",
+     "publicacao": "Publicada no DOU de 28/11/2022, Seção 1, p. 19.",
+     "operacao": "Resolução CMN nº 5.042/2022 - Alteração, a partir de 31/12/2022 - Revogação: art. 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 9º Esta Resolução entra em vigor em 31 de dezembro de 2022.",
+       "data_referida": "2022-12-31"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "51957",
+     "titulo": "Resolução BCB N° 277",
+     "data_ato": "31/12/2022",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=277",
+     "sha256": "a2a1ef1ea0900c9802ff73c25800591cb90f5fe7845abeadd148984113b0987b",
+     "publicacao": "Publicada no DOU de 31/12/2022, Seção 1, p. 1-9.",
+     "operacao": "Resolução BCB nº 277/2022 - Revogação do art. 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 87. Esta Resolução entra em vigor na data de sua publicação, exceto seus seguintes dispositivos, que entram em vigor em 1º de julho de 2023:",
+       "data_referida": "2022-12-31"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - o parágrafo único do art. 12;",
+       "data_referida": "2023-07-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - o inciso III do art. 29;",
+       "data_referida": "2023-07-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "III - o § 4º do art. 29.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51515",
+   "titulo": "Resolução BCB N° 142",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=49&data=24/09/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=142",
+   "sha256": "a29746749b0e2be0bdc521fe499eccd99a73824ba0315a83b3bc5c922ce1199f",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52698",
+     "titulo": "Resolução BCB N° 501",
+     "data_ato": "11/9/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=501",
+     "sha256": "59f680eb6df91d1fcb6f23f450b88abe2026404cdd3a5147e56a2044a8c3e6fe",
+     "publicacao": "Publicada no DOU de 12/9/2025, Seção 1, p. 208.",
+     "operacao": "Resolução BCB nº 501/2025 - Inclusão: art. 2º-A.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2025-09-12"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52987",
+     "titulo": "Resolução BCB N° 584",
+     "data_ato": "7/8/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=584",
+     "sha256": "1f2cc6ccdae37de37c2fb490360383dabaaf968566fa3987483d65b8c4ed9342",
+     "publicacao": "Publicada no DOU de 11/8/2026, Seção 1, p. 91/92.",
+     "operacao": "Resolução BCB nº 584/2026 - Alteração a partir de 1º/1/2027 - Nova redação: ementa; art. 1º, caput; e art. 4º, caput. Inclusão: art. 1º, parágrafo único; art. 2º-A, § 5º; e arts. 2º-B e 6º-A.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em 1º de janeiro de 2027.",
+       "data_referida": "2027-01-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53106",
+     "titulo": "Resolução BCB N° 639",
+     "data_ato": "18/12/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=639",
+     "sha256": "ea65834e104001caa81240bdb58733c85f1dc8b74502fc7bb4d6d82ee1ccb730",
+     "publicacao": "Publicada no DOU de 21/12/2026, Seção 1, p. 176.",
+     "operacao": "Resolução BCB nº 639/2026 - Alteração a partir de 1º/3/2027.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - 1º de janeiro de 2027, em relação ao art. 2º; e",
+       "data_referida": "2027-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - 1º de março de 2027, em relação aos demais dispositivos.",
+       "data_referida": "2027-03-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51502",
+   "titulo": "Instrução Normativa BCB N° 151",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=28&data=06/09/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=151",
+   "sha256": "6cfbaed881394ba2f67b07ac85341ae271fd5536fcc8315a43fd6c4b381f82c1",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51602",
+     "titulo": "Instrução Normativa BCB N° 189",
+     "data_ato": "26/11/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=189",
+     "sha256": "198f9ecce2932a910eb1d57c12ba656c1482630806ad82e2c65f0c498cd8f4bd",
+     "publicacao": "Publicada no DOU de 30/11/2021, Seção 1, p. 58.",
+     "operacao": "Instrução Normativa BCB nº 189/2021 - Alteração, a partir de 1º/12/2021 - Dá nova redação: arts. 2º, parágrafo único, inciso II; 4º, caput; e 6º, caput e § 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor em 1º de dezembro de 2021.",
+       "data_referida": "2021-12-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "51618",
+     "titulo": "Instrução Normativa BCB N° 199",
+     "data_ato": "9/12/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=199",
+     "sha256": "6f67a77e780fbc6dcd4ea843b5dca01da181f0f665c63d0b21b1e98e188f30e4",
+     "publicacao": "Publicada no DOU de 13/12/2021, Seção 1, p. 54.",
+     "operacao": "Instrução Normativa BCB nº 199/2021 - Revogação total.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 9º Esta Instrução Normativa entre em vigor na data de sua publicação.",
+       "data_referida": "2021-12-13"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51499",
+   "titulo": "Instrução Normativa BCB N° 148",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=26&data=06/09/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=148",
+   "sha256": "8d4fd17fcf37323f10b37b23434c748381f43695562dbd6f35b4e50a8e57001b",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51536",
+     "titulo": "Instrução Normativa BCB N° 161",
+     "data_ato": "1/10/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=161",
+     "sha256": "c52510fa002d578d0eea9f95dead76ec46dba2a7b3450e38e075bebb3887518f",
+     "publicacao": "Publicada no DOU de 4/10/2021, Seção 1, p. 208.",
+     "operacao": "Instrução Normativa BCB nº 161/2021 - Nova redação: arts. 1º, incisos VI e VII; e 2º, incisos VI e VII. Inclusão: arts. 1º, inciso VIII; e 2º, inciso VIII.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": "2021-10-04"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "51616",
+     "titulo": "Instrução Normativa BCB N° 197",
+     "data_ato": "9/12/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=197",
+     "sha256": "37cfb46fb93ce1e411eb9ad6bc171506283bb1454e76c4db42461a4961b31295",
+     "publicacao": "Publicada no DOU de 13/12/2021, Seção 1, p. 53/54.",
+     "operacao": "Instrução Normativa BCB nº 197/2021 - Revogação total.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 7º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": "2021-12-13"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51393",
+   "titulo": "Resolução BCB N° 100",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=107&data=07/06/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=100",
+   "sha256": "8deee6cd5d0b9378239b1eca0225c597bad99d7870d13d308451000934db4fb4",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52076",
+     "titulo": "Resolução BCB N° 325",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=325",
+     "sha256": "25c20b485c8ab6edd20c0649fd16100df5aabbbc4d7aaf8c25f2a0f6ed108503",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 95.",
+     "operacao": "Resolução BCB nº 325/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I. Inclusão: art. 1º, §§ 1º e 2º; e art. 2º, §§ 1º e 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 100, de 2021; e",
+       "data_referida": "2023-10-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2023, quanto aos demais dispositivos.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52076",
+     "titulo": "Resolução BCB N° 325",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=325",
+     "sha256": "25c20b485c8ab6edd20c0649fd16100df5aabbbc4d7aaf8c25f2a0f6ed108503",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 95.",
+     "operacao": "Resolução BCB nº 325/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II. Inclusão: art. 2º, inciso III.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 100, de 2021; e",
+       "data_referida": "2023-10-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2023, quanto aos demais dispositivos.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51389",
+   "titulo": "Resolução CMN N° 4.911",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=84&data=31/05/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4911",
+   "sha256": "1409c0b4a0ff804368db30224b55858c2b68f5cadbba1c25608562aab65d5e1a",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52021",
+     "titulo": "Resolução CMN N° 5.066",
+     "data_ato": "30/3/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5066",
+     "sha256": "274d379f24c1d0bf5fdba3f80f780cb34da7c043e95951878478974810ca3e0e",
+     "publicacao": "Publicada no DOU de 3/4/2023, Seção 1, p. 48.",
+     "operacao": "Resolução CMN nº 5.066/2023 - Alteração a partir de 1º/5/2023 - Nova redação: art. 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de maio de 2023.",
+       "data_referida": "2023-05-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52216",
+     "titulo": "Resolução CMN N° 5.116",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5116",
+     "sha256": "06e052faf4f8980e98b4e3864bb94e96608237de66cb90b42948d8f43950cff5",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 33/34.",
+     "operacao": "Resolução CMN nº 5.116/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: art. 1º, § 1º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52615",
+     "titulo": "Resolução CMN N° 5.221",
+     "data_ato": "30/5/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5221",
+     "sha256": "36fd1b9d918a295d950718ab9842dcdadff47fe491850e8abe1409c9fe553c65",
+     "publicacao": "Publicada no DOU de 2/6/2025, Seção 1, p. 106.",
+     "operacao": "Resolução CMN nº 5.221/2025 - Alteração a partir de 1º/7/2026 - Nova redação: art. 2º, § 1º, incisos I e II. Inclusão: art. 2º, § 1º, inciso III, \"a\" e \"b\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em 1º de julho de 2026.",
+       "data_referida": "2026-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52950",
+     "titulo": "Resolução CMN N° 5.317",
+     "data_ato": "25/6/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5317",
+     "sha256": "29f10ebe79f97d4f039097ecce12c6e9bb31e1d236a06470fd4164d72fc0bce7",
+     "publicacao": "Publicada no DOU de 29/6/2026, Seção 1, p. 65.",
+     "operacao": "Resolução CMN nº 5.317/2026 - Alteração a partir de 1º/1/2028 - Nova redação: arts. 1º, § 1º; e 2º, caput e § 1º, inciso II. Inclusão: arts. 2º-A; 2º-B; 2º-C; 9º-A; e 11, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "citacao_ou_efeito",
+       "texto": "Parágrafo único. O disposto no inciso II do caput produzirá efeitos a partir de 1º de julho de 2028.” (NR)",
+       "data_referida": "2028-07-01"
+      },
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de janeiro de 2028.",
+       "data_referida": "2028-01-01"
+      }
+     ],
+     "aplicacao": "separar_regra_citada"
+    },
+    {
+     "id": "53047",
+     "titulo": "Resolução CMN N° 5.345",
+     "data_ato": "19/11/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5345",
+     "sha256": "aa9a7ba308929f172fa05d229613bd250298817a772035c652a998cd7488c57c",
+     "publicacao": "Publicada no DOU extra de 24/11/2026, Seção 1, p. 22.",
+     "operacao": "Resolução CMN nº 5.345/2026 - Alteração a partir de 1º/1/2028. ",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de janeiro de 2028.",
+       "data_referida": "2028-01-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51376",
+   "titulo": "Resolução BCB N° 92",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=22&data=10/05/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=92",
+   "sha256": "c7fc6f4619fbd57aed5b756b04a7ec9c3ed83f0ba774280b9f562757501028a5",
+   "versao": 4.0,
+   "sequencia": [
+    {
+     "id": "52218",
+     "titulo": "Resolução BCB N° 367",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=367",
+     "sha256": "6ad62749f610df7543995ed8acdeae8c4aa86ade45a8d436d8d04d741de5b506",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 76-81.",
+     "operacao": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, inciso I; denominação Capítulo II; art. 2º, caput; e art. 3º. Inclusão: art. 1º, inciso I, \"a\" a \"e\"; e art. 2º, §§ 1º e 2º. Revogação: art. 2º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 34. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52295",
+     "titulo": "Resolução BCB N° 390",
+     "data_ato": "12/6/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=390",
+     "sha256": "51c71c94afe61505dae291ad10c4b8c136e44d8a7aa69c67ff80002adfbeed4a",
+     "publicacao": "Publicada no DOU de 17/6/2024, Seção 1, p. 215.",
+     "operacao": "Resolução BCB nº 390/2024 - Alteração, a partir de 1º/1/2025 - Nova redação: art. 6º, caput, art. 7º, caput, art. 10, incisos I e II. Inclusão: art. 6º, §§ 1º e 2º. Revogação: art. 5º, art. 6º, parágrafo único, art. 9º e Anexo I.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de janeiro de 2030, no que se refere:",
+       "data_referida": "2030-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "a) ao art. 1º, na parte em que altera o art. 4º da Resolução BCB nº 92, de 6 de maio de 2021; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "b) ao art. 2º, caput, inciso I, alínea “a”;",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2024, quanto ao disposto no art. 2º, caput, incisos II e III; e",
+       "data_referida": "2024-07-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "III - em 1º de janeiro de 2025, quanto aos demais dispositivos.",
+       "data_referida": "2025-01-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52295",
+     "titulo": "Resolução BCB N° 390",
+     "data_ato": "12/6/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=390",
+     "sha256": "51c71c94afe61505dae291ad10c4b8c136e44d8a7aa69c67ff80002adfbeed4a",
+     "publicacao": "Publicada no DOU de 17/6/2024, Seção 1, p. 215.",
+     "operacao": "Resolução BCB nº 390/2024 - Alteração, a partir de 1º/1/2030 - Nova redação: art. 4º, caput e incisos II e III. Inclusão: art. 4º, §§ 4º e 5º. Revogação: art. 4º, §§ 2º e 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de janeiro de 2030, no que se refere:",
+       "data_referida": "2030-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "a) ao art. 1º, na parte em que altera o art. 4º da Resolução BCB nº 92, de 6 de maio de 2021; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "b) ao art. 2º, caput, inciso I, alínea “a”;",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2024, quanto ao disposto no art. 2º, caput, incisos II e III; e",
+       "data_referida": "2024-07-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "III - em 1º de janeiro de 2025, quanto aos demais dispositivos.",
+       "data_referida": "2025-01-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa; art. 1º, inciso I, \"d\" e \"e\"; e denominação Capítulo II. Inclusão: art. 1º, inciso I, \"f\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51350",
+   "titulo": "Resolução BCB N° 84",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=49&data=06/04/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=84",
+   "sha256": "167af3ffd9358dc6994e783a60597a10d2710a9b1b474d5dc6f51cfc09c8be9d",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52079",
+     "titulo": "Resolução BCB N° 328",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=328",
+     "sha256": "bff4b1c9290c411e93c689ac1443108d72b8d1b0b3006149dd1b0b6537329222",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 96.",
+     "operacao": "Resolução BCB nº 328/2023 - Alteração, a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I. Inclusão: art. 1º, §§ 1º e 2º; e art. 2º, §§ 1º, 2º e 3º. Revogação: art. 2º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 84, de 2021; e",
+       "data_referida": "2023-10-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2023, quanto aos demais dispositivos.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52079",
+     "titulo": "Resolução BCB N° 328",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=328",
+     "sha256": "bff4b1c9290c411e93c689ac1443108d72b8d1b0b3006149dd1b0b6537329222",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 96.",
+     "operacao": "Resolução BCB nº 328/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II. Inclusão: art. 2º, inciso III.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º da Resolução BCB nº 84, de 2021; e",
+       "data_referida": "2023-10-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2023, quanto aos demais dispositivos.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51333",
+   "titulo": "Instrução Normativa BCB N° 87",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=60&data=15/03/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=87",
+   "sha256": "3c9b4b54c81d83e2cd1a4ae7c6e066a93cd1cdc8cced725f5668e587ca77801f",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51448",
+     "titulo": "Instrução Normativa BCB N° 129",
+     "data_ato": "22/7/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=129",
+     "sha256": "7cdf288bfb1e9c8322775e082e4ba19d2f313150a70c62e4316275481e24a1ce",
+     "publicacao": "Publicada no DOU de 26/7/2021, Seção 1, p. 87-90.",
+     "operacao": "Instrução Normativa BCB nº 129/2021 - Alteração, a partir de 2/8/2021 - Revogação: art. 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Instrução Normativa entra em vigor em 2 de agosto de 2021.",
+       "data_referida": "2021-08-02"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52923",
+     "titulo": "Instrução Normativa BCB N° 743",
+     "data_ato": "11/6/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=743",
+     "sha256": "43d93bffef80062791e31c1b83bf1dab1d7c5b5ba402da6f0425241db2c3c99c",
+     "publicacao": "Publicada no DOU de 12/6/2026, Seção 1, p. 121/122.",
+     "operacao": "Instrução Normativa BCB nº 743/2026 - Revogação total.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": "2026-06-12"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51304",
+   "titulo": "Resolução BCB N° 69",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=22&data=12/02/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=69",
+   "sha256": "308eac7bfecee2f7c22fef91b6a33585443a0bda8f55f96bcd1f9f94bf999d6c",
+   "versao": 6.0,
+   "sequencia": [
+    {
+     "id": "52077",
+     "titulo": "Resolução BCB N° 326",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=326",
+     "sha256": "dfb45bc8f4c7fb93c9f474b695b6f39e4e3277e4d7c8a77c1042f15acbb5fd28",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 96.",
+     "operacao": "Resolução BCB nº 326/2023 - Alteração a partir de 1º/7/2023 - Nova redação: art. 2º, inciso I; e art. 7º, caput e parágrafo único. Inclusão: art. 2º, §§ 1º, 2º e 3º; art. 4º, §§ 1º e 2º; e art. 7º, incisos I e II. Revogação: art. 2º, parágrafo único, e art. 4º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º, os incisos III, IV e V do art. 3º e o § 3º do art. 4º da Resolução BCB nº 69, de 2021; e",
+       "data_referida": "2023-10-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2023, quanto aos demais dispositivos.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52077",
+     "titulo": "Resolução BCB N° 326",
+     "data_ato": "14/6/2023",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=326",
+     "sha256": "dfb45bc8f4c7fb93c9f474b695b6f39e4e3277e4d7c8a77c1042f15acbb5fd28",
+     "publicacao": "Publicada no DOU de 16/6/2023, Seção 1, p. 96.",
+     "operacao": " Resolução BCB nº 326/2023 - Alteração a partir de 1º/10/2023 - Nova redação: art. 2º, inciso II; e art. 3º, inciso III. Inclusão: art. 2º, inciso III, art. 3º, incisos IV e V, e art. 4º, § 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de outubro de 2023, quanto ao art. 1º, na parte em que altera os incisos II e III do art. 2º, os incisos III, IV e V do art. 3º e o § 3º do art. 4º da Resolução BCB nº 69, de 2021; e",
+       "data_referida": "2023-10-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de julho de 2023, quanto aos demais dispositivos.",
+       "data_referida": "2023-07-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52421",
+     "titulo": "Resolução BCB N° 421",
+     "data_ato": "9/10/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=421",
+     "sha256": "cd490bf023bf5a5afd53938b9b82dbd33441ccc91a17a570d08778065b97407a",
+     "publicacao": "Publicada no DOU de 15/10/2024, Seção 1, p. 156.",
+     "operacao": "Resolução BCB nº 421/2024 - Alteração a partir de 1º/11/2024 - Nova redação: art. 3º, incisos IV e V. Inclusão: art. 3º, incisos VI e VII.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de novembro de 2024.",
+       "data_referida": "2024-11-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52922",
+     "titulo": "Resolução BCB N° 573",
+     "data_ato": "10/6/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=573",
+     "sha256": "bb149b123df33741b51b4513d9a984c0ca860cefec394f90a4efef3ff2750ce5",
+     "publicacao": "Publicada no DOU de 12/6/2026, Seção 1, p. 121.",
+     "operacao": "Resolução BCB nº 573/2026 - Alteração a partir de 1º/7/2026 - Nova redação: art. 1º, inciso IX; art. 3º, incisos I, VI e VII; e art. 7º, inciso I, \"e\" e \"f\". Inclusão: art. 3º, incisos VIII a XI e parágrafo único; e art. 7º, inciso I, \"g\". Revogação: art. 7º, inciso I, \"d\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em 1º de julho de 2026.",
+       "data_referida": "2026-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53069",
+     "titulo": "Resolução BCB N° 615",
+     "data_ato": "10/12/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=615",
+     "sha256": "acc7da54c1fa0bc7f37735f6a28b25e9485ad668b426db1eb961ff701e8f322b",
+     "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 227/228.",
+     "operacao": "Resolução BCB nº 615/2026 - Alteração a partir da data de publicação.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-12-14"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51288",
+   "titulo": "Instrução Normativa BCB N° 70",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=36&data=19/01/2021&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=70",
+   "sha256": "78cba5c942fca4ffd9fa06ed82558ad2e6a915ede4fc206e1fb48674b5eed6ba",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51310",
+     "titulo": "Instrução Normativa BCB N° 78",
+     "data_ato": "17/2/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=78",
+     "sha256": "b2f913c739b6b1b3d9b78e107f3983c9a2ec4e78873039a29ad9062666b031ea",
+     "publicacao": "Publicada no DOU de 19/2/2021, Seção 1, p. 95.",
+     "operacao": "Instrução Normativa BCB nº 78/2021 - Nova redação: art. 4º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 9º Esta Instrução Normativa entra em vigor na data da sua publicação.",
+       "data_referida": "2021-02-19"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "51432",
+     "titulo": "Instrução Normativa BCB N° 121",
+     "data_ato": "1/7/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=121",
+     "sha256": "c7888b1ef3e06aa6efe3fa3d9de1863536c34b6546638b9e7a9776a89091f938",
+     "publicacao": "Publicada no DOU de 5/7/2021, Seção 1, p. 31.",
+     "operacao": "Instrução Normativa BCB nº 121/2021 - Nova redação: ementa; art. 1º; art. 2º, caput e §§ 1º e 2º; art. 3º, caput e §§ 1º e 2º; e art. 4º, caput. Inclusão: art. 2º, §§ 1º, incisos I e II, e 3º; art. 3º, §§ 1º, incisos I, II e III, 2º, incisos I e II, 3º, 4º e 5º; art. 4º, incisos I e II; e art. 4º-A.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 4º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+       "data_referida": "2021-07-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51269",
+   "titulo": "Resolução CMN N° 4.877",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=98&data=24/12/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4877",
+   "sha256": "d5719bf74cf0ccd9d2d91a9b2f7ac81352bdc641e71f8c2533d5740182a2f59c",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52216",
+     "titulo": "Resolução CMN N° 5.116",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5116",
+     "sha256": "06e052faf4f8980e98b4e3864bb94e96608237de66cb90b42948d8f43950cff5",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 33/34.",
+     "operacao": "Resolução CMN nº 5.116/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: art. 1º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51237",
+   "titulo": "Resolução CMN N° 4.870",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=46&data=30/11/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4870",
+   "sha256": "595a4abce5ddb6ece98f17640d44ecdf94abef96ac5ad22e01f87c5ca04f05d2",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "51425",
+     "titulo": "Resolução CMN N° 4.927",
+     "data_ato": "24/6/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4927",
+     "sha256": "744c6cc93c357aa5f926a99d6d8bab70b7b709361fdf9519561de0fe76295f76",
+     "publicacao": "Publicada no DOU de 28/6/2021, Seção 1, p. 49.",
+     "operacao": "Resolução CMN nº 4.927/2021 - Nova redação: art. 2º, incisos I, II e III. ",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2021-06-28"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51182",
+   "titulo": "Resolução CMN N° 4.858",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=45&data=26/10/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4858",
+   "sha256": "66d695797eaa2b68cdd7f37ee7c30eaebac2f5848bd3b5bf9c54c69ab55be4b2",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51596",
+     "titulo": "Resolução CMN N° 4.966",
+     "data_ato": "25/11/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4966",
+     "sha256": "058ac09dc183e5f8577a1e0723ab9f8910b265fe29a45de01cb4819324164489",
+     "publicacao": "Publicada no DOU de 29/11/2021, Seção 1, p. 393-400.",
+     "operacao": "Resolução CMN nº 4.966/2021 - Alteração, a partir de 1º/1/2022 - Revogação: art. 13.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 81. Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - em 1º de janeiro de 2022, em relação:",
+       "data_referida": "2022-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "a) ao art. 24;",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "b) aos arts. 76 a 78; e",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "c) ao inciso XIX do art. 80; (Redação dada, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de janeiro de 2028, em relação: (Redação dada pela Resolução CMN nº 5.346, de 19/11/2026.)",
+       "data_referida": "2028-01-01"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "a) ao Capítulo V; e (Incluída, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "b) ao art. 80, caput, incisos IX e XV; e (Redação dada, a partir de 1º/8/2024, pela Resolução CMN nº 5.146, de 26/6/2024.)",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "III - em 1º de janeiro de 2025, em relação aos demais dispositivos. (Incluído, a partir de 1º/10/2023, pela Resolução CMN nº 5.100, de 24/8/2023.)",
+       "data_referida": "2025-01-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    },
+    {
+     "id": "52216",
+     "titulo": "Resolução CMN N° 5.116",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5116",
+     "sha256": "06e052faf4f8980e98b4e3864bb94e96608237de66cb90b42948d8f43950cff5",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 33/34.",
+     "operacao": "Resolução CMN nº 5.116/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: art. 2º, parágrafo único.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 18. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51153",
+   "titulo": "Resolução BCB N° 17",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=116&data=21/09/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=17",
+   "sha256": "98f87c3947b9bb52cbdf7b53cb64b5f6b0b192433c814a57c2b44534118b0f31",
+   "versao": 2.0,
+   "sequencia": [
+    {
+     "id": "52619",
+     "titulo": "Resolução BCB N° 478",
+     "data_ato": "30/5/2025",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=478",
+     "sha256": "9052d1f4401d699c8a7dd0cdf3922631455cf288f61741a41dbcccc0364978f0",
+     "publicacao": "Publicada no DOU de 2/6/2025, Seção 1, p. 182-184.",
+     "operacao": "Resolução BCB nº 478/2025 - Alteração, a partir de 1º/7/2026 - Revogação: art. 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 23. Esta Resolução entra em vigor em 1º de julho de 2026.",
+       "data_referida": "2026-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51151",
+   "titulo": "Resolução BCB N° 15",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=115&data=21/09/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=15",
+   "sha256": "2ba11c9252302bb7ab63558638296f93e86437f02b04ee73d56498ef7a9c15ac",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52218",
+     "titulo": "Resolução BCB N° 367",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=367",
+     "sha256": "6ad62749f610df7543995ed8acdeae8c4aa86ade45a8d436d8d04d741de5b506",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 76-81.",
+     "operacao": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, inciso I; denominação Capítulo II; art. 3º, caput e parágrafo único; art. 4º, caput e §§ 1º e 2º; art. 5º, inciso III; art. 6º, parágrafo único; art. 7º; e art. 9º. Inclusão: art. 1º, inciso I, \"a\" a \"e\". ",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 34. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa; art. 1º, inciso I; denominação Capítulo II; e art. 3º, parágrafo único. Revogação: art. 1º, inciso I, \"a\" a \"e\".",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "53072",
+     "titulo": "Resolução BCB N° 618",
+     "data_ato": "10/12/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=618",
+     "sha256": "ad688c711a2ec22a4a8c034b8dbcadbbc5e85549b596b7fe4d9ca7e735f1efd2",
+     "publicacao": "Publicada no DOU de 14/12/2026, Seção 1, p. 228.",
+     "operacao": "Resolução BCB nº 618/2026 - Alteração a partir de 1º/1/2027.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor:",
+       "data_referida": null
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "I - na data de sua publicação, em relação à parte do art. 1º que altera os arts. 95-A e 108 da Resolução BCB nº 352, de 23 de novembro de 2023; e",
+       "data_referida": "2026-12-14"
+      },
+      {
+       "tipo": "inciso_ou_alinea",
+       "texto": "II - em 1º de janeiro de 2027, em relação aos demais dispositivos.",
+       "data_referida": "2027-01-01"
+      }
+     ],
+     "aplicacao": "vigencia_escalonada"
+    }
+   ]
+  },
+  {
+   "id": "51126",
+   "titulo": "Resolução BCB N° 9",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=39&data=14/08/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=9",
+   "sha256": "ca98049b774dae0e876e14b5b2d0701c0f77778e766c2188088cef9a96908032",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52218",
+     "titulo": "Resolução BCB N° 367",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=367",
+     "sha256": "6ad62749f610df7543995ed8acdeae8c4aa86ade45a8d436d8d04d741de5b506",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 76-81.",
+     "operacao": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, caput e § 2º; e art. 2º. Inclusão: art. 1º, incisos I a V.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 34. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa e art. 1º, caput. Revogação: art. 1º, incisos I a V.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51125",
+   "titulo": "Resolução BCB N° 8",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=39&data=14/08/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=8",
+   "sha256": "88da114adba281c115c04139e642182e3d261871c3ac6b070993ba3dfc463558",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52218",
+     "titulo": "Resolução BCB N° 367",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=367",
+     "sha256": "6ad62749f610df7543995ed8acdeae8c4aa86ade45a8d436d8d04d741de5b506",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 76-81.",
+     "operacao": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa e art. 1º, caput e § 2º. Inclusão: art. 1º, incisos I a V.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 34. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa e art. 1º, caput. Revogação: art. 1º, incisos I a V.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51123",
+   "titulo": "Resolução BCB N° 6",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=38&data=14/08/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=6",
+   "sha256": "881d0f965e58f4ad85b7b3cb4e395d81ce9b2b3270f631ead96e44e4da09d198",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "52218",
+     "titulo": "Resolução BCB N° 367",
+     "data_ato": "25/1/2024",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=367",
+     "sha256": "6ad62749f610df7543995ed8acdeae8c4aa86ade45a8d436d8d04d741de5b506",
+     "publicacao": "Publicada no DOU de 26/1/2024, Seção 1, p. 76-81.",
+     "operacao": "Resolução BCB nº 367/2024 - Alteração, a partir de 1º/3/2024 - Nova redação: ementa; art. 1º, caput; art. 2º; art. 3º, inciso III; art. 5º, parágrafo único; art. 7º, § 1º, inciso III; e art. 9º, caput. Inclusão: art. 1º, incisos I a V. ",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 34. Esta Resolução entra em vigor em 1º de março de 2024.",
+       "data_referida": "2024-03-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "52847",
+     "titulo": "Resolução BCB N° 553",
+     "data_ato": "3/3/2026",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=553",
+     "sha256": "9edbec5a70a3f1b1619534a0e54a511b81d38e6a20bdd54deabed30dc125d93d",
+     "publicacao": "Publicada no DOU de 5/3/2026, Seção 1, p. 85-87.",
+     "operacao": "Resolução BCB nº 553/2026 - Nova redação: ementa e art. 1º, caput. Revogação: art. 1º, incisos I a V.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 40. Esta Resolução entra em vigor na data de sua publicação.",
+       "data_referida": "2026-03-05"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  },
+  {
+   "id": "51112",
+   "titulo": "Resolução CMN N° 4.843",
+   "dou_base": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=54&data=03/08/2020&captchafield=firstAccess",
+   "portal": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4843",
+   "sha256": "9b79091ef6571245a093b15d1634e5547308d3d0c04bde4246a10302c1b6e8ea",
+   "versao": 3.0,
+   "sequencia": [
+    {
+     "id": "51325",
+     "titulo": "Resolução CMN N° 4.895",
+     "data_ato": "26/2/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4895",
+     "sha256": "5b64b9ce04fe3152febcc5b8e42cfdcfc165166472d19a52916121e931a4df85",
+     "publicacao": "Publicada no DOU de 1º/3/2021, Seção 1, p. 84/85.",
+     "operacao": "Resolução CMN nº 4.895/2021 - Alteração, a partir de 1º/7/2021 - Revogação do art. 2º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 3º Esta Resolução entra em vigor em 1º de julho de 2021.",
+       "data_referida": "2021-07-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    },
+    {
+     "id": "51368",
+     "titulo": "Resolução CMN N° 4.903",
+     "data_ato": "29/4/2021",
+     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4903",
+     "sha256": "bf9221a148bdfcfeabd307883ce668a7557694dff3e165bab5ed56b0f68c7f33",
+     "publicacao": "Publicada no DOU de 30/4/2021, Seção 1, p. 82-84.",
+     "operacao": "Resolução CMN nº 4.903/2021 - Alteração, a partir de 1º/5/2021 - Revogação: arts. 1º e 3º.",
+     "clausulas": [
+      {
+       "tipo": "caput",
+       "texto": "Art. 2º Esta Resolução entra em vigor em 1º de maio de 2021.",
+       "data_referida": "2021-05-01"
+      }
+     ],
+     "aplicacao": "ver_clausula_do_modificador"
+    }
+   ]
+  }
+ ]
+}
