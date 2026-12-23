@@ -1,8 +1,8 @@
 {
   "historico": {
     "indicadores": {
-      "atos": 61289,
-      "respostas_distintas_por_ato": 61680,
+      "atos": 61295,
+      "respostas_distintas_por_ato": 61686,
       "atos_com_variacao_de_resposta": 391,
       "atos_com_clausula_nos_lotes": 8955,
       "atos_com_historico_pdf": 35,
@@ -16,15 +16,15 @@
     "arquivo": "auditoria/historico/versoes.jsonl.gz",
     "alcance": "Respostas e cláusulas dos lotes, com referências a versões e efeitos documentados. Mudança de hash não implica mudança normativa. Ausência de revogação não comprova vigência. A data da coleta não substitui a data de eficácia."
   },
-  "consulta": "2026-12-22",
-  "total_indice": 61289,
-  "comparacoes_marcadores": 61289,
+  "consulta": "2026-12-23",
+  "total_indice": 61295,
+  "comparacoes_marcadores": 61295,
   "marcadores_divergentes": 0,
-  "fichas_processadas": 61289,
+  "fichas_processadas": 61295,
   "faltam_fichas": 0,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "texto_coincidente": 61262,
+    "texto_coincidente": 61268,
     "ocr_conferido_visualmente": 24,
     "numero_nao_utilizado_confirmado_no_pdf": 2,
     "cancelado_sem_texto_no_portal": 1
