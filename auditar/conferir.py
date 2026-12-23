@@ -150,17 +150,26 @@ def main():
             if r.get("consulta","")>=previous.get("consulta",""):done[r["id"]]=r
     # Recuperar falhas transitórias após a primeira passagem e preservar o histórico de consultas.
     todo=[r for r in rows if r["id"] not in done]
+    # Uma versão superior já observada no portal merece nova consulta antes da rotação.
+    baselines = {str(item["id"]): item["versao_portal"]
+                 for arquivo in ("dou-682-20261222.json","publicacoes-436.json")
+                 for item in historico.read("historico/"+arquivo)["atos"]}
+    def atrasada(row):
+        base = baselines.get(str(row["id"]))
+        if not base:
+            return False
+        return float(done[row["id"]].get("versao") or 0) < float(base)
     def needs_refresh(row):
         last = done.get(row["id"], {})
         if not last or last.get("consulta", "") >= TODAY:
             return False
         markers_changed = (last.get("revogado") != row["revogado"]
                            or last.get("cancelado") != row["cancelado"])
-        return last.get("redacao") == "pendente" or markers_changed
+        return last.get("redacao") == "pendente" or markers_changed or atrasada(row)
 
     changed = [row for row in rows if needs_refresh(row)]
     reserve = min(len(changed), max(1, args.limite // 20)) if args.limite > 0 else 0
-    changed.sort(key=lambda row: (done[row["id"]].get("consulta", ""), str(row["id"])))
+    changed.sort(key=lambda row: (not atrasada(row),done[row["id"]].get("consulta", ""), str(row["id"])))
     todo = changed[:reserve] + todo + changed[reserve:]
     if not todo:
         # Rotação por antiguidade também alcança alterações sem marcador no índice.
