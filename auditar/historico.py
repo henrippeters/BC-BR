@@ -74,6 +74,23 @@ def consolidate(active,history):
         pdfs[str(x["id"])].append(x)
     changes={str(x["id"]):x for x in read("alteracoes-recentes/conferencias.json")}
     specific=read("alteracoes-recentes/IN-792-2026.json")
+    refs={}
+    for name in ("dou-682-20261222.json","publicacoes-436.json"):
+        for row in read("historico/"+name)["atos"]:
+            ident=str(row["id"])
+            if ident in refs:
+                raise ValueError("ID duplicado no histórico "+ident)
+            refs[ident]=dict(arquivo="auditoria/historico/"+name,
+                situacao=row.get("status","epigrafe_identificada"),
+                codigo=row.get("codigo") or row.get("codigo_dou"),
+                versao_base=row["versao_portal"])
+    if len(refs)!=682:
+        raise ValueError("Base histórica de dezembro incompleta")
+    for row in read("historico/confronto-64.json")["atos"]:
+        refs[str(row["id"])]["confronto_64"]=row["classe"]
+    refs["51594"]["suplemento"]="auditoria/historico/suplemento-4964.json"
+    summary=Counter()
+    changes_required=[]
     counts=Counter()
     with (directory/"versoes.jsonl.gz").open("wb") as raw, gzip.GzipFile(fileobj=raw,mode="wb",mtime=0,compresslevel=4) as stream:
         for r in sorted(active,key=lambda x:int(x["id"])):
@@ -88,6 +105,14 @@ def consolidate(active,history):
             data=dict(id=i,arquivo=r.get("arquivo_acervo"),resultado=r["redacao"],
                 respostas=versions,pdfs=pdfs.get(i,[]),confronto=changes.get(i),
                 efeitos_documentados=specific if i==str(specific["id"]) else None)
+            if str(i) in refs:
+                ref=refs.pop(str(i))
+                summary[ref["situacao"]]+=1
+                if r.get("versao")!=ref["versao_base"]:
+                    changes_required.append(dict(id=i,versao_observada=r.get("versao"),versao_base=ref["versao_base"]))
+                data["referencia_historica"]=ref
             stream.write((json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n").encode())
-    return dict(indicadores=counts,excecoes=stats,arquivo="auditoria/historico/versoes.jsonl.gz",
+    historical=dict(situacoes=summary,fora_do_indice=sorted(refs),rever_versao=changes_required,
+        alcance="Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação.")
+    return dict(publicacoes_dezembro=historical,indicadores=counts,excecoes=stats,arquivo="auditoria/historico/versoes.jsonl.gz",
         alcance="Respostas e cláusulas dos lotes, com referências a versões e efeitos documentados. Mudança de hash não implica mudança normativa. Ausência de revogação não comprova vigência. A data da coleta não substitui a data de eficácia.")
