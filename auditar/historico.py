@@ -65,6 +65,25 @@ def record(history, r):
             alteracoes=r.get("atualizacoes"),clausulas=r.get("clausulas_temporais",[]))
     states[key]["ultima_coleta"]=max(states[key]["ultima_coleta"],r["consulta"])
 
+def referencias_de_revisao():
+    # Associar a prova existente à resposta exata, sem substituir a versão oficial.
+    by_id = defaultdict(list)
+    def link(row, name, role):
+        by_id[str(row["id"])].append((name, role, row["sha256"]))
+    for name, key in (("cronologia-59.json", "sequencia"), ("reconstituicoes-35.json", "modificadores")):
+        for row in read("historico/" + name)["atos"]:
+            link(row, name, "base")
+            for event in row[key]:
+                link(event, name, "modificador")
+    for row in read("historico/vigencia-escalonada-22.json")["ocorrencias"]:
+        link(dict(id=row["alterador"], sha256=row["sha256"]), "vigencia-escalonada-22.json", "alterador")
+    return by_id
+
+def estado_da_prova(provas, resposta):
+    return [dict(arquivo="auditoria/historico/"+name, papel=role,
+                 sha256_base=sha, conferir_novamente=not sha or sha!=resposta)
+            for name, role, sha in sorted(set(provas))]
+
 def consolidate(active,history):
     directory=ROOT/"historico"
     directory.mkdir(exist_ok=True)
@@ -89,6 +108,8 @@ def consolidate(active,history):
     for row in read("historico/confronto-64.json")["atos"]:
         refs[str(row["id"])]["confronto_64"]=row["classe"]
     refs["51594"]["suplemento"]="auditoria/historico/suplemento-4964.json"
+    provas=referencias_de_revisao()
+    pendencias_hash=[]
     summary=Counter()
     changes_required=[]
     counts=Counter()
@@ -105,6 +126,13 @@ def consolidate(active,history):
             data=dict(id=i,arquivo=r.get("arquivo_acervo"),resultado=r["redacao"],
                 respostas=versions,pdfs=pdfs.get(i,[]),confronto=changes.get(i),
                 efeitos_documentados=specific if i==str(specific["id"]) else None)
+            if str(i) in provas:
+                links=estado_da_prova(provas.pop(str(i)), r.get("sha256_resposta"))
+                data["provas_historicas"]=links
+                if any(link["conferir_novamente"] for link in links):
+                    pendencias_hash.append(str(i))
+            if str(i)=="53089":
+                data["conflito_publicacao_documentado"]="auditoria/historico/reconsulta-400-20261224.json"
             if str(i) in refs:
                 ref=refs.pop(str(i))
                 summary[ref["situacao"]]+=1
@@ -112,7 +140,7 @@ def consolidate(active,history):
                     changes_required.append(dict(id=i,versao_observada=r.get("versao"),versao_base=ref["versao_base"]))
                 data["referencia_historica"]=ref
             stream.write((json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n").encode())
-    historical=dict(situacoes=summary,fora_do_indice=sorted(refs),rever_versao=changes_required,
+    historical=dict(rever_hash=pendencias_hash,provas_sem_ficha=sorted(provas),situacoes=summary,fora_do_indice=sorted(refs),rever_versao=changes_required,
         alcance="Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação.")
     return dict(publicacoes_dezembro=historical,indicadores=counts,excecoes=stats,arquivo="auditoria/historico/versoes.jsonl.gz",
         alcance="Respostas e cláusulas dos lotes, com referências a versões e efeitos documentados. Mudança de hash não implica mudança normativa. Ausência de revogação não comprova vigência. A data da coleta não substitui a data de eficácia.")

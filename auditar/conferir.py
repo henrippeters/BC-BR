@@ -154,6 +154,18 @@ def main():
     baselines = {str(item["id"]): item["versao_portal"]
                  for arquivo in ("dou-682-20261222.json","publicacoes-436.json")
                  for item in historico.read("historico/"+arquivo)["atos"]}
+    # Antecipar a reconsulta de fichas mais antigas que as provas históricas.
+    # A fila termina após a consulta, inclusive se houver nova mudança no portal.
+    evidencias = historico.referencias_de_revisao()
+    def prova_posterior(row):
+        ident = row["id"]
+        last = done.get(ident, {})
+        if not last or last.get("consulta","") >= "2026-12-24":
+            return False
+        if ident == "53089":
+            return True
+        return any(sha and sha != last.get("sha256_resposta")
+                   for _, _, sha in evidencias.get(str(ident), ()))
     def atrasada(row):
         base = baselines.get(str(row["id"]))
         if not base:
@@ -165,11 +177,11 @@ def main():
             return False
         markers_changed = (last.get("revogado") != row["revogado"]
                            or last.get("cancelado") != row["cancelado"])
-        return last.get("redacao") == "pendente" or markers_changed or atrasada(row)
+        return last.get("redacao") == "pendente" or markers_changed or atrasada(row) or prova_posterior(row)
 
     changed = [row for row in rows if needs_refresh(row)]
     reserve = min(len(changed), max(1, args.limite // 20)) if args.limite > 0 else 0
-    changed.sort(key=lambda row: (not atrasada(row),done[row["id"]].get("consulta", ""), str(row["id"])))
+    changed.sort(key=lambda row: (not prova_posterior(row),not atrasada(row),done[row["id"]].get("consulta", ""), str(row["id"])))
     todo = changed[:reserve] + todo + changed[reserve:]
     if not todo:
         # Rotação por antiguidade também alcança alterações sem marcador no índice.
