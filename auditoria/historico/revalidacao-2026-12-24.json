@@ -1,0 +1,490 @@
+{
+ "consulta": "2026-12-24",
+ "metodo": "Reconsulta dos hashes do BCB e conferência das cláusulas nas páginas do DOU por sequência alfanumérica. Datas vinculadas à operação de vigencia-escalonada-22.json. Reconstruções reproduzidas por posições de reconstituicoes-35.json, com reposição do título anterior do capítulo III da BCB 405. Não autentica a edição original, elementos gráficos, tabelas ou vigência atual.",
+ "ocorrencias": [
+  {
+   "alvo": "52942",
+   "alterador": "53060",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, I",
+   "data": "2026-11-30",
+   "paginas": [
+    "05152026113000187"
+   ]
+  },
+  {
+   "alvo": "52604",
+   "alterador": "52642",
+   "artigo_alterador": "4º, I",
+   "artigo_temporal": "5º, I",
+   "data": "2025-06-30",
+   "paginas": [
+    "05152025063000094"
+   ]
+  },
+  {
+   "alvo": "52339",
+   "alterador": "52498",
+   "artigo_alterador": "2º, III",
+   "artigo_temporal": "3º, II",
+   "data": "2025-01-02",
+   "paginas": [
+    "05152024122300090"
+   ]
+  },
+  {
+   "alvo": "51913",
+   "alterador": "52843",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, II",
+   "data": "2026-03-02",
+   "paginas": [
+    "05152026030200235"
+   ]
+  },
+  {
+   "alvo": "51913",
+   "alterador": "52843",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, I",
+   "data": "2026-03-09",
+   "paginas": [
+    "05152026030200235"
+   ]
+  },
+  {
+   "alvo": "51809",
+   "alterador": "52301",
+   "artigo_alterador": "4º, I, b",
+   "artigo_temporal": "5º, II",
+   "data": "2024-06-27",
+   "paginas": [
+    "05152024062700071"
+   ]
+  },
+  {
+   "alvo": "51809",
+   "alterador": "52301",
+   "artigo_alterador": "4º, I, a",
+   "artigo_temporal": "5º, I",
+   "data": "2025-01-01",
+   "paginas": [
+    "05152024062700071"
+   ]
+  },
+  {
+   "alvo": "51741",
+   "alterador": "52225",
+   "artigo_alterador": "3º",
+   "artigo_temporal": "6º, II",
+   "data": "2024-02-02",
+   "paginas": [
+    "05152024020200017"
+   ]
+  },
+  {
+   "alvo": "51741",
+   "alterador": "52603",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, I, b",
+   "data": "2025-05-26",
+   "paginas": [
+    "05152025052600049",
+    "05152025052600050"
+   ]
+  },
+  {
+   "alvo": "51741",
+   "alterador": "52603",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, II",
+   "data": "2025-08-01",
+   "paginas": [
+    "05152025052600049",
+    "05152025052600050"
+   ]
+  },
+  {
+   "alvo": "51529",
+   "alterador": "51957",
+   "artigo_alterador": "86, XXI",
+   "artigo_temporal": "87, caput",
+   "data": "2022-12-31",
+   "paginas": [
+    "06032022123100001",
+    "06032022123100002",
+    "06032022123100003",
+    "06032022123100004",
+    "06032022123100005",
+    "06032022123100006",
+    "06032022123100007",
+    "06032022123100008",
+    "06032022123100009"
+   ]
+  },
+  {
+   "alvo": "51515",
+   "alterador": "53106",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, II",
+   "data": "2027-03-01",
+   "paginas": [
+    "05152026122100176"
+   ]
+  },
+  {
+   "alvo": "51393",
+   "alterador": "52076",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "2º, II",
+   "data": "2023-07-01",
+   "paginas": [
+    "05152023061600095"
+   ]
+  },
+  {
+   "alvo": "51393",
+   "alterador": "52076",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "2º, I",
+   "data": "2023-10-01",
+   "paginas": [
+    "05152023061600095"
+   ]
+  },
+  {
+   "alvo": "51376",
+   "alterador": "52295",
+   "artigo_alterador": "1º e 2º, I, b a e",
+   "artigo_temporal": "3º, III",
+   "data": "2025-01-01",
+   "paginas": [
+    "05152024061700215"
+   ]
+  },
+  {
+   "alvo": "51376",
+   "alterador": "52295",
+   "artigo_alterador": "1º e 2º, I, a",
+   "artigo_temporal": "3º, I, a e b",
+   "data": "2030-01-01",
+   "paginas": [
+    "05152024061700215"
+   ]
+  },
+  {
+   "alvo": "51350",
+   "alterador": "52079",
+   "artigo_alterador": "1º e 2º",
+   "artigo_temporal": "3º, II",
+   "data": "2023-07-01",
+   "paginas": [
+    "05152023061600096"
+   ]
+  },
+  {
+   "alvo": "51350",
+   "alterador": "52079",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, I",
+   "data": "2023-10-01",
+   "paginas": [
+    "05152023061600096"
+   ]
+  },
+  {
+   "alvo": "51304",
+   "alterador": "52077",
+   "artigo_alterador": "1º e 2º",
+   "artigo_temporal": "3º, II",
+   "data": "2023-07-01",
+   "paginas": [
+    "05152023061600096"
+   ]
+  },
+  {
+   "alvo": "51304",
+   "alterador": "52077",
+   "artigo_alterador": "1º",
+   "artigo_temporal": "3º, I",
+   "data": "2023-10-01",
+   "paginas": [
+    "05152023061600096"
+   ]
+  },
+  {
+   "alvo": "51182",
+   "alterador": "51596",
+   "artigo_alterador": "80, XIX",
+   "artigo_temporal": "81, I, c",
+   "data": "2022-01-01",
+   "paginas": [
+    "05152021112900393",
+    "05152021112900394",
+    "05152021112900395",
+    "05152021112900396",
+    "05152021112900397",
+    "05152021112900398",
+    "05152021112900399",
+    "05152021112900400"
+   ]
+  },
+  {
+   "alvo": "51151",
+   "alterador": "53072",
+   "artigo_alterador": "2º",
+   "artigo_temporal": "3º, II",
+   "data": "2027-01-01",
+   "paginas": [
+    "05152026121400228"
+   ]
+  }
+ ],
+ "reconstrucoes": [
+  {
+   "id": "51232",
+   "sha256_alfanumerico": "be85a20acd72f91b20b566e7ea4d3d15904a7b7ecca41714474c49a2d287aa41",
+   "modificadores": 3,
+   "paragrafos": 207,
+   "retirados": 84
+  },
+  {
+   "id": "51287",
+   "sha256_alfanumerico": "4e363111b4ca78557586e028a5362f5f6a883394156727645f8182c1a0124f56",
+   "modificadores": 1,
+   "paragrafos": 14,
+   "retirados": 1
+  },
+  {
+   "id": "51299",
+   "sha256_alfanumerico": "1bd892c9bda08b4aa7663590a3ba2e8959a0ce54cb24fb1eb9a1d3559d983924",
+   "modificadores": 3,
+   "paragrafos": 149,
+   "retirados": 87
+  },
+  {
+   "id": "51307",
+   "sha256_alfanumerico": "dbb9ce609254c72ee597612d284537b26b405982719fc63c918176ac9e6186d4",
+   "modificadores": 2,
+   "paragrafos": 161,
+   "retirados": 8
+  },
+  {
+   "id": "51367",
+   "sha256_alfanumerico": "12f5fa34717f075d640a8f3141bd63d25835b6bbbb816e1cce48f388d747d628",
+   "modificadores": 1,
+   "paragrafos": 112,
+   "retirados": 1
+  },
+  {
+   "id": "51435",
+   "sha256_alfanumerico": "e0a6c964080c31f1340c5a95117829ee935ddf8cc90ea88c8cc3dae4115f9eb3",
+   "modificadores": 1,
+   "paragrafos": 98,
+   "retirados": 1
+  },
+  {
+   "id": "51436",
+   "sha256_alfanumerico": "e24cdadd665503891facb2baa682efb8e6a0647ccdf9fb7b513d2c91977864e6",
+   "modificadores": 1,
+   "paragrafos": 23,
+   "retirados": 1
+  },
+  {
+   "id": "51439",
+   "sha256_alfanumerico": "21f0636f5196903fb129d6c77d7045124a1bc6719794aa0b3c9b70573c2baf50",
+   "modificadores": 1,
+   "paragrafos": 260,
+   "retirados": 1
+  },
+  {
+   "id": "51577",
+   "sha256_alfanumerico": "28d8d4adc1b4e81ddbf5710474aa4b3044748e706c081e500aad044d63a0930d",
+   "modificadores": 1,
+   "paragrafos": 26,
+   "retirados": 1
+  },
+  {
+   "id": "51583",
+   "sha256_alfanumerico": "19e343e0f1a4a7ab34ea4dd0608ea73429f84708e84770bc799148732122d1f5",
+   "modificadores": 1,
+   "paragrafos": 35,
+   "retirados": 1
+  },
+  {
+   "id": "51588",
+   "sha256_alfanumerico": "a97c53662656d5e6cb925f17714aac8367f6bc32b7f1c351b3770dea73a67180",
+   "modificadores": 1,
+   "paragrafos": 208,
+   "retirados": 7
+  },
+  {
+   "id": "51608",
+   "sha256_alfanumerico": "f9f90fd7efcc1b912b04faaeae69591325b725f6520518ec65f2c27b3f9947e7",
+   "modificadores": 1,
+   "paragrafos": 60,
+   "retirados": 1
+  },
+  {
+   "id": "51711",
+   "sha256_alfanumerico": "7ef6a6eb2ad033a8f871a1aba48867058dbbd319d47ab832d15d0f1422945d6e",
+   "modificadores": 1,
+   "paragrafos": 58,
+   "retirados": 1
+  },
+  {
+   "id": "51876",
+   "sha256_alfanumerico": "eec82e76097a28e9727765de66e99f5c7c1c17ddbf8efa776b7feb4124055786",
+   "modificadores": 1,
+   "paragrafos": 18,
+   "retirados": 1
+  },
+  {
+   "id": "51902",
+   "sha256_alfanumerico": "7099933fda334c3ddc04fbcc902bcf78f67c8cf287a367e6e139b2174990ea6e",
+   "modificadores": 1,
+   "paragrafos": 82,
+   "retirados": 1
+  },
+  {
+   "id": "51903",
+   "sha256_alfanumerico": "aed84167377019df9ee252b5290e45e150169e838ec217f76060230d8f206a3c",
+   "modificadores": 1,
+   "paragrafos": 103,
+   "retirados": 1
+  },
+  {
+   "id": "51939",
+   "sha256_alfanumerico": "183516f2a4d5c0de6f3572dde83c5aa1a4d6381290faf8fcfda4fef6d327d9b4",
+   "modificadores": 1,
+   "paragrafos": 65,
+   "retirados": 1
+  },
+  {
+   "id": "51940",
+   "sha256_alfanumerico": "e1a40e38c210d17710fc67d8fedc4e2a8765240ee927aebd2032e1f779fa27ce",
+   "modificadores": 1,
+   "paragrafos": 49,
+   "retirados": 8
+  },
+  {
+   "id": "51971",
+   "sha256_alfanumerico": "fd312b831258c936a9cf986170f30467ee4b21d3f477a3757d6cffd2f36d73ce",
+   "modificadores": 1,
+   "paragrafos": 41,
+   "retirados": 1
+  },
+  {
+   "id": "52000",
+   "sha256_alfanumerico": "7152174c697db5c76f461eee02ab563274a6cd46446be8c8ab182501bf1eac2d",
+   "modificadores": 1,
+   "paragrafos": 19,
+   "retirados": 1
+  },
+  {
+   "id": "52002",
+   "sha256_alfanumerico": "59f3574b288aea161f95e919e89e2272b1a98eb57e1360faf920ba4aab1cea6c",
+   "modificadores": 1,
+   "paragrafos": 38,
+   "retirados": 1
+  },
+  {
+   "id": "52004",
+   "sha256_alfanumerico": "9c53374059f8a21c7f1c20a98b1ad2bec94ae7cbf4bc914c13ecd4899c91ebbe",
+   "modificadores": 1,
+   "paragrafos": 60,
+   "retirados": 1
+  },
+  {
+   "id": "52005",
+   "sha256_alfanumerico": "a719ac6ebf256d1b45d41d4d84f822d633b851e62f7304fa6776cddc5c355b01",
+   "modificadores": 1,
+   "paragrafos": 61,
+   "retirados": 21
+  },
+  {
+   "id": "52148",
+   "sha256_alfanumerico": "c9326e8ca7ce1b88abd3c6048fe7a2dbcb844e9da99961de48d6450155a1d55c",
+   "modificadores": 2,
+   "paragrafos": 150,
+   "retirados": 7
+  },
+  {
+   "id": "52150",
+   "sha256_alfanumerico": "e142758c701f648c1ab199704f6fa72367927ac0fa6941572be1075118c306c3",
+   "modificadores": 1,
+   "paragrafos": 28,
+   "retirados": 1
+  },
+  {
+   "id": "52158",
+   "sha256_alfanumerico": "69bbda1ebd30d4101253bdce446e5dc39b9c311a5b69ec23d75a0672adfc1933",
+   "modificadores": 1,
+   "paragrafos": 26,
+   "retirados": 2
+  },
+  {
+   "id": "52232",
+   "sha256_alfanumerico": "b79c639fbbf0c60d764a2eb8677bc326abd4d477a926cc1723137a962b1f5c25",
+   "modificadores": 1,
+   "paragrafos": 17,
+   "retirados": 1
+  },
+  {
+   "id": "52353",
+   "sha256_alfanumerico": "f7440d154dd92d8be62fcee6c9fdd5d1951a6fb7e21859f5d011bb672b32c7bb",
+   "modificadores": 1,
+   "paragrafos": 125,
+   "retirados": 23
+  },
+  {
+   "id": "52387",
+   "sha256_alfanumerico": "03cd81d67d78ff400b8406eb377f308b807d1839d5bf69fe63648109a235d335",
+   "modificadores": 1,
+   "paragrafos": 37,
+   "retirados": 1
+  },
+  {
+   "id": "52403",
+   "sha256_alfanumerico": "1713dbf7ba80bd533eaac3f9dd2d52603ca8f099f012bbc00dffb19c9a676c1f",
+   "modificadores": 4,
+   "paragrafos": 615,
+   "retirados": 87
+  },
+  {
+   "id": "52422",
+   "sha256_alfanumerico": "7069b0a30118a70ce41e84b082643b4c4d69519b8257352e7027aa4ff794862e",
+   "modificadores": 1,
+   "paragrafos": 87,
+   "retirados": 3
+  },
+  {
+   "id": "52424",
+   "sha256_alfanumerico": "fc9252d4dceb53805af725309991aa8d9375eed82a18ef0566455c04f7ebf1fb",
+   "modificadores": 1,
+   "paragrafos": 146,
+   "retirados": 3
+  },
+  {
+   "id": "52435",
+   "sha256_alfanumerico": "95810688ebc5ea22a701821bc611d63abccee1f40e47f9532d194bcb89f2abb9",
+   "modificadores": 1,
+   "paragrafos": 36,
+   "retirados": 7
+  },
+  {
+   "id": "52451",
+   "sha256_alfanumerico": "9bf99b0038a1190986af3fc514ed58f4e0b2cc81e82b233b34133f1931218044",
+   "modificadores": 1,
+   "paragrafos": 343,
+   "retirados": 1
+  },
+  {
+   "id": "52697",
+   "sha256_alfanumerico": "d7142541da852d7ac68d55ff24eb2f0c4355af8d9fd688ebb67d7fcfd5331254",
+   "modificadores": 1,
+   "paragrafos": 334,
+   "retirados": 34
+  }
+ ]
+}
