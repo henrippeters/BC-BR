@@ -226,7 +226,7 @@
   {
     "id": "47715",
     "arquivo": "acervo/cartas-circulares/2008/carta-circular-3365.md",
-    "consulta": "2026-12-23",
+    "consulta": "2026-12-24",
     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Carta%20Circular&p2=3365",
     "sha256_resposta": "d912855eb6d7bd0f8c296a23940789efd52c1c76d9514d410d611adf6567e5ed",
     "sha256_pdf": "06049a64bd9047e4a694f5a381ee5dc701fe23b74261d42c05a5fb0ea3517120",
@@ -240,7 +240,7 @@
   {
     "id": "47680",
     "arquivo": "acervo/cartas-circulares/2009/carta-circular-3380.md",
-    "consulta": "2026-12-23",
+    "consulta": "2026-12-24",
     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Carta%20Circular&p2=3380",
     "sha256_resposta": "9ad0062e06ff716f8d086f037a0f442cb1c5da0f94f9e9f466839584c06725d8",
     "sha256_pdf": "06049a64bd9047e4a694f5a381ee5dc701fe23b74261d42c05a5fb0ea3517120",
@@ -366,7 +366,7 @@
   {
     "id": "114299",
     "arquivo": "acervo/comunicados/2013/comunicado-23361.md",
-    "consulta": "2026-12-23",
+    "consulta": "2026-12-24",
     "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=23361",
     "sha256_resposta": "57cfaa08bbecee45d5f30e054befba59046ac234a26fdbd1106e6db862b886c0",
     "sha256_pdf": null,
