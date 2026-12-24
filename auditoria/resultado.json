@@ -9,13 +9,7 @@
         "nao_publicado_segundo_bcb": 1
       },
       "fora_do_indice": [],
-      "rever_versao": [
-        {
-          "id": "51304",
-          "versao_observada": 6.0,
-          "versao_base": 5
-        }
-      ],
+      "rever_versao": [],
       "alcance": "Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação."
     },
     "indicadores": {
