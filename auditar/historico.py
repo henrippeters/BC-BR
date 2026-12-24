@@ -110,6 +110,7 @@ def consolidate(active,history):
     refs["51594"]["suplemento"]="auditoria/historico/suplemento-4964.json"
     provas=referencias_de_revisao()
     pendencias_hash=[]
+    atualizacoes={x["id"]:x for x in read("historico/versoes-reconferidas.json")}
     summary=Counter()
     changes_required=[]
     counts=Counter()
@@ -136,7 +137,11 @@ def consolidate(active,history):
             if str(i) in refs:
                 ref=refs.pop(str(i))
                 summary[ref["situacao"]]+=1
-                if r.get("versao")!=ref["versao_base"]:
+                revisao=atualizacoes.get(str(i))
+                if revisao and revisao["versao"]==r.get("versao") and revisao["sha256"]==r.get("sha256_resposta"):
+                    ref["versao_reconferida"]=revisao["versao"]
+                    ref["prova"]="auditoria/historico/versoes-reconferidas.json"
+                elif r.get("versao")!=ref["versao_base"] or revisao:
                     changes_required.append(dict(id=i,versao_observada=r.get("versao"),versao_base=ref["versao_base"]))
                 data["referencia_historica"]=ref
             stream.write((json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n").encode())
