@@ -1,0 +1,2463 @@
+{
+ "consulta": "2026-12-24",
+ "metodo": "Aplicadas as exclusões de parágrafos de reconstituicoes-35.json antes de recuperar linhas, células e mesclagens do HTML atual do BCB. Conferida a sequência alfanumérica de cada tabela contra a reconstrução textual. A estrutura reproduz a marcação disponível e não autentica o leiaute original. Na BCB 415, o HTML também referencia uma imagem de 792 × 1 sem texto alternativo, não incorporada.",
+ "tabelas": 15,
+ "celulas": 507,
+ "atos": [
+  {
+   "id": "52403",
+   "titulo": "Resolução BCB N° 415",
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=415",
+   "sha256": "654cbe77d77cde65ee06637ddca3b136a7febfc2958f711b58b4ff56ea71a772",
+   "tabelas": [
+    [
+     [
+      {
+       "texto": "Faixa etária"
+      },
+      {
+       "texto": "Contribuição mínima"
+      },
+      {
+       "texto": "% individual do participante"
+      },
+      {
+       "texto": "% individual por dependente"
+      }
+     ],
+     [
+      {
+       "texto": "0 - 17 anos"
+      },
+      {
+       "texto": "30,00"
+      },
+      {
+       "texto": "1,00"
+      },
+      {
+       "texto": "1,00"
+      }
+     ],
+     [
+      {
+       "texto": "18 - 29 anos"
+      },
+      {
+       "texto": "40,00"
+      },
+      {
+       "texto": "1,20"
+      },
+      {
+       "texto": "1,20"
+      }
+     ],
+     [
+      {
+       "texto": "30 - 39 anos"
+      },
+      {
+       "texto": "50,00"
+      },
+      {
+       "texto": "1,44"
+      },
+      {
+       "texto": "1,44"
+      }
+     ],
+     [
+      {
+       "texto": "40 - 49 anos"
+      },
+      {
+       "texto": "60,00"
+      },
+      {
+       "texto": "1,73"
+      },
+      {
+       "texto": "1,73"
+      }
+     ],
+     [
+      {
+       "texto": "50 - 59 anos"
+      },
+      {
+       "texto": "80,00"
+      },
+      {
+       "texto": "2,08"
+      },
+      {
+       "texto": "2,08"
+      }
+     ],
+     [
+      {
+       "texto": "60 a 69 anos"
+      },
+      {
+       "texto": "100,00"
+      },
+      {
+       "texto": "2,50"
+      },
+      {
+       "texto": "2,50"
+      }
+     ],
+     [
+      {
+       "texto": "Mais de 69 anos"
+      },
+      {
+       "texto": "120,00"
+      },
+      {
+       "texto": "3,00"
+      },
+      {
+       "texto": "3,00"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "Faixa etária"
+      },
+      {
+       "texto": "Contribuição mínima"
+      },
+      {
+       "texto": "% individual por dependente"
+      }
+     ],
+     [
+      {
+       "texto": "0 - 17 anos"
+      },
+      {
+       "texto": "40,00"
+      },
+      {
+       "texto": "1,10"
+      }
+     ],
+     [
+      {
+       "texto": "18 - 29 anos"
+      },
+      {
+       "texto": "50,00"
+      },
+      {
+       "texto": "1,42"
+      }
+     ],
+     [
+      {
+       "texto": "30 - 39 anos"
+      },
+      {
+       "texto": "60,00"
+      },
+      {
+       "texto": "1,82"
+      }
+     ],
+     [
+      {
+       "texto": "40 - 49 anos"
+      },
+      {
+       "texto": "70,00"
+      },
+      {
+       "texto": "2,34"
+      }
+     ],
+     [
+      {
+       "texto": "50 - 59 anos"
+      },
+      {
+       "texto": "90,00"
+      },
+      {
+       "texto": "3,02"
+      }
+     ],
+     [
+      {
+       "texto": "60 a 69 anos"
+      },
+      {
+       "texto": "120,00"
+      },
+      {
+       "texto": "3,88"
+      }
+     ],
+     [
+      {
+       "texto": "Mais de 69 anos"
+      },
+      {
+       "texto": "150,00"
+      },
+      {
+       "texto": "5,00"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "52451",
+   "titulo": "Resolução BCB N° 430",
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=430",
+   "sha256": "0e847e72879ae408002a4174616542eaeba7fef5a30bccff79c223e081b7ed8a",
+   "tabelas": [
+    [
+     [
+      {
+       "texto": "ANEXO I ROL DAS ATIVIDADES ESSENCIAIS DO BANCO CENTRAL DO BRASIL"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIORF"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DECEM"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de parecer e decisão em atos de concentração"
+      }
+     ],
+     [
+      {
+       "texto": "Vigilância de arranjos de pagamentos"
+      }
+     ],
+     [
+      {
+       "texto": "Vigilância de infraestruturas do mercado financeiro – IMFs"
+      }
+     ],
+     [
+      {
+       "texto": "Zelar pelo bom funcionamento do Pix e pela atuação dos participantes em conformidade com o regulamento"
+      }
+     ],
+     [
+      {
+       "texto": "Compor e finalizar processos referentes a autorização para a instituição de arranjos de pagamento"
+      }
+     ],
+     [
+      {
+       "texto": "Aprovação de convenções ou alterações em convenções de autorregulação entre entidades registradoras e depositárias centrais"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEORF"
+      }
+     ],
+     [
+      {
+       "texto": "Compor e finalizar processos referentes a autorização para funcionamento para entidades sob responsabilidade do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Decidir sobre constituição e funcionamento"
+      }
+     ],
+     [
+      {
+       "texto": "Decidir sobre eleição e nomeação de membro estatutário ou contratual, inclusive do Fundo Garantidor de Créditos – FGC e do Fundo Garantidor do Cooperativismo de Crédito – FGCoop"
+      }
+     ],
+     [
+      {
+       "texto": "Instruir e finalizar processos relativos a autorizações societárias funcionais e operacionais no âmbito do Sistema Financeiro Nacional – SFN, do Sistema de Consórcios e do Sistema de Pagamentos Brasileiro – SPB"
+      }
+     ],
+     [
+      {
+       "texto": "Decidir sobre alteração de controle societário"
+      }
+     ],
+     [
+      {
+       "texto": "Decidir sobre incorporação, fusão e cisão"
+      }
+     ],
+     [
+      {
+       "texto": "Decidir sobre mudança de objeto social"
+      }
+     ],
+     [
+      {
+       "texto": "Instruir e finalizar processos referentes alterações estruturais ou societárias para entidades sob responsabilidade do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Avaliar pedido de autorização para funcionamento de uma nova infraestrutura do mercado financeiro"
+      }
+     ],
+     [
+      {
+       "texto": "Instruir e finalizar processos referentes a infraestrutura de mercado"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DERAD"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de subsídios para atuação dos diretores do Banco Central do Brasil em organismos internacionais nos temas de competência do Derad"
+      }
+     ],
+     [
+      {
+       "texto": "Obrigações legais do Banco Central do Brasil decorrentes da Lei nº 6.024, de 13 de março de 1974, cuja não realização enseja risco de prejuízo ao SFN, ao Banco Central do Brasil ou a terceiros:"
+      }
+     ],
+     [
+      {
+       "texto": "i) planejar e instaurar regimes"
+      }
+     ],
+     [
+      {
+       "texto": "ii) conceder autorizações requeridas por lei ao liquidante quando houver risco de prejuízo à condução do regime"
+      }
+     ],
+     [
+      {
+       "texto": "iii) adotar providências com vistas ao encerramento de regimes em caso de situação falimentar, de decisão em assembleia de credores ou de projeto privado de encerramento de liquidação"
+      }
+     ],
+     [
+      {
+       "texto": "iv) instruir a indicação de responsável por regime de resolução"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "Realizar os procedimentos relativos à gestão dos créditos do Banco Central do Brasil:"
+      }
+     ],
+     [
+      {
+       "texto": "i) receber e transferir para conta de depósitos judiciais específica os cupons semestrais de principal e juros de títulos que constitui garantia de operação com o extinto Fundo de Reserva Monetária – FRM, sucedido pela União"
+      }
+     ],
+     [
+      {
+       "texto": "ii) conceder adiantamento de recursos a liquidandas para fazer face a despesas necessárias para continuidade do regime quando a liquidanda não dispuser de recursos próprios para esse fim"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção dos sistemas críticos que suportam as atividades essenciais de competência da unidade"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIFIS"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DESIG"
+      }
+     ],
+     [
+      {
+       "texto": "Atualização do Data Warehouse – DW do Sistema de Informações de Créditos – SCR"
+      }
+     ],
+     [
+      {
+       "texto": "Sistema Câmbio ativo – sem suporte de dúvidas"
+      }
+     ],
+     [
+      {
+       "texto": "Monitoramento de liquidez – SMM atualizado, mas com verificação apenas de casos de insuficiência"
+      }
+     ],
+     [
+      {
+       "texto": "Divulgação dos parâmetros de risco de mercado para cálculo do capital requerido"
+      }
+     ],
+     [
+      {
+       "texto": "Produção da avaliação para o Comitê de Estabilidade Financeira – Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Produzir o Relatório de Estabilidade Financeira – REF (capítulo 1)"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DESUP e DESUC"
+      }
+     ],
+     [
+      {
+       "texto": "Instauração de processos administrativos sancionadores e comunicações a outros órgãos relativamente a fatos sob risco de prescrição"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "TODAS AS UNIDADES DA DIFIS"
+      }
+     ],
+     [
+      {
+       "texto": "Acompanhamento e tratamento de situações de anormalidade operacional relevante que tragam risco à entidade supervisionada ou à estabilidade do SFN"
+      }
+     ],
+     [
+      {
+       "texto": "Tratamento de incidentes tecnológicos em entidades supervisionadas"
+      }
+     ],
+     [
+      {
+       "texto": "Suporte aos sistemas tecnológicos sob responsabilidade da Difis para acompanhamento das situações de anormalidades operacionais e de tratamento de incidentes tecnológicos"
+      }
+     ],
+     [
+      {
+       "texto": "Processos de monitoramento e tratamento de sinalizações relativas a liquidez e capital, para fins de acompanhamento das situações de anormalidades operacionais"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas externas imprescindíveis provenientes de poderes constituídos"
+      }
+     ],
+     [
+      {
+       "texto": "Realização de inspeções pré-operacionais em entidades ou sistemas com relevância para o SFN e o SPB"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DINOR"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEROP"
+      }
+     ],
+     [
+      {
+       "texto": "Sistema Sicor"
+      }
+     ],
+     [
+      {
+       "texto": "Sistema Proagro"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEROP, DENOR e DEREG"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de normativos com prazo definido por força de leis, decretos ou decisões judiciais"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento de demandas externas provenientes de poderes constituídos (juízes, Ministério Público – MP, delegados, Congresso etc.)"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIPEC"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEPEC"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de material para o Comitê de Política Monetária – Copom"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração do Relatório de Inflação e apoio à elaboração da carta aberta e, a partir de 1º/1/2025, elaboração do Relatório de Política Monetária e apoio à elaboração de nota no Relatório de Política Monetária no caso de descumprimento da meta para a inflação."
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de material de apoio para o Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Cálculo de componentes do Índice Nacional de Preços ao Consumidor Amplo – IPCA para manutenção do Sistema de Expectativas de Mercado do DSTAT"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEPEP"
+      }
+     ],
+     [
+      {
+       "texto": "Geração das projeções e cenários e elaboração da apresentação para a reunião do Copom"
+      }
+     ],
+     [
+      {
+       "texto": "Publicação da ata da reunião do Copom"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração do Relatório de Inflação e, a partir de 1º/1/2025, do Relatório de Política Monetária"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de carta aberta e, a partir de 1º/1/2025, elaboração de nota no Relatório de Política Monetária no caso de descumprimento da meta para a inflação"
+      }
+     ],
+     [
+      {
+       "texto": "Geração dos cenários de estresse macroeconômico utilizados pelo Desig para a realização de testes de estresse do SFN apresentados nas reuniões do Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração da apresentação do Depep para as reuniões do Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração das projeções de crédito, em conjunto com o Depec, para as reuniões do Comef"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DSTAT"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção dos sistemas de prestação de informações de capitais estrangeiros nos módulos investimento estrangeiro direto, crédito externo, portfólio e cadastro de não residentes – CDNR"
+      }
+     ],
+     [
+      {
+       "texto": "Instauração de Processos Administrativos Sancionadores – PAS antes do prazo prescricional"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção do sistema de Capitais Brasileiros no Exterior – CBE"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção do sistema do Censo de Capitais Estrangeiros no País – Censo"
+      }
+     ],
+     [
+      {
+       "texto": "Prestação de informações anual sobre dívida externa ao Banco Mundial, via formulário Debt Reporting System – DRS"
+      }
+     ],
+     [
+      {
+       "texto": "Relatório do Poder Executivo sobre o cumprimento das metas fiscais quadrimestrais"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração da regulamentação e atualização dos sistemas informatizados para a nova legislação cambial"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração e publicação do Relatório Focus e atualização das séries históricas"
+      }
+     ],
+     [
+      {
+       "texto": "Envio de informações sobre expectativas do IPCA para o Deban para precificação das debêntures incentivadas das Linhas Financeiras de Liquidez – LFL"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIPOM"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEBAN"
+      }
+     ],
+     [
+      {
+       "texto": "Atividades gerais que demandam alçada"
+      }
+     ],
+     [
+      {
+       "texto": "Monitoramento do Sistema de Transferência de Reservas – STR, Sistema de Pagamentos Instantâneos – SPI e redesconto entre 6h00 e 19h00"
+      }
+     ],
+     [
+      {
+       "texto": "Monitoramento de compulsório, LFL"
+      }
+     ],
+     [
+      {
+       "texto": "Credenciamento de transações/ Sistema de Registro de Demandas do Cidadão – RDR/Lei de Acesso à Informação – LAI/Judicial"
+      }
+     ],
+     [
+      {
+       "texto": "Apresentação para o Copom"
+      }
+     ],
+     [
+      {
+       "texto": "Autorização instituições operadoras de sistema do mercado financeiro – IOSMFs"
+      }
+     ],
+     [
+      {
+       "texto": "Projetos, formais ou não, que visem garantir o funcionamento dos processos/sistemas"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEPIN"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar leilões de câmbio"
+      }
+     ],
+     [
+      {
+       "texto": "Divulgar boletins Ptax"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar operações de depósitos se os limites de caixa do custodiante forem atingidos"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar operações de moedas ou de títulos para pagamentos essenciais"
+      }
+     ],
+     [
+      {
+       "texto": "Revisar o boletim de contabilidade da Ptax no prazo legal"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar operações de rolagem de To-be-announced – TBA"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar liquidação de eventuais leilões de câmbio"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar manutenção de margem de TBA e repo"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar despesas operacionais (custodiantes, Bank for International Settlements – BIS, conta corrente, clearer, etc.)"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar recolhimento de tributos"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar confirmação de operações"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar confirmação de pós-trade"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar movimentação de mensagens SWIFT para: movimentação de margem de TBA e repo; relacionadas às reservas internacionais; e para a liquidação de leilões de venda de câmbio."
+      }
+     ],
+     [
+      {
+       "texto": "Realizar reconhecimento de recebimento de US$ decorrentes de leilões de compra de câmbio"
+      }
+     ],
+     [
+      {
+       "texto": "Efetivar liberação de mensagens SWIFT para pagamentos ao Fundo Monetário Internacional – FMI e outros acordos no âmbito do Derin"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar pagamentos de moeda estrangeira que cursam via Sistema de Gerenciamento Financeiro – Sigef, tais como salários pagos no exterior, faturas da Bloomberg, SWIFT e outras"
+      }
+     ],
+     [
+      {
+       "texto": "Acompanhar saldos mínimos e saldos máximos em conta para indicar eventuais necessidades de contratação de operações pelas mesas de investimento do Depin"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar captura de preços e mapas essenciais"
+      }
+     ],
+     [
+      {
+       "texto": "Responder demandas referentes a LAI/RDR dentro do prazo estipulado pela legislação"
+      }
+     ],
+     [
+      {
+       "texto": "Responder demandas de compliance que possam impactar a continuidade do relacionamento com contrapartes"
+      }
+     ],
+     [
+      {
+       "texto": "Atualizar o Sistema Integrado de Monitoramento com taxas de referência do custodiante para as operações de depósitos"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "DEMAB"
+      }
+     ],
+     [
+      {
+       "texto": "Preparação de análises de mercado para suporte às atividades do Demab, incluindo decisões dos leilões"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de subsídios para a Diretoria Colegiada (relatórios e apresentações, incluindo a apresentação do Demab no Copom)"
+      }
+     ],
+     [
+      {
+       "texto": "Cálculo e divulgação de diversas taxas referenciais: Taxa Básica Financeira – TBF, Taxa Referencial – TR, Taxa de Juros de Longo Prazo – TJLP, Taxa de Longo Prazo – TLP, Taxas Prefixadas, Taxa de Câmbio Real – TCR, Taxa Legal e demais taxas referenciais sob responsabilidade do departamento"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção do Sistema Especial de Liquidação e de Custódia – Selic em funcionamento"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção dos módulos de leilões de títulos, swap cambial, compromissadas e depósitos voluntários remunerados em funcionamento"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção do sistema de cálculo dos preços de lastro"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção do sistema de redesconto em funcionamento"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção da Plataforma Pre-matching do Selic em funcionamento"
+      }
+     ],
+     [
+      {
+       "texto": "Cálculo e divulgação tempestiva da Taxa Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Execução automatizada dos pagamentos dos juros, resgates e amortizações dos títulos públicos federais e liberação dos depósitos voluntários"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciamento de rotinas offline do Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Resolução tempestiva de incidentes"
+      }
+     ],
+     [
+      {
+       "texto": "Resolução tempestiva de problemas"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciamento da segurança da Tecnologia da Informação e Comunicação – TIC do Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciamento das mudanças do Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciamento da continuidade do Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Execução dos comandos do administrador do Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Execução dos bloqueios judiciais"
+      }
+     ],
+     [
+      {
+       "texto": "Execução de pagamentos extra Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Execução dos cadastros do Selic considerados essenciais"
+      }
+     ],
+     [
+      {
+       "texto": "Divulgação de informes Selic considerados essenciais"
+      }
+     ],
+     [
+      {
+       "texto": "Monitoramento essencial dos participantes de mercado"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento essencial aos participantes do mercado"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento de RDR e LAI relativo ao Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas judiciais relativas ao Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento ao Tribunal de Contas da União – TCU em demandas relativas ao Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Liquidação dos ajustes dos contratos de swap cambial do Banco Central do Brasil com a B3"
+      }
+     ],
+     [
+      {
+       "texto": "Pagamentos extra Selic, executados em casos excepcionais (tais como títulos de participantes suspensos e títulos penhorados)"
+      }
+     ],
+     [
+      {
+       "texto": "Retenção de tributos no prazo legal, nos casos de pagamentos do emissor para massas falidas e demais situações previstas em lei"
+      }
+     ],
+     [
+      {
+       "texto": "Apuração dos valores do Custo Selic, a ser ressarcido pelos participantes do sistema à Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais – Anbima, para posterior recolhimento do Imposto sobre Serviços – ISS no prazo legal"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento à requisição de informações do TCU"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas judiciais, incluindo trâmites para execução de bloqueios de títulos e outras demandas do Poder Judiciário, com repercussão no Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas do cidadão feitas por meio da Lei de Acesso à Informação"
+      }
+     ],
+     [
+      {
+       "texto": "Cálculo dos preços unitários para pagamento de juros, resgate e amortização dos títulos depositados no Selic"
+      }
+     ],
+     [
+      {
+       "texto": "Avaliação do desempenho das instituições credenciadas do Tesouro Nacional para efeito de participação nas operações especiais (cumprimento de metas nos mercados primário e secundário de títulos públicos federais)"
+      }
+     ],
+     [
+      {
+       "texto": "Suporte de Tecnologia da Informação – TI às atividades essenciais do Demab, incluindo a carga dos bancos de dados durante a noite"
+      }
+     ],
+     [
+      {
+       "texto": "Divulgação dos preços unitários de NTN-B para a Divisão de Operações do Demab"
+      }
+     ],
+     [
+      {
+       "texto": "Apuração da taxa referencial do Tesouro"
+      }
+     ],
+     [
+      {
+       "texto": "Controle do limite financeiro para aquisição de títulos para a carteira do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Publicação de comunicados das operações do Demab"
+      }
+     ],
+     [
+      {
+       "texto": "Execução das operações de política monetária: operações compromissadas, nivelamento, operações conjugadas e depósitos voluntários"
+      }
+     ],
+     [
+      {
+       "texto": "Execução dos leilões de swap cambial do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Cálculo e divulgação dos preços de lastro"
+      }
+     ],
+     [
+      {
+       "texto": "Execução dos leilões primários e de outras operações do Tesouro Nacional com títulos públicos federais (recompra do programa Tesouro Direto, emissões diretas e trocas)"
+      }
+     ],
+     [
+      {
+       "texto": "Execução de operações do extramercado, aplicações e resgates (principalmente no dia 1º, com rolagem de aplicações)"
+      }
+     ],
+     [
+      {
+       "texto": "Previsão da liquidez bancária"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIRAD"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEAFI"
+      }
+     ],
+     [
+      {
+       "texto": "Execução e controle orçamentários"
+      }
+     ],
+     [
+      {
+       "texto": "Sustentação e controle dos sistemas de suporte ao negócio"
+      }
+     ],
+     [
+      {
+       "texto": "Execução e controle financeiros"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEMAP"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção predial, especialmente para o datacenter"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento à Diretoria Colegiada (apoio logístico e viagens)"
+      }
+     ],
+     [
+      {
+       "texto": "Fiscalização técnica dos serviços de limpeza predial, transporte executivo, secretárias, serviço de audiovisual e copeiragem para a Diretoria Colegiada"
+      }
+     ],
+     [
+      {
+       "texto": "Envio/recebimento do protocolo físico"
+      }
+     ],
+     [
+      {
+       "texto": "Triagem manual do protocolo digital"
+      }
+     ],
+     [
+      {
+       "texto": "Publicação no Diário Oficial da União"
+      }
+     ],
+     [
+      {
+       "texto": "Prorrogações de contratos"
+      }
+     ],
+     [
+      {
+       "texto": "Licitações novas de serviços essenciais"
+      }
+     ],
+     [
+      {
+       "texto": "Pagamentos de contratos/taxas/faturas/boletos"
+      }
+     ],
+     [
+      {
+       "texto": "Fiscalização administrativa de contratos"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DESEG"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar a segurança de áreas e instalações"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar a segurança de operações do meio circulante"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir emergências"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar a segurança de pessoas"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar a segurança da informação"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir atividades de inteligência"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir tecnologias de segurança"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir compras e contratações"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciar alocação e movimentação da força de trabalho – FT"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir o Orçamento Geral da União – OGU e o Orçamento de Receitas e Encargos das Operações de Autoridade Monetária – OAM"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciar viagens nacionais e internacionais"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "MECIR"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção das casas fortes, inclusive com relação ao controle de acesso e abertura e realização de levantamentos nas periodicidades previstas em norma"
+      }
+     ],
+     [
+      {
+       "texto": "Operações de reforço de numerário ao custodiante"
+      }
+     ],
+     [
+      {
+       "texto": "Operações de retirada de numerário da Casa da Moeda do Brasil – CMB"
+      }
+     ],
+     [
+      {
+       "texto": "Remessas aéreas de numerário"
+      }
+     ],
+     [
+      {
+       "texto": "Atividades correlatas às atividades acima, como aquelas relativas à contratação de aeronaves e gestão de frota"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de Autorizações de Pagamento – APs (e toda a cadeia anterior de ateste/recebimento) necessárias para os pagamentos de produtos/serviços dentro dos prazos contratuais/legais"
+      }
+     ],
+     [
+      {
+       "texto": "Manter os sistemas necessários para o gerenciamento do meio circulante (Sistema de administração do Meio Circulante – Sismecir) em funcionamento"
+      }
+     ],
+     [
+      {
+       "texto": "Operações de alívio de numerário"
+      }
+     ],
+     [
+      {
+       "texto": "Operações de saneamento (processamento e fragmentação)"
+      }
+     ],
+     [
+      {
+       "texto": "Recebimento de cédulas para acautelamento por ordem judicial"
+      }
+     ],
+     [
+      {
+       "texto": "Destruição de cédulas acauteladas dentro do prazo determinado por ordem judicial"
+      }
+     ],
+     [
+      {
+       "texto": "Recebimento de cédulas estrangeiras para destruição ou incorporação, solicitadas pela Justiça"
+      }
+     ],
+     [
+      {
+       "texto": "Devolução dentro do prazo determinado de cédulas estrangeiras custodiadas, solicitadas pela Justiça"
+      }
+     ],
+     [
+      {
+       "texto": "Incorporação de custódias às reservas internacionais, solicitadas pela Justiça"
+      }
+     ],
+     [
+      {
+       "texto": "Recebimento de malotes entregues por instituições financeiras contendo cédulas e moedas suspeitas de legitimidade"
+      }
+     ],
+     [
+      {
+       "texto": "Perícia de cédulas e moedas suspeitas de legitimidade encaminhadas pelas instituições financeiras e oriundas do processamento automatizado no Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Providências para a definição do OAM e para a aquisição de numerário"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEPES"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento saúde e autorizações"
+      }
+     ],
+     [
+      {
+       "texto": "Gestão do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC"
+      }
+     ],
+     [
+      {
+       "texto": "Gestão/compromissos de contratos"
+      }
+     ],
+     [
+      {
+       "texto": "Orçamento e pagamentos"
+      }
+     ],
+     [
+      {
+       "texto": "Prestação de informações com prazo legal"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento pessoas"
+      }
+     ],
+     [
+      {
+       "texto": "Folha de pagamentos (nacional e local), aposentadorias e pensões"
+      }
+     ],
+     [
+      {
+       "texto": "Afastamento para organismo internacional, cessão, requisição, licença por motivo de afastamento do cônjuge ou companheiro, mandato eletivo, mandato classista, exoneração e vacância"
+      }
+     ],
+     [
+      {
+       "texto": "Gestão de concurso público"
+      }
+     ],
+     [
+      {
+       "texto": "Consultoria em normas relacionadas à área de gestão de pessoas, consultas ao Sistema de Pessoal Civil da Administração Federal – Sipec, consultas à PGBC"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento às demandas advindas da PGBC"
+      }
+     ],
+     [
+      {
+       "texto": "Prestação de informações com prazo legal, quando possa acarretar repercussão gravosa"
+      }
+     ],
+     [
+      {
+       "texto": "Suporte urgente de TI para as atividades essenciais do Depes"
+      }
+     ],
+     [
+      {
+       "texto": "Suporte ao desenvolvimento de sistemas"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento estratégico, para membros da Diretoria Colegiada ou para viabilizar atividade essencial"
+      }
+     ],
+     [
+      {
+       "texto": "Publicações e comunicações, para as atividades essenciais do Depes"
+      }
+     ],
+     [
+      {
+       "texto": "Gestão de contratos (fiscalização e pagamento da central de atendimento)"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento pessoas, relacionado a atividades essenciais do Depes e que possa acarretar repercussão gravosa quando não possível o atendimento pela equipe terceirizada"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a servidores e a Agentes de Desenvolvimento e Treinamento – ADTs relativo a ações de aprendizagem, inclusive Programa de Pós-Graduação"
+      }
+     ],
+     [
+      {
+       "texto": "Indenizações relativas a ações de aprendizagem"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEINF"
+      }
+     ],
+     [
+      {
+       "texto": "Atuação para correção das indisponibilidades dos sistemas e resposta a incidentes cibernéticos"
+      }
+     ],
+     [
+      {
+       "texto": "Mudanças inadiáveis para a garantia da segurança e disponibilidade da infraestrutura e dos serviços de TIC"
+      }
+     ],
+     [
+      {
+       "texto": "Gestão de contratações: manutenção do funcionamento dos contratos de serviço (atendimento ao usuário, suporte, operação, analítico, desenvolvimento e arquitetura)"
+      }
+     ],
+     [
+      {
+       "texto": "Fiscalização, acompanhamento e ordenação dos pagamentos dos serviços prestados por terceirizados. Renovações e novas contratações essenciais à disponibilidade dos serviços"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "GERÊNCIAS ADMINISTRATIVAS"
+      }
+     ],
+     [
+      {
+       "texto": "Suprir numerário"
+      }
+     ],
+     [
+      {
+       "texto": "Prover infraestrutura de TIC"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir execução financeira do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir compras e contratações"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir serviços de infraestrutura"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir Programa de Assistência à Saúde"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciar cadastros, pagamentos e benefícios de servidores"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciar viagens nacionais e internacionais"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar a segurança de áreas e instalações"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar a segurança de operações do meio circulante"
+      }
+     ],
+     [
+      {
+       "texto": "Exercer procuratório judicial e extrajudicial"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir informação"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciar serviços de apoio"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIREC"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEPEF"
+      }
+     ],
+     [
+      {
+       "texto": "Projeto Museu de Valores"
+      }
+     ],
+     [
+      {
+       "texto": "Programa Aprender Valor"
+      }
+     ],
+     [
+      {
+       "texto": "Organismos e fóruns internacionais (G-20, Organização para a Cooperação e Desenvolvimento Econômico – OCDE)"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DECON"
+      }
+     ],
+     [
+      {
+       "texto": "Ações de supervisão de prevenção à lavagem de dinheiro, ao financiamento do terrorismo e ao financiamento da proliferação de armas de destruição em massa – PLD/FTP e clientes"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas dos Poderes com prazos legais"
+      }
+     ],
+     [
+      {
+       "texto": "Instauração de processos administrativos sancionadores"
+      }
+     ],
+     [
+      {
+       "texto": "Comunicação de indícios de crime ao Ministério Público Federal – MPF, Conselho de Controle de Atividades Financeiras – Coaf e Secretaria Especial da Receita Federal do Brasil – RFB"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "COMUN"
+      }
+     ],
+     [
+      {
+       "texto": "Streaming no Youtube"
+      }
+     ],
+     [
+      {
+       "texto": "Transmissão de eventos relacionados a temas considerados essenciais por outras áreas"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "ASPAR"
+      }
+     ],
+     [
+      {
+       "texto": "Sabatina de indicados à Diretoria Colegiada"
+      }
+     ],
+     [
+      {
+       "texto": "Demandas com prazo constitucional"
+      }
+     ],
+     [
+      {
+       "texto": "Acompanhamento legislativo"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DEATI"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento telefônico (N1) / Gestão do contrato do fornecedor do serviço (equipe de atendentes contratada)"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas sobre CBE"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas dos tribunais superiores"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas judiciais e de outros órgãos (com prazo de cumprimento imediato)"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas do cidadão (LAI)"
+      }
+     ],
+     [
+      {
+       "texto": "Acompanhamento e monitoramento dos sistemas (RDR, Registrato, Sistema de Informações do Atendimento – Siate, Sistema Valores a Receber – SVR, Cadastro de Clientes do Sistema Financeiro Nacional – CCS, Sistema de Busca de Ativos do Poder Judiciário/Sistema de Acompanhamento Judicial – Sisbajud/SAJ, TopWeb, Cisco e Unidade de Resposta Audível – URA)"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "OUVID"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a demandas de ouvidoria"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento e monitoramento de demandas e de recursos registrados ao amparo da LAI"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DIREX"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DERIN"
+      }
+     ],
+     [
+      {
+       "texto": "Monitorar o Sistema de Pagamentos em Moeda Local – SML"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir os sistemas informatizados do SML"
+      }
+     ],
+     [
+      {
+       "texto": "Monitorar o Convênio de Pagamentos e Créditos Recíprocos/Sistema Computadorizado de Apoio ao CCR – CCR/Sicap"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir os sistemas informatizados do CCR/Sicap"
+      }
+     ],
+     [
+      {
+       "texto": "Efetuar, em conformidade com o MPR, pagamentos de atribuição do Derin ordenados por contrapartes internacionais ou pelo Banco Central do Brasil a contrapartes internacionais (FMI, New Development Bank – NDB, BIS, Centro de Estudos Monetários Latino-americanos – Cemla, e pagamentos de contratos atribuídos ao Derin)"
+      }
+     ],
+     [
+      {
+       "texto": "Operacionalizar acordos de swap internacionais previstos em tratados internacionais ou em casos de urgência resultante de desequilíbrio, real ou potencial, no balanço de pagamentos brasileiro"
+      }
+     ],
+     [
+      {
+       "texto": "Elaborar apresentação do Derin para as reuniões do Copom, restringindo-se a questões da conjuntura internacional que trazem riscos diretos ao cenário prospectivo de inflação no Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de cenário base de projeções para o Produto Interno Bruto – PIB mundial e preços de commodities"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração da seção de economia internacional no capítulo 1 do Relatório de Inflação"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração da apresentação do Derin para as reuniões do Comef, restringindo-se à identificação e avaliação dos riscos à estabilidade financeira de origem externa"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração de cenário de estresse global para o teste de estresse do Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração da seção de sistemas financeiros internacionais no capítulo 1 do Relatório de Estabilidade Financeira"
+      }
+     ],
+     [
+      {
+       "texto": "Elaboração da seção de sistemas financeiros internacionais na Ata do Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Manifestar-se sobre assuntos relativos a negociações de acordos de integração financeira e monetária internacional que, caso não sejam tomadas as devidas providências no prazo estipulado, possam causar prejuízos financeiros ao Banco Central do Brasil ou à União, ou possam trazer riscos de representação legal contra a União, o Banco Central do Brasil, a Diretoria Colegiada ou servidor do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Representar o Banco Central do Brasil nas negociações de integração financeira e monetária internacional nos temas de competência exclusiva do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Atender com a usual qualidade e tempestividade demandas e recomendações de órgãos de controle externo"
+      }
+     ],
+     [
+      {
+       "texto": "Demandas ao amparo da LAI"
+      }
+     ],
+     [
+      {
+       "texto": "Atendimento a determinações judiciais"
+      }
+     ],
+     [
+      {
+       "texto": "Coordenar representação do Banco Central do Brasil junto a governos, fóruns e organizações internacionais (FMI, G-20, Financial Stability Board – FSB, BIS, Cemla, Bancos Centrais de Países de Língua Portuguesa – BCPLP, Deutsche Gesellschaft für Internationale Zusammenarbeit – GIZ, bancos centrais, OCDE, BRICS, Banco Interamericano de Desenvolvimento – BID)"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "DERIS"
+      }
+     ],
+     [
+      {
+       "texto": "Divulgar informações sobre a administração das reservas internacionais"
+      }
+     ],
+     [
+      {
+       "texto": "Coordenar gerenciamento integrado de riscos corporativos – ERM"
+      }
+     ],
+     [
+      {
+       "texto": "Gerenciar continuidade de negócio"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "GERIP"
+      }
+     ],
+     [
+      {
+       "texto": "Agências de classificação de riscos"
+      }
+     ],
+     [
+      {
+       "texto": "Coordenar o relacionamento institucional com investidores internacionais de portfólio, embaixadas e agências de classificação de risco"
+      }
+     ],
+     [
+      {
+       "texto": "Preparação, organização e monitoramento das missões presenciais ou virtuais de avaliação soberana"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "PGBC"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "PGBC"
+      }
+     ],
+     [
+      {
+       "texto": "Distribuição de intimações e documentos dentro da PGBC, bem como expedição de ofícios cujo encaminhamento caiba à PGBC"
+      }
+     ],
+     [
+      {
+       "texto": "Manutenção do sistema BCJUR2 operante"
+      }
+     ],
+     [
+      {
+       "texto": "Providências para i) identificação de quitação de créditos e ii) retirada de restrições do devedor decorrentes da quitação (cancelamento da Certidão de Dívida Ativa – CDA, baixa de devedores do Cadastro Informativo de Créditos não Quitados do Setor Público Federal – Cadin e retirada de protesto)"
+      }
+     ],
+     [
+      {
+       "texto": "Providências relacionadas ao atendimento de prazos judiciais peremptórios ou cumprimento de ordens judiciais, tais como: i) elaboração e protocolo de petições; ii) realização de audiências e sustentações orais; iii) encaminhamento de ordens judiciais ao Deati e outros departamentos; iv) elaboração de cálculos judiciais e notas técnicas; v) realização de pagamentos; e vi) análise jurídica de força executória de decisão judicial"
+      }
+     ],
+     [
+      {
+       "texto": "Providências relacionadas à execução da consultoria jurídica vinculada a prazos peremptórios ou que possam causar prejuízo significativo ao Banco Central do Brasil, em caso de descumprimento (elaboração de manifestação consultiva, por exemplo)"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "PRESI"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "SECRE/GAPRE"
+      }
+     ],
+     [
+      {
+       "texto": "Prover atendimento estratégico ao presidente"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "SECRE/SUCON"
+      }
+     ],
+     [
+      {
+       "texto": "Prover secretariado aos colegiados internos (Diretoria Colegiada, Comitê de Administração – Coad e Comitê de Governança, Riscos e Controles – GRC) e aos colegiados externos designados ao Banco Central do Brasil (Conselho Monetário Nacional – CMN, Comissão Técnica da Moeda e do Crédito – Comoc e Comitê de Regulação e Fiscalização dos Mercados Financeiro, de Capitais, de Seguros, de Previdência e Capitalização – Coremec) e prover auxílio administrativo ao Comef"
+      }
+     ],
+     [
+      {
+       "texto": "Prestar consultoria e assessoramento à alta administração"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "SECRE/ASSEC"
+      }
+     ],
+     [
+      {
+       "texto": "Preparar subsídios para compromissos importantes do presidente, no país ou no exterior, inclusive aqueles mandatórios por lei"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar avaliação de riscos de votos encaminhados à deliberação da Diretoria Colegiada"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "SECRE/SEGOV"
+      }
+     ],
+     [
+      {
+       "texto": "Realizar prestação de contas do presidente do Banco Central do Brasil"
+      }
+     ],
+     [
+      {
+       "texto": "Coordenar o Enfrentamento de Crise Financeira – PCF"
+      }
+     ],
+     [
+      {
+       "texto": "Gerir projetos e programas corporativos que envolvem ajustes críticos em atividades essenciais"
+      }
+     ],
+     [
+      {
+       "texto": "Secretariar reuniões do Comitê de Gestão Estratégica – CGE para apreciação de assuntos relacionados a atividades essenciais"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "52697",
+   "titulo": "Resolução BCB N° 500",
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=500",
+   "sha256": "5fa035cbb5e4ea6a203b8ca85bf62b8629df2db434574b34d96a69642b895fb4",
+   "tabelas": [
+    [
+     [
+      {
+       "texto": "Nome:"
+      }
+     ],
+     [
+      {
+       "texto": "Matrícula:"
+      }
+     ],
+     [
+      {
+       "texto": "Cargo:"
+      }
+     ],
+     [
+      {
+       "texto": "Data de exercício:"
+      }
+     ],
+     [
+      {
+       "texto": "Localização:"
+      }
+     ],
+     [
+      {
+       "texto": "Média:"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "Avaliador:"
+      }
+     ],
+     [
+      {
+       "texto": "Matrícula:"
+      }
+     ],
+     [
+      {
+       "texto": "Cargo:"
+      }
+     ],
+     [
+      {
+       "texto": "Localização:"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "Avaliador:"
+      }
+     ],
+     [
+      {
+       "texto": "Matrícula:"
+      }
+     ],
+     [
+      {
+       "texto": "Cargo:"
+      }
+     ],
+     [
+      {
+       "texto": "Localização:"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": "Fatores previstos no art. 20 da Lei nº 8.112, de 11 de dezembro de 1990"
+      },
+      {
+       "texto": "Descritores de avaliação de desempenho"
+      },
+      {
+       "texto": "Pontuação máxima"
+      }
+     ],
+     [
+      {
+       "texto": "Produtividade (Fatores de avaliação para os servidores em estágio probatório que não atuam diretamente com atendimento ao público externo ou interno)",
+       "rowspan": 5
+      },
+      {
+       "texto": "Cumpre as atividades demandadas ou pactuadas no prazo estabelecido de forma eficiente e eficaz."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Identifica oportunidades para otimizar a sua atuação."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Demonstra uma mentalidade orientada para soluções, superando desafios para alcançar resultados."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Realiza as atividades atendendo aos padrões de qualidade estabelecidos, necessitando de poucas correções ou complementações."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Demonstra competência técnica necessária à execução de suas atividades."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Produtividade (Fatores de avaliação para os servidores em estágio probatório que atuam diretamente com atendimento ao público externo ou interno)",
+       "rowspan": 5
+      },
+      {
+       "texto": "Cumpre as atividades demandadas ou pactuadas no prazo estabelecido de forma eficiente e eficaz."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Identifica oportunidades para otimizar a sua atuação."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Demonstra uma mentalidade orientada para soluções, superando desafios para alcançar resultados."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Realiza o atendimento ao público com clareza e assertividade, esclarecendo dúvidas, sempre que necessário, de forma humanizada, garantindo o tratamento cordial e o respeito à diversidade."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Demonstra competência técnica necessária à execução de suas atividades."
+      },
+      {
+       "texto": "8"
+      }
+     ],
+     [
+      {
+       "texto": "Capacidade de iniciativa",
+       "rowspan": 3
+      },
+      {
+       "texto": "Age de forma proativa e perspicaz, de acordo com as normas e com as legislações pertinentes."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Busca constantemente o desenvolvimento, a proficiência e o aprimoramento profissional."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Coloca-se à disposição da administração, espontaneamente, para aprender e executar outros serviços e auxiliar os integrantes de equipe."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Responsabilidade",
+       "rowspan": 3
+      },
+      {
+       "texto": "Assume os resultados positivos e negativos decorrentes de sua atuação."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Zela pelo patrimônio público, evita desperdícios de material e gastos desnecessários."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Cumpre as suas obrigações funcionais e compromissos pactuados."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Disciplina",
+       "rowspan": 3
+      },
+      {
+       "texto": "Cumpre as normas legais, regulamentos e procedimentos estabelecidos pelo órgão ou entidade."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Segue as orientações da chefia imediata."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Procede de maneira ética, assegurando a credibilidade do órgão ou entidade."
+      },
+      {
+       "texto": "5"
+      }
+     ],
+     [
+      {
+       "texto": "Assiduidade (Fatores de avaliação para os servidores em estágio probatório participantes do Programa de Gestão de Desempenho – PGD).",
+       "rowspan": 3
+      },
+      {
+       "texto": "Participa ativamente das atividades."
+      },
+      {
+       "texto": "7"
+      }
+     ],
+     [
+      {
+       "texto": "Permanece disponível para contato no período definido no Termo de Ciência e Responsabilidade – TCR, observado o horário de funcionamento do órgão ou entidade."
+      },
+      {
+       "texto": "6"
+      }
+     ],
+     [
+      {
+       "texto": "Informa, tempestivamente, a ocorrência de imprevistos que comprometam a entrega das atividades acordadas ou ausência em eventos pré-agendados."
+      },
+      {
+       "texto": "2"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "TERMO DE COMPROMISSO"
+      }
+     ],
+     [
+      {
+       "texto": "Eu, ___________________________________________________, matrícula ___________, nos termos do art. 11, § 4º, inciso II, da Instrução Normativa SGP/MGI nº 122, de 21 de março de 2025, comprometo-me a apresentar o certificado de conclusão do programa de desenvolvimento inicial em no máximo noventa dias."
+      }
+     ],
+     [
+      {
+       "texto": "JUSTIFICATIVA"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "ANEXAR DOCUMENTO COMPROBATÓRIO, CASO HOUVER."
+      }
+     ],
+     [
+      {
+       "texto": "LOCAL, ____ /____ /_________"
+      }
+     ],
+     [
+      {
+       "texto": "Assinatura do servidor em estágio probatório:"
+      }
+     ],
+     [
+      {
+       "texto": "Assinatura da chefia imediata:"
+      }
+     ],
+     [
+      {
+       "texto": ""
+      }
+     ],
+     [
+      {
+       "texto": "Data: ____/ ____/ ________"
+      }
+     ],
+     [
+      {
+       "texto": "Anuência da Comissão de Avaliação Especial de Desempenho:"
+      }
+     ]
+    ]
+   ]
+  }
+ ]
+}
