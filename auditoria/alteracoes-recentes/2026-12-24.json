@@ -1,0 +1,178 @@
+{
+  "consulta": "2026-12-24",
+  "publicacao_normas": "DOU 24/12/2026, seção 1",
+  "metodo": "Comparação alfanumérica do texto BCB com o Markdown sem links. Nos quatro atos normativos, confronto adicional do conteúdo a partir do art. 1º até antes da assinatura no DOU, por blocos na IN 800 devido às colunas. Sem validação dos arquivos externos do documento 3040. Os cinco comunicados foram confrontados apenas com o portal BCB. As três compilações anteriores não substituem os atos alteradores.",
+  "atos": {
+    "15": {
+      "id": "51151",
+      "tipo": "Resolução BCB",
+      "numero": "15",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=15",
+      "sha256_resposta": "2ba11c9252302bb7ab63558638296f93e86437f02b04ee73d56498ef7a9c15ac",
+      "sha256_md": "9e24934cc0312a78cb8bc1cca781ed4644346c2c74af144d12cefd2278ee6859",
+      "coincidencia_alfanumerica": true
+    },
+    "640": {
+      "id": "53110",
+      "tipo": "Resolução BCB",
+      "numero": "640",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=640",
+      "sha256_resposta": "5dec45acf7442dd94cf6c9187ea925bb762bb85d0a7aeae9fae15cecda0a7c8c",
+      "sha256_md": "522c25c30e459f30685a20c073d198f163e7c1dd73fb4f1f1232d972723842e8",
+      "coincidencia_alfanumerica": true,
+      "dou": {
+        "pagina": 471,
+        "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=471&data=24/12/2026&captchafield=firstAccess",
+        "sha256_pdf": "671c17e6ab59ad26db7883ab86be1c04cede674925d2efbe1a69da95065d1418"
+      },
+      "corpo_no_dou": true,
+      "linhas_ausentes": [],
+      "alvo": "15",
+      "alteracao": "Art. 1º altera arts. 2º e 3º e inclui art. 9º-A. Art. 2º revoga art. 2º, I, c. A compilação consultada ainda exibe a alínea c sobre compensação futura de créditos fiscais não utilizados.",
+      "vigencia": "2026-12-24",
+      "fundamento": "Art. 3º"
+    },
+    "734": {
+      "id": "52903",
+      "tipo": "Instrução Normativa BCB",
+      "numero": "734",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=734",
+      "sha256_resposta": "67febd45865a82abf6d06bb1a2486288c5076402a062bc5bc1d04d338bca06da",
+      "sha256_md": "4079cb5051d24f9f63ba139e3fb44dcdd79e81c2445b6398857fb9bc3a12a4dc",
+      "coincidencia_alfanumerica": true
+    },
+    "799": {
+      "id": "53107",
+      "tipo": "Instrução Normativa BCB",
+      "numero": "799",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=799",
+      "sha256_resposta": "328a8b193d58212d78f207a668281749c73deb271391467c297fa273aefa14ad",
+      "sha256_md": "25e32c545cfa0dff1da9456cc1dee21e556930be678b47ef81cdfd0d5b523651",
+      "coincidencia_alfanumerica": true,
+      "dou": {
+        "pagina": 471,
+        "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=471&data=24/12/2026&captchafield=firstAccess",
+        "sha256_pdf": "671c17e6ab59ad26db7883ab86be1c04cede674925d2efbe1a69da95065d1418"
+      },
+      "corpo_no_dou": true,
+      "linhas_ausentes": [],
+      "vigencia": "2027-01-02",
+      "fundamento": "Art. 2º",
+      "alvo": "734",
+      "art24_anterior": "2027-01-01",
+      "art24_novo": {
+        "2028-01-01": "Inciso I, rubricas especificadas nos arts. 7º, 13 e 21 e art. 14 integral",
+        "2027-01-01": "Inciso II, demais dispositivos"
+      },
+      "revisao": "A data do inciso II antecede a vigência da alteradora. Preservar as duas redações e revisar a transição."
+    },
+    "800": {
+      "id": "53108",
+      "tipo": "Instrução Normativa BCB",
+      "numero": "800",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=800",
+      "sha256_resposta": "d8e0e9e5637ac14d880562536f75790bc08f7fa8d43bc2c3c6fcd1649138dd5a",
+      "sha256_md": "8e782138862f090552e9273dcc0a5d91e4f1bbcc308041ed27e96515045992cd",
+      "coincidencia_alfanumerica": true,
+      "dou": {
+        "pagina": 471,
+        "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=471&data=24/12/2026&captchafield=firstAccess",
+        "sha256_pdf": "671c17e6ab59ad26db7883ab86be1c04cede674925d2efbe1a69da95065d1418"
+      },
+      "corpo_no_dou": true,
+      "linhas_ausentes": [],
+      "vigencia": "2026-12-24",
+      "fundamento": "Art. 9º",
+      "documento": "3040",
+      "datas_base": {
+        "2027-01": [
+          2,
+          5,
+          8
+        ],
+        "2027-05": [
+          3,
+          6
+        ],
+        "2027-07": [
+          4,
+          7
+        ]
+      }
+    },
+    "4842": {
+      "id": "51111",
+      "tipo": "Resolução CMN",
+      "numero": "4842",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4842",
+      "sha256_resposta": "8f06d7d4736b268d2a7a8e0bf0c35b9716202d173a44c68219816572a183ca49",
+      "sha256_md": "958b86259f4e17de53d714a8af158501d118b16fd0784e7bc8a3c3dee3f01c96",
+      "coincidencia_alfanumerica": true
+    },
+    "5361": {
+      "id": "53109",
+      "tipo": "Resolução CMN",
+      "numero": "5361",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5361",
+      "sha256_resposta": "23675e828ee93933806946afa273a8c9377065c716b8bf120d52f79584df6f40",
+      "sha256_md": "cf769ea1746f8625c7c8177051b9c35c4655246a8e0bae4c7318b515c874e38b",
+      "coincidencia_alfanumerica": true,
+      "dou": {
+        "pagina": 48,
+        "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=48&data=24/12/2026&captchafield=firstAccess",
+        "sha256_pdf": "2b8cf504946f0c18402e0aac0b2986f33e180da5a8663818bb71cb7640996b32"
+      },
+      "corpo_no_dou": true,
+      "linhas_ausentes": [],
+      "alvo": "4842",
+      "alteracao": "Art. 1º altera arts. 2º e 3º e inclui art. 9º-A. Art. 2º revoga art. 2º, I, c. A compilação consultada ainda exibe a alínea c sobre compensação futura de créditos fiscais não utilizados.",
+      "vigencia": "2026-12-24",
+      "fundamento": "Art. 3º"
+    },
+    "46519": {
+      "id": "136931",
+      "tipo": "Comunicado",
+      "numero": "46519",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Comunicado&p2=46519",
+      "sha256_resposta": "da2946ad0cc190c2a86964e6b04048195376aba0c189691d34bec4544e1b71b9",
+      "sha256_md": "5260f9bbba3f38189df97ddadf8c013afbd9464d5dc91a995e1ab7207d7e15a8",
+      "coincidencia_alfanumerica": true
+    },
+    "46520": {
+      "id": "136932",
+      "tipo": "Comunicado",
+      "numero": "46520",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Comunicado&p2=46520",
+      "sha256_resposta": "725934a1bb094c8d8707cbfbedcc940c53250126fb031dfb1366652c67149027",
+      "sha256_md": "79061bdda772214b7d933fc0ce6fade50577a2b1d478e6eacde455af47c01318",
+      "coincidencia_alfanumerica": true
+    },
+    "46521": {
+      "id": "136933",
+      "tipo": "Comunicado",
+      "numero": "46521",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Comunicado&p2=46521",
+      "sha256_resposta": "229170ce121491d646f4e1516730a5ed07f96ba2e8bc76e18d56565ae62162ca",
+      "sha256_md": "2ac1523bb19dbcc3ee276ca47b7ff88200351dc29e5e57559728de23ba8ae5b0",
+      "coincidencia_alfanumerica": true
+    },
+    "46522": {
+      "id": "136934",
+      "tipo": "Comunicado",
+      "numero": "46522",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Comunicado&p2=46522",
+      "sha256_resposta": "7daf7dedc966d0b1e324074a1ef927472bedfaa1d3e04d066105f95fc9a81ea6",
+      "sha256_md": "0c724bb97e2c89a017904f4e94c1706c3bac226b8b5fcfa602dea5489c0cf7ff",
+      "coincidencia_alfanumerica": true
+    },
+    "46523": {
+      "id": "136935",
+      "tipo": "Comunicado",
+      "numero": "46523",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Comunicado&p2=46523",
+      "sha256_resposta": "1092fe2a3d15bdaad5adb07b4069bb50f77328fc5ff1f7a1caceb5bd4ec09f05",
+      "sha256_md": "7e924a6350715de17b10b319e58b8612b2a1cb9f70c9ffa10bc62621bac3c509",
+      "coincidencia_alfanumerica": true
+    }
+  }
+}
