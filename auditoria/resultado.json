@@ -36,9 +36,10 @@
   "faltam_fichas": 0,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "texto_coincidente": 61306,
+    "texto_coincidente": 61304,
     "ocr_conferido_visualmente": 24,
     "numero_nao_utilizado_confirmado_no_pdf": 2,
+    "pendente": 2,
     "cancelado_sem_texto_no_portal": 1
   }
 }
