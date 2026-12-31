@@ -1,0 +1,175 @@
+{
+  "consulta": "2026-12-31",
+  "alcance": "Primeira publicação, seção 1. Código verificado em cada página. Extração de pesquisa sem cabeçalhos, a partir da epígrafe. Tabelas dependem de confronto visual. Não substitui a compilação alterada, que permanece pendente.",
+  "atos": [
+    {
+      "id": "52134",
+      "arquivo": "acervo/resolucoes-bcb/2023/resolucao-bcb-0340.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=340",
+      "extracao": "auditoria/historico/dou-340-433/340.txt.gz",
+      "sha256_txt": "8b3e0e4834029c06513ee2329bcb6f1e0b97807752a78102da41b934dde74443",
+      "publicacao": "2023-09-25",
+      "inicio_redacao_original": "2023-10-02",
+      "fundamento": "Art. 4º. Conferir as revogações do art. 3º e alterações posteriores no Regimento Interno até a versão 9.",
+      "paginas": [
+        {
+          "pagina": 378,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=378&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "11ab6a83976332f85db1c8778dd8f788c79991d043dfb87c821b3183d0a03975"
+        },
+        {
+          "pagina": 379,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=379&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "5d9d99a7864d5f0de06f6e419b00d8e8008ab3d7d0a2c5fabed8e15ec9afc5ce"
+        },
+        {
+          "pagina": 380,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=380&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "19f49381edfcfae97cd92152a2c0ecafe11f81eeb2917c38b544cb1e7e6ab958"
+        },
+        {
+          "pagina": 381,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=381&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "1a2a25337ad2f387bf496bea603076488baee544c050e345a32e51ea7b69981a"
+        },
+        {
+          "pagina": 382,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=382&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "3bf3ecd4004d12fe1e3b84abbeab4d657e772eee6705533e694d232d72f76945"
+        },
+        {
+          "pagina": 383,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=383&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "8d9602411ce4e703ae3c2c486f81bc805608e8d86071deaab0466ea14ff78d76"
+        },
+        {
+          "pagina": 384,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=384&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "d148a006f2b732c2da03da0399cd2b1b499c0156c4b37e17aa2c0cc3239e2b26"
+        },
+        {
+          "pagina": 385,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=385&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "e1c7ff03daec8ecdd7405279e4a1c0daa20aa493970dfe65cdc197b86abea2e6"
+        },
+        {
+          "pagina": 386,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=386&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "61a45d8cbb20b4f1caab9f5a29a1fe12d083b3d664818eaa1033d989d72c78c1"
+        },
+        {
+          "pagina": 387,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=387&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "13940e7be77d64bdafed7a3b7c955d188673e766c87b626c6ab68aa7f8d6653c"
+        },
+        {
+          "pagina": 388,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=388&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "4112edf427ac42440f98cb18b448350dbe01fa2fca80c0e31075267c67dff52b"
+        },
+        {
+          "pagina": 389,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=389&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "6c6f103745f6e1ff8490b0c18ebe7078efdf5625a19ffd4752722bd2cc5ae1d4"
+        },
+        {
+          "pagina": 390,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=390&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "055461e94ab25f28b6ba6343d2f64755efe59ff7f8546cc22ca98db5e993fb87"
+        },
+        {
+          "pagina": 391,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=391&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "c56ec102c220e2dec0231b94f24ee83eb8a82c5c314856d722cc36ca99c4ee15"
+        },
+        {
+          "pagina": 392,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=392&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "1ddab326e708becfd3d0f82d3d7a58068a8f423c244c240808ed6ad467c8105d"
+        },
+        {
+          "pagina": 393,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=393&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "c2e069092849e11786309cf1d2b68ba4ea764711c66d0fbdd1d441b7678de8ee"
+        },
+        {
+          "pagina": 394,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=394&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "59e78b51de1aa3676fc44957db8bd64fdf851abc76c151552586de634d2e7fc3"
+        },
+        {
+          "pagina": 395,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=395&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "ce929cf775b1e7f85d95af0cb38b78cf2222401416e416f21b6a56af741d8184"
+        },
+        {
+          "pagina": 396,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=396&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "29c0a944f8f2ffa96dc8fe429038063e99eeba973cfc7132da91bb5f8a073d16"
+        },
+        {
+          "pagina": 397,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=397&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "a1f97eb67e52e6d183af08ad45e8a344bf86404a131106fd76d19fa7092a31d2"
+        },
+        {
+          "pagina": 398,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=398&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "141c4b0b4bdb286492331e0b18e59d3212cc9cd2835cf5a6a39d61054646420f"
+        },
+        {
+          "pagina": 399,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=399&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "37a9fce4421558af3826896edeb960b952c2daa57e8c8d4c3f42ea5e2ffff9ae"
+        },
+        {
+          "pagina": 400,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=400&data=25/09/2023&captchafield=firstAccess",
+          "sha256_pdf": "60b7afeae20c1370577f0a1a3df95ca31f6923b299523e2386b99585bb3025cf"
+        }
+      ]
+    },
+    {
+      "id": "52182",
+      "arquivo": "acervo/instrucoes-normativas-bcb/2023/instrucao-normativa-bcb-0433.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=433",
+      "extracao": "auditoria/historico/dou-340-433/433.txt.gz",
+      "sha256_txt": "4a595126f834b9d5c66a41afb20b3d7c564fee0a578ce175c1e07918b6c1c605",
+      "publicacao": "2023-12-14",
+      "inicio_redacao_original": "2025-01-01",
+      "fundamento": "Arts. 3º a 5º. Documentos contábeis desde a data-base de janeiro de 2025. Revogação da IN 275. Confrontar alterações posteriores dos três anexos.",
+      "paginas": [
+        {
+          "pagina": 232,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=232&data=14/12/2023&captchafield=firstAccess",
+          "sha256_pdf": "be44b0b32cd9abe65d86be32c073601b647e403fc60996a80ff059a1f9290a22"
+        },
+        {
+          "pagina": 233,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=233&data=14/12/2023&captchafield=firstAccess",
+          "sha256_pdf": "917dbc28f7d793ad00853303b8ae56e54161d6a4efe91bd5cb344881845a4277"
+        },
+        {
+          "pagina": 234,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=234&data=14/12/2023&captchafield=firstAccess",
+          "sha256_pdf": "6ba19e742c2cce122e5c5ff10896c701ad465c7908c78e8406e6905e57afe3ff"
+        },
+        {
+          "pagina": 235,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=235&data=14/12/2023&captchafield=firstAccess",
+          "sha256_pdf": "0f17c0da00b87fc4bd6e0b18d5eb36ef221f1a689d6c6d0c3a2090d160054564"
+        },
+        {
+          "pagina": 236,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=236&data=14/12/2023&captchafield=firstAccess",
+          "sha256_pdf": "7b305ba50492815930ba1e3b3c716b920c727e2e73744cf04383fcab2489a0b3"
+        },
+        {
+          "pagina": 237,
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=237&data=14/12/2023&captchafield=firstAccess",
+          "sha256_pdf": "7e913ac33791e7d5a3db80ef43870d10e9abfd5c5af19be7c03eba76c61c8cee"
+        }
+      ]
+    }
+  ]
+}
