@@ -129,11 +129,21 @@ def consolidate(active,history):
     atualizacoes={x["id"]:x for x in read("historico/versoes-reconferidas.json")}
     summary=Counter()
     changes_required=[]
+    variacoes=[]
+    perfis=Counter()
     counts=Counter()
     with (directory/"versoes.jsonl.gz").open("wb") as raw, gzip.GzipFile(fileobj=raw,mode="wb",mtime=0,compresslevel=4) as stream:
         for r in sorted(active,key=lambda x:int(x["id"])):
             i=r["id"]
             versions=list(history.get(i,{}).values())
+            if len(versions)>1:
+                campos = ("versao","sha256_pdf","revogado","cancelado","publicacao","alteracoes","clausulas")
+                distintos = [k for k in campos if any(v.get(k)!=versions[0].get(k) for v in versions[1:])]
+                perfil = "mudanca_de_versao" if "versao" in distintos else (
+                    "mudanca_em_campos" if distintos else "somente_hash_nos_campos_monitorados")
+                perfis[perfil]+=1
+                variacoes.append(dict(id=i,arquivo=r.get("arquivo_acervo"),perfil=perfil,campos=distintos,
+                    versoes=[{k:v.get(k) for k in ("versao","sha256_resposta","primeira_coleta","ultima_coleta","fonte")} for v in versions]))
             counts["atos"]+=1
             counts["respostas_distintas_por_ato"]+=len(versions)
             counts["atos_com_variacao_de_resposta"]+=int(len(versions)>1)
@@ -162,6 +172,11 @@ def consolidate(active,history):
                     changes_required.append(dict(id=i,versao_observada=r.get("versao"),versao_base=ref["versao_base"]))
                 data["referencia_historica"]=ref
             stream.write((json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n").encode())
+    if len(variacoes)!=counts["atos_com_variacao_de_resposta"]:
+        raise ValueError("Variações não reconciliadas")
+    (directory/"variacoes.json").write_text(json.dumps(dict(
+        alcance="Ordem de coleta não é ordem jurídica. Mesmo perfil não assegura identidade do corpo. Ver cláusulas em versoes.jsonl.gz.",
+        por_perfil=perfis,atos=variacoes),ensure_ascii=False,indent=1)+"\n",encoding="utf8")
     historical=dict(rever_hash=pendencias_hash,provas_sem_ficha=sorted(provas),situacoes=summary,fora_do_indice=sorted(refs),rever_versao=changes_required,
         alcance="Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação.")
     return dict(publicacoes_dezembro=historical,indicadores=counts,excecoes=stats,arquivo="auditoria/historico/versoes.jsonl.gz",
