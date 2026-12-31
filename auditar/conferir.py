@@ -119,6 +119,9 @@ def verify(row, capture=None):
                 official=conversor.limpar_md(extracted);result["ocr"]=ocr;break
             except Exception as exc:result["erro_extracao"]=str(exc)
         else:official=""
+    if "o comprimento do item é muito longo" in official.casefold():
+        result["erro_extracao"]="Mensagem de limite do portal em lugar da íntegra"
+        return result
     if len(re.sub(r"\W","",official))<20:return result
     if capture is not None:
         capture.update(doc=c, raw=raw, view=view, body=official)
@@ -231,6 +234,17 @@ def main():
         for r in block:historico.record(history,r)
         done.update({r["id"]:r for r in block})
     active = [done[r['id']] for r in rows if r['id'] in done]
+    # Uma resposta oficial pode conter apenas uma mensagem de erro, inclusive em lotes antigos.
+    incompletos=[]
+    for item in active:
+        nome=item.get("arquivo_acervo")
+        if nome and Path(nome).is_file():
+            corpo=Path(nome).read_text(encoding="utf8").rsplit("---",1)[-1]
+            if "o comprimento do item é muito longo" in corpo.casefold():
+                item["redacao"]="pendente"
+                item["erro_extracao"]="Mensagem de limite do portal em lugar da íntegra"
+                incompletos.append(dict(id=item["id"],arquivo=nome,fonte=item.get("fonte")))
+    (OUT/"mensagens-sem-integra.json").write_text(json.dumps(incompletos,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     consolidation=historico.consolidate(active,history)
     report=dict(historico=consolidation,consulta=TODAY,total_indice=len(rows),comparacoes_marcadores=sum(r["arquivo_acervo"] is not None for r in rows),
                 marcadores_divergentes=sum(bool(r.get("divergencia_marcadores")) for r in rows),
