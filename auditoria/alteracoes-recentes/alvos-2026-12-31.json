@@ -1,0 +1,283 @@
+{
+ "consulta": "2026-12-31",
+ "atos": [
+  {
+   "id": 136950,
+   "tipo": "Comunicado",
+   "numero": "46538",
+   "sha256_ficha": "38aa15bda2d5b3cc5b224b720d3a2f497b572ca214409bd45e7f425a1f4f047a",
+   "sha256_markdown": "2fd0e03d3f6a8c7fb8e1844cdcc2f4a5165815fddba030a443e3daeeb5eee519",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46538",
+   "arquivo": "acervo/comunicados/2026/comunicado-46538.md",
+   "clausulas": []
+  },
+  {
+   "id": 136951,
+   "tipo": "Comunicado",
+   "numero": "46539",
+   "sha256_ficha": "9b8976b4733a1ce5294949f5ae7478882b21c7783364849f28f8657cd1609899",
+   "sha256_markdown": "4f860aa47a965926b2130f025bf45e865bdb4180b547017641997f3ce139efc4",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46539",
+   "arquivo": "acervo/comunicados/2026/comunicado-46539.md",
+   "clausulas": []
+  },
+  {
+   "id": 136952,
+   "tipo": "Comunicado",
+   "numero": "46540",
+   "sha256_ficha": "c5e689e5e1db19382f9eb1a635c87389bcae5d26156f53fc0f5e1db1a2c0c9e6",
+   "sha256_markdown": "691f3fad680ab7651a5318fb1c233bbf33969bfb6a28e968a997e4ad0d820a73",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46540",
+   "arquivo": "acervo/comunicados/2026/comunicado-46540.md",
+   "clausulas": []
+  },
+  {
+   "id": 136953,
+   "tipo": "Comunicado",
+   "numero": "46541",
+   "sha256_ficha": "123c94e168b785d1fcd388348a2366f85311a37af18ffe3469007259f130dbff",
+   "sha256_markdown": "6f5c09e43e7677df31483ecb82491337b66aa9d10d36788155892d8794ce5fb6",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46541",
+   "arquivo": "acervo/comunicados/2026/comunicado-46541.md",
+   "clausulas": []
+  },
+  {
+   "id": 136954,
+   "tipo": "Comunicado",
+   "numero": "46542",
+   "sha256_ficha": "f3943a343f44c7b0a054656d7868342035755941aaf1dfc5f83293002f52c879",
+   "sha256_markdown": "ecdb16ba702ea1db91f7ce68633ac3cc95480ad71a4ecbf1bfbf3fe6de1a98ad",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46542",
+   "arquivo": "acervo/comunicados/2026/comunicado-46542.md",
+   "clausulas": []
+  },
+  {
+   "id": 136955,
+   "tipo": "Comunicado",
+   "numero": "46543",
+   "sha256_ficha": "a234a5a1886a128396418ddc6820f94413d9055447e6fbd3599bff16131e6302",
+   "sha256_markdown": "dfdd7145538bd26d4bf7a662dacb15a42899cb70413bcec67a4c3a74dda1755e",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46543",
+   "arquivo": "acervo/comunicados/2026/comunicado-46543.md",
+   "clausulas": []
+  },
+  {
+   "id": 53114,
+   "tipo": "Resolução CMN",
+   "numero": "5362",
+   "sha256_ficha": "af475851bb318e89e3cccb946901b07058eeba0759fed10a5e0a035a49e31450",
+   "sha256_markdown": "98b018cb4575430fba79eb5bc3e247fc032cd31e8a2732c975910164664d6a82",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": "Publicada no DOU extra de 30/12/2026, Seção 1, p. 1.",
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5362",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5362.md",
+   "clausulas": [
+    "Art. 2º  Esta Resolução entra em vigor na data de sua publicação."
+   ]
+  },
+  {
+   "id": 53116,
+   "tipo": "Resolução CMN",
+   "numero": "5363",
+   "sha256_ficha": "a25b3dceea7d992b7744d73e5fae5352a702a1ad1be1a97836849c22432cdd47",
+   "sha256_markdown": "a55f4434c8ba397eb27e19f8cdad21c5245c05f6da4821d32f55cf24b85ccbf5",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": "Publicada no DOU de 31/12/2026, Seção 1, p. 256.",
+   "anexos_ou_documentos": null,
+   "paginas_dou": [
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=256&data=31/12/2026&captchafield=firstAccess",
+     "e9a0927b0a3eff401e7886c9c4fbd1870a049b275eb48569b4d25c4b40295867"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=257&data=31/12/2026&captchafield=firstAccess",
+     "39b864b2e9af1c6876ff0c062cac73ccc48905cd07610fb3bc610c4885794372"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=258&data=31/12/2026&captchafield=firstAccess",
+     "0ac6aa1ac88b4013fd099570e993d12219b8dd2ced8c5e63c9e714085c8c2c01"
+    ]
+   ],
+   "corpo_no_dou": false,
+   "linhas_nao_localizadas": 1,
+   "clausula_no_dou": false,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5363",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5363.md",
+   "clausulas": [
+    "Art. 2º  Fica revogado o § 2º do art. 2º da Resolução CMN nº 5.209, de 30 de abril de 2025, publicada no Diário Oficial da União de 6 de maio de 2025.",
+    "Art. 3º  Esta Resolução entra em vigor na data de sua publicação."
+   ],
+   "observacao": "A única linha ausente na extração do DOU foi o cargo do signatário. A busca contínua do bloco final com o cargo falhou. A cláusula de vigência foi localizada na comparação linha a linha."
+  },
+  {
+   "id": 53117,
+   "tipo": "Resolução CMN",
+   "numero": "5364",
+   "sha256_ficha": "5624a35ab639bb5f4ad382c0dfe7312c9a368eaffe20feb3813ece25a945a3b1",
+   "sha256_markdown": "eb903ba2faa16c6f29258be7bd2e84bb060be1ebdda415bf88d3b0b1f0b96904",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": "Publicada no DOU de 31/12/2026, Seção 1, p. 257.",
+   "anexos_ou_documentos": null,
+   "paginas_dou": [
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=256&data=31/12/2026&captchafield=firstAccess",
+     "e9a0927b0a3eff401e7886c9c4fbd1870a049b275eb48569b4d25c4b40295867"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=257&data=31/12/2026&captchafield=firstAccess",
+     "39b864b2e9af1c6876ff0c062cac73ccc48905cd07610fb3bc610c4885794372"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=258&data=31/12/2026&captchafield=firstAccess",
+     "0ac6aa1ac88b4013fd099570e993d12219b8dd2ced8c5e63c9e714085c8c2c01"
+    ]
+   ],
+   "corpo_no_dou": false,
+   "linhas_nao_localizadas": 1,
+   "clausula_no_dou": false,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5364",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5364.md",
+   "clausulas": [
+    "Art. 2º  Esta Resolução entra em vigor na data de sua publicação."
+   ],
+   "observacao": "A única linha ausente na extração do DOU foi o cargo do signatário. A busca contínua do bloco final com o cargo falhou. A cláusula de vigência foi localizada na comparação linha a linha."
+  },
+  {
+   "id": 53118,
+   "tipo": "Resolução CMN",
+   "numero": "5365",
+   "sha256_ficha": "9bfe838139749cba76a9111aef92eb521ebee11dace6d17e05d6db38e8d96499",
+   "sha256_markdown": "78644405a127923a10d31b1df9244fc38eef760af28f75801c4cc2ffe047d954",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": "Publicada no DOU de 31/12/2026, Seção 1, p. 257.",
+   "anexos_ou_documentos": null,
+   "paginas_dou": [
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=256&data=31/12/2026&captchafield=firstAccess",
+     "e9a0927b0a3eff401e7886c9c4fbd1870a049b275eb48569b4d25c4b40295867"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=257&data=31/12/2026&captchafield=firstAccess",
+     "39b864b2e9af1c6876ff0c062cac73ccc48905cd07610fb3bc610c4885794372"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=258&data=31/12/2026&captchafield=firstAccess",
+     "0ac6aa1ac88b4013fd099570e993d12219b8dd2ced8c5e63c9e714085c8c2c01"
+    ]
+   ],
+   "corpo_no_dou": false,
+   "linhas_nao_localizadas": 1,
+   "clausula_no_dou": false,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5365",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5365.md",
+   "clausulas": [
+    "Art. 7º  Esta Resolução entra em vigor na data de sua publicação."
+   ],
+   "observacao": "A única linha ausente na extração do DOU foi o cargo do signatário. A busca contínua do bloco final com o cargo falhou. A cláusula de vigência foi localizada na comparação linha a linha."
+  },
+  {
+   "id": 53119,
+   "tipo": "Resolução CMN",
+   "numero": "5366",
+   "sha256_ficha": "d385ed2e26016209dc21030217a9b41736c7f63c200820c14e29ec83178e695f",
+   "sha256_markdown": "5fe852a200fdc0e0ed6be7796b20b589436ed5866c28714aec17484da7aea3c7",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": "Publicada no DOU de 31/12/2026, Seção 1, p. 257.",
+   "anexos_ou_documentos": null,
+   "paginas_dou": [
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=256&data=31/12/2026&captchafield=firstAccess",
+     "e9a0927b0a3eff401e7886c9c4fbd1870a049b275eb48569b4d25c4b40295867"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=257&data=31/12/2026&captchafield=firstAccess",
+     "39b864b2e9af1c6876ff0c062cac73ccc48905cd07610fb3bc610c4885794372"
+    ],
+    [
+     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=258&data=31/12/2026&captchafield=firstAccess",
+     "0ac6aa1ac88b4013fd099570e993d12219b8dd2ced8c5e63c9e714085c8c2c01"
+    ]
+   ],
+   "corpo_no_dou": false,
+   "linhas_nao_localizadas": 1,
+   "clausula_no_dou": false,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5366",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5366.md",
+   "clausulas": [
+    "Art. 2º  Esta Resolução entra em vigor na data de sua publicação."
+   ],
+   "observacao": "A única linha ausente na extração do DOU foi o cargo do signatário. A busca contínua do bloco final com o cargo falhou. A cláusula de vigência foi localizada na comparação linha a linha."
+  },
+  {
+   "id": 53115,
+   "tipo": "Instrução Normativa BCB",
+   "numero": "804",
+   "sha256_ficha": "4640ad48afd974444a633374626c524134bcfc2f6b2e6f7f8c970cfaa9ba4a5e",
+   "sha256_markdown": "9f4774fee52b003a088be8d66f42c509f7c047d0738d88a841a07f74c544b7eb",
+   "corpo_local_contido_no_portal": true,
+   "publicacao": null,
+   "anexos_ou_documentos": null,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o%20Normativa%20BCB&p2=804",
+   "arquivo": "acervo/instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0804.md",
+   "clausulas": [
+    "Art. 7º  Esta Instrução Normativa entra em vigor na data de sua publicação."
+   ]
+  }
+ ],
+ "reconsultas": [
+  {
+   "numero": 4995,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4995",
+   "sha256": "9d14c9094885416a6af7c02faf839e9c395ba50ed437d3f45ca572e6a9b57815",
+   "sha256_md": "74714d30e563d6e842a077401827591bf3d5a9716fc49b942a388eebff536f67",
+   "corpo_local_contido": true,
+   "ultima_atualizacao": "4/2026 - Alteração a partir da data de publicação.;#Resolução CMN nº 5.362/2026 - Alteração a partir da data de publicação.;#",
+   "arquivo": "acervo/resolucoes-cmn/2022/resolucao-cmn-4995.md"
+  },
+  {
+   "numero": 5209,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5209",
+   "sha256": "2b752b518ad50ee4ea58fce7cdf632f4e71cdc81596b7fcc745f4de84741f1c9",
+   "sha256_md": "3172b3a4b5fa5c1cc113585078895152123caaa5dad95d799ed958a081aace3b",
+   "corpo_local_contido": false,
+   "ultima_atualizacao": "e III. Revogação: art. 3º-A, incisos I, “a” e “b”.;#Resolução CMN nº 5.363/2026 - Alteração a partir da data de publicação.;#",
+   "arquivo": "acervo/resolucoes-cmn/2025/resolucao-cmn-5209.md"
+  },
+  {
+   "numero": 5097,
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5097",
+   "sha256": "95737c482c183b563c3f4e2bea3d825b90608867519d5f008a4cb360d4a86073",
+   "sha256_md": "b897fe9abf1e4e0efd8fc459f9b7374f0d1fca25286d5d75eacdcda9f8964390",
+   "corpo_local_contido": false,
+   "ultima_atualizacao": "inciso I. Inclusão:  art. 2º, inciso I, “a” a “c”.;#Resolução CMN nº 5.366/2026 - Alteração a partir da data de publicação.;#",
+   "arquivo": "acervo/resolucoes-cmn/2023/resolucao-cmn-5097.md"
+  }
+ ],
+ "efeitos": {
+  "804": "Art. 4º testes a partir de 19/01/2027 e público em geral a partir de 19/04/2027. Art. 7º depende de publicação ainda não confirmada.",
+  "5362": "Altera o anexo da CMN 4995. Publicação extra indicada em 30/12. Fac-símile pendente.",
+  "5363": "Altera CMN 5209 e revoga seu art. 2º, § 2º. Vigência pela publicação em 31/12/2026.",
+  "5364": "MCR 2-9, vigência pela publicação em 31/12/2026. Item 17, a, marco em 06/04/2027 para área superior a quinze módulos fiscais. Observar item 17-B.",
+  "5365": "Vigência pela publicação em 31/12/2026. Financiamento no exercício de 2027. Art. 6º prevê redistribuição dos recursos não pleiteados até 29/03/2027.",
+  "5366": "Altera CMN 5097. Vigência pela publicação em 31/12/2026."
+ }
+}

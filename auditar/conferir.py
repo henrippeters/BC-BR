@@ -157,9 +157,19 @@ def main():
     # Antecipar a reconsulta de fichas mais antigas que as provas históricas.
     # A fila termina após a consulta, inclusive se houver nova mudança no portal.
     evidencias = historico.referencias_de_revisao()
+    alvos = {}
+    for file in (OUT / "alteracoes-recentes").glob("*.json"):
+        if not file.stem.startswith("alvos-"):
+            continue
+        dados = json.loads(file.read_bytes())
+        for alvo in dados.get("reconsultas", []):
+            path = alvo["arquivo"]
+            alvos[path] = max(alvos.get(path, ""), dados["consulta"])
     def prova_posterior(row):
         ident = row["id"]
         last = done.get(ident, {})
+        if last and last.get("consulta","") < alvos.get(row.get("arquivo_acervo"), ""):
+            return True
         if not last or last.get("consulta","") >= "2026-12-24":
             return False
         if ident == "53089":
