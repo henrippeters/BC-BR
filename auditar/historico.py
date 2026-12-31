@@ -84,6 +84,22 @@ def estado_da_prova(provas, resposta):
                  sha256_base=sha, conferir_novamente=not sha or sha!=resposta)
             for name, role, sha in sorted(set(provas))]
 
+def vincular_revisao(links, row, proof, base):
+    if not proof or not base or not proof.get("base"):
+        return
+    if (proof["sha256"] != row.get("sha256_resposta") or proof["versao"] != row.get("versao")
+            or proof["versao_base"] != base["versao_base"] or not proof["dou"]
+            or row.get("redacao") != "texto_coincidente"):
+        return
+    modifier = proof["alterador"]
+    if digest(Path(modifier["arquivo"]).read_bytes()) != modifier["sha256_md"]:
+        return
+    for link in links:
+        if (link["papel"] == "base" and link["arquivo"].endswith("/cronologia-59.json")
+                and link["sha256_base"] == proof["base"]):
+            link.update(conferir_novamente=False, reconciliacao="auditoria/historico/versoes-reconferidas.json",
+                        sha256_reconferido=proof["sha256"], alterador=modifier["id"])
+
 def consolidate(active,history):
     directory=ROOT/"historico"
     directory.mkdir(exist_ok=True)
@@ -129,6 +145,7 @@ def consolidate(active,history):
                 efeitos_documentados=specific if i==str(specific["id"]) else None)
             if str(i) in provas:
                 links=estado_da_prova(provas.pop(str(i)), r.get("sha256_resposta"))
+                vincular_revisao(links, r, atualizacoes.get(i), refs.get(i))
                 data["provas_historicas"]=links
                 if any(link["conferir_novamente"] for link in links):
                     pendencias_hash.append(str(i))

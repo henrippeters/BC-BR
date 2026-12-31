@@ -40,5 +40,73 @@
    "7º, I, g": "Dispensa das prestadoras de serviços de ativos virtuais nas datas-base anteriores a janeiro de 2027.",
    "7º, II, b e § 2º": "A partir da data-base de abril de 2027, a dispensa não se aplica às instituições de pagamento de conglomerado Tipo 1 em S1 ou S2 ou Tipo 3 em S2."
   }
+ },
+ {
+  "id": "52123",
+  "consulta": "2026-12-31",
+  "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5097",
+  "versao": 7,
+  "sha256": "95737c482c183b563c3f4e2bea3d825b90608867519d5f008a4cb360d4a86073",
+  "base": "53df38d91bc2d944c04d8b04e50bf0de8297296609afb696ee8aac3256529952",
+  "versao_base": 6,
+  "arquivo": "acervo/resolucoes-cmn/2023/resolucao-cmn-5097.md",
+  "lote": "auditoria/lotes/2026-12-31-zz-reparo-4fbcc3827063.jsonl",
+  "alterador": {
+   "id": "53119",
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5366",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5366.md",
+   "sha256_md": "5fe852a200fdc0e0ed6be7796b20b589436ed5866c28714aec17484da7aea3c7",
+   "sha256": "d385ed2e26016209dc21030217a9b41736c7f63c200820c14e29ec83178e695f",
+   "publicacao": "Publicada no DOU de 31/12/2026, Seção 1, p. 257.",
+   "clausulas": [
+    "Art. 2º  Esta Resolução entra em vigor na data de sua publicação."
+   ]
+  },
+  "dou": [
+   {
+    "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=257&data=31/12/2026&captchafield=firstAccess",
+    "sha256": "39b864b2e9af1c6876ff0c062cac73ccc48905cd07610fb3bc610c4885794372"
+   }
+  ],
+  "vigencia": "2026-12-31",
+  "dispositivos": {
+   "art. 3º-A e parágrafo único": "CMN 5366 art. 1º. Até 2030, limite anual de até 2,5%, data-base de 31 de dezembro do exercício anterior, atualização se o CMN ampliar o percentual."
+  },
+  "resultado": "Blocos de nova redação localizados na compilação por sequência alfanumérica, sem notas editoriais. Vigência na publicação. A única linha ausente na extração do DOU foi o cargo do signatário. A busca contínua do bloco final com o cargo falhou. A cláusula de vigência foi localizada na comparação linha a linha."
+ },
+ {
+  "id": "52583",
+  "consulta": "2026-12-31",
+  "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5209",
+  "versao": 4,
+  "sha256": "2b752b518ad50ee4ea58fce7cdf632f4e71cdc81596b7fcc745f4de84741f1c9",
+  "base": "dc172d26b2128b82438638a90a948bedcc7fec126ea2736eff7bbee6d11bba89",
+  "versao_base": 3,
+  "arquivo": "acervo/resolucoes-cmn/2025/resolucao-cmn-5209.md",
+  "lote": "auditoria/lotes/2026-12-31-zz-reparo-4fbcc3827063.jsonl",
+  "alterador": {
+   "id": "53116",
+   "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5363",
+   "arquivo": "acervo/resolucoes-cmn/2026/resolucao-cmn-5363.md",
+   "sha256_md": "a55f4434c8ba397eb27e19f8cdad21c5245c05f6da4821d32f55cf24b85ccbf5",
+   "sha256": "a25b3dceea7d992b7744d73e5fae5352a702a1ad1be1a97836849c22432cdd47",
+   "publicacao": "Publicada no DOU de 31/12/2026, Seção 1, p. 256.",
+   "clausulas": [
+    "Art. 2º  Fica revogado o § 2º do art. 2º da Resolução CMN nº 5.209, de 30 de abril de 2025, publicada no Diário Oficial da União de 6 de maio de 2025.",
+    "Art. 3º  Esta Resolução entra em vigor na data de sua publicação."
+   ]
+  },
+  "dou": [
+   {
+    "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=256&data=31/12/2026&captchafield=firstAccess",
+    "sha256": "e9a0927b0a3eff401e7886c9c4fbd1870a049b275eb48569b4d25c4b40295867"
+   }
+  ],
+  "vigencia": "2026-12-31",
+  "dispositivos": {
+   "art. 2º, II, a e b": "CMN 5363 art. 1º, encargos de 5,34% e 6,00% a.a. nas respectivas faixas de renda.",
+   "art. 2º, § 2º": "Revogado pelo art. 2º da CMN 5363."
+  },
+  "resultado": "Blocos de nova redação localizados na compilação por sequência alfanumérica, sem notas editoriais. Vigência na publicação. A única linha ausente na extração do DOU foi o cargo do signatário. A busca contínua do bloco final com o cargo falhou. A cláusula de vigência foi localizada na comparação linha a linha."
  }
 ]
