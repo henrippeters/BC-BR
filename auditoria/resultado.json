@@ -1,7 +1,10 @@
 {
   "historico": {
     "publicacoes_dezembro": {
-      "rever_hash": [],
+      "rever_hash": [
+        "52123",
+        "52583"
+      ],
       "provas_sem_ficha": [],
       "situacoes": {
         "epigrafe_identificada": 646,
@@ -9,13 +12,24 @@
         "nao_publicado_segundo_bcb": 1
       },
       "fora_do_indice": [],
-      "rever_versao": [],
+      "rever_versao": [
+        {
+          "id": "52123",
+          "versao_observada": 7.0,
+          "versao_base": 6
+        },
+        {
+          "id": "52583",
+          "versao_observada": 4.0,
+          "versao_base": 3
+        }
+      ],
       "alcance": "Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação."
     },
     "indicadores": {
       "atos": 61333,
-      "respostas_distintas_por_ato": 61744,
-      "atos_com_variacao_de_resposta": 410,
+      "respostas_distintas_por_ato": 61747,
+      "atos_com_variacao_de_resposta": 412,
       "atos_com_clausula_nos_lotes": 8969,
       "atos_com_historico_pdf": 35,
       "sem_resposta_com_hash": 0

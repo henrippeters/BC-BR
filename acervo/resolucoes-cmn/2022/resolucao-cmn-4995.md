@@ -8,20 +8,20 @@ ementa: "Revisa e consolida as normas que dispõem sobre o limite máximo para o
 revogada: false
 responsavel: "SECRE"
 versao_texto: "texto do portal do BCB"
-versao_normativo: "24"
+versao_normativo: "25"
 publicacao: "Publicada no DOU de 28/3/2022, Seção 1, p. 35/36."
-atualizacoes: ["Resolução CMN nº 5.041/2022 - Alteração, a partir de 1º/11/2022 - Nova redação: art. 9º, inciso II.", "Resolução CMN nº 5.054/2022 - Alteração, a partir de 1º/1/2023 - Nova redação: arts. 9º, incisos III e IV, 13 e Anexo. Inclusão: art. 9º, incisos V e VI e parágrafo único. Revogação: arts. 10 e 13, incisos I e II.", "Resolução CMN nº 5.059/2022 - Alteração, a partir de 2/1/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.073/2023 - Alteração, a partir de 1º/6/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.096/2023 - Alteração, a partir de 1º/9/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.106/2023 - Alteração, a partir de 1º/11/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.115/2024 - Alteração, a partir de 1º/3/2024 - Nova redação ao Anexo.", "Resolução CMN nº 5.176/2024 - Alteração, a partir de 1º/10/2024 - Nova redação ao Anexo.", "Resolução CMN nº 5.191/2024 - Alteração a partir de 23/12/2024 - Nova redação ao Anexo.", "Resolução CMN nº 5.201/2025 - Alteração a partir de 17/3/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.233/2025 - Alteração a partir de 2/7/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.241/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.249/2025 - Alteração, a partir de 26/9/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.264/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.271/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.282/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.302/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.310/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.339/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.342/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.344/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.352/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.354/2026 - Alteração a partir da data de publicação."]
-normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 697/2025", "INSTRUÇÃO NORMATIVA BCB 458/2024", "INSTRUÇÃO NORMATIVA BCB 339/2022", "INSTRUÇÃO NORMATIVA BCB 314/2022", "INSTRUÇÃO NORMATIVA BCB 296/2022", "INSTRUÇÃO NORMATIVA BCB 286/2022", "RESOLUÇÃO BCB 478/2025", "RESOLUÇÃO BCB 229/2022", "RESOLUÇÃO CMN 5354/2026", "RESOLUÇÃO CMN 5352/2026", "RESOLUÇÃO CMN 5344/2026", "RESOLUÇÃO CMN 5342/2026", "RESOLUÇÃO CMN 5339/2026", "RESOLUÇÃO CMN 5310/2026", "RESOLUÇÃO CMN 5302/2026", "RESOLUÇÃO CMN 5282/2026", "RESOLUÇÃO CMN 5271/2025", "RESOLUÇÃO CMN 5264/2025", "RESOLUÇÃO CMN 5249/2025", "RESOLUÇÃO CMN 5241/2025", "RESOLUÇÃO CMN 5233/2025", "RESOLUÇÃO CMN 5201/2025", "RESOLUÇÃO CMN 5191/2024", "RESOLUÇÃO CMN 5176/2024", "RESOLUÇÃO CMN 5115/2024", "RESOLUÇÃO CMN 5106/2023", "RESOLUÇÃO CMN 5096/2023", "RESOLUÇÃO CMN 5073/2023", "RESOLUÇÃO CMN 5059/2022", "RESOLUÇÃO CMN 5054/2022", "RESOLUÇÃO CMN 5041/2022", "RESOLUÇÃO CMN 4996/2022", "RESOLUÇÃO CMN 4972/2021", "RESOLUÇÃO CMN 4964/2021", "RESOLUÇÃO CMN 4891/2021", "RESOLUÇÃO CMN 4869/2020", "RESOLUÇÃO CMN 4845/2020", "RESOLUÇÃO 4821/2020", "RESOLUÇÃO 4779/2020", "RESOLUÇÃO 4702/2018", "RESOLUÇÃO 4690/2018", "RESOLUÇÃO 4610/2017", "RESOLUÇÃO 4589/2017"]
+atualizacoes: ["Resolução CMN nº 5.041/2022 - Alteração, a partir de 1º/11/2022 - Nova redação: art. 9º, inciso II.", "Resolução CMN nº 5.054/2022 - Alteração, a partir de 1º/1/2023 - Nova redação: arts. 9º, incisos III e IV, 13 e Anexo. Inclusão: art. 9º, incisos V e VI e parágrafo único. Revogação: arts. 10 e 13, incisos I e II.", "Resolução CMN nº 5.059/2022 - Alteração, a partir de 2/1/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.073/2023 - Alteração, a partir de 1º/6/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.096/2023 - Alteração, a partir de 1º/9/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.106/2023 - Alteração, a partir de 1º/11/2023 - Nova redação ao Anexo.", "Resolução CMN nº 5.115/2024 - Alteração, a partir de 1º/3/2024 - Nova redação ao Anexo.", "Resolução CMN nº 5.176/2024 - Alteração, a partir de 1º/10/2024 - Nova redação ao Anexo.", "Resolução CMN nº 5.191/2024 - Alteração a partir de 23/12/2024 - Nova redação ao Anexo.", "Resolução CMN nº 5.201/2025 - Alteração a partir de 17/3/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.233/2025 - Alteração a partir de 2/7/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.241/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.249/2025 - Alteração, a partir de 26/9/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.264/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.271/2025 - Nova redação ao Anexo.", "Resolução CMN nº 5.282/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.302/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.310/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.339/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.342/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.344/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.352/2026 - Nova redação ao Anexo.", "Resolução CMN nº 5.354/2026 - Alteração a partir da data de publicação.", "Resolução CMN nº 5.362/2026 - Alteração a partir da data de publicação."]
+normas_vinculadas: ["INSTRUÇÃO NORMATIVA BCB 697/2025", "INSTRUÇÃO NORMATIVA BCB 458/2024", "INSTRUÇÃO NORMATIVA BCB 339/2022", "INSTRUÇÃO NORMATIVA BCB 314/2022", "INSTRUÇÃO NORMATIVA BCB 296/2022", "INSTRUÇÃO NORMATIVA BCB 286/2022", "RESOLUÇÃO BCB 478/2025", "RESOLUÇÃO BCB 229/2022", "RESOLUÇÃO CMN 5362/2026", "RESOLUÇÃO CMN 5354/2026", "RESOLUÇÃO CMN 5352/2026", "RESOLUÇÃO CMN 5344/2026", "RESOLUÇÃO CMN 5342/2026", "RESOLUÇÃO CMN 5339/2026", "RESOLUÇÃO CMN 5310/2026", "RESOLUÇÃO CMN 5302/2026", "RESOLUÇÃO CMN 5282/2026", "RESOLUÇÃO CMN 5271/2025", "RESOLUÇÃO CMN 5264/2025", "RESOLUÇÃO CMN 5249/2025", "RESOLUÇÃO CMN 5241/2025", "RESOLUÇÃO CMN 5233/2025", "RESOLUÇÃO CMN 5201/2025", "RESOLUÇÃO CMN 5191/2024", "RESOLUÇÃO CMN 5176/2024", "RESOLUÇÃO CMN 5115/2024", "RESOLUÇÃO CMN 5106/2023", "RESOLUÇÃO CMN 5096/2023", "RESOLUÇÃO CMN 5073/2023", "RESOLUÇÃO CMN 5059/2022", "RESOLUÇÃO CMN 5054/2022", "RESOLUÇÃO CMN 5041/2022", "RESOLUÇÃO CMN 4996/2022", "RESOLUÇÃO CMN 4972/2021", "RESOLUÇÃO CMN 4964/2021", "RESOLUÇÃO CMN 4891/2021", "RESOLUÇÃO CMN 4869/2020", "RESOLUÇÃO CMN 4845/2020", "RESOLUÇÃO 4821/2020", "RESOLUÇÃO 4779/2020", "RESOLUÇÃO 4702/2018", "RESOLUÇÃO 4690/2018", "RESOLUÇÃO 4610/2017", "RESOLUÇÃO 4589/2017"]
 referencias: ["Lei nº 4.595/1964, arts. 4º, incisos VI e VIII, e 9º.", "Decreto nº 10.139/2019, arts. 5º, 7º e 8º.", "Cita Lei Complementar nº 101/2000, arts. 2º e 29, inciso III.", "Revoga, a partir de 2/5/2022, Resoluções CMN ns. 4.589/2017, 4.610/2017, 4.690/2018, 4.702/2018, 4.779/2020, 4.821/2020, 4.845/2020, 4.869/2020, 4.891/2021, 4.964/2021 e 4.972/2021."]
 fonte: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4995"
-baixado_em: 2026-12-22
+baixado_em: 2026-12-31
 ---
 # Resolução CMN N° 4.995
 
 Resolução Nº 4.995
 
-RESOLUÇÃO CMN Nº
-4.995, DE 24 DE MARÇO DE 2022
+RESOLUÇÃO CMN Nº 4.995, DE 24 DE MARÇO
+DE 2022
 
 Revisa e
 consolida as normas que dispõem sobre o limite máximo para o montante das
@@ -240,8 +240,8 @@ setor público mencionados no inciso I, alínea “c” do art. 2º;~~
 II - relativas à aquisição definitiva ou
 realizada por meio de operações compromissadas de revenda de títulos e valores
 mobiliários de emissão de órgãos e entidades do setor público mencionados na
-alínea “c” do inciso I do art. 2º desta Resolução; [(Redação
-dada, a partir de 1º/11/2022, pela Resolução CMN nº 5.041, de 20/10/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5041)
+alínea “c” do inciso I do art. 2º desta Resolução; [(Redação dada, a partir de 1º/11/2022, pela Resolução
+CMN nº 5.041, de 20/10/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5041)
 
 ~~III -
 realizadas por agência de fomento ou por banco de desenvolvimento, desde que
@@ -260,39 +260,39 @@ entidade de estado, do Distrito Federal ou de município.~~
 IV - destinadas exclusivamente à
 reestruturação ou à recomposição do principal de dívidas contratadas, no âmbito
 do Sistema Financeiro Nacional, por órgão ou entidade de estado, do Distrito
-Federal ou de município; [(Redação dada, a partir de 1º/1/2023, pela
-Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+Federal ou de município; [(Redação dada, a partir de
+1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 V - realizadas no
 âmbito de Regime de Recuperação Fiscal, de Plano de Promoção do Equilíbrio
 Fiscal, de Programa de Reestruturação e de Ajuste Fiscal e de Programa de
-Acompanhamento e Transparência Fiscal; [(Incluído, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+Acompanhamento e Transparência Fiscal; [(Incluído,
+a partir de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 VI - contratadas com
-as empresas estatais que atendam aos seguintes requisitos: [(Incluído, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+as empresas estatais que atendam aos seguintes requisitos: [(Incluído,
+a partir de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 a) não sejam empresas
 estatais dependentes, nos termos do art. 2º da Lei Complementar nº 101, de
 2000, há pelo menos 10 (dez) anos, abrangidas na exceção também suas
-subsidiárias e/ou controladas; [(Incluída, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+subsidiárias e/ou controladas; [(Incluída,
+a partir de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 b) sejam listadas na
-B3 S.A. - Brasil, Bolsa, Balcão; e [(Incluída, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+B3 S.A. - Brasil, Bolsa, Balcão; e [(Incluída,
+a partir de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 c) sejam avaliadas
 com grau de investimento, em nível nacional, por agência de classificação de
 risco registrada na Comissão de Valores Mobiliários ou reconhecida por essa
-autarquia. [(Incluída, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+autarquia. [(Incluída,
+a partir de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 Parágrafo único. A
 instituição mencionada no art. 1º é responsável por garantir a observância dos
-requisitos do inciso VI. [(Incluído, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+requisitos do inciso VI. [(Incluído,
+a partir de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 ~~Art.
 10.  O limite global mencionado no **caput** do art. 8ª incluirá limite
@@ -316,8 +316,8 @@ reconhecida por essa autarquia.~~
 único. A instituição mencionada no art. 1º é responsável por garantir o
 cumprimento do disposto no **caput**.~~
 
-Art. 10.  [(Revogado, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+Art. 10.  [(Revogado, a partir de 1º/1/2023,
+pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 Art. 11.  Fica
 mantido o Cadip.
@@ -332,7 +332,8 @@ jurídica de direito público; e~~
 
 I - informações relativas às operações
 de crédito contratadas por órgãos e entidades mencionados no art. 2º, *caput*,
-inciso I, que tenham personalidade jurídica de direito público; e [(Redação dada pela Resolução CMN nº 5.354, de 11/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5354)
+inciso I, que tenham personalidade jurídica de direito público; e [(Redação dada pela Resolução CMN
+nº 5.354, de 11/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5354)
 
 II - informações
 consolidadas relativas a operações de crédito contratadas ao amparo desta
@@ -345,20 +346,20 @@ realizadas com:~~
 
 Art. 13.  O disposto nesta Resolução não
 se aplica às operações de crédito realizadas com a Petróleo Brasileiro S.A.
-(Petrobras), suas subsidiárias e controladas. [(Redação dada, a partir de 1º/1/2023, pela
-Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+(Petrobras), suas subsidiárias e controladas. [(Redação dada, a partir de
+1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 ~~I - a
 Petróleo Brasileiro S.A. (Petrobrás), suas subsidiárias e controladas; e~~
 
-I - [(Revogado, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+I - [(Revogado, a partir de 1º/1/2023,
+pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 ~~II - as
 empresas do grupo Eletrobrás, suas subsidiárias e controladas.~~
 
-II - [(Revogado, a partir de 1º/1/2023, pela Resolução
-CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+II - [(Revogado, a partir de 1º/1/2023,
+pela Resolução CMN nº 5.054, de 15/12/2022.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 Art. 14.  Ficam
 revogadas:
@@ -435,8 +436,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo com redação dada, a partir de 1º/1/2023,
-pela Resolução CMN nº 5.054, de 15/12/2022.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
+[~~(Anexo com redação dada, a partir
+de 1º/1/2023, pela Resolução CMN nº 5.054, de 15/12/2022.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -465,8 +466,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo com redação dada, a partir de 2/1/2023, pela
-Resolução CMN nº 5.059, de 16/12/2022.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5059)
+[~~(Anexo com redação dada, a partir
+de 2/1/2023, pela Resolução CMN nº 5.059, de 16/12/2022.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5059)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -497,9 +498,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada, a partir de 1º/6/2023, pela Resolução CMN nº 5.073, de
-18/5/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5073)
+[~~(Anexo com redação dada, a partir de 1º/6/2023, pela
+Resolução CMN nº 5.073, de 18/5/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5073)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -530,9 +530,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada, a partir de 1º/9/2023, pela Resolução CMN nº 5.096, de
-24/8/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5096)
+[~~(Anexo com redação dada, a partir de 1º/9/2023, pela
+Resolução CMN nº 5.096, de 24/8/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5096)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -563,9 +562,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada, a partir de 1º/11/2023, pela Resolução CMN nº 5.106, de
-26/10/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5106)
+[~~(Anexo com redação dada, a partir de 1º/11/2023, pela
+Resolução CMN nº 5.106, de 26/10/2023.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5106)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -596,9 +594,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada, a partir de 1º/3/2024, pela Resolução CMN nº 5.115, de
-25/1/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5115)
+[~~(Anexo com redação dada, a partir de 1º/3/2024, pela
+Resolução CMN nº 5.115, de 25/1/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5115)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e as entidades do setor público a ser observado pelas
@@ -632,9 +629,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada, a partir de 1º/10/2024, pela Resolução CMN nº 5.176, de
-26/9/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5176)
+[~~(Anexo com redação dada, a partir de 1º/10/2024, pela
+Resolução CMN nº 5.176, de 26/9/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5176)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e as entidades do setor público a ser observado pelas
@@ -668,9 +664,8 @@ Banco Central do Brasil~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada, a partir de 23/12/2024, pela Resolução CMN nº 5.191, de
-19/12/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5191)
+[~~(Anexo com redação dada, a partir de 23/12/2024, pela
+Resolução CMN nº 5.191, de 19/12/2024.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5191)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e as entidades do setor público a ser observado pelas
@@ -704,9 +699,8 @@ Banco Central do Brasil~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada, a partir de 17/3/2024, pela Resolução CMN nº 5.201, de
-27/2/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5201)
+[~~(Anexo com redação dada, a partir de 17/3/2024, pela
+Resolução CMN nº 5.201, de 27/2/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5201)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -742,9 +736,8 @@ Banco Central do Brasil~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada, a partir de 2/7/2025, pela Resolução CMN nº 5.233, de
-1º/7/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5233)
+[~~(Anexo com redação dada, a partir de 2/7/2025, pela
+Resolução CMN nº 5.233, de 1º/7/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5233)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e as entidades do setor público a ser observado pelas
@@ -780,8 +773,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.241, de 22/8/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5241)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.241,
+de 22/8/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5241)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e as entidades do setor público a ser observado pelas
@@ -817,9 +810,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada, a partir de 26/9/2025, pela Resolução CMN nº 5.249, de
-19/9/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5249)
+[~~(Anexo com redação dada, a partir de 26/9/2025, pela
+Resolução CMN nº 5.249, de 19/9/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5249)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -855,8 +847,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.264, de 27/11/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5264)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.264,
+de 27/11/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5264)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -892,8 +884,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.271, de 18/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5271)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.271,
+de 18/12/2025.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5271)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -931,8 +923,8 @@ Banco Central do Brasil.~~**
 
 **~~ANEXO~~**
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.282, de 26/2/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5282)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.282,
+de 26/2/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5282)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -971,8 +963,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.302, de 5/5/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5302)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.302,
+de 5/5/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5302)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -1011,8 +1003,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.310, de 25/6/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5310)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.310,
+de 25/6/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5310)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -1051,8 +1043,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.339, de 27/8/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5339)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.339,
+de 27/8/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5339)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -1129,8 +1121,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-[~~(Anexo
-com redação dada pela Resolução CMN nº 5.344, de 29/10/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5344)
+[~~(Anexo com redação dada pela Resolução CMN nº 5.344,
+de 29/10/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5344)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -1168,8 +1160,8 @@ Banco Central do Brasil.~~**
 
 ~~ANEXO~~
 
-~~[(Anexo
-com redação dada pela Resolução CMN nº 5.352, de 26/11/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5352)~~
+[~~(Anexo com redação dada pela Resolução CMN nº 5.352,
+de 26/11/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5352)
 
 **~~Limite anual para contratação de operações
 de crédito para os órgãos e entidades do setor público a ser observado pelas
@@ -1205,19 +1197,57 @@ Banco Central do Brasil.~~**
 | ~~Para operações contempladas no âmbito do Novo PAC~~  ~~Até R$2.800.000.000,00~~ | ~~Para operações contempladas no âmbito do Novo PAC~~  ~~Até R$2.200.000.000,00~~ |
 | ~~Para a Empresa Brasileira de Correios e Telégrafos – Correios~~  ~~Até R$8.000.000.000,00~~ | ~~Para órgãos e entidades da União~~  ~~Até R$625.000.000,00~~ |
 
-ANEXO
+~~ANEXO~~
 
-[(Anexo com redação dada pela Resolução CMN nº 5.354,
-de 11/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5354)
+[~~(Anexo com redação dada pela
+Resolução CMN nº 5.354, de 11/12/2026.)~~](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5354)
+
+**~~Limite anual para contratação de operações
+de crédito para os órgãos e entidades do setor público a ser observado pelas
+instituições financeiras e demais instituições autorizadas a funcionar pelo
+Banco Central do Brasil.~~**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **~~Ano~~** | **~~Operações com garantia da União~~** | **~~Operações sem garantia da União~~** | **~~Total~~** |
+| ~~2018~~ | ~~Até R$13.000.000.000,00~~ | ~~Até R$11.000.000.000,00~~ | ~~Até R$24.000.000.000,00~~ |
+| ~~2019~~ | ~~Até R$13.500.000.000,00~~ | ~~Até R$11.000.000.000,00~~ | ~~Até R$24.500.000.000,00~~ |
+| ~~2020~~ | ~~Até R$9.000.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios~~  ~~Até R$11.000.000.000,00~~ | ~~Até R$20.400.000.000,00~~ |
+| ~~Para órgãos e entidades da União~~  ~~Até R$400.000.000,00~~ |
+| ~~2021~~ | ~~Até R$6.500.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios, excluindo as empresas estatais a que se refere o art. 10 (revogado em 1º de janeiro de 2023)~~  ~~Até R$10.500.000.000,00~~ | ~~Até R$20.500.000.000,00~~ |
+| ~~Para as empresas estatais a que se refere o art. 10 (revogado em 1º de janeiro de 2023)~~  ~~Até R$3.000.000.000,00~~ |
+| ~~Para órgãos e entidades da União~~  ~~Até R$500.000.000,00~~ |
+| ~~2022~~ | ~~Até R$6.500.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios, excluindo as empresas estatais a que se refere o art. 10 (revogado em 1º de janeiro de 2023)~~  ~~Até R$10.500.000.000,00~~ | ~~Até R$18.625.000.000,00~~ |
+| ~~Para as empresas estatais a que se refere o art. 10 (revogado em 1º de janeiro de 2023)~~  ~~Até R$1.000.000.000,00~~ |
+| ~~Para órgãos e entidades da União~~  ~~Até R$625.000.000,00~~ |
+| ~~2023~~ | ~~Até R$15.000.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios~~  ~~Até R$18.000.000.000,00~~ | ~~Até R$37.125.000.000,00~~ |
+| ~~Para órgãos e entidades da União~~  ~~Até R$625.000.000,00~~ |
+| ~~Para a Empresa Brasileira de Participações em Energia Nuclear e Binacional S/A – ENBPar, exclusivamente para a implantação da Usina Nuclear de Angra 3~~  ~~Até R$2.300.000.000,00~~ | ~~Para a Eletrobras Termonuclear S/A – Eletronuclear, exclusivamente para a implantação da Usina Nuclear de Angra 3~~  ~~Até R$1.200.000.000,00~~ |
+| ~~2024~~ | ~~Até R$17.500.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios~~  ~~Até R$7.000.000.000,00~~ | ~~Até R$31.075.651.683,00~~ |
+| ~~Para operações contempladas no âmbito do Novo Programa de Aceleração do Crescimento – PAC~~  ~~Até R$500.000.000,00~~ | ~~Para operações contempladas no âmbito do Novo PAC~~  ~~Até R$500.000.000,00~~ |
+| ~~Para contratações no âmbito de Parcerias Público Privadas – PPPs~~  ~~Até R$500.000.000,00~~ | ~~Para órgãos e entidades da União~~  ~~Até R$625.000.000,00~~ |
+| ~~Para a Empresa Brasileira de Participações em Energia Nuclear e Binacional S/A – ENBPar~~  ~~Até R$1.736.839.681,00~~ | ~~Para a Eletrobras Termonuclear S/A – Eletronuclear~~  ~~Até R$2.713.812.002,00~~ |
+| ~~2025~~ | ~~Até R$12.100.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios~~  ~~Até R$6.000.000.000,00~~ | ~~Até R$39.425.651.683,00~~ |
+| ~~Para a Empresa Brasileira de Correios e Telégrafos – Correios~~  ~~Até R$12.000.000.000,00~~ |
+| ~~Para operações contempladas no âmbito do Novo PAC~~  ~~Até R$2.900.000.000,00~~ |
+| ~~Para a Empresa Brasileira de Participações em Energia Nuclear e Binacional S/A – ENBPar~~  ~~Até R$1.736.839.681,00~~ | ~~Para órgãos e entidades da União~~  ~~Até R$2.425.000.000,00~~ |
+| ~~Para a Eletrobras Termonuclear S/A – Eletronuclear~~  ~~Até R$2.263.812.002,00~~ |
+| ~~2026~~ | ~~Até R$12.000.000.000,00~~ | ~~Para órgãos e entidades dos estados, do Distrito Federal e dos municípios~~  ~~Até R$7.000.000.000,00~~ | ~~Até R$32.625.000.000,00~~ |
+| ~~Para operações contempladas no âmbito do Novo PAC~~  ~~Até R$2.800.000.000,00~~ | ~~Para operações contempladas no âmbito do Novo PAC~~  ~~Até R$2.200.000.000,00~~ |
+| ~~Para a Empresa Brasileira de Correios e Telégrafos – Correios~~  ~~Até R$8.000.000.000,00~~ | ~~Para órgãos e entidades da União~~  ~~Até R$625.000.000,00~~ |
+
+**ANEXO**
+
+[(Anexo com redação dada pela Resolução CMN nº 5.362,
+de 30/12/2026.)](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5362)
 
 **Limite anual para contratação de operações de crédito
 para os órgãos e entidades do setor público a ser observado pelas instituições
 financeiras e demais instituições autorizadas a funcionar pelo Banco Central do
 Brasil.**
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **Ano** | **Operações com garantia da União** | **Operações sem garantia da União** | **Total** |
+| --- | --- | --- | --- |
 | 2018 | Até R$13.000.000.000,00 | Até R$11.000.000.000,00 | Até R$24.000.000.000,00 |
 | 2019 | Até R$13.500.000.000,00 | Até R$11.000.000.000,00 | Até R$24.500.000.000,00 |
 | 2020 | Até R$9.000.000.000,00 | Para órgãos e entidades dos estados, do Distrito Federal e dos municípios  Até R$11.000.000.000,00 | Até R$20.400.000.000,00 |
@@ -1240,6 +1270,9 @@ Brasil.**
 | Para operações contempladas no âmbito do Novo PAC  Até R$2.900.000.000,00 |
 | Para a Empresa Brasileira de Participações em Energia Nuclear e Binacional S/A – ENBPar  Até R$1.736.839.681,00 | Para órgãos e entidades da União  Até R$2.425.000.000,00 |
 | Para a Eletrobras Termonuclear S/A – Eletronuclear  Até R$2.263.812.002,00 |
-| 2026 | Até R$12.000.000.000,00 | Para órgãos e entidades dos estados, do Distrito Federal e dos municípios  Até R$7.000.000.000,00 | Até R$32.625.000.000,00 |
-| Para operações contempladas no âmbito do Novo PAC  Até R$2.800.000.000,00 | Para operações contempladas no âmbito do Novo PAC  Até R$2.200.000.000,00 |
+| 2026 | Até R$12.088.794.779,34 | Para órgãos e entidades dos estados, do Distrito Federal e dos municípios  Até R$7.000.000.000,00 | Até R$32.625.000.000,00 |
+| Para operações contempladas no âmbito do Novo PAC  Até R$2.765.671.448,14 | Para operações contempladas no âmbito do Novo PAC  Até R$2.145.533.772,52 |
 | Para a Empresa Brasileira de Correios e Telégrafos – Correios  Até R$8.000.000.000,00 | Para órgãos e entidades da União  Até R$625.000.000,00 |
+| 2027 | Até R$1.000.000.000,00 | Para órgãos e entidades dos estados, do Distrito Federal e dos municípios  Até R$1.000.000.000,00 | Até R$2.875.000.000,00 |
+| Para municípios com até cinquenta mil habitantes  Até R$250.000.000,00 |
+| Para órgãos e entidades da União  Até R$625.000.000,00 |
