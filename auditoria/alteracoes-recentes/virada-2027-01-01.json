@@ -1,0 +1,83 @@
+{
+  "consulta": "2027-01-01",
+  "janela": [
+    "2026-12-24",
+    "2027-01-01"
+  ],
+  "lote": "auditoria/lotes/2027-01-01-zz-reparo-43972cc88c59.jsonl",
+  "metodo": "Reconsulta ao BCB. Hash da resposta integral idêntico ao lote pós-reparo que compara o corpo local. Períodos de referência não substituem a data de publicação. Comunicados sem alteração textual dos atos citados.",
+  "atos": [
+    {
+      "numero": "46544",
+      "id": "136956",
+      "arquivo": "acervo/comunicados/2026/comunicado-46544.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46544",
+      "sha256": "4c34724c44464852c9a345727c912aa6af1400f243da7469ab71f6b8cb801d8d",
+      "redacao": "texto_coincidente",
+      "efeitos": "TBF, R e TR de 30/12/2026 a 30/01/2027. CMN 4624.",
+      "inicio_explicito": "30/12/2026",
+      "dou": "não indicado na ficha",
+      "anexos": []
+    },
+    {
+      "numero": "46545",
+      "id": "136957",
+      "arquivo": "acervo/comunicados/2026/comunicado-46545.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46545",
+      "sha256": "8b21f9dea32ca2c8758e751744025f1d5dc391d55bc7de4e0e83c03222f2ef8a",
+      "redacao": "texto_coincidente",
+      "efeitos": "TJLP 8,94% a.a., primeiro trimestre de 2027. Art. 6º da CMN 4645.",
+      "inicio_explicito": "01/01/2027",
+      "dou": "não indicado na ficha",
+      "anexos": []
+    },
+    {
+      "numero": "46546",
+      "id": "136958",
+      "arquivo": "acervo/comunicados/2026/comunicado-46546.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46546",
+      "sha256": "8fc11bf9289157ca6384bed93d63073766f7442d3fa95af4f770b3baccdaafa5",
+      "redacao": "texto_coincidente",
+      "efeitos": "Alínea a, Jm de 7,47% a.a. em janeiro. Alínea b, a5 de 1,00 durante 2027. Art. 5º da CMN 4600.",
+      "inicio_explicito": "01/01/2027",
+      "dou": "não indicado na ficha",
+      "anexos": []
+    },
+    {
+      "numero": "46547",
+      "id": "136959",
+      "arquivo": "acervo/comunicados/2026/comunicado-46547.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46547",
+      "sha256": "d6f4fd997db13441e776f3d5844d95a1074c202ea89456bd273e22ef9b10a749",
+      "redacao": "texto_coincidente",
+      "efeitos": "Alíneas a e b, Pm de 14,32% a.a. e PMm de 14,05% a.a. em janeiro. Art. 5º da CMN 5180.",
+      "inicio_explicito": "01/01/2027",
+      "dou": "não indicado na ficha",
+      "anexos": []
+    },
+    {
+      "numero": "46548",
+      "id": "136960",
+      "arquivo": "acervo/comunicados/2026/comunicado-46548.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46548",
+      "sha256": "c0c5c45a9e585b51ed09cfe35ec695906b9a98d886d9d3e9dfb9ff0bed198b93",
+      "redacao": "texto_coincidente",
+      "efeitos": "Individual. Objeções em até 15 dias da publicação. Não calcular vencimento sem comprovação do marco.",
+      "inicio_explicito": null,
+      "dou": "não indicado na ficha",
+      "anexos": []
+    },
+    {
+      "numero": "46549",
+      "id": "136961",
+      "arquivo": "acervo/comunicados/2026/comunicado-46549.md",
+      "fonte": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibeoutrasnormas?p1=Comunicado&p2=46549",
+      "sha256": "bd444c382d36a808ae522dfef8fa63e3bdd9e5cae59cfc65ceb9d8fa81ef5824",
+      "redacao": "texto_coincidente",
+      "efeitos": "Individual. Divulgação de aprovações de nomes para cargos. Não estender a todo o mercado.",
+      "inicio_explicito": null,
+      "dou": "não indicado na ficha",
+      "anexos": []
+    }
+  ]
+}
