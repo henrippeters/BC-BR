@@ -13,8 +13,8 @@
       "alcance": "Base fixa de 682 IDs. Compara a versão da última ficha coletada com a versão do estudo. Não comprova a vigência nem a permanência da redação."
     },
     "indicadores": {
-      "atos": 61333,
-      "respostas_distintas_por_ato": 61747,
+      "atos": 61339,
+      "respostas_distintas_por_ato": 61753,
       "atos_com_variacao_de_resposta": 412,
       "atos_com_clausula_nos_lotes": 8969,
       "atos_com_historico_pdf": 35,
@@ -28,15 +28,15 @@
     "arquivo": "auditoria/historico/versoes.jsonl.gz",
     "alcance": "Respostas e cláusulas dos lotes, com referências a versões e efeitos documentados. Mudança de hash não implica mudança normativa. Ausência de revogação não comprova vigência. A data da coleta não substitui a data de eficácia."
   },
-  "consulta": "2026-12-31",
-  "total_indice": 61333,
-  "comparacoes_marcadores": 61333,
+  "consulta": "2027-01-01",
+  "total_indice": 61339,
+  "comparacoes_marcadores": 61339,
   "marcadores_divergentes": 0,
-  "fichas_processadas": 61333,
+  "fichas_processadas": 61339,
   "faltam_fichas": 0,
   "interrupcao_portal": null,
   "resultados_redacao": {
-    "texto_coincidente": 61304,
+    "texto_coincidente": 61310,
     "ocr_conferido_visualmente": 24,
     "numero_nao_utilizado_confirmado_no_pdf": 2,
     "pendente": 2,
