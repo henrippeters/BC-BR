@@ -28,7 +28,7 @@
     "arquivo": "auditoria/historico/versoes.jsonl.gz",
     "alcance": "Respostas e cláusulas dos lotes, com referências a versões e efeitos documentados. Mudança de hash não implica mudança normativa. Ausência de revogação não comprova vigência. A data da coleta não substitui a data de eficácia."
   },
-  "consulta": "2027-01-01",
+  "consulta": "2027-01-02",
   "total_indice": 61339,
   "comparacoes_marcadores": 61339,
   "marcadores_divergentes": 0,
